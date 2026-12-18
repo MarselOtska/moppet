@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "rights_and_provenance": {
+    "original_cleanroom_procedural_mit": 36,
+    "original_cleanroom_facial_mit": 6,
+    "external_commissioned_artist_grooms_received": 0,
+    "external_artist_status": "BLOCKED_DATA (0 external third-party grooms on disk; clean-room procedural geometries explicitly labeled ORIGINAL_CLEANROOM_PROCEDURAL)",
+    "reserved_sealed_v4_band": [
+      1200000,
+      1299999
+    ]
+  },
+  "splits": {
+    "dev_controls": [
+      "v6_c01_sleek_sidepart_bob",
+      "v6_c02_irregular_spiky_crop",
+      "v6_c03_tight_coily_afro",
+      "v6_c04_long_cascading_waves",
+      "v6_c05_close_buzz_receding",
+      "v6_c06_high_ponytail_sweep"
+    ],
+    "train_dev": [
+      "v6_t01_blunt_fringe_chin_bob",
+      "v6_t02_asym_long_pixie",
+      "v6_t03_curtain_bangs_shoulder",
+      "v6_t04_wolf_shag_mullet",
+      "v6_t05_classic_pompadour_fade",
+      "v6_t06_slick_back_executive",
+      "v6_t07_side_part_taper_crop",
+      "v6_t08_spiral_ringlets_mid",
+      "v6_t09_loose_beach_curls",
+      "v6_t10_high_top_coily_fade",
+      "v6_t11_coily_puff_crown",
+      "v6_t12_textured_dread_locs",
+      "v6_t13_twin_dutch_braids",
+      "v6_t14_single_rear_braid",
+      "v6_t15_low_chignon_bun",
+      "v6_t16_messy_top_knot_bun",
+      "v6_t17_mohawk_fauxhawk_crest",
+      "v6_t18_caesar_forward_crop",
+      "v6_t19_receding_norwood3_wavy",
+      "v6_t20_deep_side_undercut_long",
+      "v6_t21_a_line_angled_lob",
+      "v6_t22_french_micro_bob",
+      "v6_t23_feathered_70s_layers",
+      "v6_t24_ultra_long_pin_straight",
+      "v6_t25_surfer_tousled_wavy",
+      "v6_t26_curly_fringe_taper",
+      "v6_t27_cropped_curly_bob",
+      "v6_t28_short_spiky_quiff",
+      "v6_t29_mature_silver_bob",
+      "v6_t30_short_buzz_high_fade"
+    ],
+    "reserved_sealed_v4_band": [
+      1200000,
+      1299999
+    ]
+  }
+}

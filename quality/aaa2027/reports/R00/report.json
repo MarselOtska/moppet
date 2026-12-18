@@ -1,0 +1,77 @@
+{
+  "goal": "R00",
+  "status": "PASSED",
+  "candidate_disposition": "FAIL \u2014 candidate not ready for G14/G15 certification",
+  "timestamp": "2026-12-11T20:45:13.036086+00:00",
+  "locked_reference_sheet": {
+    "selected_best": "eval/models-reference/rexthrobo/Photorealistic Character Reference Sheet-4.png",
+    "companions": [
+      "eval/models-reference/rexthrobo/Rugged Salt-and-Pepper Portrait-1.png",
+      "eval/models-reference/rexthrobo/Relaxed Blink Portrait of a Rugged Man-6.png"
+    ],
+    "rationale": "100% photographic reference data (zero wasted fake AI clay/wireframe/UV filler), bilateral 2x3 turnaround (front, 3/4L, 3/4R, profileL, profileR, back), 7 crisp white-bordered anatomical macro crops (eye, nose, cheek+mole, lips, beard, ear, neck), 7 matched expressions including open teeth smile & blink.",
+    "unpacked_manifest": "quality/aaa2027/reference-sheets/rexthrobo/refsheet_manifest.json"
+  },
+  "baseline_visual_defect_audit": {
+    "passed": false,
+    "failed_checks": [
+      "oral_interior_artifact",
+      "zone_mask_alignment",
+      "albedo_neck_eye_roughness"
+    ],
+    "checks": [
+      {
+        "check": "oral_interior_artifact",
+        "passed": false,
+        "p95_luma": 0.7723,
+        "chalk_desaturated_frac": 0.3136,
+        "blowout_frac": 0.0332,
+        "dark_cavity_depth_frac": 0.0
+      },
+      {
+        "check": "zone_mask_alignment",
+        "passed": false,
+        "u_centroid": 0.4086,
+        "expected_u_center": 0.375,
+        "u_error": 0.0336,
+        "right_tile_leak_frac": 0.01238
+      },
+      {
+        "check": "albedo_neck_eye_roughness",
+        "passed": false,
+        "eye_baked_black_frac": 0.0177,
+        "neck_lower_over_submental_freq_ratio": 0.555,
+        "face_roughness_p01": 0.4,
+        "face_roughness_below_036_frac": 0.0
+      },
+      {
+        "check": "scalp_specular_and_blink_smudge",
+        "passed": true,
+        "scalp_clipped_specular_frac": 0.0,
+        "blink_eyelid_black_smudge_frac": 0.0236
+      },
+      {
+        "check": "smile_cheek_coordination",
+        "passed": true,
+        "mouth_motion_l1": 0.06767,
+        "cheek_lower_lid_motion_l1": 0.02005,
+        "cheek_to_mouth_ratio": 0.296
+      }
+    ]
+  },
+  "root_causes_diagnosed": [
+    "R05 Oral Artifact: Vitruvian mouth mesh (8774 polys) lacked CC0 Mouth_Color.1008.exr/Roughness/Height -> Cycles painted tongue+gums chalk-white, WebGPU painted teeth blood-red + mirror-white sky reflection inside mouth.",
+    "R02 Mask & UV Alignment: Ingest shirt.png mislabeled under-chin neck shadow/beard as shirt (punching a giant blurred neck hole); mask_refine misclassified Rex profile as has_hanging_hair=True (cutting sideburns cleanly off); synthesize_skin_zone_mask used MPFB2 u=0.50 offsets on Vitruvian u=0.375 tile-0 (stamping misaligned grey cavity/roughness ovals onto cheeks & neck); Marigold noisy iid_roughness leaked mirror-shiny streaks onto nose bridge; detail_band_gains=(1.55,1.35) oversharpened forehead.",
+    "R03 Optics & Parity: Studio neutral preset used warm desert sky dome + 5 infinitesimal DirectionalLights causing hard bald-scalp highlights; double-counted pores on skin_normal + micro_normal; 12/16 skin samplers triggered sampler-budget warn.",
+    "R04 Eyes & Blinks: Baked pitch-black eye sockets in skin_albedo stretched into black raccoon smudges on blink; eye_tearline floated 5.4mm forward after eye recession; eyelashes root_band alphaTest + eye_occlusion sideShadow drew black bars at outer eye corners; neutral upper lid too high (wide-eyed stare) and zero gaze-dependent eyelid tracking.",
+    "R06 Facial Hair & Brows: 3D brow cards lifted 1.5mm + 5.2mm length floated off brow ridge in 45deg clay; beard stubble was 100% flat painted with zero 3D rooted fibers.",
+    "R07 Expressions: Smile lacked Duchenne cheek/lower-lid narrowing; dynamic wrinkle weights were hardcoded in presets instead of computed continuously from active morph/pose strain."
+  ],
+  "baseline_artifacts": {
+    "cycles_aovs": "quality/aaa2027/renders/R00_baseline_cycles/contact_r00_aovs.png",
+    "cycles_eye_iso": "quality/aaa2027/renders/R00_baseline_cycles/contact_r04_eye_isolation.png",
+    "cycles_mouth_iso": "quality/aaa2027/renders/R00_baseline_cycles/contact_r05_mouth_isolation.png",
+    "cycles_light360": "quality/aaa2027/renders/R00_baseline_cycles/contact_r02_light360.png",
+    "webgpu_report": "quality/aaa2027/renders/R00_baseline_webgpu/webgpu_r00_report.json"
+  }
+}

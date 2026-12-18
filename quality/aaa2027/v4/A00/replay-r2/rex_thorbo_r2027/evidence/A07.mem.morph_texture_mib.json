@@ -1,0 +1,53 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A07.mem.morph_texture_mib",
+ "role": "implementation",
+ "subject": {
+  "asset": "rex_thorbo_r2027",
+  "path": "quality/aaa2027/golden-assets/rex_thorbo_r2027/runtime/hero_lod0.glb",
+  "sha256": "9677cec173bc105676e3dcbe0853a6dbec6c4c54942e62030047b684a05c753d"
+ },
+ "evaluator": {
+  "name": "tools/v4/a00_replay.py",
+  "version": "6",
+  "source_sha256": "05787d8508a570d5b5b3436e82652e45afeb0dd784188ec6b5b6a317c8a2e88c",
+  "deps": [
+   {
+    "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+    "sha256": "1530c3efbff43d72823cd68790199ceb52b59daba841770fbfd123a6a3263cec"
+   },
+   {
+    "path": "src/moppet/aaa2027/v4/glb_scene.py",
+    "sha256": "a420354bedd403d6a7db52242b8b486850e126be0b8d828fd7bbfdc75d985b84"
+   },
+   {
+    "path": "src/moppet/core/mesh_io.py",
+    "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+   }
+  ]
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 217.332,
+  "unit": "MiB (2^20 bytes)",
+  "denominator": "logical bytes requested by three.js r187 MorphNode float RGBA DataArrayTextures, all meshes of one hero LOD0",
+  "frame": "n/a",
+  "sample_domain": "static computation from the GLB (allocation request, not driver residency)",
+  "n": 13,
+  "source": {
+   "artifact": "quality/aaa2027/v4/A00/replay-r2/rex_thorbo_r2027/report.json",
+   "pointer": "/criteria/A07.mem.morph_texture_mib"
+  }
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/A00/replay-r2/rex_thorbo_r2027/report.json",
+   "sha256": "db17ce52cf8a74ddeff6474c7d41759d4fb5ba34174d6be6c42452c96a4df164"
+  }
+ ],
+ "notes": "",
+ "created_at": "2026-12-13T01:52:44+00:00",
+ "extra": {
+  "coverage": "full"
+ }
+}

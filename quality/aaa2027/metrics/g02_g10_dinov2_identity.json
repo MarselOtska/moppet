@@ -1,0 +1,6 @@
+{
+  "backend": "facebook/dinov2-large",
+  "rex_baseline_dinov2": 0.4291,
+  "rex_aaa2027_dinov2": 0.5117,
+  "dev_001_aaa2027_dinov2": 0.9587
+}

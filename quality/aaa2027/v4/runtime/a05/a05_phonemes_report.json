@@ -1,0 +1,205 @@
+{
+  "schema": "moppet.v4.a05_phonemes_report/1",
+  "generated_at": "2026-12-12T21:57:45.544Z",
+  "staged_branch": "v4-a05-oral-anatomy",
+  "runtime_branch": "v4-a00-runtime",
+  "a05_glb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a05_staged_d00\\hero_lod0.glb",
+  "geometry_metrics": {
+    "parts_labelled": true,
+    "teeth_gums_tris": 13074,
+    "tongue_tris": 3328,
+    "dental_nonrigid_mm": 0.000035,
+    "per_dental_nonrigid_mm": {
+      "maxillary_teeth": 0,
+      "mandibular_teeth": 0.000035,
+      "maxillary_gums": 0,
+      "mandibular_gums": 0.000035
+    },
+    "open_pose_penetration_mm": 0,
+    "penetration_by_pose": {
+      "rest": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "jaw_0.5": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "jaw_1.0": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "viseme_aa_0.5": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "viseme_aa_1.0": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "viseme_O_0.5": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "viseme_O_1.0": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "viseme_EE": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "viseme_FF": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "viseme_MM": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      },
+      "smile_jaw": {
+        "max_penetration_mm": 0,
+        "worst_part": null,
+        "per_part_mm": {
+          "mandibular_gums": 0,
+          "maxillary_gums": 0,
+          "oral_cavity": 0,
+          "mandibular_teeth": 0,
+          "maxillary_teeth": 0,
+          "tongue": 0
+        }
+      }
+    }
+  },
+  "closed_mouth_bleed": {
+    "neutral": {
+      "total_oral_pixels": 0,
+      "per_part": {
+        "rex_thorbo_a05_gums_lower": 0,
+        "rex_thorbo_a05_gums_upper": 0,
+        "rex_thorbo_a05_oral_cavity_mouth": 0,
+        "rex_thorbo_a05_teeth_lower": 0,
+        "rex_thorbo_a05_teeth_upper": 0,
+        "rex_thorbo_a05_tongue": 0
+      }
+    },
+    "viseme_MM": {
+      "total_oral_pixels": 0,
+      "per_part": {
+        "rex_thorbo_a05_gums_lower": 0,
+        "rex_thorbo_a05_gums_upper": 0,
+        "rex_thorbo_a05_oral_cavity_mouth": 0,
+        "rex_thorbo_a05_teeth_lower": 0,
+        "rex_thorbo_a05_teeth_upper": 0,
+        "rex_thorbo_a05_tongue": 0
+      }
+    }
+  },
+  "before_pngs": {
+    "neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_neutral.png",
+    "viseme_aa": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_viseme_aa.png",
+    "viseme_aa_oblique22": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_viseme_aa_oblique22.png",
+    "viseme_O": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_viseme_O.png",
+    "viseme_O_oblique22": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_viseme_O_oblique22.png",
+    "jaw_open": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_jaw_open.png",
+    "viseme_EE": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_viseme_EE.png",
+    "viseme_FF": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_viseme_FF.png",
+    "viseme_MM": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_viseme_MM.png",
+    "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_smile.png",
+    "tongue_out": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\before_ni_v2_tongue_out.png"
+  },
+  "after_pngs": {
+    "neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_neutral.png",
+    "viseme_aa": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_aa.png",
+    "viseme_aa_oblique22": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_aa_oblique22.png",
+    "viseme_O": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_O.png",
+    "viseme_O_oblique22": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_O_oblique22.png",
+    "jaw_open": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_jaw_open.png",
+    "viseme_EE": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_EE.png",
+    "viseme_FF": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_FF.png",
+    "viseme_MM": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_MM.png",
+    "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_smile.png",
+    "tongue_out": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_tongue_out.png"
+  },
+  "page_errors": []
+}

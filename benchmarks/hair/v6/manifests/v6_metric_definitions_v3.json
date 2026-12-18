@@ -1,0 +1,40 @@
+{
+  "schema_version": "3.0.0",
+  "frozen_in_goal": "34",
+  "review_status": "SELF_CHECKED",
+  "color_comparison_space": "CIE_Lab_D65_from_sRGB_AgX_matched_exposure",
+  "linear_hdr_comparison": "raw_32bit_float_EXR_scene_referred_luminance_p10_p50_p90_p99_dynamic_range",
+  "definitions": {
+    "hair_only_iou": "Intersection / Union of predicted hair alpha > 0.35 vs ground-truth hair mask, strictly excluding body/background; scalp and beard evaluated separately.",
+    "unintended_skin_bleed_pct": "100 * sum(pred_hair & gt_visible_non_hair_skin) / max(1, sum(gt_visible_non_hair_skin)); per-view and pixel-weighted reported separately.",
+    "hairline_landmark_err_mm": "3D / calibrated-2D median & P95 distance from anterior hairline contour to calibrated reference hairline landmarks.",
+    "unsigned_tangent_err_deg": "Axial orientation angular error mod 180 deg on reliable visible hair pixels (coherence > 0.35); signed 3D tangent error separately on known truth.",
+    "root_attachment_err_mm": "Max distance from rendered/animated strand roots to independently evaluated target skin triangles (never tautologically compared to cached roots).",
+    "fiber_micro_contrast": "Median 4px local RMS luminance contrast + 3x3 Laplacian fiber energy inside eroded hair mask (catches flat wig/opaque-cap defects)."
+  },
+  "provisional_gates": {
+    "dev_checkpoint": {
+      "independent_visual_score": ">=80/100, no critical defect",
+      "heldout_4v_iou_mean": ">=0.90",
+      "heldout_4v_iou_worst_id": ">=0.85",
+      "obs_heldout_gap": "<=0.08",
+      "skin_bleed_per_view_pct": "<=1.0",
+      "unsigned_tangent_med_deg": "<=10.0",
+      "hairline_med_mm": "<=3.0",
+      "root_err_max_mm": "<=0.1",
+      "retarget_p95_len_err_pct": "<=2.0"
+    },
+    "v6_production_target": {
+      "independent_visual_score": ">=95/100, every category >=9/10, mandatory human approval",
+      "heldout_4v_iou_mean": ">=0.92",
+      "heldout_4v_iou_worst_id": ">=0.85",
+      "obs_heldout_gap": "<=0.05 (stretch <=0.03)",
+      "skin_bleed_per_view_pct": "<=0.5",
+      "unsigned_tangent_med_deg": "<=7.0",
+      "hairline_med_mm": "<=2.0",
+      "matched_cross_backend_de00_med": "<=2.5 (worst light <=5.0)",
+      "distinct_production_heads": ">=12 across >=4 distinct topologies",
+      "lighting_environments": ">=8"
+    }
+  }
+}

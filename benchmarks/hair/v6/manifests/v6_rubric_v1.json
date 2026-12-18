@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "frozen_in_goal": "34",
+  "applies_to_goal": "59",
+  "anchors": {
+    "0": "absent or broken",
+    "5": "obvious synthetic wig, solid clump, or opaque shell",
+    "7": "plausible older game asset with noticeable defects",
+    "9": "modern high-end hero quality with only minor deficiencies",
+    "10": "indistinguishable from target quality under tested conditions"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Silhouette, hairstyle identity, proportions",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 2,
+      "name": "Hairline, anatomy, part and root transition",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 3,
+      "name": "Signed flow, layering, macro/meso lock structure",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 4,
+      "name": "Individual fibers, edges, taper, natural variation",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 5,
+      "name": "Pigment, physical light response, depth and scattering",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 6,
+      "name": "Rear/novel views and temporal rendering consistency",
+      "weight": 10,
+      "static_checkpoint": true
+    },
+    {
+      "id": 7,
+      "name": "Natural animation, contact and style retention",
+      "weight": 10,
+      "static_checkpoint": false
+    },
+    {
+      "id": 8,
+      "name": "Style-preserving retarget and rig behavior",
+      "weight": 5,
+      "static_checkpoint": false
+    }
+  ],
+  "critical_defect_overrides": [
+    "wig-like opaque mass or flat helmet",
+    "major style mismatch vs reference",
+    "anatomically wrong hairline or unintended blunt fringe",
+    "visibly floating or penetrating fibers",
+    "obvious temporal ghosting or shimmer collapse",
+    "collapsed hairstyle in cross-character retarget",
+    "unphysical relighting or blown-out white/frosted beard"
+  ],
+  "signoff_rule": "Self-check NEVER satisfies independent human visual signoff. Leave VISUAL_SIGNOFF_PENDING until independent human reviewers + principal sign off."
+}

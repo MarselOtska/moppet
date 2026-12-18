@@ -1,0 +1,81 @@
+{
+  "goals": "60-62",
+  "sealed_band": "1,200,000..1,299,999",
+  "single_run_only": true,
+  "frozen_candidate_commit": "2d3beb7f3e8e396e69f5291685d3e013c229fdac",
+  "checkpoint_sha256": "06cd03e607d3737c8fcbb37a",
+  "review_status": "SELF_CHECKED",
+  "release_status": "ENGINEERING_PASS_VISUAL_AND_LEGAL_SIGNOFF_PENDING",
+  "goal60_unseen_reconstruction_30ids": {
+    "n_unseen_identities": 30,
+    "seed_range": [
+      1200001,
+      1200030
+    ],
+    "families": [
+      "sealed_v4_asym_layered_bob",
+      "sealed_v4_high_taper_spiky",
+      "sealed_v4_tight_coily_crown",
+      "sealed_v4_long_wavy_curtain",
+      "sealed_v4_swept_pompadour_fade",
+      "sealed_v4_receding_textured_crop"
+    ],
+    "view_budgets": {
+      "1_view": {
+        "obs_iou_mean": 0.8959,
+        "heldout_iou_mean": 0.9101,
+        "heldout_iou_worst_id": 0.7716,
+        "gen_gap": -0.0142,
+        "rmse_3d_mm": 13.32,
+        "signed_tangent_med_deg": 13.45,
+        "head_pen_pct": 0.6269
+      },
+      "2_view": {
+        "obs_iou_mean": 0.8917,
+        "heldout_iou_mean": 0.9082,
+        "heldout_iou_worst_id": 0.7633,
+        "gen_gap": -0.0164,
+        "rmse_3d_mm": 13.47,
+        "signed_tangent_med_deg": 12.91,
+        "head_pen_pct": 0.5599
+      },
+      "4_view_primary": {
+        "obs_iou_mean": 0.8934,
+        "heldout_iou_mean": 0.911,
+        "heldout_iou_worst_id": 0.7755,
+        "gen_gap": -0.0176,
+        "rmse_3d_mm": 13.14,
+        "signed_tangent_med_deg": 12.74,
+        "head_pen_pct": 0.5432
+      }
+    }
+  },
+  "goal61_unseen_retargeting_12topos": {
+    "n_unseen_target_heads": 12,
+    "distinct_topology_hashes": 12,
+    "total_transfers": 24,
+    "max_root_err_mm": 0.0,
+    "max_len_p95_pct": 0.0,
+    "min_spiky_ant_tip_dz_mm": 33.1,
+    "non_humanoid_rejected": true
+  },
+  "goal62_unseen_motion_and_rig": {
+    "unseen_motion_10ms_gust_double_whip": {
+      "n_frames": 40,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00015,
+      "max_stretch_pct": 0.0064,
+      "mean_volume_ratio": 1.0578,
+      "min_volume_ratio": 0.9813,
+      "total_guide_head_pen": 1035,
+      "mean_contact_impulse_mm": 0.3527,
+      "has_nan": false
+    },
+    "unseen_extreme_combined_rig": {
+      "scalp_root_err_mm": 0.0,
+      "beard_root_err_mm": 0.0,
+      "min_det": 1.0
+    }
+  },
+  "elapsed_s": 11.4
+}

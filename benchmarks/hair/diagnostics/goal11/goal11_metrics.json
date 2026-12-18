@@ -1,0 +1,226 @@
+{
+  "goal": "11",
+  "bare_skin_under_beard_audit": {
+    "upper_skin_med_Lab": [
+      44.43,
+      17.74,
+      18.58
+    ],
+    "lower_bare_med_Lab": [
+      49.88,
+      19.68,
+      21.35
+    ],
+    "bearded_ref_med_Lab": [
+      36.11,
+      16.65,
+      16.63
+    ],
+    "bare_upper_minus_lower_dL": -5.45,
+    "bearded_ref_darkening_dL": 8.32,
+    "bare_upper_vs_lower_dE00": 5.55,
+    "clean_bare_skin_pass": true
+  },
+  "brow_eyelash_integration_audit": {
+    "subsystem_status": "SEPARATE_SUBSYSTEM_COMPATIBLE",
+    "eyebrow_eyelash_modules": [
+      "src/moppet/aaa2027/profile.py (G06_eyes_lids_lashes, G08_tertiary_brows_vellus)",
+      "src/moppet/stages/bake_skin_pbr.py (front-camera brow/eyelash suppression + material extras)",
+      "src/moppet/anim/retarget.py (ARKit browDown/browInnerUp/browOuterUp sympathetic coupling)"
+    ],
+    "pass_index_isolation": {
+      "scalp_hair": 5,
+      "facial_hair_beard": 6,
+      "root_cap": 7,
+      "brows_lashes_mesh": "separate_geometry"
+    },
+    "facial_roots_in_brow_lash_zone": 0,
+    "max_anterior_root_z_m": 1.5466,
+    "eye_level_z_m": 1.5826,
+    "brow_level_z_m": 1.6001
+  },
+  "face_animation_binding_test": {
+    "deformation": "20 deg TMJ jaw open + anterior cheek stretch",
+    "max_jaw_root_displacement_mm": 28.071,
+    "max_root_drift_mm": 6e-05,
+    "max_strand_length_err_mm": 0.00026,
+    "pass": true
+  },
+  "ablations": {
+    "scalp_only": {
+      "scalp_train_mean_iou": 0.8613,
+      "scalp_dev_val_iou": 0.8138,
+      "beard_per_view": {},
+      "beard_mean_iou": 0.0,
+      "beard_mean_de00": 0.0,
+      "beard_stats": null
+    },
+    "B0_v3_legacy_52k": {
+      "scalp_train_mean_iou": 0.8613,
+      "scalp_dev_val_iou": 0.8138,
+      "beard_per_view": {
+        "03-01-head-front": {
+          "beard_iou": 0.5657,
+          "beard_coverage_ratio": 0.912,
+          "beard_zone_de00_med": 10.23,
+          "bare_skin_zone_de00_med": 12.12
+        },
+        "03-02-head-45-degree": {
+          "beard_iou": 0.5908,
+          "beard_coverage_ratio": 0.946,
+          "beard_zone_de00_med": 10.19,
+          "bare_skin_zone_de00_med": 11.09
+        },
+        "03-03-head-profile": {
+          "beard_iou": 0.4504,
+          "beard_coverage_ratio": 0.731,
+          "beard_zone_de00_med": 10.54,
+          "bare_skin_zone_de00_med": 12.54
+        }
+      },
+      "beard_mean_iou": 0.5356,
+      "beard_mean_de00": 10.32,
+      "beard_stats": {
+        "mode": "v3_legacy",
+        "n_strands": 52000,
+        "n_pts": 6,
+        "active_beard_tris": 2993,
+        "silver_fraction_pct": 26.7,
+        "mean_len_mm": 8.44,
+        "p90_len_mm": 11.58,
+        "mouth_crossing_strands": 1392,
+        "mouth_crossing_knots": 3727,
+        "nostril_crossing_strands": 0,
+        "nostril_crossing_knots": 0,
+        "mouth_crossing_pct": 2.6769,
+        "nostril_crossing_pct": 0.0
+      }
+    },
+    "B1_v4_domains_56k": {
+      "scalp_train_mean_iou": 0.8578,
+      "scalp_dev_val_iou": 0.8081,
+      "beard_per_view": {
+        "03-01-head-front": {
+          "beard_iou": 0.5332,
+          "beard_coverage_ratio": 0.786,
+          "beard_zone_de00_med": 10.57,
+          "bare_skin_zone_de00_med": 12.36
+        },
+        "03-02-head-45-degree": {
+          "beard_iou": 0.5203,
+          "beard_coverage_ratio": 0.808,
+          "beard_zone_de00_med": 11.23,
+          "bare_skin_zone_de00_med": 11.56
+        },
+        "03-03-head-profile": {
+          "beard_iou": 0.4052,
+          "beard_coverage_ratio": 0.641,
+          "beard_zone_de00_med": 11.36,
+          "bare_skin_zone_de00_med": 12.86
+        }
+      },
+      "beard_mean_iou": 0.4862,
+      "beard_mean_de00": 11.05,
+      "beard_stats": {
+        "mode": "v4_physical_domains",
+        "n_strands": 56000,
+        "n_pts": 8,
+        "active_beard_tris": 2908,
+        "domain_counts": {
+          "chin_jaw": 25093,
+          "mustache": 4196,
+          "cheek_beard": 20198,
+          "neck_stubble": 1849,
+          "sideburn": 4664
+        },
+        "stubble_tier_pct": 34.0,
+        "inferred_melanin": 0.7312,
+        "inferred_melanin_redness": 0.454,
+        "inferred_tint_lin": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "silver_fraction_pct": 23.7,
+        "mean_len_mm": 6.03,
+        "p90_len_mm": 11.02,
+        "head_penetration_pct": 0.0,
+        "mouth_crossing_strands": 0,
+        "mouth_crossing_knots": 0,
+        "nostril_crossing_strands": 0,
+        "nostril_crossing_knots": 0,
+        "mouth_crossing_pct": 0.0,
+        "nostril_crossing_pct": 0.0
+      }
+    },
+    "B2_v4_domains_80k": {
+      "scalp_train_mean_iou": 0.8613,
+      "scalp_dev_val_iou": 0.8138,
+      "beard_per_view": {
+        "03-01-head-front": {
+          "beard_iou": 0.5381,
+          "beard_coverage_ratio": 0.805,
+          "beard_zone_de00_med": 10.28,
+          "bare_skin_zone_de00_med": 12.12
+        },
+        "03-02-head-45-degree": {
+          "beard_iou": 0.5311,
+          "beard_coverage_ratio": 0.835,
+          "beard_zone_de00_med": 11.34,
+          "bare_skin_zone_de00_med": 11.09
+        },
+        "03-03-head-profile": {
+          "beard_iou": 0.4094,
+          "beard_coverage_ratio": 0.66,
+          "beard_zone_de00_med": 11.58,
+          "bare_skin_zone_de00_med": 12.54
+        }
+      },
+      "beard_mean_iou": 0.4929,
+      "beard_mean_de00": 11.07,
+      "beard_stats": {
+        "mode": "v4_physical_domains",
+        "n_strands": 80000,
+        "n_pts": 8,
+        "active_beard_tris": 2908,
+        "domain_counts": {
+          "chin_jaw": 35883,
+          "mustache": 5992,
+          "cheek_beard": 28710,
+          "neck_stubble": 2673,
+          "sideburn": 6742
+        },
+        "stubble_tier_pct": 34.2,
+        "inferred_melanin": 0.7312,
+        "inferred_melanin_redness": 0.454,
+        "inferred_tint_lin": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "silver_fraction_pct": 23.6,
+        "mean_len_mm": 6.02,
+        "p90_len_mm": 11.02,
+        "head_penetration_pct": 0.0,
+        "mouth_crossing_strands": 0,
+        "mouth_crossing_knots": 0,
+        "nostril_crossing_strands": 0,
+        "nostril_crossing_knots": 0,
+        "mouth_crossing_pct": 0.0,
+        "nostril_crossing_pct": 0.0
+      }
+    }
+  },
+  "scalp_non_regression_delta_iou": -0.0035,
+  "relight_environments": {
+    "directional_key": {
+      "03-01-head-front": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal11_facial_hair\\B1_relight\\directional_key\\b1_directional_key_03-01-head-front.png",
+      "03-03-head-profile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal11_facial_hair\\B1_relight\\directional_key\\b1_directional_key_03-03-head-profile.png"
+    },
+    "grazing_rim": {
+      "03-01-head-front": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal11_facial_hair\\B1_relight\\grazing_rim\\b1_grazing_rim_03-01-head-front.png",
+      "03-03-head-profile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal11_facial_hair\\B1_relight\\grazing_rim\\b1_grazing_rim_03-03-head-profile.png"
+    }
+  },
+  "elapsed_s": 73.95
+}

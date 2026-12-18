@@ -1,0 +1,814 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-11T16:32:07.588056+00:00",
+  "description": "Frozen development & development-validation manifest for Moppet Hair Fidelity Roadmap. Previously inspected 03-04 rear three-quarter views are explicitly classified as dev_val (NEVER sealed final test). Sealed identities & unseen synthetic families are disjoint.",
+  "units": "meters (world Z-up, face toward -Y, character left +X)",
+  "color_space": "sRGB display PNG (IEC 61966-2-1 EOTF -> linear -> CIE XYZ D65 -> Lab -> CIEDE2000)",
+  "splits": {
+    "dev_identities": [
+      "vela_marr",
+      "rex_thorbo"
+    ],
+    "sealed_identities": [
+      "synth_sealed_01_straight_long",
+      "synth_sealed_02_wavy_layered",
+      "synth_sealed_03_curly_bob",
+      "synth_sealed_04_coily_afro",
+      "synth_sealed_05_spiky_short",
+      "synth_sealed_06_cropped_buzz",
+      "synth_sealed_07_bangs_swept",
+      "synth_sealed_08_asym_undercut",
+      "synth_sealed_09_pompadour",
+      "synth_sealed_10_twin_part_long",
+      "synth_sealed_11_beard_short_saltpepper",
+      "synth_sealed_12_beard_full_wavy"
+    ],
+    "synthetic_train_families": [
+      "straight_medium",
+      "wavy_draped",
+      "curly_medium",
+      "short_textured",
+      "layered_bob",
+      "swept_side_part",
+      "fringe_bangs",
+      "slicked_back"
+    ],
+    "synthetic_val_families": [
+      "tight_coil_crown",
+      "long_layered_wave",
+      "spiky_quiff",
+      "short_fade_crop"
+    ],
+    "synthetic_sealed_families": [
+      "sealed_coily_afro_volume",
+      "sealed_asymmetric_undercut",
+      "sealed_curtain_bangs_long",
+      "sealed_pompadour_swept",
+      "sealed_dense_curls_shoulder",
+      "sealed_buzz_receding_hairline"
+    ]
+  },
+  "cases": {
+    "vela_iter5_4v": {
+      "identity": "vela_marr",
+      "split": "dev",
+      "license": "Project internal studio reference (ComfyUI generated, no third-party human PII)",
+      "head_mesh_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\face_fitted_ear_aligned.npz",
+      "scalp_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\canonical_scalp.npz",
+      "train_views": [
+        "03-01-front-head",
+        "03-02-45-degree-head",
+        "03-03-profile-head",
+        "03-05-back-head"
+      ],
+      "dev_val_views": [
+        "03-04-3-quartes-back-head"
+      ],
+      "sealed_views": [],
+      "lovo_folds": {
+        "leave_front": {
+          "train": [
+            "03-02-45-degree-head",
+            "03-03-profile-head",
+            "03-04-3-quartes-back-head",
+            "03-05-back-head"
+          ],
+          "eval": [
+            "03-01-front-head"
+          ]
+        },
+        "leave_front3q": {
+          "train": [
+            "03-01-front-head",
+            "03-03-profile-head",
+            "03-04-3-quartes-back-head",
+            "03-05-back-head"
+          ],
+          "eval": [
+            "03-02-45-degree-head"
+          ]
+        },
+        "leave_profile": {
+          "train": [
+            "03-01-front-head",
+            "03-02-45-degree-head",
+            "03-04-3-quartes-back-head",
+            "03-05-back-head"
+          ],
+          "eval": [
+            "03-03-profile-head"
+          ]
+        },
+        "leave_rear3q": {
+          "train": [
+            "03-01-front-head",
+            "03-02-45-degree-head",
+            "03-03-profile-head",
+            "03-05-back-head"
+          ],
+          "eval": [
+            "03-04-3-quartes-back-head"
+          ]
+        },
+        "leave_back": {
+          "train": [
+            "03-01-front-head",
+            "03-02-45-degree-head",
+            "03-03-profile-head",
+            "03-04-3-quartes-back-head"
+          ],
+          "eval": [
+            "03-05-back-head"
+          ]
+        }
+      },
+      "loqo_folds": {
+        "leave_posterior_quadrant": {
+          "train": [
+            "03-01-front-head",
+            "03-02-45-degree-head",
+            "03-03-profile-head"
+          ],
+          "eval": [
+            "03-04-3-quartes-back-head",
+            "03-05-back-head"
+          ]
+        },
+        "leave_lateral_rear_quadrant": {
+          "train": [
+            "03-01-front-head",
+            "03-02-45-degree-head",
+            "03-05-back-head"
+          ],
+          "eval": [
+            "03-03-profile-head",
+            "03-04-3-quartes-back-head"
+          ]
+        }
+      },
+      "views": {
+        "03-01-front-head": {
+          "quadrant": "front",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-01-front-head.png",
+          "ref_rgb_sha256": "fedb84580a9175622d7271d2ad7556f76ba91608acd5ee9d4e01c2d86b3380d6",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_03-01-front-head.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-01-front-head\\hair.png",
+          "hair_mask_sha256": "1e0dff2564e9f09f430603d4d6d1a8804ba29d6bca31c19b3d39ea9d66aeb819",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-01-front-head\\skin.png",
+          "skin_mask_sha256": "ca31f1112166a8d4bfe13d1573d2e67c5de7bd2d6dba5f05aee221fdc6952a32",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\vela_marr_bald_v2_test\\00_ingest\\03-01-front-head\\masks\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_depth_03-01-front-head.npy",
+          "bare_depth_sha256": "41fd834d14917ccc743e1458f9e71d68c2e16231626b58da600c89d0d588a614",
+          "camera": {
+            "K": [
+              [
+                2073.6,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                2073.6,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                0.9996090292615317,
+                0.02240108417655805,
+                -0.016732604296185723
+              ],
+              [
+                -0.014327813553081058,
+                -0.1035120206567339,
+                -0.994524999855885
+              ],
+              [
+                -0.02401046391901079,
+                0.9943759113168796,
+                -0.10315059192810881
+              ]
+            ],
+            "t": [
+              0.03030917777126665,
+              1.5470775905004779,
+              1.0466670022760216
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-02-45-degree-head": {
+          "quadrant": "front_3q",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-02-45-degree-head.png",
+          "ref_rgb_sha256": "9cf77dd5f84a3bfc3d179e6337682f2fd8d49afa0b73050fa308d02eabc82bf1",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_03-02-45-degree-head.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-02-45-degree-head\\hair.png",
+          "hair_mask_sha256": "6c9c3e3e7212373f5b6e84985eab607b845cc9f566cff3018222956472d743c7",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-02-45-degree-head\\skin.png",
+          "skin_mask_sha256": "b20da628f0640ccd85cf795d41c5c83057e72ec235ae83df83fa2ad4ff12d635",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\vela_marr_bald_v2_test\\00_ingest\\03-02-45-degree-head\\masks\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_depth_03-02-45-degree-head.npy",
+          "bare_depth_sha256": "c7ddbd21dd4314d403d24588b75e4b122f5a3ca10ed7f06ec2e50a7c413c17d9",
+          "camera": {
+            "K": [
+              [
+                1536.0,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                1536.0,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                0.9029102101531779,
+                -0.42978359738519856,
+                -0.006261934188581425
+              ],
+              [
+                -0.040221531859880505,
+                -0.06997690911166232,
+                -0.9967374080298296
+              ],
+              [
+                0.4279431980718811,
+                0.9002162471372176,
+                -0.08046942036696363
+              ]
+            ],
+            "t": [
+              -6.47502173563637e-05,
+              1.5517099410066582,
+              0.8347049954921361
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-03-profile-head": {
+          "quadrant": "side",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-03-profile-head.png",
+          "ref_rgb_sha256": "e083e9c532b31bd4bba9bf4e8215d2c551ad97a58f4b559b3d862d3fb875e95b",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_03-03-profile-head.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-03-profile-head\\hair.png",
+          "hair_mask_sha256": "6bad4e19edc71cb8b8fd75b982b5467dc2be9992dbe2cd1b9d89ad91db2ebfa3",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-03-profile-head\\skin.png",
+          "skin_mask_sha256": "6c2db062b84f0b1214ce51249d6503356c18574602f5de8f6ff233dcf1eb0f09",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\vela_marr_bald_v2_test\\00_ingest\\03-03-profile-head\\masks\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_depth_03-03-profile-head.npy",
+          "bare_depth_sha256": "427908c1aefb9414b4e475271032ce666c5084032f1b1dff7de4603eeddff804",
+          "camera": {
+            "K": [
+              [
+                2073.6,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                2073.6,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                0.4203433719306278,
+                -0.9063113912497435,
+                -0.04371626430682639
+              ],
+              [
+                0.005792804961524867,
+                0.050858813224233024,
+                -0.9986890529729964
+              ],
+              [
+                0.9073466223470872,
+                0.4195390842440987,
+                0.026628250166982132
+              ]
+            ],
+            "t": [
+              0.03485847594316288,
+              1.5658125556487423,
+              0.865151203555065
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-04-3-quartes-back-head": {
+          "quadrant": "rear_3q",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-04-3-quartes-back-head.png",
+          "ref_rgb_sha256": "de539b751aa75275dd8fb0e04ef18c15bec60068bb0caf00ab8fed4e8fe69e35",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_03-04-3-quartes-back-head.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-04-3-quartes-back-head\\hair.png",
+          "hair_mask_sha256": "5fea776a29a1efb4057b66f1c1b231bf3296005e596e929287489183e53707d7",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-04-3-quartes-back-head\\skin.png",
+          "skin_mask_sha256": "bdd7f60a04ed3b0e52f0b2e79aa95279ab001003283ebbf6281396530c3a31b3",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\vela_marr_bald_v2_test\\00_ingest\\03-04-3-quartes-back-head\\masks\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_depth_03-04-3-quartes-back-head.npy",
+          "bare_depth_sha256": "f90564b270953add33abf9ed053d07c0738043cfc66c92883966036c86568ce8",
+          "camera": {
+            "K": [
+              [
+                2073.6,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                2073.6,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                -0.6903700077083879,
+                -0.723011315430479,
+                0.025374991944996237
+              ],
+              [
+                -0.07955613582531776,
+                0.04100906921686997,
+                -0.995986484594299
+              ],
+              [
+                0.7190688935764528,
+                -0.6896179333525587,
+                -0.08583141784499318
+              ]
+            ],
+            "t": [
+              -0.06226382353123987,
+              1.5623543350623905,
+              0.9654342159970087
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-05-back-head": {
+          "quadrant": "back",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-05-back-head.png",
+          "ref_rgb_sha256": "392ce4fc78f30a80b998b79941a9ef69e95a45372cdb8da881d4816557ab3979",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_03-05-back-head.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-05-back-head\\hair.png",
+          "hair_mask_sha256": "21af14676467fae33267b260c9beb1a15eba2c1d05455cd94c9b9601c4815432",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\refined_masks_v2\\03-05-back-head\\skin.png",
+          "skin_mask_sha256": "6a4609c2f67c4a0622cb4192f6276fec9d4251c4b5e3799b234e9ed2283fddb4",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\vela_marr_bald_v2_test\\00_ingest\\03-05-back-head\\masks\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\bare_depth_03-05-back-head.npy",
+          "bare_depth_sha256": "7c662145641c264ddebb75b904599703c26315d604109404fefab94824d9efac",
+          "camera": {
+            "K": [
+              [
+                2073.6,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                2073.6,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                -0.9978201562937873,
+                0.06599193658199443,
+                0.0
+              ],
+              [
+                -0.006812478425361496,
+                -0.10300695265543944,
+                -0.9946573067355128
+              ],
+              [
+                -0.06563936190690733,
+                -0.9924891092655869,
+                0.10323198224220999
+              ]
+            ],
+            "t": [
+              -0.002461373283399292,
+              1.5277688436482264,
+              0.6051904246106491
+            ],
+            "width": 768,
+            "height": 768
+          }
+        }
+      }
+    },
+    "thorbo_iter2_4v": {
+      "identity": "rex_thorbo",
+      "split": "dev",
+      "license": "Project internal studio reference (ComfyUI generated, no third-party human PII)",
+      "head_mesh_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald\\02_face\\face_fitted.npz",
+      "scalp_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\canonical_scalp.npz",
+      "train_views": [
+        "03-01-head-front",
+        "03-02-head-45-degree",
+        "03-03-head-profile",
+        "03-05-head-back"
+      ],
+      "dev_val_views": [
+        "03-04-head-3quarter-back"
+      ],
+      "sealed_views": [],
+      "lovo_folds": {
+        "leave_front": {
+          "train": [
+            "03-02-head-45-degree",
+            "03-03-head-profile",
+            "03-04-head-3quarter-back",
+            "03-05-head-back"
+          ],
+          "eval": [
+            "03-01-head-front"
+          ]
+        },
+        "leave_front3q": {
+          "train": [
+            "03-01-head-front",
+            "03-03-head-profile",
+            "03-04-head-3quarter-back",
+            "03-05-head-back"
+          ],
+          "eval": [
+            "03-02-head-45-degree"
+          ]
+        },
+        "leave_profile": {
+          "train": [
+            "03-01-head-front",
+            "03-02-head-45-degree",
+            "03-04-head-3quarter-back",
+            "03-05-head-back"
+          ],
+          "eval": [
+            "03-03-head-profile"
+          ]
+        },
+        "leave_rear3q": {
+          "train": [
+            "03-01-head-front",
+            "03-02-head-45-degree",
+            "03-03-head-profile",
+            "03-05-head-back"
+          ],
+          "eval": [
+            "03-04-head-3quarter-back"
+          ]
+        },
+        "leave_back": {
+          "train": [
+            "03-01-head-front",
+            "03-02-head-45-degree",
+            "03-03-head-profile",
+            "03-04-head-3quarter-back"
+          ],
+          "eval": [
+            "03-05-head-back"
+          ]
+        }
+      },
+      "loqo_folds": {
+        "leave_posterior_quadrant": {
+          "train": [
+            "03-01-head-front",
+            "03-02-head-45-degree",
+            "03-03-head-profile"
+          ],
+          "eval": [
+            "03-04-head-3quarter-back",
+            "03-05-head-back"
+          ]
+        },
+        "leave_lateral_rear_quadrant": {
+          "train": [
+            "03-01-head-front",
+            "03-02-head-45-degree",
+            "03-05-head-back"
+          ],
+          "eval": [
+            "03-03-head-profile",
+            "03-04-head-3quarter-back"
+          ]
+        }
+      },
+      "views": {
+        "03-01-head-front": {
+          "quadrant": "front",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-01-head-front.png",
+          "ref_rgb_sha256": "3f73607892e58152c3b04336bc3e39c7312e5c81bf332b517c98234576dcc538",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-01-head-front.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-01-head-front\\hair.png",
+          "hair_mask_sha256": "f1f078c580fa77d846dd4ce0a72eec308c7df2fec41b9f63f2bc04c14bd07923",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-01-head-front\\skin.png",
+          "skin_mask_sha256": "ec6d35b2ea15e2dbad9a2c9a5a651379e4d4c81f65deb2fb5c607b1b07ca3449",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-01-head-front\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-01-head-front_depth.npy",
+          "bare_depth_sha256": "b37e27c62f06ce118872f1b66e1d0af56dd4e6df718ccab7c08bd0cbc2390174",
+          "camera": {
+            "K": [
+              [
+                1344.0,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                1344.0,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                0.9996929182368522,
+                0.014994381031773031,
+                -0.019729109573450268
+              ],
+              [
+                -0.018918301061498385,
+                -0.05241699153063024,
+                -0.9984460710943907
+              ],
+              [
+                -0.016005221399084453,
+                0.9985127077490564,
+                -0.052117227013862184
+              ]
+            ],
+            "t": [
+              0.051702157881015745,
+              1.5231588225638315,
+              0.8675267892737221
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-02-head-45-degree": {
+          "quadrant": "front_3q",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-02-head-45-degree.png",
+          "ref_rgb_sha256": "f27d0b7a65ad669e7c05539b8d49d0297be35d7b149a1ecfd8a3ea71b9105c86",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-02-head-45-degree.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-02-head-45-degree\\hair.png",
+          "hair_mask_sha256": "c0702c5731ed235d364c6c9d540ba4acd0a0cac5c1b2ad48637a9b73af3a19e2",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-02-head-45-degree\\skin.png",
+          "skin_mask_sha256": "c2957e142472f141f29b24187bd610d0cfd5284410eb28caa256c131809f5dfe",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-02-head-45-degree\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-02-head-45-degree_depth.npy",
+          "bare_depth_sha256": "fa75a59c5d9eab788007b0c172322b53aadcaec43c75532b0cf17bb7ae008057",
+          "camera": {
+            "K": [
+              [
+                1344.0,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                1344.0,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                0.9316781878665285,
+                -0.3610724899940365,
+                -0.04003012894368979
+              ],
+              [
+                -0.04855181978635251,
+                -0.014556627669823526,
+                -0.9987145865492882
+              ],
+              [
+                0.3600256588761079,
+                0.9324241317986083,
+                -0.031092818952868966
+              ]
+            ],
+            "t": [
+              0.05395326999544502,
+              1.526396512243658,
+              0.8442705892623242
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-03-head-profile": {
+          "quadrant": "side",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-03-head-profile.png",
+          "ref_rgb_sha256": "dd45af31d76bd61897821e5bab40aeae8feb1f3018db93090d14e981a494146f",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-03-head-profile.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-03-head-profile\\hair.png",
+          "hair_mask_sha256": "188f2d8cf753204a90aa80e3ea37ec79d6353e297c0fe049f5c82d3871774997",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-03-head-profile\\skin.png",
+          "skin_mask_sha256": "0540678e496e79a2fd0e0a716ef562ad1dc021bd501460f63ca0b9b3f564b752",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-03-head-profile\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-03-head-profile_depth.npy",
+          "bare_depth_sha256": "f3e2296371870dd52d3aaf0b9abb8fea4727e24d6a3959702954f8e8a997649b",
+          "camera": {
+            "K": [
+              [
+                1804.8000000000002,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                1804.8000000000002,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                0.6107359066763383,
+                0.7871074874544697,
+                0.08639129290236996
+              ],
+              [
+                0.0988707856557314,
+                0.03244582447614661,
+                -0.9945711820769196
+              ],
+              [
+                -0.7856374609449638,
+                0.6159619076429768,
+                -0.05800610565083144
+              ]
+            ],
+            "t": [
+              -0.0873560383358887,
+              1.5216933811150983,
+              1.1551653914588746
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-04-head-3quarter-back": {
+          "quadrant": "rear_3q",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-04-head-3quarter-back.png",
+          "ref_rgb_sha256": "620e3feaf636a1dce608cf8b80feb35771e45026872a4e297dc33dc4ff56dfcd",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-04-head-3quarter-back.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-04-head-3quarter-back\\hair.png",
+          "hair_mask_sha256": "ca413cffea7da01c350ee3e92a9123c21e0269cfc74d59fa111893afbf30fbc1",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-04-head-3quarter-back\\skin.png",
+          "skin_mask_sha256": "8b50c3252858501224bbe0070382fc01f11ba1763e636dede355795a88bb3a87",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-04-head-3quarter-back\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-04-head-3quarter-back_depth.npy",
+          "bare_depth_sha256": "94b5c1cccd07fe789682d5fa96a4b141984935aa528aa5868a4c69844fbfab3e",
+          "camera": {
+            "K": [
+              [
+                1344.0,
+                0.0,
+                492.33670609669275
+              ],
+              [
+                0.0,
+                1344.0,
+                313.17710037995664
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                -0.5460587185618001,
+                -0.8377469044303565,
+                0.0
+              ],
+              [
+                -0.025332786763555652,
+                0.016512372656408317,
+                -0.9995426911663394
+              ],
+              [
+                0.8373637953705886,
+                -0.5458090010861043,
+                -0.030239188744936286
+              ]
+            ],
+            "t": [
+              -0.08288152072386554,
+              1.5630429390671283,
+              0.8232354297077878
+            ],
+            "width": 768,
+            "height": 768
+          }
+        },
+        "03-05-head-back": {
+          "quadrant": "back",
+          "ref_rgb": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-05-head-back.png",
+          "ref_rgb_sha256": "c308eed8fe24b2b37df4cc39a134a7aad6772e37a9b788bbc1ba1f8680685620",
+          "bare_rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-05-head-back.png",
+          "hair_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-05-head-back\\hair.png",
+          "hair_mask_sha256": "ca7e8c51af28938950bc3eda3cf3a326018efd2fa5c334ced5268ac26fe861d9",
+          "skin_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-05-head-back\\skin.png",
+          "skin_mask_sha256": "ca1ffb1ea86e1a34f4385c5460a6fc8c6c55b07541823860732c9b2ba23989c0",
+          "fg_mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\masks_v3\\03-05-head-back\\head_silhouette.png",
+          "bare_depth": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\bare_renders\\bare_03-05-head-back_depth.npy",
+          "bare_depth_sha256": "37c991fce98f0719ebcb0ccaca7988707c8663f50e545b506da509e41214699b",
+          "camera": {
+            "K": [
+              [
+                1536.0,
+                0.0,
+                384.0
+              ],
+              [
+                0.0,
+                1536.0,
+                384.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "R": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "t": [
+              0.012,
+              1.52171,
+              0.8508
+            ],
+            "width": 768,
+            "height": 768
+          }
+        }
+      }
+    }
+  },
+  "manifest_sha256": "18b75fb6aa6288a00d67d561676fa417ed6fe5adf843bbb2a7f55b46556b9c2a"
+}

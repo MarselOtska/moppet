@@ -1,0 +1,2 @@
+# Keep every file byte-identical across checkouts: manifests record sha256 of scripts and inputs.
+* -text

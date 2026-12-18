@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "v5_frozen_commit": "78cbd8095495517019b381fd7a9fcfdebe6bc223",
+  "blender_version": "Blender 5.3.0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "cuda_version": "12.8",
+  "torch_version": "2.11.0+cu128",
+  "control_provenance": {
+    "independent_third_party_artist_control": "BLOCKED_DATA (no licensed commercial third-party groom files present on disk; using ORIGINAL_CLEANROOM_CONTROL diagnostics without claiming external artist parity)",
+    "original_cleanroom_controls": [
+      "ctrl_champagne_platinum_bob",
+      "ctrl_salt_pepper_spiky_stubble"
+    ],
+    "negative_control": "ctrl_negative_opaque_helmet"
+  },
+  "reopened_v5_quality_gates": [
+    20,
+    21,
+    22,
+    23,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "preserved_v5_implementation_status": true
+}

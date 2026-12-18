@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-13T02:29:20+00:00",
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe"
+  },
+  "models": [
+    {
+      "id": "mediapipe_face_landmarker",
+      "category": "model_weights",
+      "stage": "G01_ingest",
+      "source": "Google MediaPipe FaceLandmarker v2",
+      "local_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\assets\\face_landmarker.task",
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "license": "Apache-2.0",
+      "classification": "OPEN_WEIGHTS_PERMISSIVE",
+      "commercial_redistribution_ok": true,
+      "quarantined_from_release": false,
+      "vram_mb": 0,
+      "precision": "fp32_cpu",
+      "input_contract": "RGB portrait image",
+      "output_contract": "478 2D+3D landmarks + 52 blendshape scores + head pose matrix"
+    },
+    {
+      "id": "dinov2_large",
+      "category": "model_weights",
+      "stage": "G01_G14_identity_eval",
+      "source": "facebook/dinov2-large (Hugging Face)",
+      "local_path": "hf_cache:facebook/dinov2-large",
+      "sha256": null,
+      "license": "Apache-2.0",
+      "classification": "OPEN_WEIGHTS_PERMISSIVE",
+      "commercial_redistribution_ok": true,
+      "quarantined_from_release": false,
+      "vram_mb": 1600,
+      "precision": "fp16",
+      "input_contract": "Normalized RGB crop 224x224+",
+      "output_contract": "1024-d L2-normalized visual identity embedding"
+    },
+    {
+      "id": "vitruvian_cc0_base",
+      "category": "base_mesh_and_textures",
+      "stage": "G02_G03_G04_G07_G08_G09",
+      "source": "Upliner/CharMorph-Vitruvian (Sean Buckley & Olaf Delgado-Friedrichs)",
+      "local_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0",
+      "sha256": "7e9581c30b48f1409dfeec4a5ec0736014318fc8825ca6d4728f2b543bb02126",
+      "asset_summary": {
+        "present": true,
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0",
+        "file_count": 366,
+        "total_bytes": 757961142
+      },
+      "license": "CC0-1.0",
+      "classification": "CC0_PUBLIC_DOMAIN",
+      "commercial_redistribution_ok": true,
+      "quarantined_from_release": false,
+      "notes": "Assets only (CC0); ZERO GPL CharMorph add-on Python code used."
+    },
+    {
+      "id": "mpfb2_hd_base",
+      "category": "base_mesh",
+      "stage": "G02_G03_legacy_adapter",
+      "source": "MakeHuman / MPFB2 CC0 mesh + 67 ARKit/viseme targets",
+      "local_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\spikes\\humanoid-a\\body.blend",
+      "sha256": "01f406a0a5df1a43da63e86fbcfde248bb524e631fa98b6d660807b806095865",
+      "license": "CC0-1.0 (verify individual target provenance before commercial ship)",
+      "classification": "CC0_VERIFY_PROVENANCE",
+      "commercial_redistribution_ok": true,
+      "quarantined_from_release": false,
+      "notes": "Base mesh & rigs CC0; target provenance check noted in LICENSES.md. Vitruvian CC0 is primary AAA 2027 base."
+    },
+    {
+      "id": "marigold_v2_albedo",
+      "category": "model_weights",
+      "stage": "G04_R02_1_intrinsic_albedo_delighting",
+      "source": "huawei-bayerlab/marigold-v2-0 (albedo) + Qwen/Qwen-Image-Edit-2509",
+      "local_path": "hf_cache:huawei-bayerlab/marigold-v2-0",
+      "sha256": null,
+      "license": "Apache-2.0 (both Marigold V2 albedo weights & Qwen-Image-Edit-2509 base)",
+      "classification": "OSI_PERMISSIVE_APACHE2",
+      "commercial_redistribution_ok": true,
+      "quarantined_from_release": false,
+      "vram_mb": 17000,
+      "precision": "nf4+bf16",
+      "notes": "Single-step rectified-flow intrinsic albedo predictor (ACM TOG / SIGGRAPH Asia 2026); uses precomputed text embeddings (zero text encoder loaded)."
+    },
+    {
+      "id": "marigold_normals_and_iid_v1_1",
+      "category": "model_weights",
+      "stage": "G01_G02_G04_optional_monocular_prior",
+      "source": "prs-eth/marigold-normals-v1-1 & prs-eth/marigold-iid-appearance-v1-1",
+      "local_path": "hf_cache:prs-eth/marigold-*",
+      "sha256": null,
+      "license": "Code Apache-2.0; Weights CreativeML OpenRAIL++-M (SD2-derived)",
+      "classification": "OPEN_WEIGHTS_RESTRICTED_USE_POLICY",
+      "commercial_redistribution_ok": false,
+      "quarantined_from_release": true,
+      "vram_mb": 4200,
+      "precision": "fp16",
+      "notes": "OpenRAIL++ imposes use-based restrictions; quarantined from pure-permissive release candidates. First-party deterministic delighting/normal extraction works with --cpu-only / zero OpenRAIL weights."
+    },
+    {
+      "id": "pixal3d_mv",
+      "category": "model_weights",
+      "stage": "G02_optional_coarse_prior",
+      "source": "Comfy-Org/Pixal3D (TencentARC/Pixal3D)",
+      "local_path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models",
+      "sha256": null,
+      "license": "MIT (Owner Approved 2026-12-10; incorporates DINOv3 License + NAF Apache-2.0)",
+      "classification": "OPEN_WEIGHTS_OWNER_APPROVED_VERIFY_UPSTREAM",
+      "commercial_redistribution_ok": true,
+      "quarantined_from_release": false,
+      "vram_mb": 9500,
+      "precision": "bf16"
+    },
+    {
+      "id": "direct3d_v3_1_1",
+      "category": "model_weights",
+      "stage": "G02_highres_multiview_voxel_refiner",
+      "source": "Comfy-Org/Direct3D-v3 (wushuang98/Direct3D-V3 + facebook/dinov3-vith16plus-pretrain-lvd1689m)",
+      "local_path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models",
+      "local_files": {
+        "clip_vision": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\clip_vision\\dino_v3_vit_h_bf16.safetensors",
+        "stage_512": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\diffusion_models\\direct3d_v3_1.1_512_int8_convrot.safetensors",
+        "stage_1024": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\diffusion_models\\direct3d_v3_1.1_1024_int8_convrot.safetensors",
+        "stage_1536": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\models\\diffusion_models\\direct3d_v3_1.1_1536_int8_convrot.safetensors"
+      },
+      "file_sha256": {
+        "clip_vision": "a29ef35101a16966972a0d50732a6f3a608ff7cfffb2afa9bbe9007cb842cc53",
+        "stage_512": "97cd9133a051fe0b0d1035afac370ffaf572f5ec421a7f4a25c1c2fa2fa86f1f",
+        "stage_1024": "036d920e714c7c55ccaa5a7562db935e2c312ee7f48babaf8f9061a1834a8c67",
+        "stage_1536": "853a054c692a508abd464b697714b8611f87204da193999d52beedaf8654b9ab"
+      },
+      "sha256": null,
+      "license": "MIT (wushuang98/Direct3D-V3; Owner Approved Comfy-Org repackage 2026-12-12) + DINOv3 License (facebook/dinov3-vith16plus)",
+      "classification": "OPEN_WEIGHTS_OWNER_APPROVED_VERIFY_UPSTREAM",
+      "commercial_redistribution_ok": true,
+      "quarantined_from_release": false,
+      "vram_mb": 11500,
+      "precision": "int8_convrot+bf16",
+      "input_contract": "Aligned coarse 3D head mesh + front image (+ optional left/right/back orthographic images & foreground masks)",
+      "output_contract": "512 -> 1024 -> 1536 latent-free sparse voxel refined SDF mesh (Surface Nets) in input mesh coordinate frame"
+    },
+    {
+      "id": "qwen_image_2_1_edit",
+      "category": "model_weights",
+      "stage": "quarantined",
+      "source": "Qwen-Image 2.1 Edit",
+      "local_path": null,
+      "sha256": null,
+      "license": "Non-Commercial",
+      "classification": "NON_COMMERCIAL_QUARANTINED",
+      "commercial_redistribution_ok": false,
+      "quarantined_from_release": true,
+      "notes": "Explicitly disabled in code and CLI."
+    },
+    {
+      "id": "blip_3d_and_hunyuan3d",
+      "category": "model_weights",
+      "stage": "quarantined",
+      "source": "Local test-only benchmark candidates (BLIP3D / Hunyuan3D)",
+      "local_path": null,
+      "sha256": null,
+      "license": "CC BY-NC 4.0 / Community License (TEST ONLY)",
+      "classification": "NON_COMMERCIAL_QUARANTINED",
+      "commercial_redistribution_ok": false,
+      "quarantined_from_release": true,
+      "notes": "Never invoked by release pipeline. Direct3D-v3 separated into direct3d_v3_1_1 (MIT + DINOv3)."
+    }
+  ]
+}

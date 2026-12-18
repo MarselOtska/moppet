@@ -1,0 +1,13 @@
+{
+  "retired_band": [
+    1200000,
+    1299999
+  ],
+  "retired_at_utc": "2026-12-12T15:47:25Z",
+  "frozen_commit": "2d3beb7f3e8e396e69f5291685d3e013c229fdac",
+  "report_path": "benchmarks/hair/v6/diagnostics/sealed_v4/sealed_v4_certification_report.json",
+  "next_unused_band": [
+    1300000,
+    1399999
+  ]
+}

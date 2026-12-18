@@ -1,0 +1,277 @@
+{
+  "goal": "20",
+  "status": "DIAGNOSIS_COMPLETE",
+  "elapsed_s": 55.1,
+  "measurements": {
+    "vela": {
+      "cycles_9angle_mean_contrast": 0.0222,
+      "bishop_9angle_mean_contrast": 0.0063,
+      "bishop_9angle_mean_pct_hdr_gt_1_0": 0.0,
+      "front_bishop_current_stats": {
+        "hdr_p50": 0.3542,
+        "hdr_p90": 0.4644,
+        "hdr_p99": 0.4974,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.9643,
+        "mean_transmittance": 0.0357,
+        "local_rms_contrast": 0.0087
+      },
+      "front_bishop_direct_only_stats": {
+        "hdr_p50": 0.0593,
+        "hdr_p90": 0.0825,
+        "hdr_p99": 0.111,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.9643,
+        "mean_transmittance": 0.0357,
+        "local_rms_contrast": 0.0079
+      },
+      "qc_artist_meta": {
+        "n_primary_locks": 44,
+        "n_sublocks": 176,
+        "mean_radius_um": 33.41,
+        "mean_diameter_um": 66.81,
+        "mean_melanin": 0.067,
+        "z_top_m": 1.6888,
+        "z_bob_hem_m": 1.4437
+      },
+      "qc_bishop_current_stats": {
+        "hdr_p50": 0.374,
+        "hdr_p90": 0.6536,
+        "hdr_p99": 0.9048,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.9205,
+        "mean_transmittance": 0.0795,
+        "local_rms_contrast": 0.0185
+      },
+      "qc_bishop_physical_stats": {
+        "hdr_p50": 0.096,
+        "hdr_p90": 0.1484,
+        "hdr_p99": 0.1794,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.914,
+        "mean_transmittance": 0.086,
+        "local_rms_contrast": 0.0135
+      },
+      "profile_ear_covered_valid_px": 782,
+      "profile_ear_visible_px": 1600
+    },
+    "vela_white_washout_ablation": {
+      "directional_key": {
+        "cycles_local_contrast": 0.028,
+        "current_v4": {
+          "hdr_p50": 0.2853,
+          "hdr_p90": 0.3339,
+          "hdr_p99": 0.3471,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9643,
+          "mean_transmittance": 0.0357,
+          "local_rms_contrast": 0.0094,
+          "de00_vs_cycles": 11.77
+        },
+        "no_ms_runaway": {
+          "hdr_p50": 0.0923,
+          "hdr_p90": 0.115,
+          "hdr_p99": 0.1277,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9643,
+          "mean_transmittance": 0.0357,
+          "local_rms_contrast": 0.0088,
+          "de00_vs_cycles": 20.01
+        },
+        "thin_phys_rad": {
+          "hdr_p50": 0.2803,
+          "hdr_p90": 0.328,
+          "hdr_p99": 0.3411,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9554,
+          "mean_transmittance": 0.0446,
+          "local_rms_contrast": 0.0095,
+          "de00_vs_cycles": 11.73
+        },
+        "hires_crevice": {
+          "hdr_p50": 0.287,
+          "hdr_p90": 0.334,
+          "hdr_p99": 0.348,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9643,
+          "mean_transmittance": 0.0357,
+          "local_rms_contrast": 0.0121,
+          "de00_vs_cycles": 11.2
+        },
+        "physical_combined": {
+          "hdr_p50": 0.0857,
+          "hdr_p90": 0.1061,
+          "hdr_p99": 0.1252,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9554,
+          "mean_transmittance": 0.0446,
+          "local_rms_contrast": 0.0114,
+          "de00_vs_cycles": 21.17
+        }
+      },
+      "studio_matched": {
+        "cycles_local_contrast": 0.0371,
+        "current_v4": {
+          "hdr_p50": 0.3542,
+          "hdr_p90": 0.4644,
+          "hdr_p99": 0.4974,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9643,
+          "mean_transmittance": 0.0357,
+          "local_rms_contrast": 0.0087,
+          "de00_vs_cycles": 7.77
+        },
+        "no_ms_runaway": {
+          "hdr_p50": 0.0992,
+          "hdr_p90": 0.1287,
+          "hdr_p99": 0.1396,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9643,
+          "mean_transmittance": 0.0357,
+          "local_rms_contrast": 0.0066,
+          "de00_vs_cycles": 29.03
+        },
+        "thin_phys_rad": {
+          "hdr_p50": 0.3485,
+          "hdr_p90": 0.4618,
+          "hdr_p99": 0.4933,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9554,
+          "mean_transmittance": 0.0446,
+          "local_rms_contrast": 0.0089,
+          "de00_vs_cycles": 7.89
+        },
+        "hires_crevice": {
+          "hdr_p50": 0.3231,
+          "hdr_p90": 0.4552,
+          "hdr_p99": 0.4903,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9643,
+          "mean_transmittance": 0.0357,
+          "local_rms_contrast": 0.0114,
+          "de00_vs_cycles": 8.42
+        },
+        "physical_combined": {
+          "hdr_p50": 0.082,
+          "hdr_p90": 0.1169,
+          "hdr_p99": 0.1285,
+          "pct_gt_1_0": 0.0,
+          "pct_gt_1_5": 0.0,
+          "mean_alpha": 0.9554,
+          "mean_transmittance": 0.0446,
+          "local_rms_contrast": 0.0095,
+          "de00_vs_cycles": 31.85
+        }
+      }
+    },
+    "thorbo": {
+      "cycles_9angle_mean_contrast": 0.0444,
+      "bishop_9angle_mean_contrast": 0.0923,
+      "bishop_9angle_mean_pct_hdr_gt_1_0": 0.0,
+      "front_bishop_current_stats": {
+        "hdr_p50": 0.0435,
+        "hdr_p90": 0.1379,
+        "hdr_p99": 0.2492,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.9571,
+        "mean_transmittance": 0.0429,
+        "local_rms_contrast": 0.0852
+      },
+      "front_bishop_direct_only_stats": {
+        "hdr_p50": 0.0078,
+        "hdr_p90": 0.034,
+        "hdr_p99": 0.0909,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.9571,
+        "mean_transmittance": 0.0429,
+        "local_rms_contrast": 0.0442
+      },
+      "qc_artist_meta": {
+        "n_primary_locks": 110,
+        "n_sublocks": 440,
+        "silver_pct": 9.03,
+        "mean_radius_um": 39.99,
+        "mean_diameter_um": 79.98
+      },
+      "qc_bishop_current_stats": {
+        "hdr_p50": 0.0622,
+        "hdr_p90": 0.1163,
+        "hdr_p99": 0.169,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.9123,
+        "mean_transmittance": 0.0877,
+        "local_rms_contrast": 0.0597
+      },
+      "qc_bishop_physical_stats": {
+        "hdr_p50": 0.0156,
+        "hdr_p90": 0.0634,
+        "hdr_p99": 0.1077,
+        "pct_gt_1_0": 0.0,
+        "pct_gt_1_5": 0.0,
+        "mean_alpha": 0.9062,
+        "mean_transmittance": 0.0938,
+        "local_rms_contrast": 0.0359
+      },
+      "profile_ear_covered_valid_px": 1,
+      "profile_ear_visible_px": 1743
+    }
+  },
+  "ranked_failure_register": [
+    {
+      "id": "FAIL-G20-01",
+      "severity": "P0_CRITICAL",
+      "symptom": "Vela solid off-white mass / 4.3x lower local lock contrast in Bishop 3DGS vs Cycles on identical curves",
+      "root_cause": "Diagnostic HDR telemetry disproved >1.0 clipping (0.0% >1.0, P90=0.4644) and proved THREE compounding causes: (1) Vela's inferred intrinsic pigment is nearly flat uniform beige across all 125K strands (zero lock-to-lock tonal contrast & root warmth), (2) Bishop's isotropic ambient + Kubelka-Munk multi-scatter term dominates ~85% of blonde radiance with a blurry 56^3 voxel grid that erases inter-lock crevices (local RMS contrast = 0.0087 vs Cycles 0.0371, a 4.3x loss!), and (3) eps_2d Gaussian blending averages 15-30 identically lit strands into a solid sheet (coverage=0.9643). Raising shadow resolution to 112^3 + sigma_ext=9.5 alone lifted Bishop contrast +31% (0.0087 -> 0.0114) without darkening blonde; Goal 23 must combine micro-crevice self-shadowing, per-lock/root melanin variation, and azimuthal fiber shading.",
+      "layer": "Shading / Rasterization & Intrinsic Pigment",
+      "target_goal": "23"
+    },
+    {
+      "id": "FAIL-G20-02",
+      "severity": "P0_CRITICAL",
+      "symptom": "Vela peaked 10-o'clock crown corner, helmet-like forehead hairline, bulky uniform side curtains, disorganized rear-side locks",
+      "root_cause": "Isolated cleanly via Cycles Guide-Only (2,048), Clay+AO, and 9-angle 1K crops vs Clean-Room QC Artist Bob: reconstructed 2,048 guides exhibit an upper-left crown peak/dog-ear, a residual upper-right rear hull corner on Back 180, sharp dense root placement right up to the forehead mask edge (Cap-Only proved the recessed root cap is NOT the cause!), cross-part guide bridging, and non-staggered uniform side-curtain masses.",
+      "layer": "Semantic Structure & Hierarchical Lock Geometry",
+      "target_goal": "21 & 22"
+    },
+    {
+      "id": "FAIL-G20-03",
+      "severity": "P0_HIGH",
+      "symptom": "Cycles platinum fiber over-thickening & Rex Bishop over-bright silver streak mismatch",
+      "root_cause": "Effective Cycles fiber diameter on Vela is 132.48 um (`rad_mult=1.44` vs true fine blonde 55-70 um) and Rex is 136.16 um. In Bishop 3DGS, Rex's 10.3% discrete silver fibers (0.65 linear vs 0.02 brown) over-brighten into ~50% frosted streaks compared to Cycles HUANG's tasteful subtle silver highlights \u2014 requiring calibrated multi-scatter/specular parity for mixed melanin.",
+      "layer": "Material & Physical Diameter Calibration",
+      "target_goal": "22 & 23"
+    },
+    {
+      "id": "FAIL-G20-04",
+      "severity": "P0_HIGH",
+      "symptom": "Rex uniform bushy spike distribution & thin rear-left occiput patch (v_m135)",
+      "root_cause": "1K 9-angle Cycles renders expose a thin root patch on Rex's occluded rear-left occiput (`v_m135`) and overly uniform bushy clusters across the crown rather than varied-length directional multi-scale hero spikes with tapered tips.",
+      "layer": "Hierarchical Lock Authoring & Guide Capacity",
+      "target_goal": "21 & 22"
+    },
+    {
+      "id": "FAIL-G20-05",
+      "severity": "P1_MEDIUM",
+      "symptom": "Wind isolated long flyaway loops & bulk interior lock sway",
+      "root_cause": "Reproduced wind timestamps (t=0.0s, 0.83s, 1.88s) show isolated layer-3 halo loops separating far off the silhouette while dense interior locks translate together because ADMM Cosserat lacks guide-to-guide contact/friction and length/diameter drag shielding.",
+      "layer": "Dynamics & Contact Physics",
+      "target_goal": "28"
+    }
+  ]
+}

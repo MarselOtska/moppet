@@ -1,0 +1,52 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A08.skin.neck_band_de_max",
+ "role": "implementation",
+ "subject": {
+  "asset": "a08_staged_d00",
+  "path": "quality/aaa2027/v4/runtime/candidates/a08_staged_d00/hero_lod0.glb",
+  "sha256": "430e6c9d7d190351d4de1a202c5b3686d75705e9725e93d6b5f823282db59e43"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a08_skin_continuity.mjs",
+  "version": "1",
+  "source_sha256": "cc3e01fbc22a0220361c20bc59b3c4d7a803c000345da183c6dd9d0916282b30"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 0.543,
+  "unit": "DeltaE76",
+  "denominator": "skin vertices whose dominant joint is a neck joint; Delta E to the 20 mm neighbourhood median",
+  "frame": "surface (bind pose)",
+  "sample_domain": "runtime LOD0 skin baseColor texture, bilinear",
+  "n": 148
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/a08/a08_skin_continuity_report.json",
+   "sha256": "61e324332928c92ad358300838e8e069b4326d1919e8ef48983d77136f64fb9e"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a08/captures/after_a08_back_albedo.png",
+   "sha256": "d7d65d8f326ff60f79ee389ce40c69cd10cb2cc365e23482bdbf6e93fc7b85e3"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a08/captures/after_a08_back_lit.png",
+   "sha256": "8abb40a414e09ab1f812481e474b386d53d478eb464a65260cea567b2dc3d64f"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a08/captures/after_a08_135_left_albedo.png",
+   "sha256": "dbb0bbb6d0c9e17889e251fdd068a4732d707a9677d7cc6103d5e7af2e1c8f55"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a08/captures/after_a08_closeup_nape_back_albedo.png",
+   "sha256": "4ec6a6d8d66ab16f1124fc1d4c5c04cb2ed96df1c2e4e189245dcd5c2950a26b"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a08/captures/after_a08_front_lit.png",
+   "sha256": "056323f1395e12fc0454376d2bd012a02e953ccd695c61b33845649f72f073a0"
+  }
+ ],
+ "notes": "p99=0.532; baseline ni_v2 neck_band_max=5.266; worst=[-0.03824065317357808,0.00620302200923053,1.495669088287146]",
+ "created_at": "2026-12-12T22:35:11+00:00"
+}

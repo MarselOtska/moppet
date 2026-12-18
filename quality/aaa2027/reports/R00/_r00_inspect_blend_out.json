@@ -1,0 +1,500 @@
+{
+  "vitruvian_slots": [
+    {
+      "slot": 0,
+      "name": null,
+      "polys": 384,
+      "components": []
+    },
+    {
+      "slot": 1,
+      "name": null,
+      "polys": 8774,
+      "components": [
+        {
+          "polys": 8774,
+          "verts": 8795,
+          "bbox_min": [
+            -0.03122,
+            -0.07541,
+            1.5524
+          ],
+          "bbox_max": [
+            0.03122,
+            0.00204,
+            1.58563
+          ],
+          "centroid": [
+            -0.0,
+            -0.05112,
+            1.56874
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "name": null,
+      "polys": 384,
+      "components": []
+    },
+    {
+      "slot": 3,
+      "name": null,
+      "polys": 1024,
+      "components": [
+        {
+          "polys": 512,
+          "verts": 514,
+          "bbox_min": [
+            0.02095,
+            -0.061,
+            1.62206
+          ],
+          "bbox_max": [
+            0.04602,
+            -0.03462,
+            1.64714
+          ],
+          "centroid": [
+            0.03349,
+            -0.04985,
+            1.63458
+          ]
+        },
+        {
+          "polys": 512,
+          "verts": 514,
+          "bbox_min": [
+            -0.04602,
+            -0.061,
+            1.62206
+          ],
+          "bbox_max": [
+            -0.02095,
+            -0.03462,
+            1.64714
+          ],
+          "centroid": [
+            -0.03349,
+            -0.04985,
+            1.63458
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "name": null,
+      "polys": 23740,
+      "components": []
+    },
+    {
+      "slot": 5,
+      "name": null,
+      "polys": 2532,
+      "components": []
+    },
+    {
+      "slot": 6,
+      "name": null,
+      "polys": 0,
+      "components": []
+    },
+    {
+      "slot": 7,
+      "name": null,
+      "polys": 584,
+      "components": [
+        {
+          "polys": 292,
+          "verts": 307,
+          "bbox_min": [
+            -0.04634,
+            -0.06053,
+            1.628
+          ],
+          "bbox_max": [
+            -0.01977,
+            -0.04789,
+            1.64006
+          ],
+          "centroid": [
+            -0.0317,
+            -0.05419,
+            1.63332
+          ]
+        },
+        {
+          "polys": 292,
+          "verts": 307,
+          "bbox_min": [
+            0.01977,
+            -0.06053,
+            1.628
+          ],
+          "bbox_max": [
+            0.04634,
+            -0.04789,
+            1.64007
+          ],
+          "centroid": [
+            0.0317,
+            -0.05419,
+            1.63332
+          ]
+        }
+      ]
+    }
+  ],
+  "rex_objects": [
+    {
+      "name": "rex_thorbo_aaa2027_body",
+      "verts": 105129,
+      "polys": 105088,
+      "bbox_min": [
+        -0.60427,
+        -0.16275,
+        0.00243
+      ],
+      "bbox_max": [
+        0.60427,
+        0.16379,
+        1.74553
+      ],
+      "uv_range": [
+        [
+          0.009,
+          0.0083
+        ],
+        [
+          0.9919,
+          0.9899
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_skin"
+      ],
+      "shape_keys": 67
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_cornea_left",
+      "verts": 514,
+      "polys": 512,
+      "bbox_min": [
+        0.02086,
+        -0.05435,
+        1.62346
+      ],
+      "bbox_max": [
+        0.04476,
+        -0.0292,
+        1.64736
+      ],
+      "uv_range": [
+        [
+          0.0099,
+          0.0037
+        ],
+        [
+          0.9969,
+          0.9896
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_cornea"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_cornea_right",
+      "verts": 514,
+      "polys": 512,
+      "bbox_min": [
+        -0.04473,
+        -0.05444,
+        1.62344
+      ],
+      "bbox_max": [
+        -0.02083,
+        -0.02929,
+        1.64734
+      ],
+      "uv_range": [
+        [
+          0.0099,
+          0.0037
+        ],
+        [
+          0.9969,
+          0.9896
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_cornea.001"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_iris_left",
+      "verts": 514,
+      "polys": 512,
+      "bbox_min": [
+        0.02103,
+        -0.05417,
+        1.62362
+      ],
+      "bbox_max": [
+        0.0446,
+        -0.02938,
+        1.6472
+      ],
+      "uv_range": [
+        [
+          0.01,
+          0.01
+        ],
+        [
+          0.99,
+          0.99
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_iris"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_iris_right",
+      "verts": 514,
+      "polys": 512,
+      "bbox_min": [
+        -0.04457,
+        -0.05427,
+        1.6236
+      ],
+      "bbox_max": [
+        -0.021,
+        -0.02947,
+        1.64717
+      ],
+      "uv_range": [
+        [
+          0.01,
+          0.01
+        ],
+        [
+          0.99,
+          0.99
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_iris.001"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_occlusion_left",
+      "verts": 193,
+      "polys": 192,
+      "bbox_min": [
+        0.02028,
+        -0.05431,
+        1.62288
+      ],
+      "bbox_max": [
+        0.04534,
+        -0.04177,
+        1.64794
+      ],
+      "uv_range": [
+        [
+          0.0646,
+          0.0646
+        ],
+        [
+          0.9354,
+          0.9354
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_eye_occlusion"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_occlusion_right",
+      "verts": 193,
+      "polys": 192,
+      "bbox_min": [
+        -0.04531,
+        -0.0544,
+        1.62286
+      ],
+      "bbox_max": [
+        -0.02025,
+        -0.04187,
+        1.64792
+      ],
+      "uv_range": [
+        [
+          0.0646,
+          0.0646
+        ],
+        [
+          0.9354,
+          0.9354
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_eye_occlusion.001"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_tearline_left",
+      "verts": 307,
+      "polys": 292,
+      "bbox_min": [
+        0.01939,
+        -0.0597,
+        1.62949
+      ],
+      "bbox_max": [
+        0.04543,
+        -0.04663,
+        1.64222
+      ],
+      "uv_range": [
+        [
+          0.3096,
+          0.6138
+        ],
+        [
+          0.6904,
+          0.6466
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_tearline"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eye_tearline_right",
+      "verts": 307,
+      "polys": 292,
+      "bbox_min": [
+        -0.04538,
+        -0.05968,
+        1.62955
+      ],
+      "bbox_max": [
+        -0.0193,
+        -0.04666,
+        1.6422
+      ],
+      "uv_range": [
+        [
+          0.3096,
+          0.6138
+        ],
+        [
+          0.6904,
+          0.6466
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_tearline.001"
+      ],
+      "shape_keys": 0
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eyebrows",
+      "verts": 360,
+      "polys": 252,
+      "bbox_min": [
+        -0.05199,
+        -0.07217,
+        1.64305
+      ],
+      "bbox_max": [
+        0.05206,
+        -0.05903,
+        1.65834
+      ],
+      "uv_range": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_eyebrow"
+      ],
+      "shape_keys": 15
+    },
+    {
+      "name": "rex_thorbo_aaa2027_eyelashes",
+      "verts": 1336,
+      "polys": 1092,
+      "bbox_min": [
+        -0.0481,
+        -0.06332,
+        1.62917
+      ],
+      "bbox_max": [
+        0.04862,
+        -0.04932,
+        1.64608
+      ],
+      "uv_range": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_eyelash"
+      ],
+      "shape_keys": 48
+    },
+    {
+      "name": "rex_thorbo_aaa2027_mouth",
+      "verts": 8795,
+      "polys": 8774,
+      "bbox_min": [
+        -0.03122,
+        -0.07669,
+        1.55174
+      ],
+      "bbox_max": [
+        0.03122,
+        0.00144,
+        1.58491
+      ],
+      "uv_range": [
+        [
+          0.001,
+          0.001
+        ],
+        [
+          0.999,
+          0.9735
+        ]
+      ],
+      "mats": [
+        "rex_thorbo_aaa2027_mouth"
+      ],
+      "shape_keys": 67
+    }
+  ]
+}

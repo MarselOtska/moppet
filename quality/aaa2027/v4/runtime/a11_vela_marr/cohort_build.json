@@ -1,0 +1,1522 @@
+{
+  "schema_version": "moppet.v4.a11_cohort_build/1",
+  "candidate_id": "a11_preint_vela_marr",
+  "identity": "vela_marr",
+  "topology_family": "mpfb2_clean_shaven_female",
+  "clean_shaven_beard_mesh_count": 0,
+  "source_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\A02\\candidates\\pipe_vela_marr_deterministic\\runtime",
+  "source_lod0_sha256": "dbc1737964f1d0d1f29d7f2895077925d3919d3b9896d338a353ca3771d36153",
+  "dynamic_torso_cut_z_m": 1.375,
+  "a08_skin_diagnostics": {
+    "albedo_shape": [
+      2048,
+      2048,
+      3
+    ],
+    "seam_groups_equalized": 377,
+    "collar_welded_verts": 1418,
+    "modified_uv_fraction": 0.09201,
+    "anterior_face_mean_lab_de": 0.82728,
+    "anterior_face_max_lab_de": 33.27605,
+    "before": {
+      "uv_seam_de_p99": 41.371,
+      "uv_seam_de_max": 42.986,
+      "neck_band_de_max": 6.973,
+      "neck_band_de_p99": 2.557,
+      "neck_band_worst_position": [
+        0.05696315503815162,
+        -0.017580670338587612,
+        1.4330709031627586
+      ]
+    },
+    "after": {
+      "uv_seam_de_p99": 0.727,
+      "uv_seam_de_max": 1.632,
+      "neck_band_de_max": 0.393,
+      "neck_band_de_p99": 0.239,
+      "neck_band_worst_position": [
+        0.006684119296293343,
+        -0.06802080049775071,
+        1.4499393852324745
+      ]
+    }
+  },
+  "a06_wrinkle_diagnostics": {
+    "size": 1024,
+    "iod_m": 0.06557,
+    "z_eye_m": 1.58815,
+    "z_brow_m": 1.60668,
+    "z_mouth_m": 1.52044,
+    "covered_uv_pixels": 64026,
+    "active_pixels_per_channel": {
+      "R_brow_crow": 7274,
+      "G_forehead": 6219,
+      "B_smile_naso": 14060
+    },
+    "p90_normal_deflection_deg": {
+      "R_brow_crow": 73.516,
+      "G_forehead": 77.269,
+      "B_smile_naso": 59.459
+    }
+  },
+  "a05_oral_build": {
+    "parts_tris": {
+      "maxillary_teeth": 1792,
+      "mandibular_teeth": 1792,
+      "maxillary_gums": 2960,
+      "mandibular_gums": 2800,
+      "oral_cavity": 2096,
+      "tongue": 7168
+    },
+    "teeth_gums_tris": 9344,
+    "tongue_tris": 7168
+  },
+  "a09_brow_arch_align_lod0": {
+    "shifted": true,
+    "sides": {
+      "left": {
+        "shifted": true,
+        "brow_z_before": 1.5932,
+        "brow_z_after": 1.5995,
+        "mean_dz_mm": 6.3
+      },
+      "right": {
+        "shifted": true,
+        "brow_z_before": 1.5932,
+        "brow_z_after": 1.6011,
+        "mean_dz_mm": 7.89
+      }
+    }
+  },
+  "a09_brow_lod0_before_rest_mm": 2.212,
+  "lod0_split_stats": {
+    "orig_body_verts": 55784,
+    "head_body_verts": 18522,
+    "head_body_tris": 36154,
+    "torso_static_verts": 37361,
+    "torso_static_tris": 70870,
+    "pruned_aux_morphs": {},
+    "texture_vram_cleanup": {
+      "stripped_extension_textures": [
+        "vela_marr_bald_v2_test_skin.KHR_materials_clearcoat.clearcoatTexture",
+        "vela_marr_bald_v2_test_skin.KHR_materials_specular.specularTexture"
+      ],
+      "resized_images": [
+        {
+          "label": "oral:vela.teeth_base",
+          "name": "teeth",
+          "from_size": [
+            2048,
+            2048
+          ],
+          "to_max_dim": 1024,
+          "saved_kb": 945.3
+        }
+      ]
+    },
+    "aaa_fidelity_upgrades": {
+      "lod_idx": 0,
+      "oral_normal_repairs": [],
+      "iris_sclera_upgrades": [
+        {
+          "material": "vela_marr_bald_v2_test_iris",
+          "image_idx": 7,
+          "iris_radius_uv": 0.1675,
+          "iris_deshadowed_frac": 0.0241,
+          "vessel_coverage_frac": 0.0145,
+          "sclera_mean_rgb": [
+            0.776,
+            0.727,
+            0.707
+          ]
+        }
+      ],
+      "skin_normal_deworm": {
+        "midband_rms_before": 0.03313,
+        "midband_rms_after": 0.01233,
+        "mean_keep_weight": 0.3553,
+        "lip_pleats_applied": true,
+        "tpdf_dithered": true
+      },
+      "skin_roughness_deworm": {
+        "midband_g_std_before": 0.00168,
+        "midband_g_std_after": 0.00129,
+        "beard_matted_frac": 0.0
+      },
+      "cellular_micro_normal_applied": true,
+      "skin_albedo_deworm": {
+        "midband_L_std_before": 1.5988,
+        "midband_L_std_after": 1.311,
+        "freckle_protect_frac": 0.0056
+      },
+      "philtrum_smudge_repair": {
+        "applied": false,
+        "reason": "non_warm_human_skin_preserved",
+        "cheek_median_rgb": [
+          0.525,
+          0.522,
+          0.624
+        ]
+      },
+      "brow_and_eyelid_spoke_cleanup": {
+        "applied": true,
+        "brow_suppression": {
+          "applied": true,
+          "effective_suppression": 0.92,
+          "fore_ref_texels_work": 3314,
+          "suppressed_texels_gt30_work": 584,
+          "max_weight": 0.92
+        },
+        "eyelid_spoke_repaired_px": 28815
+      },
+      "skin_albedo_post_a08": {
+        "uv_seam_de_p99": 0.946,
+        "uv_seam_de_max": 1.327,
+        "neck_band_de_max": 0.535,
+        "neck_band_de_p99": 0.32,
+        "neck_band_worst_position": [
+          -0.004561024679001906,
+          -0.06718636667155684,
+          1.4444160590558413
+        ]
+      },
+      "facial_hair_atlas_upgrades": [],
+      "facial_hair_color0_sanitize": {
+        "applied": false,
+        "reason": "no_facial_hair_mesh"
+      },
+      "philtrum_mustache_backfill": {
+        "applied": false,
+        "reason": "no_facial_hair_mesh"
+      },
+      "upper_cheek_stray_prune": {
+        "applied": false,
+        "reason": "missing_fh_or_eyes"
+      },
+      "oral_papilla_and_tongue": {
+        "applied": true,
+        "papilla_lifted_verts": 0,
+        "tongue_cleft_relaxed": true,
+        "cleft_depth_before_mm": 1.248
+      },
+      "eyelash_atlas_upgrades": [
+        {
+          "material": "vela_marr_bald_v2_test_eyelash",
+          "image_idx": 9,
+          "tapered_lashes": true,
+          "tip_at_top": true,
+          "mean_alpha_before": 0.1314,
+          "mean_alpha_after": 0.1156
+        }
+      ],
+      "secondary_morph_pruning": {
+        "vela_marr_bald_v2_test_eyebrows": {
+          "before": 56,
+          "after": 34,
+          "dropped": [
+            [
+              "viseme_CH",
+              0.014
+            ],
+            [
+              "viseme_DD",
+              0.018
+            ],
+            [
+              "viseme_E",
+              0.032
+            ],
+            [
+              "viseme_FF",
+              0.015
+            ],
+            [
+              "viseme_I",
+              0.049
+            ],
+            [
+              "viseme_PP",
+              0.049
+            ],
+            [
+              "viseme_SS",
+              0.018
+            ],
+            [
+              "viseme_TH",
+              0.021
+            ],
+            [
+              "viseme_U",
+              0.021
+            ],
+            [
+              "eyeSquintLeft",
+              0.043
+            ],
+            [
+              "eyeSquintRight",
+              0.041
+            ],
+            [
+              "mouthDimpleLeft",
+              0.021
+            ],
+            [
+              "mouthDimpleRight",
+              0.02
+            ],
+            [
+              "mouthFrownLeft",
+              0.025
+            ],
+            [
+              "mouthFrownRight",
+              0.024
+            ],
+            [
+              "mouthFunnel",
+              0.015
+            ],
+            [
+              "mouthPressLeft",
+              0.03
+            ],
+            [
+              "mouthPressRight",
+              0.029
+            ],
+            [
+              "mouthPucker",
+              0.04
+            ],
+            [
+              "mouthStretchLeft",
+              0.045
+            ],
+            [
+              "mouthStretchRight",
+              0.043
+            ],
+            [
+              "mouthUpperUpLeft",
+              0.01
+            ]
+          ]
+        },
+        "vela_marr_bald_v2_test_eyelashes": {
+          "before": 62,
+          "after": 48,
+          "dropped": [
+            [
+              "viseme_CH",
+              0.018
+            ],
+            [
+              "viseme_DD",
+              0.034
+            ],
+            [
+              "viseme_FF",
+              0.045
+            ],
+            [
+              "viseme_nn",
+              0.033
+            ],
+            [
+              "viseme_TH",
+              0.027
+            ],
+            [
+              "viseme_U",
+              0.038
+            ],
+            [
+              "mouthDimpleLeft",
+              0.034
+            ],
+            [
+              "mouthDimpleRight",
+              0.033
+            ],
+            [
+              "mouthFunnel",
+              0.029
+            ],
+            [
+              "mouthRollLower",
+              0.017
+            ],
+            [
+              "mouthRollUpper",
+              0.023
+            ],
+            [
+              "mouthShrugUpper",
+              0.014
+            ],
+            [
+              "mouthUpperUpLeft",
+              0.022
+            ],
+            [
+              "mouthUpperUpRight",
+              0.022
+            ]
+          ]
+        }
+      },
+      "eyebrow_atlas_upgrades": [
+        {
+          "material": "vela_marr_bald_v2_test_eyebrow",
+          "image_idx": 8,
+          "feathered_hairs": 2400,
+          "brow_rgb_srgb": [
+            0.305,
+            0.284,
+            0.296
+          ],
+          "max_alpha": 0.88,
+          "coherent_herringbone_flow": true
+        }
+      ],
+      "eyelash_tip_lift": {
+        "extended": true,
+        "tip_is_low_v": true,
+        "reach_before_mm": 2.58,
+        "reach_after_mm": 4.155
+      },
+      "eyelash_blink_rotation": {
+        "applied": true,
+        "updated_targets": [
+          "eyeBlinkLeft",
+          "eyeBlinkRight",
+          "eyeSquintLeft",
+          "eyeSquintRight"
+        ],
+        "blink_pitch_deg": -48.0
+      },
+      "conform_facial_hair_normals": {
+        "applied": false,
+        "reason": "no_facial_hair_mesh",
+        "mat_rough_updated": 1
+      },
+      "hair_clamp_samplers_updated": 2
+    }
+  },
+  "lower_lod_upgrades": {
+    "lod1": {
+      "skin_albedo_max_dim": 2048,
+      "skin_morphs_transferred": 67,
+      "aux_morphs_transferred": {
+        "teeth_base": 12,
+        "tongue01": 13,
+        "vela_marr_bald_v2_test_eyelashes": 62
+      },
+      "brow_pinned_before_mm": 2.964,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "vela_marr_bald_v2_test_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "vela_marr_bald_v2_test_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": [
+          {
+            "label": "oral:vela.teeth_base",
+            "name": "teeth",
+            "from_size": [
+              2048,
+              2048
+            ],
+            "to_max_dim": 512,
+            "saved_kb": 1470.0
+          },
+          {
+            "label": "oral:vela.tongue01",
+            "name": "tongue01_diffuse",
+            "from_size": [
+              1024,
+              1024
+            ],
+            "to_max_dim": 512,
+            "saved_kb": 427.9
+          },
+          {
+            "label": "skin_roughness",
+            "name": "skin_roughness",
+            "from_size": [
+              2048,
+              2048
+            ],
+            "to_max_dim": 1024,
+            "saved_kb": 841.5
+          }
+        ]
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 1,
+        "oral_normal_repairs": [],
+        "iris_sclera_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_iris",
+            "image_idx": 7,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 2048
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 2048
+        },
+        "cellular_micro_normal_applied": true,
+        "facial_hair_atlas_upgrades": [],
+        "facial_hair_color0_sanitize": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh"
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyelash",
+            "image_idx": 9,
+            "propagated_max_dim": 512
+          }
+        ],
+        "secondary_morph_pruning": {
+          "vela_marr_bald_v2_test_eyebrows": {
+            "before": 58,
+            "after": 35,
+            "dropped": [
+              [
+                "eyeSquintLeft",
+                0.045
+              ],
+              [
+                "eyeSquintRight",
+                0.044
+              ],
+              [
+                "mouthDimpleLeft",
+                0.022
+              ],
+              [
+                "mouthDimpleRight",
+                0.021
+              ],
+              [
+                "mouthFrownLeft",
+                0.026
+              ],
+              [
+                "mouthFrownRight",
+                0.025
+              ],
+              [
+                "mouthFunnel",
+                0.016
+              ],
+              [
+                "mouthPressLeft",
+                0.03
+              ],
+              [
+                "mouthPressRight",
+                0.03
+              ],
+              [
+                "mouthPucker",
+                0.041
+              ],
+              [
+                "mouthStretchLeft",
+                0.046
+              ],
+              [
+                "mouthStretchRight",
+                0.045
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.01
+              ],
+              [
+                "mouthUpperUpRight",
+                0.01
+              ],
+              [
+                "viseme_CH",
+                0.014
+              ],
+              [
+                "viseme_DD",
+                0.018
+              ],
+              [
+                "viseme_E",
+                0.033
+              ],
+              [
+                "viseme_FF",
+                0.015
+              ],
+              [
+                "viseme_PP",
+                0.049
+              ],
+              [
+                "viseme_RR",
+                0.01
+              ],
+              [
+                "viseme_SS",
+                0.019
+              ],
+              [
+                "viseme_TH",
+                0.021
+              ],
+              [
+                "viseme_U",
+                0.021
+              ]
+            ]
+          },
+          "vela_marr_bald_v2_test_eyelashes": {
+            "before": 62,
+            "after": 48,
+            "dropped": [
+              [
+                "mouthDimpleLeft",
+                0.034
+              ],
+              [
+                "mouthDimpleRight",
+                0.033
+              ],
+              [
+                "mouthFunnel",
+                0.029
+              ],
+              [
+                "mouthRollLower",
+                0.017
+              ],
+              [
+                "mouthRollUpper",
+                0.023
+              ],
+              [
+                "mouthShrugUpper",
+                0.014
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.022
+              ],
+              [
+                "mouthUpperUpRight",
+                0.022
+              ],
+              [
+                "viseme_CH",
+                0.018
+              ],
+              [
+                "viseme_DD",
+                0.034
+              ],
+              [
+                "viseme_FF",
+                0.045
+              ],
+              [
+                "viseme_TH",
+                0.027
+              ],
+              [
+                "viseme_U",
+                0.038
+              ],
+              [
+                "viseme_nn",
+                0.033
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyebrow",
+            "image_idx": 8,
+            "propagated_max_dim": 1024
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": true,
+          "tip_is_low_v": true,
+          "reach_before_mm": 2.58,
+          "reach_after_mm": 4.155
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh",
+          "mat_rough_updated": 1
+        },
+        "hair_clamp_samplers_updated": 2
+      }
+    },
+    "lod2": {
+      "skin_albedo_max_dim": 1024,
+      "skin_morphs_transferred": 67,
+      "aux_morphs_transferred": {
+        "teeth_base": 12,
+        "tongue01": 13,
+        "vela_marr_bald_v2_test_eyelashes": 62
+      },
+      "brow_pinned_before_mm": 2.8896,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "vela_marr_bald_v2_test_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "vela_marr_bald_v2_test_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": [
+          {
+            "label": "oral:vela.teeth_base",
+            "name": "teeth",
+            "from_size": [
+              1024,
+              1024
+            ],
+            "to_max_dim": 512,
+            "saved_kb": -164.0
+          },
+          {
+            "label": "oral:vela.tongue01",
+            "name": "tongue01_diffuse",
+            "from_size": [
+              1024,
+              1024
+            ],
+            "to_max_dim": 512,
+            "saved_kb": -122.4
+          }
+        ]
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 2,
+        "oral_normal_repairs": [],
+        "iris_sclera_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_iris",
+            "image_idx": 7,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 1024
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 1024
+        },
+        "facial_hair_atlas_upgrades": [],
+        "facial_hair_color0_sanitize": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh"
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyelash",
+            "image_idx": 9,
+            "propagated_max_dim": 256
+          }
+        ],
+        "secondary_morph_pruning": {
+          "vela_marr_bald_v2_test_eyebrows": {
+            "before": 58,
+            "after": 35,
+            "dropped": [
+              [
+                "eyeSquintLeft",
+                0.046
+              ],
+              [
+                "eyeSquintRight",
+                0.044
+              ],
+              [
+                "mouthDimpleLeft",
+                0.022
+              ],
+              [
+                "mouthDimpleRight",
+                0.022
+              ],
+              [
+                "mouthFrownLeft",
+                0.026
+              ],
+              [
+                "mouthFrownRight",
+                0.025
+              ],
+              [
+                "mouthFunnel",
+                0.016
+              ],
+              [
+                "mouthPressLeft",
+                0.031
+              ],
+              [
+                "mouthPressRight",
+                0.03
+              ],
+              [
+                "mouthPucker",
+                0.042
+              ],
+              [
+                "mouthStretchLeft",
+                0.047
+              ],
+              [
+                "mouthStretchRight",
+                0.045
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.01
+              ],
+              [
+                "mouthUpperUpRight",
+                0.01
+              ],
+              [
+                "viseme_CH",
+                0.014
+              ],
+              [
+                "viseme_DD",
+                0.018
+              ],
+              [
+                "viseme_E",
+                0.033
+              ],
+              [
+                "viseme_FF",
+                0.016
+              ],
+              [
+                "viseme_PP",
+                0.05
+              ],
+              [
+                "viseme_RR",
+                0.011
+              ],
+              [
+                "viseme_SS",
+                0.019
+              ],
+              [
+                "viseme_TH",
+                0.022
+              ],
+              [
+                "viseme_U",
+                0.022
+              ]
+            ]
+          },
+          "vela_marr_bald_v2_test_eyelashes": {
+            "before": 62,
+            "after": 48,
+            "dropped": [
+              [
+                "mouthDimpleLeft",
+                0.034
+              ],
+              [
+                "mouthDimpleRight",
+                0.033
+              ],
+              [
+                "mouthFunnel",
+                0.029
+              ],
+              [
+                "mouthRollLower",
+                0.017
+              ],
+              [
+                "mouthRollUpper",
+                0.023
+              ],
+              [
+                "mouthShrugUpper",
+                0.014
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.022
+              ],
+              [
+                "mouthUpperUpRight",
+                0.022
+              ],
+              [
+                "viseme_CH",
+                0.018
+              ],
+              [
+                "viseme_DD",
+                0.034
+              ],
+              [
+                "viseme_FF",
+                0.045
+              ],
+              [
+                "viseme_TH",
+                0.027
+              ],
+              [
+                "viseme_U",
+                0.038
+              ],
+              [
+                "viseme_nn",
+                0.033
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyebrow",
+            "image_idx": 8,
+            "propagated_max_dim": 512
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": true,
+          "tip_is_low_v": true,
+          "reach_before_mm": 2.578,
+          "reach_after_mm": 4.155
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh",
+          "mat_rough_updated": 1
+        },
+        "hair_clamp_samplers_updated": 2
+      }
+    },
+    "lod3": {
+      "skin_albedo_max_dim": 512,
+      "skin_morphs_transferred": 67,
+      "aux_morphs_transferred": {
+        "teeth_base": 12,
+        "tongue01": 13,
+        "vela_marr_bald_v2_test_eyelashes": 62
+      },
+      "brow_pinned_before_mm": 3.1577,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "vela_marr_bald_v2_test_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "vela_marr_bald_v2_test_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": []
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 3,
+        "oral_normal_repairs": [],
+        "iris_sclera_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_iris",
+            "image_idx": 7,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 512
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 512
+        },
+        "facial_hair_atlas_upgrades": [],
+        "facial_hair_color0_sanitize": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh"
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyelash",
+            "image_idx": 9,
+            "propagated_max_dim": 256
+          }
+        ],
+        "secondary_morph_pruning": {
+          "vela_marr_bald_v2_test_eyebrows": {
+            "before": 59,
+            "after": 36,
+            "dropped": [
+              [
+                "eyeSquintLeft",
+                0.045
+              ],
+              [
+                "eyeSquintRight",
+                0.042
+              ],
+              [
+                "mouthDimpleLeft",
+                0.021
+              ],
+              [
+                "mouthDimpleRight",
+                0.021
+              ],
+              [
+                "mouthFrownLeft",
+                0.025
+              ],
+              [
+                "mouthFrownRight",
+                0.024
+              ],
+              [
+                "mouthFunnel",
+                0.015
+              ],
+              [
+                "mouthPressLeft",
+                0.03
+              ],
+              [
+                "mouthPressRight",
+                0.029
+              ],
+              [
+                "mouthPucker",
+                0.041
+              ],
+              [
+                "mouthRollUpper",
+                0.01
+              ],
+              [
+                "mouthStretchLeft",
+                0.046
+              ],
+              [
+                "mouthStretchRight",
+                0.044
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.01
+              ],
+              [
+                "mouthUpperUpRight",
+                0.01
+              ],
+              [
+                "viseme_CH",
+                0.014
+              ],
+              [
+                "viseme_DD",
+                0.018
+              ],
+              [
+                "viseme_E",
+                0.033
+              ],
+              [
+                "viseme_FF",
+                0.015
+              ],
+              [
+                "viseme_RR",
+                0.012
+              ],
+              [
+                "viseme_SS",
+                0.019
+              ],
+              [
+                "viseme_TH",
+                0.021
+              ],
+              [
+                "viseme_U",
+                0.021
+              ]
+            ]
+          },
+          "vela_marr_bald_v2_test_eyelashes": {
+            "before": 62,
+            "after": 48,
+            "dropped": [
+              [
+                "mouthDimpleLeft",
+                0.034
+              ],
+              [
+                "mouthDimpleRight",
+                0.033
+              ],
+              [
+                "mouthFunnel",
+                0.029
+              ],
+              [
+                "mouthRollLower",
+                0.017
+              ],
+              [
+                "mouthRollUpper",
+                0.023
+              ],
+              [
+                "mouthShrugUpper",
+                0.014
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.022
+              ],
+              [
+                "mouthUpperUpRight",
+                0.022
+              ],
+              [
+                "viseme_CH",
+                0.018
+              ],
+              [
+                "viseme_DD",
+                0.034
+              ],
+              [
+                "viseme_FF",
+                0.045
+              ],
+              [
+                "viseme_TH",
+                0.027
+              ],
+              [
+                "viseme_U",
+                0.038
+              ],
+              [
+                "viseme_nn",
+                0.033
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyebrow",
+            "image_idx": 8,
+            "propagated_max_dim": 512
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": true,
+          "tip_is_low_v": true,
+          "reach_before_mm": 2.598,
+          "reach_after_mm": 4.158
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh",
+          "mat_rough_updated": 1
+        },
+        "hair_clamp_samplers_updated": 2
+      }
+    },
+    "lod4": {
+      "skin_albedo_max_dim": 512,
+      "skin_morphs_transferred": 67,
+      "aux_morphs_transferred": {
+        "vela_marr_bald_v2_test_eyelashes": 62
+      },
+      "brow_pinned_before_mm": 2.8718,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "vela_marr_bald_v2_test_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "vela_marr_bald_v2_test_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": []
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 4,
+        "oral_normal_repairs": [],
+        "iris_sclera_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_iris",
+            "image_idx": 5,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 512
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 512
+        },
+        "facial_hair_atlas_upgrades": [],
+        "facial_hair_color0_sanitize": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh"
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyelash",
+            "image_idx": 7,
+            "propagated_max_dim": 256
+          }
+        ],
+        "secondary_morph_pruning": {
+          "vela_marr_bald_v2_test_eyebrows": {
+            "before": 59,
+            "after": 35,
+            "dropped": [
+              [
+                "eyeSquintLeft",
+                0.041
+              ],
+              [
+                "eyeSquintRight",
+                0.041
+              ],
+              [
+                "mouthDimpleLeft",
+                0.02
+              ],
+              [
+                "mouthDimpleRight",
+                0.02
+              ],
+              [
+                "mouthFrownLeft",
+                0.024
+              ],
+              [
+                "mouthFrownRight",
+                0.024
+              ],
+              [
+                "mouthFunnel",
+                0.015
+              ],
+              [
+                "mouthPressLeft",
+                0.029
+              ],
+              [
+                "mouthPressRight",
+                0.028
+              ],
+              [
+                "mouthPucker",
+                0.039
+              ],
+              [
+                "mouthRollUpper",
+                0.011
+              ],
+              [
+                "mouthStretchLeft",
+                0.044
+              ],
+              [
+                "mouthStretchRight",
+                0.043
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.01
+              ],
+              [
+                "mouthUpperUpRight",
+                0.01
+              ],
+              [
+                "viseme_CH",
+                0.014
+              ],
+              [
+                "viseme_DD",
+                0.018
+              ],
+              [
+                "viseme_E",
+                0.033
+              ],
+              [
+                "viseme_FF",
+                0.015
+              ],
+              [
+                "viseme_I",
+                0.049
+              ],
+              [
+                "viseme_RR",
+                0.012
+              ],
+              [
+                "viseme_SS",
+                0.02
+              ],
+              [
+                "viseme_TH",
+                0.021
+              ],
+              [
+                "viseme_U",
+                0.02
+              ]
+            ]
+          },
+          "vela_marr_bald_v2_test_eyelashes": {
+            "before": 62,
+            "after": 48,
+            "dropped": [
+              [
+                "mouthDimpleLeft",
+                0.032
+              ],
+              [
+                "mouthDimpleRight",
+                0.033
+              ],
+              [
+                "mouthFunnel",
+                0.029
+              ],
+              [
+                "mouthRollLower",
+                0.017
+              ],
+              [
+                "mouthRollUpper",
+                0.023
+              ],
+              [
+                "mouthShrugUpper",
+                0.014
+              ],
+              [
+                "mouthUpperUpLeft",
+                0.022
+              ],
+              [
+                "mouthUpperUpRight",
+                0.022
+              ],
+              [
+                "viseme_CH",
+                0.018
+              ],
+              [
+                "viseme_DD",
+                0.034
+              ],
+              [
+                "viseme_FF",
+                0.043
+              ],
+              [
+                "viseme_TH",
+                0.027
+              ],
+              [
+                "viseme_U",
+                0.036
+              ],
+              [
+                "viseme_nn",
+                0.033
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "vela_marr_bald_v2_test_eyebrow",
+            "image_idx": 6,
+            "propagated_max_dim": 512
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": true,
+          "tip_is_low_v": true,
+          "reach_before_mm": 2.647,
+          "reach_after_mm": 4.169
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": false,
+          "reason": "no_facial_hair_mesh",
+          "mat_rough_updated": 1
+        },
+        "hair_clamp_samplers_updated": 2
+      }
+    }
+  },
+  "bc7_pack_stats": {
+    "lod0": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod0.glb.bc7pack",
+      "image_count": 12,
+      "bc7_mib": 28.834,
+      "rgba8_mips_mib": 115.333,
+      "saved_mib": 86.5
+    },
+    "lod1": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod1.glb.bc7pack",
+      "image_count": 12,
+      "bc7_mib": 25.834,
+      "rgba8_mips_mib": 103.333,
+      "saved_mib": 77.5
+    },
+    "lod2": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod2.glb.bc7pack",
+      "image_count": 8,
+      "bc7_mib": 5.125,
+      "rgba8_mips_mib": 20.5,
+      "saved_mib": 15.375
+    },
+    "lod3": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod3.glb.bc7pack",
+      "image_count": 8,
+      "bc7_mib": 2.125,
+      "rgba8_mips_mib": 8.5,
+      "saved_mib": 6.375
+    },
+    "lod4": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod4.glb.bc7pack",
+      "image_count": 6,
+      "bc7_mib": 1.459,
+      "rgba8_mips_mib": 5.833,
+      "saved_mib": 4.375
+    }
+  },
+  "lod_continuity": {
+    "rows": [
+      {
+        "lod": 0,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "vela_a05_teeth_upper",
+          "vela_a05_teeth_lower",
+          "vela_a05_gums_upper",
+          "vela_a05_gums_lower",
+          "vela_a05_oral_cavity_mouth",
+          "vela_a05_tongue"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 1,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "teeth_base",
+          "tongue01"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 2,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "teeth_base",
+          "tongue01"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 3,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "teeth_base",
+          "tongue01"
+        ],
+        "oral_fallback": true
+      },
+      {
+        "lod": 4,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [],
+        "oral_fallback": true
+      }
+    ],
+    "facial_controls_retained": true,
+    "facial_fiber_continuity": true,
+    "oral_present": true
+  },
+  "monotonic_triangle_decline": true,
+  "lod0_morph_texture_mib": 23.607,
+  "passed_static_build_checks": true,
+  "elapsed_s": 49.23
+}

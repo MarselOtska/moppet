@@ -1,0 +1,183 @@
+{
+  "goal": "32",
+  "review_status": "SELF_CHECKED",
+  "certification_band": "sealed_v3 (1,100,000..1,199,999)",
+  "single_run_only": true,
+  "commit_sha": "9a2c6e2edeb882fbdd7c49f628cd022af800ca52",
+  "reconstruction_24_unseen": {
+    "n_unseen_identities": 24,
+    "seed_range": [
+      1100001,
+      1100024
+    ],
+    "families": [
+      "sealed_coily_afro_volume",
+      "sealed_asymmetric_undercut",
+      "sealed_curtain_bangs_long",
+      "sealed_pompadour_swept",
+      "sealed_dense_curly_shoulder",
+      "sealed_buzz_receding_hairline"
+    ],
+    "checkpoint_sha256": "06cd03e607d3737c8fcbb37a",
+    "obs_4v_iou_mean": 0.8841,
+    "heldout_2v_iou_mean": 0.9027,
+    "heldout_2v_iou_worst_identity": 0.8094,
+    "gen_gap_iou": -0.0186,
+    "rmse_3d_mean_mm": 15.11,
+    "signed_tangent_med_deg": 12.73,
+    "head_pen_pct": 0.3511
+  },
+  "retargeting_6_unseen_topologies": [
+    {
+      "character_id": "sealed_head_1100101",
+      "style_name": "vela_bob_v5",
+      "registration_method": "cross_topology_landmark_uv",
+      "target_n_verts": 2092,
+      "target_n_faces": 4180,
+      "topology_hash": "5e77fc3560dcb4b3a6c88ac2",
+      "uv_jacobian_p95_p05": 1.353,
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "max_length_error_pct": 0.0,
+      "guide_interior_penetrations": 0,
+      "child_deep_pen_pct": 0.0035,
+      "n_child_strands": 8000
+    },
+    {
+      "character_id": "sealed_head_1100102",
+      "style_name": "thorbo_spiky_v5",
+      "registration_method": "cross_topology_landmark_uv",
+      "target_n_verts": 2564,
+      "target_n_faces": 5124,
+      "topology_hash": "8785bb0c758f91c167d1bc15",
+      "uv_jacobian_p95_p05": 1.357,
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "max_length_error_pct": 0.0,
+      "guide_interior_penetrations": 0,
+      "child_deep_pen_pct": 0.0,
+      "n_child_strands": 8000
+    },
+    {
+      "character_id": "sealed_head_1100103",
+      "style_name": "vela_bob_v5",
+      "registration_method": "cross_topology_landmark_uv",
+      "target_n_verts": 2122,
+      "target_n_faces": 4240,
+      "topology_hash": "27be808c16b0508b8889d7a9",
+      "uv_jacobian_p95_p05": 1.272,
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "max_length_error_pct": 0.0,
+      "guide_interior_penetrations": 0,
+      "child_deep_pen_pct": 0.0,
+      "n_child_strands": 8000
+    },
+    {
+      "character_id": "sealed_head_1100104",
+      "style_name": "thorbo_spiky_v5",
+      "registration_method": "cross_topology_landmark_uv",
+      "target_n_verts": 1794,
+      "target_n_faces": 3584,
+      "topology_hash": "24c5a442ef55fba843338ed0",
+      "uv_jacobian_p95_p05": 1.311,
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "max_length_error_pct": 0.0,
+      "guide_interior_penetrations": 0,
+      "child_deep_pen_pct": 0.0,
+      "n_child_strands": 8000
+    },
+    {
+      "character_id": "sealed_head_1100105",
+      "style_name": "vela_bob_v5",
+      "registration_method": "cross_topology_landmark_uv",
+      "target_n_verts": 2946,
+      "target_n_faces": 5888,
+      "topology_hash": "7f1c91542354bb97e2a83ec6",
+      "uv_jacobian_p95_p05": 1.334,
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "max_length_error_pct": 0.0,
+      "guide_interior_penetrations": 0,
+      "child_deep_pen_pct": 0.0035,
+      "n_child_strands": 8000
+    },
+    {
+      "character_id": "sealed_head_1100106",
+      "style_name": "thorbo_spiky_v5",
+      "registration_method": "cross_topology_landmark_uv",
+      "target_n_verts": 2681,
+      "target_n_faces": 5358,
+      "topology_hash": "377de00be828ead116758e1a",
+      "uv_jacobian_p95_p05": 1.416,
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "max_length_error_pct": 0.0,
+      "guide_interior_penetrations": 0,
+      "child_deep_pen_pct": 0.0,
+      "n_child_strands": 8000
+    }
+  ],
+  "rig_deformation_6_unseen_rigs": [
+    {
+      "head_seed": 1100101,
+      "root_drift_max_mm": 0.0,
+      "length_drift_max_pct": 0.000331,
+      "min_frame_det": 1.0,
+      "degenerate_tris": 0
+    },
+    {
+      "head_seed": 1100102,
+      "root_drift_max_mm": 0.0,
+      "length_drift_max_pct": 0.000697,
+      "min_frame_det": 1.0,
+      "degenerate_tris": 0
+    },
+    {
+      "head_seed": 1100103,
+      "root_drift_max_mm": 0.0,
+      "length_drift_max_pct": 0.00032,
+      "min_frame_det": 1.0,
+      "degenerate_tris": 0
+    },
+    {
+      "head_seed": 1100104,
+      "root_drift_max_mm": 0.0,
+      "length_drift_max_pct": 0.00069,
+      "min_frame_det": 1.0,
+      "degenerate_tris": 0
+    },
+    {
+      "head_seed": 1100105,
+      "root_drift_max_mm": 0.0,
+      "length_drift_max_pct": 0.00035,
+      "min_frame_det": 1.0,
+      "degenerate_tris": 0
+    },
+    {
+      "head_seed": 1100106,
+      "root_drift_max_mm": 0.0,
+      "length_drift_max_pct": 0.000563,
+      "min_frame_det": 1.0,
+      "degenerate_tris": 0
+    }
+  ],
+  "motion_unseen_regime": {
+    "n_frames": 36,
+    "n_guides": 2048,
+    "max_root_drift_mm": 5e-05,
+    "max_stretch_pct": 0.0184,
+    "mean_volume_ratio": 1.3017,
+    "min_volume_ratio": 1.0226,
+    "total_guide_head_pen": 2235,
+    "mean_contact_impulse_mm": 0.3717
+  },
+  "legal_and_visual_status": {
+    "v5_clean_room_mit": true,
+    "legacy_P1_P4_P6_P8": "PENDING_HUMAN_LEGAL_REVIEW",
+    "visual_signoff": "VISUAL_SIGNOFF_PENDING",
+    "final_release_label": "ENGINEERING_PASS / VISUAL_AND_LEGAL_SIGNOFF_PENDING"
+  },
+  "elapsed_s": 7.2
+}

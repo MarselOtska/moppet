@@ -1,0 +1,1660 @@
+{
+  "goal": "10",
+  "blender_version": "5.3.0",
+  "backend": "CYCLES_OPTIX",
+  "partA_synthetic_bundle": {
+    "bounces": {
+      "blonde": {
+        "b04": {
+          "tag": "bounce_blonde_b04",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b04.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b04.exr",
+          "mean_rgb_lin": [
+            0.57006,
+            0.51062,
+            0.38724
+          ],
+          "mean_lum_lin": 0.51435,
+          "p10_shadow_lum_lin": 0.20194,
+          "p90_hi_lum_lin": 0.92856,
+          "max_lum_lin": 1.2603,
+          "hi_centroid_y_px": 12.85,
+          "hi_achromatic_sat": 0.2959
+        },
+        "b08": {
+          "tag": "bounce_blonde_b08",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b08.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b08.exr",
+          "mean_rgb_lin": [
+            0.8391,
+            0.71022,
+            0.48002
+          ],
+          "mean_lum_lin": 0.721,
+          "p10_shadow_lum_lin": 0.33045,
+          "p90_hi_lum_lin": 1.22386,
+          "max_lum_lin": 1.65453,
+          "hi_centroid_y_px": 12.76,
+          "hi_achromatic_sat": 0.3948
+        },
+        "b32_legacy_glossy8": {
+          "tag": "bounce_blonde_b32_legacy_glossy8",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b32_legacy_glossy8.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b32_legacy_glossy8.exr",
+          "mean_rgb_lin": [
+            1.16882,
+            0.88136,
+            0.51815
+          ],
+          "mean_lum_lin": 0.91625,
+          "p10_shadow_lum_lin": 0.47403,
+          "p90_hi_lum_lin": 1.47642,
+          "max_lum_lin": 1.96082,
+          "hi_centroid_y_px": 12.81,
+          "hi_achromatic_sat": 0.5066
+        },
+        "b16": {
+          "tag": "bounce_blonde_b16",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b16.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b16.exr",
+          "mean_rgb_lin": [
+            1.06725,
+            0.84311,
+            0.51475
+          ],
+          "mean_lum_lin": 0.86705,
+          "p10_shadow_lum_lin": 0.43661,
+          "p90_hi_lum_lin": 1.41523,
+          "max_lum_lin": 1.86155,
+          "hi_centroid_y_px": 12.8,
+          "hi_achromatic_sat": 0.4727
+        },
+        "b32": {
+          "tag": "bounce_blonde_b32",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b32.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b32.exr",
+          "mean_rgb_lin": [
+            1.16896,
+            0.88141,
+            0.51816
+          ],
+          "mean_lum_lin": 0.91632,
+          "p10_shadow_lum_lin": 0.47406,
+          "p90_hi_lum_lin": 1.47653,
+          "max_lum_lin": 1.96043,
+          "hi_centroid_y_px": 12.81,
+          "hi_achromatic_sat": 0.5066
+        },
+        "b64_ref": {
+          "tag": "bounce_blonde_b64_ref",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b64_ref.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_blonde_b64_ref.exr",
+          "mean_rgb_lin": [
+            1.18164,
+            0.88356,
+            0.51805
+          ],
+          "mean_lum_lin": 0.92054,
+          "p10_shadow_lum_lin": 0.47727,
+          "p90_hi_lum_lin": 1.48199,
+          "max_lum_lin": 1.96809,
+          "hi_centroid_y_px": 12.82,
+          "hi_achromatic_sat": 0.5104
+        }
+      },
+      "dark": {
+        "b04": {
+          "tag": "bounce_dark_b04",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b04.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b04.exr",
+          "mean_rgb_lin": [
+            0.09705,
+            0.07799,
+            0.07353
+          ],
+          "mean_lum_lin": 0.08172,
+          "p10_shadow_lum_lin": 0.01665,
+          "p90_hi_lum_lin": 0.19754,
+          "max_lum_lin": 0.30278,
+          "hi_centroid_y_px": 13.09,
+          "hi_achromatic_sat": 0.2029
+        },
+        "b08": {
+          "tag": "bounce_dark_b08",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b08.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b08.exr",
+          "mean_rgb_lin": [
+            0.09712,
+            0.07799,
+            0.07353
+          ],
+          "mean_lum_lin": 0.08174,
+          "p10_shadow_lum_lin": 0.01667,
+          "p90_hi_lum_lin": 0.19761,
+          "max_lum_lin": 0.30298,
+          "hi_centroid_y_px": 13.08,
+          "hi_achromatic_sat": 0.2033
+        },
+        "b32_legacy_glossy8": {
+          "tag": "bounce_dark_b32_legacy_glossy8",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b32_legacy_glossy8.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b32_legacy_glossy8.exr",
+          "mean_rgb_lin": [
+            0.09713,
+            0.07799,
+            0.07353
+          ],
+          "mean_lum_lin": 0.08174,
+          "p10_shadow_lum_lin": 0.01666,
+          "p90_hi_lum_lin": 0.19761,
+          "max_lum_lin": 0.30298,
+          "hi_centroid_y_px": 13.08,
+          "hi_achromatic_sat": 0.2033
+        },
+        "b16": {
+          "tag": "bounce_dark_b16",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b16.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b16.exr",
+          "mean_rgb_lin": [
+            0.09713,
+            0.07799,
+            0.07353
+          ],
+          "mean_lum_lin": 0.08174,
+          "p10_shadow_lum_lin": 0.01666,
+          "p90_hi_lum_lin": 0.19761,
+          "max_lum_lin": 0.30298,
+          "hi_centroid_y_px": 13.08,
+          "hi_achromatic_sat": 0.2033
+        },
+        "b32": {
+          "tag": "bounce_dark_b32",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b32.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b32.exr",
+          "mean_rgb_lin": [
+            0.09713,
+            0.07799,
+            0.07353
+          ],
+          "mean_lum_lin": 0.08174,
+          "p10_shadow_lum_lin": 0.01666,
+          "p90_hi_lum_lin": 0.19761,
+          "max_lum_lin": 0.30298,
+          "hi_centroid_y_px": 13.08,
+          "hi_achromatic_sat": 0.2033
+        },
+        "b64_ref": {
+          "tag": "bounce_dark_b64_ref",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b64_ref.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\bounce_dark_b64_ref.exr",
+          "mean_rgb_lin": [
+            0.09713,
+            0.07799,
+            0.07353
+          ],
+          "mean_lum_lin": 0.08174,
+          "p10_shadow_lum_lin": 0.01666,
+          "p90_hi_lum_lin": 0.19761,
+          "max_lum_lin": 0.30298,
+          "hi_centroid_y_px": 13.08,
+          "hi_achromatic_sat": 0.2033
+        }
+      }
+    },
+    "lobes": {
+      "dark_key": {
+        "R_only": {
+          "tag": "lobe_dark_key_R_only",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_R_only.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_R_only.exr",
+          "mean_rgb_lin": [
+            0.07949,
+            0.07957,
+            0.07942
+          ],
+          "mean_lum_lin": 0.07954,
+          "p10_shadow_lum_lin": 0.02277,
+          "p90_hi_lum_lin": 0.16772,
+          "max_lum_lin": 0.30278,
+          "hi_centroid_y_px": 12.76,
+          "hi_achromatic_sat": 0.0014
+        },
+        "TT_only": {
+          "tag": "lobe_dark_key_TT_only",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_TT_only.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_TT_only.exr",
+          "mean_rgb_lin": [
+            0.00022,
+            2e-05,
+            0.0
+          ],
+          "mean_lum_lin": 6e-05,
+          "p10_shadow_lum_lin": 3e-05,
+          "p90_hi_lum_lin": 0.00011,
+          "max_lum_lin": 0.00021,
+          "hi_centroid_y_px": 13.75,
+          "hi_achromatic_sat": 0.9861
+        },
+        "TRT_only": {
+          "tag": "lobe_dark_key_TRT_only",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_TRT_only.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_TRT_only.exr",
+          "mean_rgb_lin": [
+            0.02008,
+            0.00357,
+            8e-05
+          ],
+          "mean_lum_lin": 0.00683,
+          "p10_shadow_lum_lin": 0.00154,
+          "p90_hi_lum_lin": 0.01482,
+          "max_lum_lin": 0.03858,
+          "hi_centroid_y_px": 12.28,
+          "hi_achromatic_sat": 0.9967
+        },
+        "Full_R_TT_TRT": {
+          "tag": "lobe_dark_key_Full_R_TT_TRT",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_Full_R_TT_TRT.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_dark_key_Full_R_TT_TRT.exr",
+          "mean_rgb_lin": [
+            0.11913,
+            0.08877,
+            0.07992
+          ],
+          "mean_lum_lin": 0.09458,
+          "p10_shadow_lum_lin": 0.02641,
+          "p90_hi_lum_lin": 0.19756,
+          "max_lum_lin": 0.35389,
+          "hi_centroid_y_px": 12.63,
+          "hi_achromatic_sat": 0.3274
+        }
+      },
+      "blonde_backlit": {
+        "R_only": {
+          "tag": "lobe_blonde_backlit_R_only",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_R_only.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_R_only.exr",
+          "mean_rgb_lin": [
+            0.05527,
+            0.05484,
+            0.05324
+          ],
+          "mean_lum_lin": 0.05482,
+          "p10_shadow_lum_lin": 0.02335,
+          "p90_hi_lum_lin": 0.09773,
+          "max_lum_lin": 0.15186,
+          "hi_centroid_y_px": 13.15,
+          "hi_achromatic_sat": 0.0187
+        },
+        "TT_only": {
+          "tag": "lobe_blonde_backlit_TT_only",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_TT_only.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_TT_only.exr",
+          "mean_rgb_lin": [
+            0.04107,
+            0.03447,
+            0.02191
+          ],
+          "mean_lum_lin": 0.03497,
+          "p10_shadow_lum_lin": 0.02047,
+          "p90_hi_lum_lin": 0.04785,
+          "max_lum_lin": 0.0576,
+          "hi_centroid_y_px": 12.55,
+          "hi_achromatic_sat": 0.4529
+        },
+        "TRT_only": {
+          "tag": "lobe_blonde_backlit_TRT_only",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_TRT_only.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_TRT_only.exr",
+          "mean_rgb_lin": [
+            0.13771,
+            0.13104,
+            0.11138
+          ],
+          "mean_lum_lin": 0.13104,
+          "p10_shadow_lum_lin": 0.03961,
+          "p90_hi_lum_lin": 0.2548,
+          "max_lum_lin": 0.37945,
+          "hi_centroid_y_px": 12.62,
+          "hi_achromatic_sat": 0.1853
+        },
+        "Full_R_TT_TRT": {
+          "tag": "lobe_blonde_backlit_Full_R_TT_TRT",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_Full_R_TT_TRT.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\lobe_blonde_backlit_Full_R_TT_TRT.exr",
+          "mean_rgb_lin": [
+            0.44337,
+            0.40172,
+            0.31656
+          ],
+          "mean_lum_lin": 0.40443,
+          "p10_shadow_lum_lin": 0.17469,
+          "p90_hi_lum_lin": 0.69212,
+          "max_lum_lin": 0.96336,
+          "hi_centroid_y_px": 12.74,
+          "hi_achromatic_sat": 0.2589
+        }
+      }
+    },
+    "models": {
+      "blonde": {
+        "CHIANG_COLOR": {
+          "tag": "model_blonde_CHIANG_COLOR",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_CHIANG_COLOR.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_CHIANG_COLOR.exr",
+          "mean_rgb_lin": [
+            1.27857,
+            1.01542,
+            0.64637
+          ],
+          "mean_lum_lin": 1.04472,
+          "p10_shadow_lum_lin": 0.56967,
+          "p90_hi_lum_lin": 1.64756,
+          "max_lum_lin": 2.06468,
+          "hi_centroid_y_px": 12.86,
+          "hi_achromatic_sat": 0.443
+        },
+        "CHIANG_MELANIN": {
+          "tag": "model_blonde_CHIANG_MELANIN",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_CHIANG_MELANIN.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_CHIANG_MELANIN.exr",
+          "mean_rgb_lin": [
+            1.16896,
+            0.88141,
+            0.51816
+          ],
+          "mean_lum_lin": 0.91632,
+          "p10_shadow_lum_lin": 0.47406,
+          "p90_hi_lum_lin": 1.47654,
+          "max_lum_lin": 1.96043,
+          "hi_centroid_y_px": 12.81,
+          "hi_achromatic_sat": 0.5066
+        },
+        "CHIANG_ABSORPTION": {
+          "tag": "model_blonde_CHIANG_ABSORPTION",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_CHIANG_ABSORPTION.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_CHIANG_ABSORPTION.exr",
+          "mean_rgb_lin": [
+            1.27791,
+            1.01476,
+            0.64539
+          ],
+          "mean_lum_lin": 1.04404,
+          "p10_shadow_lum_lin": 0.57237,
+          "p90_hi_lum_lin": 1.66559,
+          "max_lum_lin": 2.12324,
+          "hi_centroid_y_px": 13.11,
+          "hi_achromatic_sat": 0.449
+        },
+        "HUANG_MELANIN": {
+          "tag": "model_blonde_HUANG_MELANIN",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_HUANG_MELANIN.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_HUANG_MELANIN.exr",
+          "mean_rgb_lin": [
+            0.60705,
+            0.54167,
+            0.4142
+          ],
+          "mean_lum_lin": 0.54636,
+          "p10_shadow_lum_lin": 0.21862,
+          "p90_hi_lum_lin": 0.96965,
+          "max_lum_lin": 1.45306,
+          "hi_centroid_y_px": 12.77,
+          "hi_achromatic_sat": 0.2917
+        },
+        "HUANG_ABSORPTION": {
+          "tag": "model_blonde_HUANG_ABSORPTION",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_HUANG_ABSORPTION.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_blonde_HUANG_ABSORPTION.exr",
+          "mean_rgb_lin": [
+            0.6235,
+            0.57262,
+            0.46454
+          ],
+          "mean_lum_lin": 0.57563,
+          "p10_shadow_lum_lin": 0.23338,
+          "p90_hi_lum_lin": 1.01116,
+          "max_lum_lin": 1.49183,
+          "hi_centroid_y_px": 12.79,
+          "hi_achromatic_sat": 0.2311
+        }
+      },
+      "auburn": {
+        "CHIANG_COLOR": {
+          "tag": "model_auburn_CHIANG_COLOR",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_CHIANG_COLOR.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_CHIANG_COLOR.exr",
+          "mean_rgb_lin": [
+            0.46379,
+            0.25774,
+            0.12073
+          ],
+          "mean_lum_lin": 0.29165,
+          "p10_shadow_lum_lin": 0.10659,
+          "p90_hi_lum_lin": 0.56001,
+          "max_lum_lin": 0.82325,
+          "hi_centroid_y_px": 12.68,
+          "hi_achromatic_sat": 0.6825
+        },
+        "CHIANG_MELANIN": {
+          "tag": "model_auburn_CHIANG_MELANIN",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_CHIANG_MELANIN.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_CHIANG_MELANIN.exr",
+          "mean_rgb_lin": [
+            0.32617,
+            0.17248,
+            0.09174
+          ],
+          "mean_lum_lin": 0.19933,
+          "p10_shadow_lum_lin": 0.06445,
+          "p90_hi_lum_lin": 0.40375,
+          "max_lum_lin": 0.59779,
+          "hi_centroid_y_px": 12.99,
+          "hi_achromatic_sat": 0.6567
+        },
+        "CHIANG_ABSORPTION": {
+          "tag": "model_auburn_CHIANG_ABSORPTION",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_CHIANG_ABSORPTION.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_CHIANG_ABSORPTION.exr",
+          "mean_rgb_lin": [
+            0.46472,
+            0.25828,
+            0.12072
+          ],
+          "mean_lum_lin": 0.29224,
+          "p10_shadow_lum_lin": 0.10842,
+          "p90_hi_lum_lin": 0.55852,
+          "max_lum_lin": 0.81602,
+          "hi_centroid_y_px": 12.65,
+          "hi_achromatic_sat": 0.6814
+        },
+        "HUANG_MELANIN": {
+          "tag": "model_auburn_HUANG_MELANIN",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_HUANG_MELANIN.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_HUANG_MELANIN.exr",
+          "mean_rgb_lin": [
+            0.3283,
+            0.19735,
+            0.09574
+          ],
+          "mean_lum_lin": 0.21785,
+          "p10_shadow_lum_lin": 0.07282,
+          "p90_hi_lum_lin": 0.41895,
+          "max_lum_lin": 0.62858,
+          "hi_centroid_y_px": 13.08,
+          "hi_achromatic_sat": 0.7025
+        },
+        "HUANG_ABSORPTION": {
+          "tag": "model_auburn_HUANG_ABSORPTION",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_HUANG_ABSORPTION.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_auburn_HUANG_ABSORPTION.exr",
+          "mean_rgb_lin": [
+            0.40676,
+            0.27329,
+            0.13695
+          ],
+          "mean_lum_lin": 0.29182,
+          "p10_shadow_lum_lin": 0.10102,
+          "p90_hi_lum_lin": 0.55141,
+          "max_lum_lin": 0.83649,
+          "hi_centroid_y_px": 12.89,
+          "hi_achromatic_sat": 0.6499
+        }
+      },
+      "dark": {
+        "CHIANG_COLOR": {
+          "tag": "model_dark_CHIANG_COLOR",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_CHIANG_COLOR.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_CHIANG_COLOR.exr",
+          "mean_rgb_lin": [
+            0.11355,
+            0.08381,
+            0.07442
+          ],
+          "mean_lum_lin": 0.08946,
+          "p10_shadow_lum_lin": 0.01967,
+          "p90_hi_lum_lin": 0.21218,
+          "max_lum_lin": 0.32676,
+          "hi_centroid_y_px": 13.15,
+          "hi_achromatic_sat": 0.2841
+        },
+        "CHIANG_MELANIN": {
+          "tag": "model_dark_CHIANG_MELANIN",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_CHIANG_MELANIN.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_CHIANG_MELANIN.exr",
+          "mean_rgb_lin": [
+            0.09713,
+            0.07799,
+            0.07353
+          ],
+          "mean_lum_lin": 0.08174,
+          "p10_shadow_lum_lin": 0.01666,
+          "p90_hi_lum_lin": 0.19761,
+          "max_lum_lin": 0.30298,
+          "hi_centroid_y_px": 13.08,
+          "hi_achromatic_sat": 0.2033
+        },
+        "CHIANG_ABSORPTION": {
+          "tag": "model_dark_CHIANG_ABSORPTION",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_CHIANG_ABSORPTION.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_CHIANG_ABSORPTION.exr",
+          "mean_rgb_lin": [
+            0.11361,
+            0.08382,
+            0.07439
+          ],
+          "mean_lum_lin": 0.08947,
+          "p10_shadow_lum_lin": 0.01964,
+          "p90_hi_lum_lin": 0.21175,
+          "max_lum_lin": 0.32736,
+          "hi_centroid_y_px": 13.17,
+          "hi_achromatic_sat": 0.2846
+        },
+        "HUANG_MELANIN": {
+          "tag": "model_dark_HUANG_MELANIN",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_HUANG_MELANIN.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_HUANG_MELANIN.exr",
+          "mean_rgb_lin": [
+            0.10417,
+            0.07679,
+            0.06917
+          ],
+          "mean_lum_lin": 0.08206,
+          "p10_shadow_lum_lin": 0.02744,
+          "p90_hi_lum_lin": 0.15729,
+          "max_lum_lin": 0.27435,
+          "hi_centroid_y_px": 13.18,
+          "hi_achromatic_sat": 0.3342
+        },
+        "HUANG_ABSORPTION": {
+          "tag": "model_dark_HUANG_ABSORPTION",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_HUANG_ABSORPTION.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\model_dark_HUANG_ABSORPTION.exr",
+          "mean_rgb_lin": [
+            0.12722,
+            0.08584,
+            0.07016
+          ],
+          "mean_lum_lin": 0.0935,
+          "p10_shadow_lum_lin": 0.03093,
+          "p90_hi_lum_lin": 0.182,
+          "max_lum_lin": 0.30668,
+          "hi_centroid_y_px": 13.09,
+          "hi_achromatic_sat": 0.4454
+        }
+      }
+    },
+    "params": {
+      "radius": {
+        "30um": {
+          "tag": "rad_30um",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_30um.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_30um.exr",
+          "mean_rgb_lin": [
+            0.26045,
+            0.15594,
+            0.08367
+          ],
+          "mean_lum_lin": 0.17294,
+          "p10_shadow_lum_lin": 0.06064,
+          "p90_hi_lum_lin": 0.32706,
+          "max_lum_lin": 0.50805,
+          "hi_centroid_y_px": 12.65,
+          "hi_achromatic_sat": 0.6777
+        },
+        "55um": {
+          "tag": "rad_55um",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_55um.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_55um.exr",
+          "mean_rgb_lin": [
+            0.25973,
+            0.15709,
+            0.0861
+          ],
+          "mean_lum_lin": 0.17379,
+          "p10_shadow_lum_lin": 0.05784,
+          "p90_hi_lum_lin": 0.33836,
+          "max_lum_lin": 0.52415,
+          "hi_centroid_y_px": 13.11,
+          "hi_achromatic_sat": 0.6647
+        },
+        "90um": {
+          "tag": "rad_90um",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_90um.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_90um.exr",
+          "mean_rgb_lin": [
+            0.26741,
+            0.16343,
+            0.09047
+          ],
+          "mean_lum_lin": 0.18027,
+          "p10_shadow_lum_lin": 0.05755,
+          "p90_hi_lum_lin": 0.3562,
+          "max_lum_lin": 0.6673,
+          "hi_centroid_y_px": 12.97,
+          "hi_achromatic_sat": 0.6591
+        },
+        "160um": {
+          "tag": "rad_160um",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_160um.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rad_160um.exr",
+          "mean_rgb_lin": [
+            0.29985,
+            0.18586,
+            0.10469
+          ],
+          "mean_lum_lin": 0.20424,
+          "p10_shadow_lum_lin": 0.05948,
+          "p90_hi_lum_lin": 0.41967,
+          "max_lum_lin": 0.77601,
+          "hi_centroid_y_px": 12.95,
+          "hi_achromatic_sat": 0.6465
+        }
+      },
+      "roughness": {
+        "m16_n24": {
+          "tag": "rough_m16_n24",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rough_m16_n24.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rough_m16_n24.exr",
+          "mean_rgb_lin": [
+            0.12573,
+            0.08691,
+            0.07432
+          ],
+          "mean_lum_lin": 0.09425,
+          "p10_shadow_lum_lin": 0.02388,
+          "p90_hi_lum_lin": 0.21229,
+          "max_lum_lin": 0.36361,
+          "hi_centroid_y_px": 12.6,
+          "hi_achromatic_sat": 0.413
+        },
+        "m24_n34": {
+          "tag": "rough_m24_n34",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rough_m24_n34.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rough_m24_n34.exr",
+          "mean_rgb_lin": [
+            0.11486,
+            0.08051,
+            0.0696
+          ],
+          "mean_lum_lin": 0.08703,
+          "p10_shadow_lum_lin": 0.02883,
+          "p90_hi_lum_lin": 0.16825,
+          "max_lum_lin": 0.29279,
+          "hi_centroid_y_px": 13.22,
+          "hi_achromatic_sat": 0.3916
+        },
+        "m36_n48": {
+          "tag": "rough_m36_n48",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rough_m36_n48.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\rough_m36_n48.exr",
+          "mean_rgb_lin": [
+            0.10222,
+            0.07255,
+            0.06305
+          ],
+          "mean_lum_lin": 0.07817,
+          "p10_shadow_lum_lin": 0.03681,
+          "p90_hi_lum_lin": 0.12839,
+          "max_lum_lin": 0.18681,
+          "hi_centroid_y_px": 13.12,
+          "hi_achromatic_sat": 0.3739
+        }
+      },
+      "cuticle_tilt": {
+        "0deg": {
+          "tag": "tilt_0deg",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\tilt_0deg.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\tilt_0deg.exr",
+          "mean_rgb_lin": [
+            0.16205,
+            0.10055,
+            0.07743
+          ],
+          "mean_lum_lin": 0.11195,
+          "p10_shadow_lum_lin": 0.02784,
+          "p90_hi_lum_lin": 0.24697,
+          "max_lum_lin": 0.48468,
+          "hi_centroid_y_px": 12.24,
+          "hi_achromatic_sat": 0.5081
+        },
+        "2deg": {
+          "tag": "tilt_2deg",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\tilt_2deg.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\tilt_2deg.exr",
+          "mean_rgb_lin": [
+            0.16359,
+            0.10867,
+            0.08717
+          ],
+          "mean_lum_lin": 0.11879,
+          "p10_shadow_lum_lin": 0.03046,
+          "p90_hi_lum_lin": 0.25759,
+          "max_lum_lin": 0.48592,
+          "hi_centroid_y_px": 12.63,
+          "hi_achromatic_sat": 0.4702
+        },
+        "4deg": {
+          "tag": "tilt_4deg",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\tilt_4deg.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\tilt_4deg.exr",
+          "mean_rgb_lin": [
+            0.16375,
+            0.11771,
+            0.09853
+          ],
+          "mean_lum_lin": 0.12612,
+          "p10_shadow_lum_lin": 0.03426,
+          "p90_hi_lum_lin": 0.26273,
+          "max_lum_lin": 0.4531,
+          "hi_centroid_y_px": 13.46,
+          "hi_achromatic_sat": 0.4139
+        }
+      },
+      "ior": {
+        "ior_1.45": {
+          "tag": "ior_145",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\ior_145.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\ior_145.exr",
+          "mean_rgb_lin": [
+            0.08672,
+            0.05929,
+            0.05051
+          ],
+          "mean_lum_lin": 0.06449,
+          "p10_shadow_lum_lin": 0.02174,
+          "p90_hi_lum_lin": 0.12469,
+          "max_lum_lin": 0.21144,
+          "hi_centroid_y_px": 12.93,
+          "hi_achromatic_sat": 0.4127
+        },
+        "ior_1.55": {
+          "tag": "ior_155",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\ior_155.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\ior_155.exr",
+          "mean_rgb_lin": [
+            0.11486,
+            0.08051,
+            0.0696
+          ],
+          "mean_lum_lin": 0.08703,
+          "p10_shadow_lum_lin": 0.02883,
+          "p90_hi_lum_lin": 0.16825,
+          "max_lum_lin": 0.2928,
+          "hi_centroid_y_px": 13.22,
+          "hi_achromatic_sat": 0.3916
+        },
+        "ior_1.65": {
+          "tag": "ior_165",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\ior_165.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\ior_165.exr",
+          "mean_rgb_lin": [
+            0.13952,
+            0.10178,
+            0.08983
+          ],
+          "mean_lum_lin": 0.10894,
+          "p10_shadow_lum_lin": 0.03673,
+          "p90_hi_lum_lin": 0.20914,
+          "max_lum_lin": 0.36048,
+          "hi_centroid_y_px": 13.21,
+          "hi_achromatic_sat": 0.3518
+        }
+      },
+      "denoise_samples": {
+        "raw_32spp": {
+          "tag": "den_raw_32",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_raw_32.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_raw_32.exr",
+          "mean_rgb_lin": [
+            0.60602,
+            0.53713,
+            0.41187
+          ],
+          "mean_lum_lin": 0.54274,
+          "p10_shadow_lum_lin": 0.07441,
+          "p90_hi_lum_lin": 1.13815,
+          "max_lum_lin": 5.01828,
+          "hi_centroid_y_px": 12.91,
+          "hi_achromatic_sat": 0.3095
+        },
+        "oidn_32spp": {
+          "tag": "den_oidn_32",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_oidn_32.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_oidn_32.exr",
+          "mean_rgb_lin": [
+            0.60294,
+            0.53749,
+            0.41055
+          ],
+          "mean_lum_lin": 0.54224,
+          "p10_shadow_lum_lin": 0.21869,
+          "p90_hi_lum_lin": 0.9653,
+          "max_lum_lin": 1.45837,
+          "hi_centroid_y_px": 12.69,
+          "hi_achromatic_sat": 0.2944
+        },
+        "raw_128spp": {
+          "tag": "den_raw_128",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_raw_128.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_raw_128.exr",
+          "mean_rgb_lin": [
+            0.60332,
+            0.53518,
+            0.41074
+          ],
+          "mean_lum_lin": 0.54068,
+          "p10_shadow_lum_lin": 0.17178,
+          "p90_hi_lum_lin": 1.01809,
+          "max_lum_lin": 2.7776,
+          "hi_centroid_y_px": 12.14,
+          "hi_achromatic_sat": 0.2942
+        },
+        "oidn_128spp": {
+          "tag": "den_oidn_128",
+          "png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_oidn_128.png",
+          "exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\partA_bundle\\den_oidn_128.exr",
+          "mean_rgb_lin": [
+            0.60378,
+            0.53819,
+            0.41358
+          ],
+          "mean_lum_lin": 0.54314,
+          "p10_shadow_lum_lin": 0.22022,
+          "p90_hi_lum_lin": 0.96127,
+          "max_lum_lin": 1.52302,
+          "hi_centroid_y_px": 12.46,
+          "hi_achromatic_sat": 0.2872
+        }
+      }
+    }
+  },
+  "partB_dev_ablations": {
+    "vela": {
+      "H0_legacy_chiang_color": {
+        "train_mean_de00_med": 7.37,
+        "train_mean_de00_p90": 18.65,
+        "dev_val_de00_med": 7.39,
+        "train_mean_iou": 0.7853,
+        "dev_val_iou": 0.8405,
+        "train_mean_hi_chroma": 1.31,
+        "per_view": {
+          "03-01-front-head": {
+            "hair_iou": 0.7194,
+            "skin_bleed_pct": 1.055,
+            "boundary_f1_4px_v2": 0.413,
+            "de00_med": 7.78,
+            "de00_p90": 22.7,
+            "de00_mean": 10.87,
+            "pred_med_L": 68.58,
+            "ref_med_L": 62.53,
+            "hi_chroma": 1.1,
+            "psnr_hair": 16.62,
+            "ssim_hair": 0.2722
+          },
+          "03-02-45-degree-head": {
+            "hair_iou": 0.7262,
+            "skin_bleed_pct": 0.889,
+            "boundary_f1_4px_v2": 0.3992,
+            "de00_med": 5.91,
+            "de00_p90": 14.54,
+            "de00_mean": 7.96,
+            "pred_med_L": 74.47,
+            "ref_med_L": 71.12,
+            "hi_chroma": 1.1,
+            "psnr_hair": 19.26,
+            "ssim_hair": 0.3451
+          },
+          "03-03-profile-head": {
+            "hair_iou": 0.8915,
+            "skin_bleed_pct": 3.233,
+            "boundary_f1_4px_v2": 0.4779,
+            "de00_med": 6.22,
+            "de00_p90": 13.76,
+            "de00_mean": 7.89,
+            "pred_med_L": 72.68,
+            "ref_med_L": 71.97,
+            "hi_chroma": 1.48,
+            "psnr_hair": 19.43,
+            "ssim_hair": 0.3602
+          },
+          "03-05-back-head": {
+            "hair_iou": 0.8042,
+            "skin_bleed_pct": 0.0,
+            "boundary_f1_4px_v2": 0.2617,
+            "de00_med": 9.55,
+            "de00_p90": 23.6,
+            "de00_mean": 12.21,
+            "pred_med_L": 65.93,
+            "ref_med_L": 73.49,
+            "hi_chroma": 1.57,
+            "psnr_hair": 15.74,
+            "ssim_hair": 0.3874
+          },
+          "03-04-3-quartes-back-head": {
+            "hair_iou": 0.8405,
+            "skin_bleed_pct": 64.531,
+            "boundary_f1_4px_v2": 0.22,
+            "de00_med": 7.39,
+            "de00_p90": 17.32,
+            "de00_mean": 9.32,
+            "pred_med_L": 71.66,
+            "ref_med_L": 72.04,
+            "hi_chroma": 1.48,
+            "psnr_hair": 18.13,
+            "ssim_hair": 0.3496
+          }
+        }
+      },
+      "H1_physical_chiang_absorption": {
+        "train_mean_de00_med": 8.43,
+        "train_mean_de00_p90": 20.74,
+        "dev_val_de00_med": 8.46,
+        "train_mean_iou": 0.7661,
+        "dev_val_iou": 0.857,
+        "train_mean_hi_chroma": 1.46,
+        "per_view": {
+          "03-01-front-head": {
+            "hair_iou": 0.6774,
+            "skin_bleed_pct": 0.554,
+            "boundary_f1_4px_v2": 0.4378,
+            "de00_med": 7.7,
+            "de00_p90": 23.73,
+            "de00_mean": 11.13,
+            "pred_med_L": 69.67,
+            "ref_med_L": 63.13,
+            "hi_chroma": 1.1,
+            "psnr_hair": 16.33,
+            "ssim_hair": 0.2898
+          },
+          "03-02-45-degree-head": {
+            "hair_iou": 0.6971,
+            "skin_bleed_pct": 0.56,
+            "boundary_f1_4px_v2": 0.3462,
+            "de00_med": 6.12,
+            "de00_p90": 14.76,
+            "de00_mean": 8.18,
+            "pred_med_L": 73.31,
+            "ref_med_L": 71.38,
+            "hi_chroma": 1.22,
+            "psnr_hair": 19.13,
+            "ssim_hair": 0.3655
+          },
+          "03-03-profile-head": {
+            "hair_iou": 0.8767,
+            "skin_bleed_pct": 2.266,
+            "boundary_f1_4px_v2": 0.4407,
+            "de00_med": 6.9,
+            "de00_p90": 15.14,
+            "de00_mean": 8.57,
+            "pred_med_L": 70.44,
+            "ref_med_L": 72.4,
+            "hi_chroma": 1.56,
+            "psnr_hair": 18.63,
+            "ssim_hair": 0.3677
+          },
+          "03-05-back-head": {
+            "hair_iou": 0.8131,
+            "skin_bleed_pct": 0.0,
+            "boundary_f1_4px_v2": 0.2655,
+            "de00_med": 12.99,
+            "de00_p90": 29.33,
+            "de00_mean": 15.47,
+            "pred_med_L": 61.12,
+            "ref_med_L": 73.69,
+            "hi_chroma": 1.95,
+            "psnr_hair": 13.71,
+            "ssim_hair": 0.3676
+          },
+          "03-04-3-quartes-back-head": {
+            "hair_iou": 0.857,
+            "skin_bleed_pct": 56.955,
+            "boundary_f1_4px_v2": 0.3205,
+            "de00_med": 8.46,
+            "de00_p90": 21.02,
+            "de00_mean": 10.76,
+            "pred_med_L": 69.01,
+            "ref_med_L": 72.3,
+            "hi_chroma": 1.48,
+            "psnr_hair": 16.79,
+            "ssim_hair": 0.3726
+          }
+        }
+      },
+      "H2_physical_huang_absorption": {
+        "train_mean_de00_med": 14.93,
+        "train_mean_de00_p90": 31.06,
+        "dev_val_de00_med": 16.12,
+        "train_mean_iou": 0.7661,
+        "dev_val_iou": 0.857,
+        "train_mean_hi_chroma": 1.31,
+        "per_view": {
+          "03-01-front-head": {
+            "hair_iou": 0.6774,
+            "skin_bleed_pct": 0.554,
+            "boundary_f1_4px_v2": 0.4378,
+            "de00_med": 13.33,
+            "de00_p90": 26.44,
+            "de00_mean": 14.88,
+            "pred_med_L": 55.07,
+            "ref_med_L": 63.13,
+            "hi_chroma": 1.12,
+            "psnr_hair": 14.7,
+            "ssim_hair": 0.2744
+          },
+          "03-02-45-degree-head": {
+            "hair_iou": 0.6971,
+            "skin_bleed_pct": 0.56,
+            "boundary_f1_4px_v2": 0.3462,
+            "de00_med": 10.44,
+            "de00_p90": 20.32,
+            "de00_mean": 11.81,
+            "pred_med_L": 60.18,
+            "ref_med_L": 71.38,
+            "hi_chroma": 1.24,
+            "psnr_hair": 16.25,
+            "ssim_hair": 0.3402
+          },
+          "03-03-profile-head": {
+            "hair_iou": 0.8767,
+            "skin_bleed_pct": 2.266,
+            "boundary_f1_4px_v2": 0.4407,
+            "de00_med": 15.06,
+            "de00_p90": 28.33,
+            "de00_mean": 16.24,
+            "pred_med_L": 56.35,
+            "ref_med_L": 72.4,
+            "hi_chroma": 1.25,
+            "psnr_hair": 13.56,
+            "ssim_hair": 0.3347
+          },
+          "03-05-back-head": {
+            "hair_iou": 0.8131,
+            "skin_bleed_pct": 0.0,
+            "boundary_f1_4px_v2": 0.2655,
+            "de00_med": 20.89,
+            "de00_p90": 49.15,
+            "de00_mean": 25.45,
+            "pred_med_L": 49.64,
+            "ref_med_L": 73.69,
+            "hi_chroma": 1.62,
+            "psnr_hair": 9.99,
+            "ssim_hair": 0.307
+          },
+          "03-04-3-quartes-back-head": {
+            "hair_iou": 0.857,
+            "skin_bleed_pct": 56.955,
+            "boundary_f1_4px_v2": 0.3205,
+            "de00_med": 16.12,
+            "de00_p90": 36.41,
+            "de00_mean": 18.87,
+            "pred_med_L": 57.18,
+            "ref_med_L": 72.3,
+            "hi_chroma": 1.15,
+            "psnr_hair": 12.34,
+            "ssim_hair": 0.3361
+          }
+        }
+      },
+      "H3_physical_adaptive_bsdf": {
+        "train_mean_de00_med": 8.45,
+        "train_mean_de00_p90": 20.64,
+        "dev_val_de00_med": 8.36,
+        "train_mean_iou": 0.776,
+        "dev_val_iou": 0.8506,
+        "train_mean_hi_chroma": 1.49,
+        "per_view": {
+          "03-01-front-head": {
+            "hair_iou": 0.6997,
+            "skin_bleed_pct": 0.756,
+            "boundary_f1_4px_v2": 0.4378,
+            "de00_med": 7.91,
+            "de00_p90": 23.51,
+            "de00_mean": 11.19,
+            "pred_med_L": 69.27,
+            "ref_med_L": 62.82,
+            "hi_chroma": 1.22,
+            "psnr_hair": 16.41,
+            "ssim_hair": 0.2831
+          },
+          "03-02-45-degree-head": {
+            "hair_iou": 0.7113,
+            "skin_bleed_pct": 0.684,
+            "boundary_f1_4px_v2": 0.368,
+            "de00_med": 6.05,
+            "de00_p90": 14.48,
+            "de00_mean": 8.06,
+            "pred_med_L": 73.31,
+            "ref_med_L": 71.28,
+            "hi_chroma": 1.22,
+            "psnr_hair": 19.31,
+            "ssim_hair": 0.3621
+          },
+          "03-03-profile-head": {
+            "hair_iou": 0.8834,
+            "skin_bleed_pct": 2.745,
+            "boundary_f1_4px_v2": 0.4636,
+            "de00_med": 6.91,
+            "de00_p90": 15.14,
+            "de00_mean": 8.6,
+            "pred_med_L": 70.49,
+            "ref_med_L": 72.18,
+            "hi_chroma": 1.58,
+            "psnr_hair": 18.61,
+            "ssim_hair": 0.3642
+          },
+          "03-05-back-head": {
+            "hair_iou": 0.8095,
+            "skin_bleed_pct": 0.0,
+            "boundary_f1_4px_v2": 0.278,
+            "de00_med": 12.91,
+            "de00_p90": 29.45,
+            "de00_mean": 15.46,
+            "pred_med_L": 60.86,
+            "ref_med_L": 73.57,
+            "hi_chroma": 1.95,
+            "psnr_hair": 13.7,
+            "ssim_hair": 0.3579
+          },
+          "03-04-3-quartes-back-head": {
+            "hair_iou": 0.8506,
+            "skin_bleed_pct": 60.558,
+            "boundary_f1_4px_v2": 0.2826,
+            "de00_med": 8.36,
+            "de00_p90": 21.09,
+            "de00_mean": 10.73,
+            "pred_med_L": 69.32,
+            "ref_med_L": 72.18,
+            "hi_chroma": 1.57,
+            "psnr_hair": 16.82,
+            "ssim_hair": 0.3647
+          }
+        }
+      },
+      "selected_physical_winner": "H3_physical_adaptive_bsdf"
+    },
+    "thorbo": {
+      "H0_legacy_chiang_color": {
+        "train_mean_de00_med": 8.25,
+        "train_mean_de00_p90": 18.05,
+        "dev_val_de00_med": 9.38,
+        "train_mean_iou": 0.8829,
+        "dev_val_iou": 0.8408,
+        "train_mean_hi_chroma": 7.37,
+        "per_view": {
+          "03-01-head-front": {
+            "hair_iou": 0.8394,
+            "skin_bleed_pct": 0.362,
+            "boundary_f1_4px_v2": 0.7515,
+            "de00_med": 7.85,
+            "de00_p90": 16.81,
+            "de00_mean": 9.17,
+            "pred_med_L": 15.78,
+            "ref_med_L": 16.6,
+            "hi_chroma": 6.67,
+            "psnr_hair": 18.84,
+            "ssim_hair": 0.218
+          },
+          "03-02-head-45-degree": {
+            "hair_iou": 0.8631,
+            "skin_bleed_pct": 0.495,
+            "boundary_f1_4px_v2": 0.8302,
+            "de00_med": 8.96,
+            "de00_p90": 19.16,
+            "de00_mean": 10.45,
+            "pred_med_L": 20.81,
+            "ref_med_L": 18.69,
+            "hi_chroma": 7.32,
+            "psnr_hair": 17.6,
+            "ssim_hair": 0.1889
+          },
+          "03-03-head-profile": {
+            "hair_iou": 0.8866,
+            "skin_bleed_pct": 1.137,
+            "boundary_f1_4px_v2": 0.8588,
+            "de00_med": 8.14,
+            "de00_p90": 18.33,
+            "de00_mean": 9.83,
+            "pred_med_L": 18.71,
+            "ref_med_L": 12.45,
+            "hi_chroma": 7.34,
+            "psnr_hair": 17.53,
+            "ssim_hair": 0.195
+          },
+          "03-05-head-back": {
+            "hair_iou": 0.9425,
+            "skin_bleed_pct": 1.867,
+            "boundary_f1_4px_v2": 0.8718,
+            "de00_med": 8.05,
+            "de00_p90": 17.89,
+            "de00_mean": 9.58,
+            "pred_med_L": 21.16,
+            "ref_med_L": 16.35,
+            "hi_chroma": 8.15,
+            "psnr_hair": 17.92,
+            "ssim_hair": 0.2076
+          },
+          "03-04-head-3quarter-back": {
+            "hair_iou": 0.8408,
+            "skin_bleed_pct": 11.327,
+            "boundary_f1_4px_v2": 0.5311,
+            "de00_med": 9.38,
+            "de00_p90": 20.32,
+            "de00_mean": 11.15,
+            "pred_med_L": 20.02,
+            "ref_med_L": 16.74,
+            "hi_chroma": 7.21,
+            "psnr_hair": 16.83,
+            "ssim_hair": 0.1475
+          }
+        }
+      },
+      "H1_physical_chiang_absorption": {
+        "train_mean_de00_med": 8.37,
+        "train_mean_de00_p90": 16.5,
+        "dev_val_de00_med": 8.11,
+        "train_mean_iou": 0.8704,
+        "dev_val_iou": 0.8404,
+        "train_mean_hi_chroma": 16.67,
+        "per_view": {
+          "03-01-head-front": {
+            "hair_iou": 0.8143,
+            "skin_bleed_pct": 0.215,
+            "boundary_f1_4px_v2": 0.6854,
+            "de00_med": 8.4,
+            "de00_p90": 15.79,
+            "de00_mean": 9.3,
+            "pred_med_L": 15.83,
+            "ref_med_L": 17.39,
+            "hi_chroma": 16.67,
+            "psnr_hair": 19.51,
+            "ssim_hair": 0.2379
+          },
+          "03-02-head-45-degree": {
+            "hair_iou": 0.8484,
+            "skin_bleed_pct": 0.268,
+            "boundary_f1_4px_v2": 0.8011,
+            "de00_med": 8.73,
+            "de00_p90": 16.68,
+            "de00_mean": 9.63,
+            "pred_med_L": 19.94,
+            "ref_med_L": 18.87,
+            "hi_chroma": 16.92,
+            "psnr_hair": 19.08,
+            "ssim_hair": 0.2316
+          },
+          "03-03-head-profile": {
+            "hair_iou": 0.8807,
+            "skin_bleed_pct": 0.643,
+            "boundary_f1_4px_v2": 0.8433,
+            "de00_med": 9.04,
+            "de00_p90": 17.51,
+            "de00_mean": 9.89,
+            "pred_med_L": 17.77,
+            "ref_med_L": 12.34,
+            "hi_chroma": 18.38,
+            "psnr_hair": 18.73,
+            "ssim_hair": 0.2214
+          },
+          "03-05-head-back": {
+            "hair_iou": 0.9381,
+            "skin_bleed_pct": 1.223,
+            "boundary_f1_4px_v2": 0.8582,
+            "de00_med": 7.29,
+            "de00_p90": 16.03,
+            "de00_mean": 8.58,
+            "pred_med_L": 17.34,
+            "ref_med_L": 16.14,
+            "hi_chroma": 14.72,
+            "psnr_hair": 18.93,
+            "ssim_hair": 0.2105
+          },
+          "03-04-head-3quarter-back": {
+            "hair_iou": 0.8404,
+            "skin_bleed_pct": 9.671,
+            "boundary_f1_4px_v2": 0.5541,
+            "de00_med": 8.11,
+            "de00_p90": 17.71,
+            "de00_mean": 9.51,
+            "pred_med_L": 18.27,
+            "ref_med_L": 16.6,
+            "hi_chroma": 13.5,
+            "psnr_hair": 18.03,
+            "ssim_hair": 0.1692
+          }
+        }
+      },
+      "H2_physical_huang_absorption": {
+        "train_mean_de00_med": 6.96,
+        "train_mean_de00_p90": 15.06,
+        "dev_val_de00_med": 7.14,
+        "train_mean_iou": 0.8704,
+        "dev_val_iou": 0.8404,
+        "train_mean_hi_chroma": 14.38,
+        "per_view": {
+          "03-01-head-front": {
+            "hair_iou": 0.8143,
+            "skin_bleed_pct": 0.215,
+            "boundary_f1_4px_v2": 0.6854,
+            "de00_med": 6.81,
+            "de00_p90": 14.91,
+            "de00_mean": 7.98,
+            "pred_med_L": 14.6,
+            "ref_med_L": 17.39,
+            "hi_chroma": 14.01,
+            "psnr_hair": 19.93,
+            "ssim_hair": 0.2525
+          },
+          "03-02-head-45-degree": {
+            "hair_iou": 0.8484,
+            "skin_bleed_pct": 0.268,
+            "boundary_f1_4px_v2": 0.8011,
+            "de00_med": 7.2,
+            "de00_p90": 14.97,
+            "de00_mean": 8.14,
+            "pred_med_L": 19.28,
+            "ref_med_L": 18.87,
+            "hi_chroma": 14.74,
+            "psnr_hair": 19.86,
+            "ssim_hair": 0.2509
+          },
+          "03-03-head-profile": {
+            "hair_iou": 0.8807,
+            "skin_bleed_pct": 0.643,
+            "boundary_f1_4px_v2": 0.8433,
+            "de00_med": 7.08,
+            "de00_p90": 14.78,
+            "de00_mean": 8.02,
+            "pred_med_L": 15.95,
+            "ref_med_L": 12.34,
+            "hi_chroma": 15.93,
+            "psnr_hair": 19.99,
+            "ssim_hair": 0.2441
+          },
+          "03-05-head-back": {
+            "hair_iou": 0.9381,
+            "skin_bleed_pct": 1.223,
+            "boundary_f1_4px_v2": 0.8582,
+            "de00_med": 6.75,
+            "de00_p90": 15.59,
+            "de00_mean": 8.08,
+            "pred_med_L": 17.28,
+            "ref_med_L": 16.14,
+            "hi_chroma": 12.84,
+            "psnr_hair": 19.21,
+            "ssim_hair": 0.2247
+          },
+          "03-04-head-3quarter-back": {
+            "hair_iou": 0.8404,
+            "skin_bleed_pct": 9.671,
+            "boundary_f1_4px_v2": 0.5541,
+            "de00_med": 7.14,
+            "de00_p90": 16.18,
+            "de00_mean": 8.52,
+            "pred_med_L": 16.6,
+            "ref_med_L": 16.6,
+            "hi_chroma": 12.66,
+            "psnr_hair": 18.73,
+            "ssim_hair": 0.1831
+          }
+        }
+      },
+      "H3_physical_adaptive_bsdf": {
+        "train_mean_de00_med": 6.84,
+        "train_mean_de00_p90": 15.88,
+        "dev_val_de00_med": 7.32,
+        "train_mean_iou": 0.877,
+        "dev_val_iou": 0.8413,
+        "train_mean_hi_chroma": 13.27,
+        "per_view": {
+          "03-01-head-front": {
+            "hair_iou": 0.8268,
+            "skin_bleed_pct": 0.275,
+            "boundary_f1_4px_v2": 0.7172,
+            "de00_med": 6.44,
+            "de00_p90": 15.99,
+            "de00_mean": 7.98,
+            "pred_med_L": 11.88,
+            "ref_med_L": 16.86,
+            "hi_chroma": 12.41,
+            "psnr_hair": 19.35,
+            "ssim_hair": 0.2363
+          },
+          "03-02-head-45-degree": {
+            "hair_iou": 0.8557,
+            "skin_bleed_pct": 0.354,
+            "boundary_f1_4px_v2": 0.812,
+            "de00_med": 7.14,
+            "de00_p90": 16.04,
+            "de00_mean": 8.35,
+            "pred_med_L": 16.92,
+            "ref_med_L": 18.63,
+            "hi_chroma": 13.5,
+            "psnr_hair": 19.18,
+            "ssim_hair": 0.23
+          },
+          "03-03-head-profile": {
+            "hair_iou": 0.8836,
+            "skin_bleed_pct": 0.871,
+            "boundary_f1_4px_v2": 0.852,
+            "de00_med": 6.69,
+            "de00_p90": 15.08,
+            "de00_mean": 7.91,
+            "pred_med_L": 13.94,
+            "ref_med_L": 12.36,
+            "hi_chroma": 14.69,
+            "psnr_hair": 19.66,
+            "ssim_hair": 0.2268
+          },
+          "03-05-head-back": {
+            "hair_iou": 0.9417,
+            "skin_bleed_pct": 1.444,
+            "boundary_f1_4px_v2": 0.8732,
+            "de00_med": 7.1,
+            "de00_p90": 16.39,
+            "de00_mean": 8.51,
+            "pred_med_L": 16.32,
+            "ref_med_L": 16.29,
+            "hi_chroma": 12.46,
+            "psnr_hair": 18.75,
+            "ssim_hair": 0.2074
+          },
+          "03-04-head-3quarter-back": {
+            "hair_iou": 0.8413,
+            "skin_bleed_pct": 10.359,
+            "boundary_f1_4px_v2": 0.5566,
+            "de00_med": 7.32,
+            "de00_p90": 17.38,
+            "de00_mean": 8.96,
+            "pred_med_L": 16.07,
+            "ref_med_L": 16.68,
+            "hi_chroma": 11.01,
+            "psnr_hair": 18.23,
+            "ssim_hair": 0.1682
+          }
+        }
+      },
+      "selected_physical_winner": "H2_physical_huang_absorption"
+    }
+  },
+  "partC_diagnostic_ablations": {
+    "vela": {
+      "winner_used": "H3_physical_adaptive_bsdf",
+      "cap_on_front": {
+        "hair_iou": 0.6997,
+        "skin_bleed_pct": 0.756,
+        "boundary_f1_4px_v2": 0.4378,
+        "de00_med": 7.91,
+        "de00_p90": 23.51,
+        "de00_mean": 11.19,
+        "pred_med_L": 69.27,
+        "ref_med_L": 62.82,
+        "hi_chroma": 1.22,
+        "psnr_hair": 16.41,
+        "ssim_hair": 0.2831
+      },
+      "cap_off_front": {
+        "hair_iou": 0.6997,
+        "skin_bleed_pct": 0.756,
+        "boundary_f1_4px_v2": 0.4378,
+        "de00_med": 7.91,
+        "de00_p90": 23.51,
+        "de00_mean": 11.19,
+        "pred_med_L": 69.27,
+        "ref_med_L": 62.82,
+        "hi_chroma": 1.22,
+        "psnr_hair": 16.41,
+        "ssim_hair": 0.283
+      },
+      "cap_iou_delta_pass7_excluded": 0.0,
+      "presentation_light_link_front": {
+        "hair_iou": 0.6997,
+        "skin_bleed_pct": 0.756,
+        "boundary_f1_4px_v2": 0.4378,
+        "de00_med": 11.29,
+        "de00_p90": 30.32,
+        "de00_mean": 14.68,
+        "pred_med_L": 79.78,
+        "ref_med_L": 62.82,
+        "hi_chroma": 0.88,
+        "psnr_hair": 13.39,
+        "ssim_hair": 0.2804
+      },
+      "hero_raw_vs_oidn_mae_u8": 2.763,
+      "hero_raw_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\diagnostics\\hero_raw_nodenoise_03-01-front-head.exr",
+      "hero_denoised_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\diagnostics\\hero_oidn_denoised_03-01-front-head.exr"
+    },
+    "thorbo": {
+      "winner_used": "H2_physical_huang_absorption",
+      "cap_on_front": {
+        "hair_iou": 0.8143,
+        "skin_bleed_pct": 0.215,
+        "boundary_f1_4px_v2": 0.6854,
+        "de00_med": 6.81,
+        "de00_p90": 14.91,
+        "de00_mean": 7.98,
+        "pred_med_L": 14.6,
+        "ref_med_L": 17.39,
+        "hi_chroma": 14.01,
+        "psnr_hair": 19.93,
+        "ssim_hair": 0.2525
+      },
+      "cap_off_front": {
+        "hair_iou": 0.8143,
+        "skin_bleed_pct": 0.215,
+        "boundary_f1_4px_v2": 0.6854,
+        "de00_med": 6.81,
+        "de00_p90": 14.91,
+        "de00_mean": 7.98,
+        "pred_med_L": 14.6,
+        "ref_med_L": 17.39,
+        "hi_chroma": 14.01,
+        "psnr_hair": 19.93,
+        "ssim_hair": 0.2525
+      },
+      "cap_iou_delta_pass7_excluded": 0.0,
+      "presentation_light_link_front": {
+        "hair_iou": 0.8143,
+        "skin_bleed_pct": 0.215,
+        "boundary_f1_4px_v2": 0.6854,
+        "de00_med": 15.49,
+        "de00_p90": 32.7,
+        "de00_mean": 17.76,
+        "pred_med_L": 34.83,
+        "ref_med_L": 17.39,
+        "hi_chroma": 16.92,
+        "psnr_hair": 13.81,
+        "ssim_hair": 0.2082
+      },
+      "hero_raw_vs_oidn_mae_u8": 1.445,
+      "hero_raw_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\diagnostics\\hero_raw_nodenoise_03-01-head-front.exr",
+      "hero_denoised_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\diagnostics\\hero_oidn_denoised_03-01-head-front.exr"
+    }
+  },
+  "partD_5env_relighting": {
+    "vela": {
+      "neutral_diffuse": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\neutral_diffuse\\env_neutral_diffuse_03-01-front-head.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\neutral_diffuse\\env_neutral_diffuse_03-01-front-head.exr",
+        "front_exr_bytes": 2775668,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\neutral_diffuse\\env_neutral_diffuse_03-02-45-degree-head.png",
+        "front_mean_luma": 125.77,
+        "v45_mean_luma": 123.14
+      },
+      "directional_key": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\directional_key\\env_directional_key_03-01-front-head.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\directional_key\\env_directional_key_03-01-front-head.exr",
+        "front_exr_bytes": 2773763,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\directional_key\\env_directional_key_03-02-45-degree-head.png",
+        "front_mean_luma": 117.93,
+        "v45_mean_luma": 105.68
+      },
+      "backlight": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\backlight\\env_backlight_03-01-front-head.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\backlight\\env_backlight_03-01-front-head.exr",
+        "front_exr_bytes": 2805029,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\backlight\\env_backlight_03-02-45-degree-head.png",
+        "front_mean_luma": 111.33,
+        "v45_mean_luma": 111.65
+      },
+      "grazing_rim": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\grazing_rim\\env_grazing_rim_03-01-front-head.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\grazing_rim\\env_grazing_rim_03-01-front-head.exr",
+        "front_exr_bytes": 2799942,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\grazing_rim\\env_grazing_rim_03-02-45-degree-head.png",
+        "front_mean_luma": 136.75,
+        "v45_mean_luma": 136.79
+      },
+      "hdr_env": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\hdr_env\\env_hdr_env_03-01-front-head.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\hdr_env\\env_hdr_env_03-01-front-head.exr",
+        "front_exr_bytes": 2784955,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\vela\\relight_5env\\hdr_env\\env_hdr_env_03-02-45-degree-head.png",
+        "front_mean_luma": 108.54,
+        "v45_mean_luma": 104.61
+      }
+    },
+    "thorbo": {
+      "neutral_diffuse": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\neutral_diffuse\\env_neutral_diffuse_03-01-head-front.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\neutral_diffuse\\env_neutral_diffuse_03-01-head-front.exr",
+        "front_exr_bytes": 2610557,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\neutral_diffuse\\env_neutral_diffuse_03-02-head-45-degree.png",
+        "front_mean_luma": 88.85,
+        "v45_mean_luma": 89.81
+      },
+      "directional_key": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\directional_key\\env_directional_key_03-01-head-front.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\directional_key\\env_directional_key_03-01-head-front.exr",
+        "front_exr_bytes": 2595332,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\directional_key\\env_directional_key_03-02-head-45-degree.png",
+        "front_mean_luma": 88.64,
+        "v45_mean_luma": 85.38
+      },
+      "backlight": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\backlight\\env_backlight_03-01-head-front.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\backlight\\env_backlight_03-01-head-front.exr",
+        "front_exr_bytes": 2631475,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\backlight\\env_backlight_03-02-head-45-degree.png",
+        "front_mean_luma": 80.67,
+        "v45_mean_luma": 82.38
+      },
+      "grazing_rim": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\grazing_rim\\env_grazing_rim_03-01-head-front.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\grazing_rim\\env_grazing_rim_03-01-head-front.exr",
+        "front_exr_bytes": 2620376,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\grazing_rim\\env_grazing_rim_03-02-head-45-degree.png",
+        "front_mean_luma": 99.23,
+        "v45_mean_luma": 102.04
+      },
+      "hdr_env": {
+        "front_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\hdr_env\\env_hdr_env_03-01-head-front.png",
+        "front_exr": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\hdr_env\\env_hdr_env_03-01-head-front.exr",
+        "front_exr_bytes": 2619507,
+        "v45_png": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal10_cycles\\thorbo\\relight_5env\\hdr_env\\env_hdr_env_03-02-head-45-degree.png",
+        "front_mean_luma": 78.19,
+        "v45_mean_luma": 78.97
+      }
+    }
+  },
+  "elapsed_s": 244.79
+}

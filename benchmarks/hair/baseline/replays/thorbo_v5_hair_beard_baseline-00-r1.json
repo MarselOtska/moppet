@@ -1,0 +1,79 @@
+{
+ "run": "thorbo_v5_hair_beard",
+ "run_id": "baseline-00-r1",
+ "elapsed_s": {
+  "stored": 78.0,
+  "replay": 213.59
+ },
+ "gpu_peak": {
+  "peak_allocated_mb": 5475.7,
+  "peak_reserved_mb": 6208.0
+ },
+ "split_means": [
+  {
+   "track": "cycles",
+   "split": "dev_validation",
+   "metric": "hair_dE_palette",
+   "stored": 7.9,
+   "replay": 22.03,
+   "delta": 14.13,
+   "n_views": 1
+  },
+  {
+   "track": "cycles",
+   "split": "dev_validation",
+   "metric": "hair_iou",
+   "stored": 0.752,
+   "replay": 0.7579,
+   "delta": 0.005900000000000016,
+   "n_views": 1
+  },
+  {
+   "track": "cycles",
+   "split": "dev_validation",
+   "metric": "skin_bleed_pct",
+   "stored": 4.191,
+   "replay": 3.976,
+   "delta": -0.21499999999999986,
+   "n_views": 1
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "hair_dE_palette",
+   "stored": 12.3025,
+   "replay": 25.2125,
+   "delta": 12.909999999999998,
+   "n_views": 4
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "hair_iou",
+   "stored": 0.8772,
+   "replay": 0.87925,
+   "delta": 0.0020499999999999963,
+   "n_views": 4
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "skin_bleed_pct",
+   "stored": 0.39775,
+   "replay": 0.413,
+   "delta": 0.015249999999999986,
+   "n_views": 4
+  }
+ ],
+ "largest_per_view_hair_iou_change": {
+  "run": "thorbo_v5_hair_beard",
+  "track": "cycles",
+  "view": "03-04-head-3quarter-back",
+  "split": "dev_validation",
+  "metric": "hair_iou",
+  "a": 0.752,
+  "b": 0.7579,
+  "delta": 0.005900000000000016,
+  "only_in": null
+ }
+}

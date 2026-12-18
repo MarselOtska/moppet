@@ -1,0 +1,83 @@
+{
+  "schema_version": "2.0.0",
+  "license_spdx": "MIT",
+  "origin": "clean_room_procedural_vectorized_v5",
+  "zero_third_party_datasets": true,
+  "zero_real_images": true,
+  "partitions": {
+    "train_10k": {
+      "count": 10000,
+      "seeds": [
+        100000,
+        109999
+      ],
+      "families": [
+        "straight_bob",
+        "straight_long_layered",
+        "wavy_shoulder",
+        "wavy_long_swept",
+        "curly_medium",
+        "coily_tight_crown",
+        "afro_round_volume",
+        "spiky_short_crop",
+        "short_side_sweep",
+        "cropped_buzz_fade",
+        "bangs_fringe_bob",
+        "receding_mature_short",
+        "asymmetric_side_undercut",
+        "tied_low_bun_sweep"
+      ],
+      "beard_fraction": 0.254
+    },
+    "val_in_family": {
+      "count": 200,
+      "seeds": [
+        500000,
+        500199
+      ],
+      "families": [
+        "straight_bob",
+        "straight_long_layered",
+        "wavy_shoulder",
+        "wavy_long_swept",
+        "curly_medium",
+        "coily_tight_crown",
+        "afro_round_volume",
+        "spiky_short_crop",
+        "short_side_sweep",
+        "cropped_buzz_fade",
+        "bangs_fringe_bob",
+        "receding_mature_short",
+        "asymmetric_side_undercut",
+        "tied_low_bun_sweep"
+      ]
+    },
+    "val_ood_unseen_families": {
+      "count": 200,
+      "seeds": [
+        600000,
+        600199
+      ],
+      "families": [
+        "ood_shag_mullet_layered",
+        "ood_pixie_asymmetric_crop",
+        "ood_spiral_ringlets_long",
+        "ood_pompadour_high_loft",
+        "ood_curtain_bangs_wavy",
+        "ood_dense_coily_fade"
+      ],
+      "ood_param_shift": true
+    },
+    "sealed_v3_reserved": {
+      "seeds": [
+        1100000,
+        1199999
+      ],
+      "untouched": true
+    }
+  },
+  "winning_checkpoint": {
+    "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal24_priors_10k\\v5_local_patch_prior_10k.pt",
+    "sha256_prefix": "06cd03e607d3737c8fcbb37a"
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "milestone": "M1",
+  "goals": "36-45 + 51b",
+  "review_status": "SELF_CHECKED",
+  "characters": {
+    "vela": {
+      "hair_mat_cfg": {
+        "model": "CHIANG",
+        "parametrization": "ABSORPTION",
+        "aspect_ratio": 0.85,
+        "use_physical_radii": true,
+        "use_point_absorption": true,
+        "physical_radius_mult": 1.0,
+        "tip_taper_ratio": 0.4,
+        "shaft_taper_power": 2.1,
+        "roughness": 0.25,
+        "radial_roughness": 0.34,
+        "coat": 0.05,
+        "ior": 1.55,
+        "cuticle_angle_deg": 2.2,
+        "random_color": 0.04,
+        "random_roughness": 0.08
+      },
+      "beard_mat_cfg": null,
+      "semantics": {
+        "lock_morphology": "ribbon_layered",
+        "mean_spikiness": 1.588,
+        "mean_compactness": 4.772,
+        "guide_len_p50_mm": 163.5,
+        "ear_exposed_score": 0.984,
+        "ear_tuck_strength": 1.0,
+        "width_contradiction_ratio": 1.209,
+        "view_confidence_weights": {
+          "03-01-front-head": 0.853,
+          "03-02-45-degree-head": 0.829,
+          "03-03-profile-head": 0.853,
+          "03-05-back-head": 0.793
+        },
+        "inferred_part_x_m": 0.035,
+        "part_confidence": 0.399,
+        "inferred_hem_z_m": 1.468,
+        "inferred_hairline_z_mid_m": 1.6186,
+        "hairline_fit_median_err_mm": 4.13,
+        "has_facial_hair": false,
+        "beard_skin_visibility": 0.934,
+        "inferred_crown_z_m": 1.7097
+      },
+      "flow_audit": {
+        "horn_guides_smoothed": 61,
+        "part_bridges_fixed": 39,
+        "sharp_reversals_remaining": 14,
+        "max_root_drift_mm": 0.0,
+        "semantics": {
+          "lock_morphology": "ribbon_layered",
+          "mean_spikiness": 1.588,
+          "mean_compactness": 4.772,
+          "guide_len_p50_mm": 163.5,
+          "ear_exposed_score": 0.984,
+          "ear_tuck_strength": 1.0,
+          "width_contradiction_ratio": 1.209,
+          "view_confidence_weights": {
+            "03-01-front-head": 0.853,
+            "03-02-45-degree-head": 0.829,
+            "03-03-profile-head": 0.853,
+            "03-05-back-head": 0.793
+          },
+          "inferred_part_x_m": 0.035,
+          "part_confidence": 0.399,
+          "inferred_hem_z_m": 1.468,
+          "inferred_hairline_z_mid_m": 1.6186,
+          "hairline_fit_median_err_mm": 4.13,
+          "has_facial_hair": false,
+          "beard_skin_visibility": 0.934,
+          "inferred_crown_z_m": 1.7097
+        }
+      },
+      "operator_history": [
+        {
+          "op_name": "op_comb_part_sweep",
+          "params": {
+            "part_x_m": 0.035,
+            "lift_m": 0.0055,
+            "sweep_m": 0.0095
+          },
+          "affected_guides": 662,
+          "max_disp_mm": 28.31,
+          "root_drift_mm": 0.0
+        },
+        {
+          "op_name": "op_behind_ear_tuck",
+          "params": {
+            "strength": 1.0
+          },
+          "affected_guides": 225,
+          "max_disp_mm": 35.985,
+          "root_drift_mm": 0.0
+        },
+        {
+          "op_name": "op_trim_and_feather_hem",
+          "params": {
+            "target_hem_z_m": 1.468,
+            "a_line_slant_m": 0.012,
+            "inward_bevel_m": 0.007
+          },
+          "affected_guides": 2048,
+          "max_disp_mm": 26.369,
+          "root_drift_mm": 0.0
+        },
+        {
+          "op_name": "op_smooth_crown_arch",
+          "params": {
+            "max_crown_q": 1.15,
+            "max_crown_z_m": 1.7097,
+            "blend": 0.9
+          },
+          "affected_guides": 110,
+          "max_disp_mm": 15.884,
+          "root_drift_mm": 0.0
+        }
+      ],
+      "expansion_audit": {
+        "n_strands": 125000,
+        "mean_diam_um": 56.98,
+        "baby_hair_count": 1358,
+        "flyaway_count": 6922,
+        "cross_part_bindings": 0,
+        "max_root_drift_mm": 0.0
+      },
+      "appearance_audit": {
+        "bsdf_model": "CHIANG",
+        "is_light_hair": true,
+        "inferred_base_melanin": 0.026,
+        "inferred_base_redness": 0.037,
+        "shadow_root_mel_add": 0.18,
+        "root_dark_delta_L": -2.16,
+        "inferred_temple_silver_frac": 0.0,
+        "inferred_crown_silver_frac": 0.0,
+        "actual_silver_strands_pct": 0.0
+      },
+      "beard_audit": null,
+      "scalp_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\v6_m1_static\\vela_v6_canonical_125k.npz",
+      "beard_npz": null,
+      "obs_4v_iou_mean": 0.7042,
+      "heldout_0304_iou": 0.8032,
+      "per_view": {
+        "03-01-front-head": {
+          "split": "observed",
+          "hair_iou": 0.6614,
+          "skin_bleed_pct": 1.932,
+          "de00_med": 9.29
+        },
+        "03-02-45-degree-head": {
+          "split": "observed",
+          "hair_iou": 0.5774,
+          "skin_bleed_pct": 3.321,
+          "de00_med": 8.73
+        },
+        "03-03-profile-head": {
+          "split": "observed",
+          "hair_iou": 0.7609,
+          "skin_bleed_pct": 4.119,
+          "de00_med": 8.3
+        },
+        "03-04-3-quartes-back-head": {
+          "split": "heldout",
+          "hair_iou": 0.8032,
+          "skin_bleed_pct": 57.968,
+          "de00_med": 9.66
+        },
+        "03-05-back-head": {
+          "split": "observed",
+          "hair_iou": 0.8171,
+          "skin_bleed_pct": 0.483,
+          "de00_med": 14.38
+        }
+      },
+      "eight_lights": {
+        "studio_matched": {
+          "mean_luma_u8": 125.48
+        },
+        "neutral_diffuse": {
+          "mean_luma_u8": 124.39
+        },
+        "directional_key": {
+          "mean_luma_u8": 116.76
+        },
+        "backlight": {
+          "mean_luma_u8": 109.98
+        },
+        "grazing_rim": {
+          "mean_luma_u8": 135.83
+        },
+        "hdr_env": {
+          "mean_luma_u8": 107.1
+        },
+        "overhead_top": {
+          "mean_luma_u8": 106.95
+        },
+        "practical_mixed": {
+          "mean_luma_u8": 127.99
+        }
+      }
+    },
+    "thorbo": {
+      "hair_mat_cfg": {
+        "model": "HUANG",
+        "parametrization": "ABSORPTION",
+        "aspect_ratio": 0.85,
+        "use_physical_radii": true,
+        "use_point_absorption": true,
+        "physical_radius_mult": 1.0,
+        "tip_taper_ratio": 0.36,
+        "shaft_taper_power": 2.3,
+        "roughness": 0.28,
+        "radial_roughness": 0.38,
+        "coat": 0.04,
+        "ior": 1.55,
+        "cuticle_angle_deg": 2.2,
+        "random_color": 0.04,
+        "random_roughness": 0.08
+      },
+      "beard_mat_cfg": {
+        "model": "HUANG",
+        "parametrization": "ABSORPTION",
+        "aspect_ratio": 0.85,
+        "use_physical_radii": true,
+        "use_point_absorption": true,
+        "physical_radius_mult": 1.0,
+        "tip_taper_ratio": 0.45,
+        "shaft_taper_power": 2.0,
+        "roughness": 0.3,
+        "radial_roughness": 0.4,
+        "coat": 0.03,
+        "ior": 1.55,
+        "cuticle_angle_deg": 2.5
+      },
+      "semantics": {
+        "lock_morphology": "spiky_tufts",
+        "mean_spikiness": 2.577,
+        "mean_compactness": 12.101,
+        "guide_len_p50_mm": 49.7,
+        "ear_exposed_score": 0.953,
+        "ear_tuck_strength": 0.0,
+        "width_contradiction_ratio": 1.138,
+        "view_confidence_weights": {
+          "03-01-head-front": 0.922,
+          "03-02-head-45-degree": 0.859,
+          "03-03-head-profile": 0.863,
+          "03-05-head-back": 0.922
+        },
+        "inferred_part_x_m": null,
+        "part_confidence": 0.0,
+        "inferred_hem_z_m": null,
+        "inferred_hairline_z_mid_m": 1.616,
+        "hairline_fit_median_err_mm": 11.94,
+        "has_facial_hair": true,
+        "beard_skin_visibility": 0.406,
+        "inferred_crown_z_m": 1.7158
+      },
+      "flow_audit": {
+        "horn_guides_smoothed": 0,
+        "part_bridges_fixed": 0,
+        "sharp_reversals_remaining": 134,
+        "max_root_drift_mm": 0.0,
+        "semantics": {
+          "lock_morphology": "spiky_tufts",
+          "mean_spikiness": 2.577,
+          "mean_compactness": 12.101,
+          "guide_len_p50_mm": 49.7,
+          "ear_exposed_score": 0.953,
+          "ear_tuck_strength": 0.0,
+          "width_contradiction_ratio": 1.138,
+          "view_confidence_weights": {
+            "03-01-head-front": 0.922,
+            "03-02-head-45-degree": 0.859,
+            "03-03-head-profile": 0.863,
+            "03-05-head-back": 0.922
+          },
+          "inferred_part_x_m": null,
+          "part_confidence": 0.0,
+          "inferred_hem_z_m": null,
+          "inferred_hairline_z_mid_m": 1.616,
+          "hairline_fit_median_err_mm": 11.94,
+          "has_facial_hair": true,
+          "beard_skin_visibility": 0.406,
+          "inferred_crown_z_m": 1.7158
+        }
+      },
+      "operator_history": [
+        {
+          "op_name": "op_sculpt_spiky_tufts",
+          "params": {
+            "n_tufts": 192,
+            "spike_boost": 0.26,
+            "angle_jitter_rad": 0.44
+          },
+          "affected_guides": 2048,
+          "max_disp_mm": 36.673,
+          "root_drift_mm": 0.0
+        }
+      ],
+      "expansion_audit": {
+        "n_strands": 125000,
+        "mean_diam_um": 66.34,
+        "baby_hair_count": 798,
+        "flyaway_count": 7446,
+        "cross_part_bindings": 0,
+        "max_root_drift_mm": 0.0
+      },
+      "appearance_audit": {
+        "bsdf_model": "HUANG",
+        "is_light_hair": false,
+        "inferred_base_melanin": 0.88,
+        "inferred_base_redness": 0.15,
+        "shadow_root_mel_add": 0.12,
+        "root_dark_delta_L": 9.02,
+        "inferred_temple_silver_frac": 0.458,
+        "inferred_crown_silver_frac": 0.24,
+        "actual_silver_strands_pct": 25.45
+      },
+      "beard_audit": {
+        "n_bristles": 30570,
+        "is_stubble_mode": true,
+        "mean_len_mm": 2.97,
+        "inferred_chin_silver_frac": 0.52,
+        "inferred_jaw_silver_frac": 0.24,
+        "actual_silver_pct": 27.11,
+        "mouth_crossings": 0
+      },
+      "scalp_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\v6_m1_static\\thorbo_v6_canonical_125k.npz",
+      "beard_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\v6_m1_static\\thorbo_v6_stubble_beard.npz",
+      "obs_4v_iou_mean": 0.789,
+      "heldout_0304_iou": 0.7451,
+      "per_view": {
+        "03-01-head-front": {
+          "split": "observed",
+          "hair_iou": 0.7731,
+          "skin_bleed_pct": 0.331,
+          "de00_med": 8.44
+        },
+        "03-02-head-45-degree": {
+          "split": "observed",
+          "hair_iou": 0.7611,
+          "skin_bleed_pct": 0.205,
+          "de00_med": 8.6
+        },
+        "03-03-head-profile": {
+          "split": "observed",
+          "hair_iou": 0.7888,
+          "skin_bleed_pct": 0.968,
+          "de00_med": 8.5
+        },
+        "03-04-head-3quarter-back": {
+          "split": "heldout",
+          "hair_iou": 0.7451,
+          "skin_bleed_pct": 1.283,
+          "de00_med": 6.79
+        },
+        "03-05-head-back": {
+          "split": "observed",
+          "hair_iou": 0.8328,
+          "skin_bleed_pct": 20.286,
+          "de00_med": 7.54
+        }
+      },
+      "eight_lights": {
+        "studio_matched": {
+          "mean_luma_u8": 94.35
+        },
+        "neutral_diffuse": {
+          "mean_luma_u8": 93.91
+        },
+        "directional_key": {
+          "mean_luma_u8": 93.47
+        },
+        "backlight": {
+          "mean_luma_u8": 86.56
+        },
+        "grazing_rim": {
+          "mean_luma_u8": 103.35
+        },
+        "hdr_env": {
+          "mean_luma_u8": 82.31
+        },
+        "overhead_top": {
+          "mean_luma_u8": 86.91
+        },
+        "practical_mixed": {
+          "mean_luma_u8": 99.83
+        }
+      }
+    }
+  },
+  "elapsed_s": 251.5
+}

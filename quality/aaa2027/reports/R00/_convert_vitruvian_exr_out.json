@@ -1,0 +1,192 @@
+{
+  "Mouth_Color.1008.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Mouth_Color.1008.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "min": 0.2701,
+      "med": 0.6797,
+      "max": 0.8776
+    }
+  },
+  "Mouth_Roughness.1008.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Mouth_Roughness.1008.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": 0.11537,
+      "raw_med": 0.19617,
+      "raw_max": 0.27752,
+      "out_min": 0.1154,
+      "out_max": 0.2775
+    }
+  },
+  "Mouth_Height.1008.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Mouth_Height.1008.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": -0.88887,
+      "raw_med": 0.25342,
+      "raw_max": 0.45905,
+      "out_min": 0.0556,
+      "out_max": 0.7295
+    }
+  },
+  "Skin_Roughness.1001.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Roughness.1001.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": 0.01956,
+      "raw_med": 0.38764,
+      "raw_max": 0.9529,
+      "out_min": 0.0196,
+      "out_max": 0.9529
+    }
+  },
+  "Skin_Roughness.1002.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Roughness.1002.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": 0.01391,
+      "raw_med": 0.34414,
+      "raw_max": 0.84525,
+      "out_min": 0.0139,
+      "out_max": 0.8453
+    }
+  },
+  "Skin_Roughness.1003.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Roughness.1003.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": 0.16831,
+      "raw_med": 0.37427,
+      "raw_max": 0.75956,
+      "out_min": 0.1683,
+      "out_max": 0.7596
+    }
+  },
+  "Skin_Roughness.1004.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Roughness.1004.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": 0.04899,
+      "raw_med": 0.36582,
+      "raw_max": 0.77783,
+      "out_min": 0.049,
+      "out_max": 0.7778
+    }
+  },
+  "Skin_Height.1001.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Height.1001.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": -0.16846,
+      "raw_med": 0.10331,
+      "raw_max": 0.26173,
+      "out_min": 0.4158,
+      "out_max": 0.6309
+    }
+  },
+  "Skin_Height.1002.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Height.1002.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": -0.22839,
+      "raw_med": 0.09541,
+      "raw_max": 0.27148,
+      "out_min": 0.3858,
+      "out_max": 0.6357
+    }
+  },
+  "Skin_Height.1003.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Height.1003.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": -0.01622,
+      "raw_med": 0.08993,
+      "raw_max": 0.38135,
+      "out_min": 0.4919,
+      "out_max": 0.6907
+    }
+  },
+  "Skin_Height.1004.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Height.1004.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": -0.00825,
+      "raw_med": 0.09502,
+      "raw_max": 0.4799,
+      "out_min": 0.0,
+      "out_max": 0.4799
+    }
+  },
+  "Skin_Age_Height.1001.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Skin_Age_Height.1001.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "raw_min": 0.17772,
+      "raw_med": 0.5,
+      "raw_max": 0.99201,
+      "out_min": 0.1777,
+      "out_max": 0.992
+    }
+  },
+  "Sclera_Color.1005.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Sclera_Color.1005.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "min": 0.1254,
+      "med": 0.5351,
+      "max": 0.788
+    }
+  },
+  "Iris_Color.1007.exr": {
+    "dst": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png\\Iris_Color.1007.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "stats": {
+      "min": 0.019,
+      "med": 0.1686,
+      "max": 0.5576
+    }
+  }
+}

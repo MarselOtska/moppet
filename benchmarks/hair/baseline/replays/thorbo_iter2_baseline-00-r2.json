@@ -1,0 +1,241 @@
+{
+ "run": "thorbo_iter2",
+ "run_id": "baseline-00-r2",
+ "elapsed_s": {
+  "stored": 188.7,
+  "replay": 197.58
+ },
+ "gpu_peak": {
+  "peak_allocated_mb": 4796.4,
+  "peak_reserved_mb": 5424.0
+ },
+ "split_means": [
+  {
+   "track": "bishop",
+   "split": "dev_validation",
+   "metric": "hair_dE_palette",
+   "stored": 4.53,
+   "replay": 4.53,
+   "delta": 0.0,
+   "n_views": 1
+  },
+  {
+   "track": "bishop",
+   "split": "dev_validation",
+   "metric": "hair_iou",
+   "stored": 0.7824,
+   "replay": 0.7785,
+   "delta": -0.0039000000000000146,
+   "n_views": 1
+  },
+  {
+   "track": "bishop",
+   "split": "dev_validation",
+   "metric": "psnr_hair",
+   "stored": 15.97,
+   "replay": 15.82,
+   "delta": -0.15000000000000036,
+   "n_views": 1
+  },
+  {
+   "track": "bishop",
+   "split": "dev_validation",
+   "metric": "skin_bleed_pct",
+   "stored": 14.109,
+   "replay": 13.864,
+   "delta": -0.24499999999999922,
+   "n_views": 1
+  },
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "hair_dE_palette",
+   "stored": 0.8300000000000001,
+   "replay": 1.04,
+   "delta": 0.20999999999999996,
+   "n_views": 4
+  },
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "hair_iou",
+   "stored": 0.935125,
+   "replay": 0.9355,
+   "delta": 0.0003750000000000142,
+   "n_views": 4
+  },
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "psnr_hair",
+   "stored": 23.4825,
+   "replay": 23.5475,
+   "delta": 0.06499999999999773,
+   "n_views": 4
+  },
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "skin_bleed_pct",
+   "stored": 0.3895,
+   "replay": 0.4295,
+   "delta": 0.03999999999999998,
+   "n_views": 4
+  },
+  {
+   "track": "cycles",
+   "split": "dev_validation",
+   "metric": "hair_dE_palette",
+   "stored": 5.1,
+   "replay": 6.99,
+   "delta": 1.8900000000000006,
+   "n_views": 1
+  },
+  {
+   "track": "cycles",
+   "split": "dev_validation",
+   "metric": "hair_iou",
+   "stored": 0.8069,
+   "replay": 0.8011,
+   "delta": -0.005799999999999916,
+   "n_views": 1
+  },
+  {
+   "track": "cycles",
+   "split": "dev_validation",
+   "metric": "psnr_hair",
+   "stored": 17.41,
+   "replay": 17.16,
+   "delta": -0.25,
+   "n_views": 1
+  },
+  {
+   "track": "cycles",
+   "split": "dev_validation",
+   "metric": "skin_bleed_pct",
+   "stored": 9.736,
+   "replay": 9.917,
+   "delta": 0.18099999999999916,
+   "n_views": 1
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "hair_dE_palette",
+   "stored": 3.8375000000000004,
+   "replay": 6.045,
+   "delta": 2.2074999999999996,
+   "n_views": 4
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "hair_iou",
+   "stored": 0.881675,
+   "replay": 0.88735,
+   "delta": 0.005674999999999986,
+   "n_views": 4
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "psnr_hair",
+   "stored": 18.9975,
+   "replay": 18.697499999999998,
+   "delta": -0.3000000000000007,
+   "n_views": 4
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "skin_bleed_pct",
+   "stored": 0.18325,
+   "replay": 0.21825,
+   "delta": 0.035,
+   "n_views": 4
+  },
+  {
+   "track": "gaussian",
+   "split": "dev_validation",
+   "metric": "hair_dE_palette",
+   "stored": 5.05,
+   "replay": 5.05,
+   "delta": 0.0,
+   "n_views": 1
+  },
+  {
+   "track": "gaussian",
+   "split": "dev_validation",
+   "metric": "hair_iou",
+   "stored": 0.7762,
+   "replay": 0.7714,
+   "delta": -0.0048000000000000265,
+   "n_views": 1
+  },
+  {
+   "track": "gaussian",
+   "split": "dev_validation",
+   "metric": "psnr_hair",
+   "stored": 15.68,
+   "replay": 15.43,
+   "delta": -0.25,
+   "n_views": 1
+  },
+  {
+   "track": "gaussian",
+   "split": "dev_validation",
+   "metric": "skin_bleed_pct",
+   "stored": 14.919,
+   "replay": 14.889,
+   "delta": -0.030000000000001137,
+   "n_views": 1
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "hair_dE_palette",
+   "stored": 0.8200000000000001,
+   "replay": 1.0150000000000001,
+   "delta": 0.19500000000000006,
+   "n_views": 4
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "hair_iou",
+   "stored": 0.939525,
+   "replay": 0.940525,
+   "delta": 0.0010000000000000009,
+   "n_views": 4
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "psnr_hair",
+   "stored": 25.4825,
+   "replay": 25.4375,
+   "delta": -0.045000000000001705,
+   "n_views": 4
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "skin_bleed_pct",
+   "stored": 0.47625,
+   "replay": 0.5197499999999999,
+   "delta": 0.04349999999999993,
+   "n_views": 4
+  }
+ ],
+ "largest_per_view_hair_iou_change": {
+  "run": "thorbo_iter2",
+  "track": "cycles",
+  "view": "03-01-head-front",
+  "split": "fit",
+  "metric": "hair_iou",
+  "a": 0.8233,
+  "b": 0.8333,
+  "delta": 0.010000000000000009,
+  "only_in": null
+ }
+}

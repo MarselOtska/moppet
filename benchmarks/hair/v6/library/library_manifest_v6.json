@@ -1,0 +1,64 @@
+{
+  "schema_version": "6.0.0",
+  "license": "MIT (clean-room mathematical & procedural implementation)",
+  "commit": "2d3beb7f3e8e396e69f5291685d3e013c229fdac",
+  "inventory_counts": {
+    "distinct_hero_reconstructed_scalp_geometries": 2,
+    "distinct_hero_reconstructed_facial_geometries": 1,
+    "distinct_cleanroom_diagnostic_control_geometries": 2,
+    "distinct_cleanroom_procedural_scalp_geometries": 36,
+    "distinct_cleanroom_procedural_facial_geometries": 6,
+    "color_or_trim_variants_counted_as_distinct_geometries": 0,
+    "external_commissioned_artist_grooms": 0
+  },
+  "reusable_canonical_hero_assets": [
+    {
+      "style_id": "vela_v6_platinum_layered_bob",
+      "morphology": "ribbon_layered",
+      "n_strands": 125000,
+      "mean_diam_um": 56.98,
+      "bsdf_model": "CHIANG",
+      "local_artifact": "benchmarks/hair/runs/v6_m1_static/vela_v6_canonical_125k.npz",
+      "sha256_prefix": "85eede27555efa5e91edefe3",
+      "provenance": "AUTOMATIC_V6_OBSERVED_4VIEW_RECONSTRUCTION"
+    },
+    {
+      "style_id": "rex_v6_salt_pepper_spiky",
+      "morphology": "spiky_tufts",
+      "n_strands": 125000,
+      "mean_diam_um": 66.34,
+      "bsdf_model": "HUANG",
+      "local_artifact": "benchmarks/hair/runs/v6_m1_static/thorbo_v6_canonical_125k.npz",
+      "sha256_prefix": "7890bf07161119d6c4cd1b91",
+      "provenance": "AUTOMATIC_V6_OBSERVED_4VIEW_RECONSTRUCTION"
+    },
+    {
+      "style_id": "rex_v6_sparse_salt_pepper_stubble",
+      "morphology": "facial_stubble_explicit",
+      "n_bristles": 30570,
+      "mean_len_mm": 2.97,
+      "mouth_crossings": 0,
+      "bsdf_model": "HUANG",
+      "local_artifact": "benchmarks/hair/runs/v6_m1_static/thorbo_v6_stubble_beard.npz",
+      "sha256_prefix": "967efbb51ece5e4accf11282",
+      "provenance": "AUTOMATIC_V6_OBSERVED_FACIAL_RECONSTRUCTION"
+    }
+  ],
+  "separate_target_character_bindings": [
+    {
+      "binding_id": "v6_swap_bob_on_rex",
+      "source_style": "vela_v6_platinum_layered_bob",
+      "target_head": "rex_thorbo_53k",
+      "local_artifact": "benchmarks/hair/runs/v6_m2_retarget/v6_swap_bob_on_rex_125k.npz",
+      "sha256_prefix": "d6c81145cedb0ea08006c5a6"
+    },
+    {
+      "binding_id": "v6_swap_spiky_on_vela",
+      "source_style": "rex_v6_salt_pepper_spiky",
+      "target_head": "vela_marr_53k",
+      "local_artifact": "benchmarks/hair/runs/v6_m2_retarget/v6_swap_spiky_on_vela_125k.npz",
+      "sha256_prefix": "8651b45360d2e6b6387449ce"
+    }
+  ],
+  "unsupported_anatomy_policy": "Strict rejection via IncompatibleAnatomyError for degenerate, non-finite, or non-humanoid cranial proportions."
+}

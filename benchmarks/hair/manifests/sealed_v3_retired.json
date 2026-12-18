@@ -1,0 +1,12 @@
+{
+  "band": "sealed_v3",
+  "seed_range": [
+    1100000,
+    1199999
+  ],
+  "status": "RETIRED_PERMANENTLY",
+  "commit_sha": "9a2c6e2edeb882fbdd7c49f628cd022af800ca52",
+  "report_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\diagnostics\\goal32\\goal32_sealed_v3_certification.json",
+  "report_sha256": "60ed42928cdda371d4cc2f3ba7a5df849338e55b47d15190feda24ff29c3ea7d",
+  "retired_utc": "2026-12-12T05:28:09Z"
+}

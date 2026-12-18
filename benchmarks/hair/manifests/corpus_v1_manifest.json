@@ -1,0 +1,195 @@
+{
+  "corpus_id": "moppet_procedural_hair_corpus_v1",
+  "schema_version": "1.0.0",
+  "license_spdx": "MIT",
+  "provenance": "100% clean-room MIT procedural geometry & physics generator; zero external assets or real people's images.",
+  "generation_time_sec": 768.93,
+  "total_size_mb": 486.73,
+  "geometry_spec": {
+    "uv_grid_res": 32,
+    "n_pts_per_strand": 24,
+    "img_size": 128,
+    "yaws_deg": [
+      0.0,
+      45.0,
+      90.0,
+      135.0,
+      180.0,
+      270.0
+    ],
+    "n_views_per_groom": 6,
+    "total_calibrated_views": 6000
+  },
+  "zero_leakage_certificate": {
+    "n_train": 800,
+    "n_val_total": 200,
+    "n_val_lfo": 40,
+    "n_sealed_reserved": 12,
+    "zero_id_overlap": true,
+    "zero_seed_overlap": true,
+    "zero_lfo_and_sealed_family_overlap": true
+  },
+  "sealed_partition_status": {
+    "locked": true,
+    "generated_on_disk": false,
+    "reserved_count": 12,
+    "reserved_families": [
+      "sealed_coily_afro_volume",
+      "sealed_asymmetric_undercut",
+      "sealed_curtain_bangs_long",
+      "sealed_pompadour_swept",
+      "sealed_dense_curls_shoulder",
+      "sealed_buzz_receding_hairline"
+    ],
+    "protocol_path": "benchmarks/hair/manifests/sealed_protocol.json",
+    "protocol_sha256": "9ae59869c251468b35435bc1552b84fb13963040e8006be35b28b6a6fbd4f408"
+  },
+  "counts": {
+    "train": 800,
+    "val": 200
+  },
+  "family_counts": {
+    "train": {
+      "straight_bob": 80,
+      "straight_long_layered": 80,
+      "wavy_shoulder": 80,
+      "wavy_long_swept": 80,
+      "curly_medium": 80,
+      "coily_short_crown": 80,
+      "spiky_short_crop": 80,
+      "short_side_sweep": 80,
+      "cropped_buzz_fade": 80,
+      "bangs_fringe_bob": 80
+    },
+    "val_in_family": {
+      "straight_bob": 16,
+      "straight_long_layered": 16,
+      "wavy_shoulder": 16,
+      "wavy_long_swept": 16,
+      "curly_medium": 16,
+      "coily_short_crown": 16,
+      "spiky_short_crop": 16,
+      "short_side_sweep": 16,
+      "cropped_buzz_fade": 16,
+      "bangs_fringe_bob": 16
+    },
+    "val_leave_family_out": {
+      "val_shag_mullet": 10,
+      "val_pixie_asymmetric": 10,
+      "val_spiral_ringlets": 10,
+      "val_high_volume_blowout": 10
+    }
+  },
+  "hard_case_counts": {
+    "facial_hair": 254,
+    "camera_error": 128,
+    "asymmetric": 106,
+    "cropped": 126,
+    "curly_coily": 202,
+    "fine_blonde": 230,
+    "dark_spiky": 96,
+    "noisy_mask": 167
+  },
+  "shards": [
+    {
+      "split": "train",
+      "path": "train/train_shard_000.npz",
+      "count": 100,
+      "size_mb": 47.91,
+      "sha256": "4a63445ac6891c03f912284db95423838a6090c1b7abd710ef5ebd164ec5a74b"
+    },
+    {
+      "split": "train",
+      "path": "train/train_shard_001.npz",
+      "count": 100,
+      "size_mb": 47.84,
+      "sha256": "5ec10a183fa0443eb739825436aabb2cc33672f09d19c75c4417d7888536a9b8"
+    },
+    {
+      "split": "train",
+      "path": "train/train_shard_002.npz",
+      "count": 100,
+      "size_mb": 48.3,
+      "sha256": "888744fb4087c9001db5b297a5613f4dea252f2dd424a80ff8a5ec2f2d0cab8a"
+    },
+    {
+      "split": "train",
+      "path": "train/train_shard_003.npz",
+      "count": 100,
+      "size_mb": 49.09,
+      "sha256": "5eb41132d2c4794b7da2e55baf35fa6f7dab3cf63f4100433d390449d725222b"
+    },
+    {
+      "split": "train",
+      "path": "train/train_shard_004.npz",
+      "count": 100,
+      "size_mb": 49.0,
+      "sha256": "7f901b665f8b0f4a521474a379d1ad3dd93be5ae3544c2b54fadf1364a6ecd42"
+    },
+    {
+      "split": "train",
+      "path": "train/train_shard_005.npz",
+      "count": 100,
+      "size_mb": 48.66,
+      "sha256": "c3770288d841652af6f8e1668da9c1dac24882ba62f1856df5db459953e4b54d"
+    },
+    {
+      "split": "train",
+      "path": "train/train_shard_006.npz",
+      "count": 100,
+      "size_mb": 48.39,
+      "sha256": "09e015a73b0aa4f64f4ca658c202912c9bc10d0352e4ddd229bbd916532f138f"
+    },
+    {
+      "split": "train",
+      "path": "train/train_shard_007.npz",
+      "count": 100,
+      "size_mb": 48.31,
+      "sha256": "d6a00bd8a82861c754aff2f5a07432504ddb57fe86b334ffe272d0bb8d6ecd61"
+    },
+    {
+      "split": "val",
+      "path": "val/val_shard_000.npz",
+      "count": 100,
+      "size_mb": 48.8,
+      "sha256": "b9b3c3c95dc4264639b11fc17053ed9289fe02fde9ee376844cdd666abca7e8f"
+    },
+    {
+      "split": "val",
+      "path": "val/val_shard_001.npz",
+      "count": 100,
+      "size_mb": 50.43,
+      "sha256": "1409ce702dd404fb9ff3d59798d0ca862664dc493f1e649c5ff2ed52111167c5"
+    }
+  ],
+  "dual_prior_smoke_test": {
+    "scalp_rectified_flow": {
+      "steps": 30,
+      "loss_start": 1.2061,
+      "loss_end": 0.85079,
+      "loss_min": 0.85079,
+      "val_loss": 0.84279,
+      "elapsed_sec": 8.82,
+      "finite": true,
+      "decreased": true
+    },
+    "spectral_pca_vit": {
+      "steps": 30,
+      "loss_start": 0.69556,
+      "loss_end": 0.11562,
+      "loss_min": 0.10948,
+      "val_loss": 0.10743,
+      "elapsed_sec": 9.39,
+      "finite": true,
+      "decreased": true
+    }
+  },
+  "train_seed_range": [
+    100000,
+    100799
+  ],
+  "val_seed_range": [
+    500000,
+    500199
+  ]
+}

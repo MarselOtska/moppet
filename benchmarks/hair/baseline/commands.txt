@@ -1,0 +1,3 @@
+# Goal 00 Baseline Reproduction Commands (run from moppet workspace with PYTHONPATH pointing to agy-crybaby/src)
+$env:PYTHONPATH='C:\Users\Public\Documents\Github\model-workflow\agy-crybaby\src'
+C:\Users\Public\Documents\Github\model-workflow\moppet\.venv\Scripts\python.exe C:\Users\Public\Documents\Github\model-workflow\agy-crybaby\benchmarks\hair\reproduce_baseline.py --runs vela_iter5,thorbo_iter2,thorbo_v5_hair_beard,vela_iter7_gpt26 --seed 2026

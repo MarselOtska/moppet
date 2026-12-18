@@ -1,0 +1,130 @@
+{
+  "schema": "moppet.v4.a01_reproducibility_audit/1",
+  "generated_at": "2026-12-12T17:18:38+00:00",
+  "comparisons": {
+    "unseeded_c00_vs_c01_face_fitted": {
+      "glb_a": "quality\\aaa2027\\v4\\A02\\candidates\\c00_ni_v2_rebuild\\02_face\\face_fitted.glb",
+      "glb_b": "quality\\aaa2027\\v4\\A02\\candidates\\c01_ni_v2_rebuild_repeat\\02_face\\face_fitted.glb",
+      "raw_file_bytes_identical": false,
+      "structure_equal": false,
+      "structure_reasons": [
+        "mesh[0].prim[0]_pos_shape:(186730, 3)!=(186731, 3)",
+        "mesh[10]_targetNames_mismatch"
+      ],
+      "images_byte_identical": true,
+      "joints_identical": true,
+      "total_vertices": 15496,
+      "max_position_drift_mm": 16.773042,
+      "p99_position_drift_mm": 6.575951,
+      "verts_over_pos_tol": 15445,
+      "max_morph_position_drift_mm": 7.049521,
+      "max_normal_angle_deg": 178.528563,
+      "max_uv_abs_delta": 0.0,
+      "max_weight_abs_delta": 0.0,
+      "total_tangent_vertices": 15496,
+      "tangent_differing_verts": 2587,
+      "max_tangent_angle_deg": 174.74586,
+      "tangent_handedness_flips": 2,
+      "tolerances": {
+        "pos_tol_mm": 0.05,
+        "normal_tol_deg": 0.1,
+        "tangent_tol_deg": 1.5,
+        "uv_tol": 1e-06,
+        "weight_tol": 1e-05
+      },
+      "passed": false
+    },
+    "unseeded_c00_vs_c01_skin_baked": {
+      "glb_a": "quality\\aaa2027\\v4\\A02\\candidates\\c00_ni_v2_rebuild\\03_skin\\skin_baked.glb",
+      "glb_b": "quality\\aaa2027\\v4\\A02\\candidates\\c01_ni_v2_rebuild_repeat\\03_skin\\skin_baked.glb",
+      "raw_file_bytes_identical": false,
+      "structure_equal": false,
+      "structure_reasons": [
+        "mesh[0].prim[0]_pos_shape:(186730, 3)!=(186731, 3)",
+        "mesh[10]_targetNames_mismatch",
+        "mesh[11]_targetNames_mismatch",
+        "mesh[11].prim[0]_morph_count:57!=58"
+      ],
+      "images_byte_identical": false,
+      "joints_identical": false,
+      "total_vertices": 139496,
+      "max_position_drift_mm": 158.719334,
+      "p99_position_drift_mm": 128.881194,
+      "verts_over_pos_tol": 139437,
+      "max_morph_position_drift_mm": 7.049521,
+      "max_normal_angle_deg": 178.528563,
+      "max_uv_abs_delta": 0.75000001,
+      "max_weight_abs_delta": 0.54574504,
+      "total_tangent_vertices": 139496,
+      "tangent_differing_verts": 126587,
+      "max_tangent_angle_deg": 179.626748,
+      "tangent_handedness_flips": 2,
+      "tolerances": {
+        "pos_tol_mm": 0.05,
+        "normal_tol_deg": 0.1,
+        "tangent_tol_deg": 1.5,
+        "uv_tol": 1e-06,
+        "weight_tol": 1e-05
+      },
+      "passed": false
+    },
+    "deterministic_d00_vs_d01_face_fitted": {
+      "glb_a": "quality\\aaa2027\\v4\\A02\\candidates\\d00_ni_v2_deterministic\\02_face\\face_fitted.glb",
+      "glb_b": "quality\\aaa2027\\v4\\A02\\candidates\\d01_ni_v2_deterministic\\02_face\\face_fitted.glb",
+      "raw_file_bytes_identical": false,
+      "structure_equal": true,
+      "structure_reasons": [],
+      "images_byte_identical": true,
+      "joints_identical": true,
+      "total_vertices": 202224,
+      "max_position_drift_mm": 0.0,
+      "p99_position_drift_mm": 0.0,
+      "verts_over_pos_tol": 0,
+      "max_morph_position_drift_mm": 0.0,
+      "max_normal_angle_deg": 2e-06,
+      "max_uv_abs_delta": 0.0,
+      "max_weight_abs_delta": 0.0,
+      "total_tangent_vertices": 202224,
+      "tangent_differing_verts": 3,
+      "max_tangent_angle_deg": 0.007156,
+      "tangent_handedness_flips": 0,
+      "tolerances": {
+        "pos_tol_mm": 0.05,
+        "normal_tol_deg": 0.1,
+        "tangent_tol_deg": 1.5,
+        "uv_tol": 1e-06,
+        "weight_tol": 1e-05
+      },
+      "passed": true
+    },
+    "deterministic_d00_vs_d01_skin_baked": {
+      "glb_a": "quality\\aaa2027\\v4\\A02\\candidates\\d00_ni_v2_deterministic\\03_skin\\skin_baked.glb",
+      "glb_b": "quality\\aaa2027\\v4\\A02\\candidates\\d01_ni_v2_deterministic\\03_skin\\skin_baked.glb",
+      "raw_file_bytes_identical": false,
+      "structure_equal": true,
+      "structure_reasons": [],
+      "images_byte_identical": true,
+      "joints_identical": true,
+      "total_vertices": 326224,
+      "max_position_drift_mm": 0.0,
+      "p99_position_drift_mm": 0.0,
+      "verts_over_pos_tol": 0,
+      "max_morph_position_drift_mm": 0.0,
+      "max_normal_angle_deg": 2e-06,
+      "max_uv_abs_delta": 0.0,
+      "max_weight_abs_delta": 0.0,
+      "total_tangent_vertices": 326224,
+      "tangent_differing_verts": 0,
+      "max_tangent_angle_deg": 2e-06,
+      "tangent_handedness_flips": 0,
+      "tolerances": {
+        "pos_tol_mm": 0.05,
+        "normal_tol_deg": 0.1,
+        "tangent_tol_deg": 1.5,
+        "uv_tol": 1e-06,
+        "weight_tol": 1e-05
+      },
+      "passed": true
+    }
+  }
+}

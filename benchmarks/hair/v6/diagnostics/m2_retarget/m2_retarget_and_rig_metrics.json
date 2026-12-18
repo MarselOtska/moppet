@@ -1,0 +1,506 @@
+{
+  "milestone": "M2",
+  "goals": "46-50",
+  "review_status": "SELF_CHECKED",
+  "goal46_identity_roundtrip": {
+    "vela": {
+      "character_id": "identity_vela",
+      "target_n_verts": 53514,
+      "target_n_faces": 107024,
+      "topology_hash": "91cd6ace5f513f8357b252a2",
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "hairline_vs_trichion_err_mm": 2.69,
+      "src_ant_tip_dz_mm": -40.69,
+      "dst_ant_tip_dz_mm": -36.22,
+      "guide_interior_penetrations": 98
+    },
+    "rex": {
+      "character_id": "identity_rex",
+      "target_n_verts": 53514,
+      "target_n_faces": 107024,
+      "topology_hash": "91cd6ace5f513f8357b252a2",
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "hairline_vs_trichion_err_mm": 1.46,
+      "src_ant_tip_dz_mm": 30.67,
+      "dst_ant_tip_dz_mm": 31.42,
+      "guide_interior_penetrations": 0
+    },
+    "non_humanoid_rejected": true
+  },
+  "goal47_hero_swaps_cycles": {
+    "bob_on_rex": {
+      "character_id": "swap_bob_on_rex",
+      "target_n_verts": 53514,
+      "target_n_faces": 107024,
+      "topology_hash": "91cd6ace5f513f8357b252a2",
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "hairline_vs_trichion_err_mm": 1.39,
+      "src_ant_tip_dz_mm": -40.69,
+      "dst_ant_tip_dz_mm": -36.41,
+      "guide_interior_penetrations": 83
+    },
+    "spiky_on_vela": {
+      "character_id": "swap_spk_on_vela",
+      "target_n_verts": 53514,
+      "target_n_faces": 107024,
+      "topology_hash": "91cd6ace5f513f8357b252a2",
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "hairline_vs_trichion_err_mm": 5.55,
+      "src_ant_tip_dz_mm": 30.67,
+      "dst_ant_tip_dz_mm": 31.45,
+      "guide_interior_penetrations": 6
+    }
+  },
+  "goal48_independent_skin_rig": [
+    {
+      "pose": "rest",
+      "scalp_swap": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 3e-05,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      },
+      "beard_independent": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 2e-05,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      }
+    },
+    {
+      "pose": "head_turn_36",
+      "scalp_swap": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00037,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      },
+      "beard_independent": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00352,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      }
+    },
+    {
+      "pose": "head_pitch_down",
+      "scalp_swap": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00032,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      },
+      "beard_independent": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00508,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      }
+    },
+    {
+      "pose": "jaw_open_26",
+      "scalp_swap": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00041,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      },
+      "beard_independent": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00437,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      }
+    },
+    {
+      "pose": "smile_cheek",
+      "scalp_swap": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00031,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      },
+      "beard_independent": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00374,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      }
+    },
+    {
+      "pose": "combined_extreme",
+      "scalp_swap": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00039,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      },
+      "beard_independent": {
+        "independent_root_err_max_mm": 0.0,
+        "length_drift_max_pct": 0.00419,
+        "min_frame_det": 1.0,
+        "n_degenerate_frames": 0
+      }
+    }
+  ],
+  "goal49_12heads_4topos_summary": {
+    "n_real_production_heads": 12,
+    "n_distinct_topologies": 10,
+    "n_total_transfers": 24,
+    "max_root_error_mm": 0.0,
+    "max_p95_length_error_pct": 0.0,
+    "max_guide_penetrations": 189,
+    "rows": [
+      {
+        "head": "H01_Vela_TopoA_53K",
+        "topo_mode": "native",
+        "bob": {
+          "character_id": "H01_Vela_TopoA_53K_bob",
+          "target_n_verts": 53514,
+          "target_n_faces": 107024,
+          "topology_hash": "91cd6ace5f513f8357b252a2",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 2.69,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -36.22,
+          "guide_interior_penetrations": 98
+        },
+        "spiky": {
+          "character_id": "H01_Vela_TopoA_53K_spiky",
+          "target_n_verts": 53514,
+          "target_n_faces": 107024,
+          "topology_hash": "91cd6ace5f513f8357b252a2",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 5.55,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 31.45,
+          "guide_interior_penetrations": 6
+        }
+      },
+      {
+        "head": "H02_Rex_TopoA_53K",
+        "topo_mode": "native",
+        "bob": {
+          "character_id": "H02_Rex_TopoA_53K_bob",
+          "target_n_verts": 53514,
+          "target_n_faces": 107024,
+          "topology_hash": "91cd6ace5f513f8357b252a2",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 1.39,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -36.41,
+          "guide_interior_penetrations": 83
+        },
+        "spiky": {
+          "character_id": "H02_Rex_TopoA_53K_spiky",
+          "target_n_verts": 53514,
+          "target_n_faces": 107024,
+          "topology_hash": "91cd6ace5f513f8357b252a2",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 1.46,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 31.42,
+          "guide_interior_penetrations": 0
+        }
+      },
+      {
+        "head": "H03_A2001_TopoB_Dec15K",
+        "topo_mode": "topoB_decimate_collapse",
+        "bob": {
+          "character_id": "H03_A2001_TopoB_Dec15K_bob",
+          "target_n_verts": 14985,
+          "target_n_faces": 29966,
+          "topology_hash": "1f29e856df924be2f486bd4e",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 15.84,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -31.22,
+          "guide_interior_penetrations": 132
+        },
+        "spiky": {
+          "character_id": "H03_A2001_TopoB_Dec15K_spiky",
+          "target_n_verts": 14985,
+          "target_n_faces": 29966,
+          "topology_hash": "1f29e856df924be2f486bd4e",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 18.99,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 33.33,
+          "guide_interior_penetrations": 6
+        }
+      },
+      {
+        "head": "H04_A2002_TopoC_VoxRem",
+        "topo_mode": "topoC_voxel_remesh",
+        "bob": {
+          "character_id": "H04_A2002_TopoC_VoxRem_bob",
+          "target_n_verts": 80518,
+          "target_n_faces": 161032,
+          "topology_hash": "72640e5c1d279cc040efcd6f",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 15.39,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -35.06,
+          "guide_interior_penetrations": 0
+        },
+        "spiky": {
+          "character_id": "H04_A2002_TopoC_VoxRem_spiky",
+          "target_n_verts": 80518,
+          "target_n_faces": 161032,
+          "topology_hash": "72640e5c1d279cc040efcd6f",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 15.26,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 31.87,
+          "guide_interior_penetrations": 0
+        }
+      },
+      {
+        "head": "H05_A2003_TopoD_Tri24K",
+        "topo_mode": "topoD_unsubdiv_tri",
+        "bob": {
+          "character_id": "H05_A2003_TopoD_Tri24K_bob",
+          "target_n_verts": 24082,
+          "target_n_faces": 48160,
+          "topology_hash": "cc9af9533eda9cb0a2f1a4e6",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 23.98,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -28.47,
+          "guide_interior_penetrations": 130
+        },
+        "spiky": {
+          "character_id": "H05_A2003_TopoD_Tri24K_spiky",
+          "target_n_verts": 24082,
+          "target_n_faces": 48160,
+          "topology_hash": "cc9af9533eda9cb0a2f1a4e6",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 22.83,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 35.9,
+          "guide_interior_penetrations": 11
+        }
+      },
+      {
+        "head": "H06_A2004_TopoB_Dec15K",
+        "topo_mode": "topoB_decimate_collapse",
+        "bob": {
+          "character_id": "H06_A2004_TopoB_Dec15K_bob",
+          "target_n_verts": 14985,
+          "target_n_faces": 29966,
+          "topology_hash": "bf3ce2ad37b29f61b68afee9",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 8.92,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -36.54,
+          "guide_interior_penetrations": 189
+        },
+        "spiky": {
+          "character_id": "H06_A2004_TopoB_Dec15K_spiky",
+          "target_n_verts": 14985,
+          "target_n_faces": 29966,
+          "topology_hash": "bf3ce2ad37b29f61b68afee9",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 9.24,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 30.18,
+          "guide_interior_penetrations": 15
+        }
+      },
+      {
+        "head": "H07_A2005_TopoC_VoxRem",
+        "topo_mode": "topoC_voxel_remesh",
+        "bob": {
+          "character_id": "H07_A2005_TopoC_VoxRem_bob",
+          "target_n_verts": 80592,
+          "target_n_faces": 161180,
+          "topology_hash": "36b5c2d412b4ecca015f58a9",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 13.43,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -34.14,
+          "guide_interior_penetrations": 0
+        },
+        "spiky": {
+          "character_id": "H07_A2005_TopoC_VoxRem_spiky",
+          "target_n_verts": 80592,
+          "target_n_faces": 161180,
+          "topology_hash": "36b5c2d412b4ecca015f58a9",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 18.87,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 31.44,
+          "guide_interior_penetrations": 0
+        }
+      },
+      {
+        "head": "H08_REF1001_TopoD_Tri24K",
+        "topo_mode": "topoD_unsubdiv_tri",
+        "bob": {
+          "character_id": "H08_REF1001_TopoD_Tri24K_bob",
+          "target_n_verts": 24082,
+          "target_n_faces": 48160,
+          "topology_hash": "29597db17e5e8e87e31ff38e",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 15.71,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -37.69,
+          "guide_interior_penetrations": 74
+        },
+        "spiky": {
+          "character_id": "H08_REF1001_TopoD_Tri24K_spiky",
+          "target_n_verts": 24082,
+          "target_n_faces": 48160,
+          "topology_hash": "29597db17e5e8e87e31ff38e",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 16.47,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 30.83,
+          "guide_interior_penetrations": 21
+        }
+      },
+      {
+        "head": "H09_REF1002_TopoA_53K",
+        "topo_mode": "native",
+        "bob": {
+          "character_id": "H09_REF1002_TopoA_53K_bob",
+          "target_n_verts": 53514,
+          "target_n_faces": 107024,
+          "topology_hash": "91cd6ace5f513f8357b252a2",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 5.31,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -38.64,
+          "guide_interior_penetrations": 94
+        },
+        "spiky": {
+          "character_id": "H09_REF1002_TopoA_53K_spiky",
+          "target_n_verts": 53514,
+          "target_n_faces": 107024,
+          "topology_hash": "91cd6ace5f513f8357b252a2",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 0.58,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 30.55,
+          "guide_interior_penetrations": 1
+        }
+      },
+      {
+        "head": "H10_REF1003_TopoB_Dec15K",
+        "topo_mode": "topoB_decimate_collapse",
+        "bob": {
+          "character_id": "H10_REF1003_TopoB_Dec15K_bob",
+          "target_n_verts": 14985,
+          "target_n_faces": 29966,
+          "topology_hash": "7ba0ea16a9ccc367a829bc39",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 12.79,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -37.46,
+          "guide_interior_penetrations": 162
+        },
+        "spiky": {
+          "character_id": "H10_REF1003_TopoB_Dec15K_spiky",
+          "target_n_verts": 14985,
+          "target_n_faces": 29966,
+          "topology_hash": "7ba0ea16a9ccc367a829bc39",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 11.77,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 30.15,
+          "guide_interior_penetrations": 2
+        }
+      },
+      {
+        "head": "H11_Thessk_TopoC_VoxRem",
+        "topo_mode": "topoC_voxel_remesh",
+        "bob": {
+          "character_id": "H11_Thessk_TopoC_VoxRem_bob",
+          "target_n_verts": 83084,
+          "target_n_faces": 166164,
+          "topology_hash": "d479bc70f1f7a0b72cff8a80",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 26.31,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -40.45,
+          "guide_interior_penetrations": 0
+        },
+        "spiky": {
+          "character_id": "H11_Thessk_TopoC_VoxRem_spiky",
+          "target_n_verts": 83084,
+          "target_n_faces": 166164,
+          "topology_hash": "d479bc70f1f7a0b72cff8a80",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 22.95,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 34.08,
+          "guide_interior_penetrations": 3
+        }
+      },
+      {
+        "head": "H12_BareC1_TopoD_Tri24K",
+        "topo_mode": "topoD_unsubdiv_tri",
+        "bob": {
+          "character_id": "H12_BareC1_TopoD_Tri24K_bob",
+          "target_n_verts": 24082,
+          "target_n_faces": 48160,
+          "topology_hash": "07b68bc8c813ec70009470ec",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 13.38,
+          "src_ant_tip_dz_mm": -40.69,
+          "dst_ant_tip_dz_mm": -34.52,
+          "guide_interior_penetrations": 2
+        },
+        "spiky": {
+          "character_id": "H12_BareC1_TopoD_Tri24K_spiky",
+          "target_n_verts": 24082,
+          "target_n_faces": 48160,
+          "topology_hash": "07b68bc8c813ec70009470ec",
+          "max_root_error_mm": 0.0,
+          "p95_length_error_pct": 0.0,
+          "hairline_vs_trichion_err_mm": 12.19,
+          "src_ant_tip_dz_mm": 30.67,
+          "dst_ant_tip_dz_mm": 32.45,
+          "guide_interior_penetrations": 4
+        }
+      }
+    ]
+  },
+  "goal50_autonomous_closed_loop": {
+    "defect_class": "peaked_crown_horn",
+    "crown_q98_before": 1.5933,
+    "crown_q98_after": 1.4234,
+    "rejected_candidate_rolled_back": true,
+    "accepted_op": "op_smooth_crown_arch",
+    "root_drift_mm": 0.0,
+    "improved": true
+  },
+  "elapsed_s": 51.8
+}

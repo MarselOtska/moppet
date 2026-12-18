@@ -1,0 +1,380 @@
+{
+  "generated_at": "2026-12-11T22:42:53+00:00",
+  "pipeline_fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+  "cohort": "cc0_gt_final_unseen_stratified_fitzpatrick_I_to_VI",
+  "rex_thorbo_excluded_from_unseen": true,
+  "submitted_count": 6,
+  "passed_count": 6,
+  "failed_count": 0,
+  "automated_acceptance_rate": 1.0,
+  "clean_shaven_zero_beard_rate": 1.0,
+  "refsheet_assembly_rate": 1.0,
+  "gt_surface_error_summary_mm": {
+    "mean_of_medians": 0.584,
+    "worst_median": 0.631,
+    "mean_of_p95s": 2.423,
+    "worst_p95": 3.01
+  },
+  "total_elapsed_s": 3141.11,
+  "human_blind_review_status": "BLOCKED_EXTERNAL_3_REVIEWER_PANEL_REQUIRED",
+  "weighted_visual_score": null,
+  "visual_score_p10": null,
+  "reference_comparison_rate": null,
+  "subjects": [
+    {
+      "subject_id": "unseen_001",
+      "demographics": {
+        "fitzpatrick": 1,
+        "age_years": 24,
+        "gender_param": 0.0,
+        "skin_tone_factor": 0.02
+      },
+      "elapsed_s": 258.98,
+      "passed": true,
+      "qa_passed": true,
+      "refsheet_assembled": true,
+      "refsheet_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\r09_unseen_r2027\\r09_unseen_001\\refsheet\\refsheet.png",
+      "gt_surface_error": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13283,
+        "gt_visible_verts": 3330,
+        "median_mm": 0.5387,
+        "p95_mm": 2.2173,
+        "mean_mm": 0.7788,
+        "coverage_le_2mm_pct": 92.67,
+        "coverage_le_4mm_pct": 97.9,
+        "passed_g02_gate": true
+      },
+      "gt_gate_passed": true,
+      "facial_hair": {
+        "detected": false,
+        "core_beard_coverage": 0.0313,
+        "core_texture_std": 0.00269,
+        "clean_cheek_std": 0.00257,
+        "clean_cheek_lum": 0.688
+      },
+      "clean_shaven_non_imposition_ok": true,
+      "blink_gap_mm": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "oral_teeth_bleed_verts": 0,
+      "visual_defects_maps": {
+        "zone": {
+          "check": "zone_mask_alignment",
+          "passed": true,
+          "u_centroid": 0.3749,
+          "expected_u_center": 0.375,
+          "u_error": 0.0001,
+          "right_tile_leak_frac": 0.0
+        },
+        "albedo_roughness": {
+          "check": "albedo_neck_eye_roughness",
+          "passed": true,
+          "eye_baked_black_frac": 0.0,
+          "neck_lower_over_submental_freq_ratio": 0.402,
+          "face_roughness_p01": 0.4549,
+          "face_roughness_below_036_frac": 0.0
+        }
+      }
+    },
+    {
+      "subject_id": "unseen_002",
+      "demographics": {
+        "fitzpatrick": 2,
+        "age_years": 46,
+        "gender_param": 0.8,
+        "skin_tone_factor": 0.2238
+      },
+      "elapsed_s": 430.82,
+      "passed": true,
+      "qa_passed": true,
+      "refsheet_assembled": true,
+      "refsheet_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\r09_unseen_r2027\\r09_unseen_002\\refsheet\\refsheet.png",
+      "gt_surface_error": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13292,
+        "gt_visible_verts": 3330,
+        "median_mm": 0.603,
+        "p95_mm": 2.1328,
+        "mean_mm": 0.7941,
+        "coverage_le_2mm_pct": 94.38,
+        "coverage_le_4mm_pct": 98.35,
+        "passed_g02_gate": true
+      },
+      "gt_gate_passed": true,
+      "facial_hair": {
+        "detected": false,
+        "core_beard_coverage": 0.0224,
+        "core_texture_std": 0.00282,
+        "clean_cheek_std": 0.00268,
+        "clean_cheek_lum": 0.6586
+      },
+      "clean_shaven_non_imposition_ok": true,
+      "blink_gap_mm": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "oral_teeth_bleed_verts": 0,
+      "visual_defects_maps": {
+        "zone": {
+          "check": "zone_mask_alignment",
+          "passed": true,
+          "u_centroid": 0.3749,
+          "expected_u_center": 0.375,
+          "u_error": 0.0001,
+          "right_tile_leak_frac": 0.0
+        },
+        "albedo_roughness": {
+          "check": "albedo_neck_eye_roughness",
+          "passed": true,
+          "eye_baked_black_frac": 0.0,
+          "neck_lower_over_submental_freq_ratio": 0.438,
+          "face_roughness_p01": 0.4549,
+          "face_roughness_below_036_frac": 0.0
+        }
+      }
+    },
+    {
+      "subject_id": "unseen_003",
+      "demographics": {
+        "fitzpatrick": 3,
+        "age_years": 68,
+        "gender_param": 1.0,
+        "skin_tone_factor": 0.3654
+      },
+      "elapsed_s": 1017.8,
+      "passed": true,
+      "qa_passed": true,
+      "refsheet_assembled": true,
+      "refsheet_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\r09_unseen_r2027\\r09_unseen_003\\refsheet\\refsheet.png",
+      "gt_surface_error": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13275,
+        "gt_visible_verts": 3338,
+        "median_mm": 0.5532,
+        "p95_mm": 3.0103,
+        "mean_mm": 0.8785,
+        "coverage_le_2mm_pct": 90.5,
+        "coverage_le_4mm_pct": 97.48,
+        "passed_g02_gate": true
+      },
+      "gt_gate_passed": true,
+      "facial_hair": {
+        "detected": false,
+        "core_beard_coverage": 0.0402,
+        "core_texture_std": 0.0029,
+        "clean_cheek_std": 0.00274,
+        "clean_cheek_lum": 0.6173
+      },
+      "clean_shaven_non_imposition_ok": true,
+      "blink_gap_mm": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "oral_teeth_bleed_verts": 0,
+      "visual_defects_maps": {
+        "zone": {
+          "check": "zone_mask_alignment",
+          "passed": true,
+          "u_centroid": 0.375,
+          "expected_u_center": 0.375,
+          "u_error": 0.0,
+          "right_tile_leak_frac": 0.0
+        },
+        "albedo_roughness": {
+          "check": "albedo_neck_eye_roughness",
+          "passed": true,
+          "eye_baked_black_frac": 0.0,
+          "neck_lower_over_submental_freq_ratio": 0.375,
+          "face_roughness_p01": 0.4549,
+          "face_roughness_below_036_frac": 0.0
+        }
+      }
+    },
+    {
+      "subject_id": "unseen_004",
+      "demographics": {
+        "fitzpatrick": 4,
+        "age_years": 34,
+        "gender_param": 0.5,
+        "skin_tone_factor": 0.6678
+      },
+      "elapsed_s": 228.94,
+      "passed": true,
+      "qa_passed": true,
+      "refsheet_assembled": true,
+      "refsheet_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\r09_unseen_r2027\\r09_unseen_004\\refsheet\\refsheet.png",
+      "gt_surface_error": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13214,
+        "gt_visible_verts": 3330,
+        "median_mm": 0.5694,
+        "p95_mm": 2.0587,
+        "mean_mm": 0.7874,
+        "coverage_le_2mm_pct": 93.54,
+        "coverage_le_4mm_pct": 97.66,
+        "passed_g02_gate": true
+      },
+      "gt_gate_passed": true,
+      "facial_hair": {
+        "detected": false,
+        "core_beard_coverage": 0.0329,
+        "core_texture_std": 0.00288,
+        "clean_cheek_std": 0.0032,
+        "clean_cheek_lum": 0.4917
+      },
+      "clean_shaven_non_imposition_ok": true,
+      "blink_gap_mm": {
+        "left": 0.0,
+        "right": 0.005
+      },
+      "oral_teeth_bleed_verts": 0,
+      "visual_defects_maps": {
+        "zone": {
+          "check": "zone_mask_alignment",
+          "passed": true,
+          "u_centroid": 0.3749,
+          "expected_u_center": 0.375,
+          "u_error": 0.0001,
+          "right_tile_leak_frac": 0.0
+        },
+        "albedo_roughness": {
+          "check": "albedo_neck_eye_roughness",
+          "passed": true,
+          "eye_baked_black_frac": 0.0,
+          "neck_lower_over_submental_freq_ratio": 0.499,
+          "face_roughness_p01": 0.4549,
+          "face_roughness_below_036_frac": 0.0
+        }
+      }
+    },
+    {
+      "subject_id": "unseen_005",
+      "demographics": {
+        "fitzpatrick": 5,
+        "age_years": 58,
+        "gender_param": 0.2,
+        "skin_tone_factor": 0.7826
+      },
+      "elapsed_s": 328.19,
+      "passed": true,
+      "qa_passed": true,
+      "refsheet_assembled": true,
+      "refsheet_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\r09_unseen_r2027\\r09_unseen_005\\refsheet\\refsheet.png",
+      "gt_surface_error": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13223,
+        "gt_visible_verts": 3337,
+        "median_mm": 0.6112,
+        "p95_mm": 2.3545,
+        "mean_mm": 0.8551,
+        "coverage_le_2mm_pct": 91.04,
+        "coverage_le_4mm_pct": 97.57,
+        "passed_g02_gate": true
+      },
+      "gt_gate_passed": true,
+      "facial_hair": {
+        "detected": false,
+        "core_beard_coverage": 0.0194,
+        "core_texture_std": 0.00279,
+        "clean_cheek_std": 0.00319,
+        "clean_cheek_lum": 0.4386
+      },
+      "clean_shaven_non_imposition_ok": true,
+      "blink_gap_mm": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "oral_teeth_bleed_verts": 0,
+      "visual_defects_maps": {
+        "zone": {
+          "check": "zone_mask_alignment",
+          "passed": true,
+          "u_centroid": 0.3749,
+          "expected_u_center": 0.375,
+          "u_error": 0.0001,
+          "right_tile_leak_frac": 0.0
+        },
+        "albedo_roughness": {
+          "check": "albedo_neck_eye_roughness",
+          "passed": true,
+          "eye_baked_black_frac": 0.0,
+          "neck_lower_over_submental_freq_ratio": 0.548,
+          "face_roughness_p01": 0.4549,
+          "face_roughness_below_036_frac": 0.0
+        }
+      }
+    },
+    {
+      "subject_id": "unseen_006",
+      "demographics": {
+        "fitzpatrick": 6,
+        "age_years": 24,
+        "gender_param": 0.0,
+        "skin_tone_factor": 0.98
+      },
+      "elapsed_s": 876.09,
+      "passed": true,
+      "qa_passed": true,
+      "refsheet_assembled": true,
+      "refsheet_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\r09_unseen_r2027\\r09_unseen_006\\refsheet\\refsheet.png",
+      "gt_surface_error": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13212,
+        "gt_visible_verts": 3330,
+        "median_mm": 0.6312,
+        "p95_mm": 2.7653,
+        "mean_mm": 0.9101,
+        "coverage_le_2mm_pct": 90.63,
+        "coverage_le_4mm_pct": 97.33,
+        "passed_g02_gate": true
+      },
+      "gt_gate_passed": true,
+      "facial_hair": {
+        "detected": false,
+        "core_beard_coverage": 0.0,
+        "core_texture_std": 0.00289,
+        "clean_cheek_std": 0.00358,
+        "clean_cheek_lum": 0.256
+      },
+      "clean_shaven_non_imposition_ok": true,
+      "blink_gap_mm": {
+        "left": 0.029,
+        "right": 0.414
+      },
+      "oral_teeth_bleed_verts": 0,
+      "visual_defects_maps": {
+        "zone": {
+          "check": "zone_mask_alignment",
+          "passed": true,
+          "u_centroid": 0.3749,
+          "expected_u_center": 0.375,
+          "u_error": 0.0001,
+          "right_tile_leak_frac": 0.0
+        },
+        "albedo_roughness": {
+          "check": "albedo_neck_eye_roughness",
+          "passed": true,
+          "eye_baked_black_frac": 0.0,
+          "neck_lower_over_submental_freq_ratio": 0.598,
+          "face_roughness_p01": 0.4549,
+          "face_roughness_below_036_frac": 0.0
+        }
+      }
+    }
+  ],
+  "evaluated_skin_only_gt_at": "2026-12-11T22:43:51+00:00"
+}

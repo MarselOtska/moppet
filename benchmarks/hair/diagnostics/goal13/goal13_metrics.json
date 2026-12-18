@@ -1,0 +1,181 @@
+{
+  "goal": "13",
+  "gate_pass": true,
+  "static_audit": {
+    "character_name_branches": [],
+    "p5_cc_by_nc_sa_hits": [],
+    "sealed_leakage_hits": [],
+    "root_cap_pass7_isolated": true,
+    "p1_to_p8_transparently_documented": true,
+    "escalated_legacy_provenance_items": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P6",
+      "P7",
+      "P8"
+    ],
+    "resolved_provenance_items": [
+      "P5"
+    ],
+    "source_digest": {
+      "tree_sha256": "960197da292b66e0f5e3e6c19bd16c6e9dbdecddbaa36ff9b75dde96fd6b1779",
+      "n_files": 45,
+      "files": {
+        "src/moppet/hair/__init__.py": "3638f7a3a8da557bb703631d7984445a460676899dc02502197d067da6392257",
+        "src/moppet/hair/admm_cosserat_rod.py": "fafd984562fe7849c3df245f52dc99f1aa63513e258743a09a6c8dbbddbef263",
+        "src/moppet/hair/benchmark_cli.py": "94e5a010535b820eb59e41c7be00c5251c5d3fd48969351ebbbbd0170df82097",
+        "src/moppet/hair/bspline_backbone.py": "186d806674c5728c1f4f93c6877253a9883c590bc58055e7ecc38fd4da6cc65e",
+        "src/moppet/hair/canonical_scalp.py": "e978327da97ec32076c183eca7ca7b5d9b25fed0d2dc1b6d8f37cb72a37f62a0",
+        "src/moppet/hair/eval_metrics.py": "4b12d22c48c599d933110ce03cebacdf7f61f42f17de1d5d4080d3aea4b4da61",
+        "src/moppet/hair/facial_hair.py": "88aa05bffe5f842fee9359d8a701642e2b7412b4759d5b35e76156ef067999ab",
+        "src/moppet/hair/gaussian_hair.py": "649b89b76d49536d685ea4f8d9fe869aa4c2965b54a2184c897beea835de9323",
+        "src/moppet/hair/gaussian_hair_cuda.cu": "b8b1f28d9f3c465f9c1de8f235e7346c00cfb0cdd475d841816707e620af8724",
+        "src/moppet/hair/hair_engine_v3.py": "d12fc38c46ca92fad9dd03b6f1a0313bc3376c94ead846eda7a62789d4e58afc",
+        "src/moppet/hair/hair_mesh.py": "19de4f4d64d7de8e732bdd1eeb34533fadda46494ed1b72984ca6ad65e2f5001",
+        "src/moppet/hair/hybrid_coupling.py": "c88e9f51fbd609493425f2fbe7fc84df7992c4736181c6b134c50d79a9486210",
+        "src/moppet/hair/intrinsic_pigment.py": "967c7923256523d4496265b7019c57a4c709d25aef53b500862b5c9a8b9b0c49",
+        "src/moppet/hair/length_matrix_comb.py": "af32833b963b65635ae42bb8fd673bee84f1eeb4b0fb42ed920d8ad7c6a87083",
+        "src/moppet/hair/motion_micro_model.py": "df6deaf6ed180726fb135844fc5ede3bc59fdddc2b3beba9c6c0405b0850e0f1",
+        "src/moppet/hair/motion_v2.py": "e20854fbbc83aceae636637896b771b9001d2605c0895a814024a789f6c3c4f3",
+        "src/moppet/hair/physics_teacher.py": "17268659682977cc0e37f55fb778cb870ec77227b2e26ade01f07257d59a8a1b",
+        "src/moppet/hair/procedural_corpus.py": "4a06dd31b6d7b7a7b8034f769bbfb633207b84412c8558a8047c69e78a24799a",
+        "src/moppet/hair/reference_sculpt.py": "b3e8f3b2744c7f56b442d61d6c6eb7717000d30580bc46643b42c6ac690f00c8",
+        "src/moppet/hair/scalp_rectified_flow.py": "3704e958775808dca70a430ed5382f0ecc21670c928c59866b20451b98514cac",
+        "src/moppet/hair/shade_micro_model.py": "c8de0d74dd7603691d4bdaab3b88ff1c3fb2df628e1ee3369a3afc29542fd536",
+        "src/moppet/hair/spectral_pca_prior.py": "ef04c6c7cde8d356ef6d9c1c641c0d9687e9ff365a175caf0b88f05362127bf4",
+        "blender/apply_face_fit.py": "3585d2a127d04c64da8b846fb1a35ada539eecb4fb925c8370f9380f552a859e",
+        "blender/apply_hair.py": "fe00bfa27814069b1e20c3337d1730a3b2d9c4b841749699f67cc17d2bccd3b6",
+        "blender/apply_hair_3dgstrands.py": "0f729f07403cf4e5ed90792ed2efaa2e08ce99fd7b5701d4ad344ffe11baf4a9",
+        "blender/apply_skin_pbr.py": "0f713b003e3f747c72f75159263c07f78f215ee1d45917832b3f19e2c4f0f993",
+        "blender/build_base_hd.py": "d038c37612cbd1df4220c69841aa5625663decd81d72ccb837011018e3f07cb3",
+        "blender/build_eyes_hd.py": "33fedc4039e985bceb6e6a59ba58f983125e380d904839816540a9ed0e5b0259",
+        "blender/build_lashes_brows.py": "fec18ae52a73b66de9c19af314362fb14de8f5b6c4d66ea30c19bd0f9dc8dac7",
+        "blender/build_vitruvian_cc0.py": "c2cfe62209de0a89e30748235a9723b4e6517626a05a96fe21d7fcc2c8451b50",
+        "blender/export_groom_abc.py": "9226e608865e48979f56eac32d2444f9b75c755c36bcf10ec747ad6e53b4e60a",
+        "blender/generate_cc0_cohort.py": "835b03ea312a3ed166092a736a4efbbd72a8aaf133f7dfc6fd79d8f3f30a53d1",
+        "blender/mesh_hygiene.py": "b30bf1fc0a4f54fc0533a2a28487260b926a264b74cc2a0bd53eeaa301855b20",
+        "blender/pose_arms.py": "42cfadcc7ab80300e98e1953f0791ddf653c739a3b48cf6795024ea37f8831e0",
+        "blender/render_aaa2027_suite.py": "213ee2f5fbd8a35941658fcaf1948561252a57374a4f986756003816ec4bebb0",
+        "blender/render_eval_views.py": "1bdd2f5e9e155a23acef216a1f93ffaccff162a3e678a188f17b5f586f324acc",
+        "blender/render_neutral_head.py": "40f0f5bc871c378e5ab9eae288a01eda0c38142c3bc9d742d0473941510d9370",
+        "blender/render_passes.py": "297a71695150e02c1367541b5f4604d35c2016e7aed29576b0c064d0c50fbf84",
+        "blender/render_studio_bald.py": "62c8aa4f21b1b535668c4d44b31f0a22cef40b0e79a22ec0ebdff8659add820f",
+        "blender/render_studio_bare_cams.py": "e72864e0cf06c23dadf9576dfef318892c9933a81450a5d99ecc4573138c8ac6",
+        "blender/render_studio_hair_cycles.py": "1e5169b91e1ad0c94b70dd611182c1f97aa8eeb21ab53053f8c71b7eb05f2f99",
+        "blender/render_synthetic_hair_bundle_study.py": "c64eb0e2fb99990d0316ba61e0a8ac9a0a426979842bcb4ebfaf828c79a6d8cd",
+        "blender/render_target_glb_front.py": "0960a185514c6a548329d2768ae746adb64e564e6d99a1744f369ded6e60b5a7",
+        "blender/render_turntable.py": "0b2bbbfde33b3959b503aa9f9bb4483a6985165e9e7fa4b9612c1a2e8dd80b6d",
+        "blender/rom_pose_eval.py": "6b86d7f55fbf7bed9eb50977bcd94ef1fbcf3cef09524c83884097392e213183"
+      }
+    }
+  },
+  "ruff_syntax_clean": true,
+  "reproduced_baseline_vs_candidate": {
+    "vela": {
+      "03-01-front-head": {
+        "baseline_goal00": {
+          "hair_iou": 0.824,
+          "skin_bleed_pct": 0.19,
+          "boundary_f1_4px_v2": 0.806,
+          "de00_med": 6.806
+        },
+        "candidate_goal10_12": {
+          "hair_iou": 0.7046,
+          "skin_bleed_pct": 0.814,
+          "boundary_f1_4px_v2": 0.6786,
+          "de00_med": 7.323
+        }
+      },
+      "03-04-3-quartes-back-head": {
+        "baseline_goal00": {
+          "hair_iou": 0.7602,
+          "skin_bleed_pct": 67.152,
+          "boundary_f1_4px_v2": 0.2518,
+          "de00_med": 5.886
+        },
+        "candidate_goal10_12": {
+          "hair_iou": 0.8507,
+          "skin_bleed_pct": 60.707,
+          "boundary_f1_4px_v2": 0.4597,
+          "de00_med": 8.056
+        }
+      }
+    },
+    "thorbo": {
+      "03-01-head-front": {
+        "baseline_goal00": {
+          "hair_iou": 0.8439,
+          "skin_bleed_pct": 0.029,
+          "boundary_f1_4px_v2": 0.904,
+          "de00_med": 6.935
+        },
+        "candidate_goal10_12": {
+          "hair_iou": 0.8336,
+          "skin_bleed_pct": 0.3,
+          "boundary_f1_4px_v2": 0.9252,
+          "de00_med": 5.679
+        }
+      },
+      "03-04-head-3quarter-back": {
+        "baseline_goal00": {
+          "hair_iou": 0.8134,
+          "skin_bleed_pct": 9.07,
+          "boundary_f1_4px_v2": 0.6445,
+          "de00_med": 7.733
+        },
+        "candidate_goal10_12": {
+          "hair_iou": 0.8466,
+          "skin_bleed_pct": 10.239,
+          "boundary_f1_4px_v2": 0.7843,
+          "de00_med": 6.542
+        }
+      }
+    }
+  },
+  "adversarial_lfo_challenges": {
+    "checkpoint_exists": true,
+    "cases": {
+      "lfo_shag_mullet": {
+        "family": "val_shag_mullet",
+        "seed": 513001,
+        "mean_3d_err_mm": 37.8,
+        "hidden_3d_err_mm": 41.2,
+        "p90_3d_err_mm": 83.46,
+        "root_err_mm": 0.0,
+        "nan_or_inf": false
+      },
+      "lfo_pixie_asymmetric": {
+        "family": "val_pixie_asymmetric",
+        "seed": 513002,
+        "mean_3d_err_mm": 12.24,
+        "hidden_3d_err_mm": 18.77,
+        "p90_3d_err_mm": 29.8,
+        "root_err_mm": 0.0,
+        "nan_or_inf": false
+      },
+      "lfo_spiral_ringlets": {
+        "family": "val_spiral_ringlets",
+        "seed": 513003,
+        "mean_3d_err_mm": 23.13,
+        "hidden_3d_err_mm": 31.97,
+        "p90_3d_err_mm": 39.24,
+        "root_err_mm": 0.0,
+        "nan_or_inf": false
+      },
+      "lfo_high_volume_blowout": {
+        "family": "val_high_volume_blowout",
+        "seed": 513004,
+        "mean_3d_err_mm": 16.88,
+        "hidden_3d_err_mm": 19.14,
+        "p90_3d_err_mm": 31.41,
+        "root_err_mm": 0.0,
+        "nan_or_inf": false
+      }
+    }
+  },
+  "blinded_ab_sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\diagnostics\\goal13\\goal13_blinded_ab_sheet.png",
+  "worst_view_overlays": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\diagnostics\\goal13\\goal13_worst_view_overlays.png",
+  "elapsed_s": 3.28
+}

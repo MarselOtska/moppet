@@ -1,0 +1,274 @@
+{
+  "schema_version": "next-iteration.refs.v1",
+  "frozen_at": "2026-12-11T23:23:02.044128+00:00",
+  "hierarchy_rule": "I01-I11 original identity references strictly override S01-S06 synthetic illustrations. Development identity (Rex Thorbo) is NEVER counted as unseen.",
+  "independent_benchmark_library_status": "BLOCKED_EXTERNAL_LICENSED_AAA_REFERENCES_NOT_SUPPLIED",
+  "references": [
+    {
+      "id": "I01",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\01-master-headshot.png",
+      "exists": true,
+      "role": "identity_conditioning",
+      "use": "Master identity, skin tone, appearance (overrides synthetic)",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        896,
+        1120
+      ],
+      "sha256": "52f0c1de01dd9d3c1c98625da30fdacf28600e835911849ea31e4c4c728afc96"
+    },
+    {
+      "id": "I02",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\03-01-head-front.png",
+      "exists": true,
+      "role": "identity_conditioning",
+      "use": "Front landmarks, blue-gray eyes, proportions",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "3f73607892e58152c3b04336bc3e39c7312e5c81bf332b517c98234576dcc538"
+    },
+    {
+      "id": "I03",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\03-02-head-45-degree.png",
+      "exists": true,
+      "role": "identity_conditioning",
+      "use": "Three-quarter anatomy, salt-and-pepper beard, cheek structure",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "f27d0b7a65ad669e7c05539b8d49d0297be35d7b149a1ecfd8a3ea71b9105c86"
+    },
+    {
+      "id": "I04",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\03-03-head-profile.png",
+      "exists": true,
+      "role": "identity_conditioning",
+      "use": "Profile silhouette, ear helix/concha, jaw, SCM/neck",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "dd45af31d76bd61897821e5bab40aeae8feb1f3018db93090d14e981a494146f"
+    },
+    {
+      "id": "I05",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\03-04-head-3quarter-back.png",
+      "exists": true,
+      "role": "identity_conditioning",
+      "use": "Rear-side ear/jaw anatomy and neck skin continuity",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "620e3feaf636a1dce608cf8b80feb35771e45026872a4e297dc33dc4ff56dfcd"
+    },
+    {
+      "id": "I06",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\03-05-head-back.png",
+      "exists": true,
+      "role": "identity_conditioning",
+      "use": "Back-of-head and nape skin/neck tone coverage",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "c308eed8fe24b2b37df4cc39a134a7aad6772e37a9b788bbc1ba1f8680685620"
+    },
+    {
+      "id": "I07",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\04-01-face-neutral.png",
+      "exists": true,
+      "role": "identity_conditioning",
+      "use": "Neutral face, blue-gray iris and close skin pore detail",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "cb614167bfef089a17e1c91da086fd5a1acebd5f9b0498f0f4ac91c6af16722e"
+    },
+    {
+      "id": "I08_EYE_L",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\06-04-left-eye.png",
+      "exists": true,
+      "role": "identity_conditioning_macro",
+      "use": "High-res macro left blue-gray iris, sclera, caruncle, brow fibers",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1248,
+        832
+      ],
+      "sha256": "c4c23d08fd633533b80ced286dfe6760f92c486756bf4e13b5d34eaf81494acb"
+    },
+    {
+      "id": "I09_EYE_R",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\06-05-right-eye.png",
+      "exists": true,
+      "role": "identity_conditioning_macro",
+      "use": "High-res macro right blue-gray iris and eyelid detail",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1248,
+        832
+      ],
+      "sha256": "21306f199f73a227065afaa972d1d5b4ba8d2bdf5712fcfb3d453c935ec00e1c"
+    },
+    {
+      "id": "I10_MOUTH",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\06-06-teeth-and-mouth-interior.png",
+      "exists": true,
+      "role": "identity_conditioning_macro",
+      "use": "High-res macro oral teeth/gums/tongue & lip-border beard",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1248,
+        832
+      ],
+      "sha256": "4899dd42ee561fa0cdc8284673279d3e4111c61d82abef47ee652caa492a9932"
+    },
+    {
+      "id": "I11_BLINK",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs\\04-08-face-eyes-closed.png",
+      "exists": true,
+      "role": "identity_conditioning_expr",
+      "use": "Held closed-eye neutral blink lid skin tone and crease",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 1,
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "cb229d8e42c465a34bd7441b0665d9f1859ae84f80ccda773de93965284040d7"
+    },
+    {
+      "id": "S01",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\models-reference\\rexthrobo\\Photorealistic Character Reference Sheet-3.png",
+      "exists": true,
+      "role": "synthetic_illustration_only",
+      "use": "AI-generated turnaround/clay/wireframe concept (never GT)",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "efd029aa2a3e1a0421b25e229bef8e2a3e58caf372a24a383b286a74998eebad"
+    },
+    {
+      "id": "S02",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\models-reference\\rexthrobo\\Photorealistic Character Reference Sheet-4.png",
+      "exists": true,
+      "role": "synthetic_illustration_only",
+      "use": "AI-generated close detail/expressions concept (iris drifted brown)",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 2,
+      "size": [
+        1199,
+        1312
+      ],
+      "sha256": "d223b8a4fd738a1c70e445a3dc9057085e2d7b4daedac0f2d93bf2b9016ec9f2"
+    },
+    {
+      "id": "S03",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\models-reference\\rexthrobo\\Photorealistic Character Reference Sheet-5.png",
+      "exists": true,
+      "role": "synthetic_illustration_only",
+      "use": "AI-generated geometry/material concept (never GT)",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 2,
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "15890d10741626267e7dd16bbfc1ab97dc36ba22925d35b16f41b43195e65578"
+    },
+    {
+      "id": "S04",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\models-reference\\rexthrobo\\Photorealistic Game Character Reference Sheet-2.png",
+      "exists": true,
+      "role": "synthetic_illustration_only",
+      "use": "AI-generated expression/topology concept (never GT)",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 2,
+      "size": [
+        1199,
+        1312
+      ],
+      "sha256": "95808fb3f35bd9ee8112bc10a341cb90f76abed920a33d554732ab2dff0a9a72"
+    },
+    {
+      "id": "S05",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\models-reference\\rexthrobo\\Relaxed Blink Portrait of a Rugged Man-6.png",
+      "exists": true,
+      "role": "synthetic_illustration_only",
+      "use": "AI-generated closed-eye illustration",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 2,
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "01fe02288fefd5b3009ea1dea019c9d5e83cf9dcdfb8d2e55dfb871b6dca3d49"
+    },
+    {
+      "id": "S06",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\models-reference\\rexthrobo\\Rugged Salt-and-Pepper Portrait-1.png",
+      "exists": true,
+      "role": "synthetic_illustration_only",
+      "use": "AI-generated neutral illustration",
+      "rights_status": "user_supplied_development_reference_only_not_unseen_test",
+      "override_precedence": 2,
+      "size": [
+        1199,
+        1312
+      ],
+      "sha256": "a24863f395bbf5e2843e20302fb8bf247c66002fd0c3d4ac23b385c1f07415a5"
+    },
+    {
+      "id": "B01",
+      "path": null,
+      "exists": false,
+      "role": "external_review_screenshot",
+      "use": "User review screenshot 2026-12-11: darker lighting, off-axis gaze (~25 deg H, 4 deg V), neck yaw (~-9 deg), pupil (~0.58), SSS (~0.58)",
+      "rights_status": "user_supplied_review_evidence_reproduced_headlessly_in_R00.1",
+      "override_precedence": 3
+    },
+    {
+      "id": "B02",
+      "path": null,
+      "exists": false,
+      "role": "external_review_screenshot",
+      "use": "User review screenshot 2026-12-11: brighter lighting showing black-disc eye defect and neck/shoulder/sideburn material discontinuity",
+      "rights_status": "user_supplied_review_evidence_reproduced_headlessly_in_R00.1",
+      "override_precedence": 3
+    }
+  ],
+  "source_crops": {
+    "ref_front_face": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_front_face.png",
+    "ref_eyes_macro": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_eyes_macro.png",
+    "ref_eyes_pair_I02": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_eyes_pair_I02.png",
+    "ref_beard_jaw_I03": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_beard_jaw_I03.png",
+    "ref_profile_I04": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_profile_I04.png",
+    "ref_neck_I02": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_neck_I02.png",
+    "ref_mouth_macro": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_mouth_macro.png",
+    "ref_blink_I11": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\reference_crops\\ref_blink_I11.png"
+  }
+}

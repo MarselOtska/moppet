@@ -1,0 +1,32 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A00.aov.radiance_vs_parameter_labelled",
+ "role": "implementation",
+ "subject": {
+  "asset": "rex_thorbo_ni_v2_forma_workflow",
+  "path": "quality/aaa2027/golden-assets/rex_thorbo_ni_v2/runtime/hero_lod0.glb",
+  "sha256": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/cb20_camera_and_aovs.mjs",
+  "version": "2",
+  "source_sha256": "c499ff0fcb5dac57347410731d8cbdbbc7349db895ca7d3d20dbef361ead08e3"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": false,
+  "unit": "bool",
+  "denominator": "all Studio debug pass modes",
+  "frame": "n/a",
+  "sample_domain": "Studio getAovCatalog() vs canonical_scene.json radiance_vs_parameter_passes",
+  "n": 1
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/cb20/cb20_report.json",
+   "sha256": "64b7d1ba3db99331a04a397625b9cff01e29642e7a3580ecc0ff1035821282f0"
+  }
+ ],
+ "notes": "Unmodified forma-workflow Studio lacks getAovCatalog() and explicit radiance vs parameter-preview classification.",
+ "created_at": "2026-12-13T00:57:51+00:00"
+}

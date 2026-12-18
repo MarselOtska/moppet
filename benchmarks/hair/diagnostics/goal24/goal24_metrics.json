@@ -1,0 +1,675 @@
+{
+  "goal": "24",
+  "review_status": "SELF_CHECKED",
+  "curves": {
+    "global_baseline": {
+      "2000": {
+        "in_family_val": {
+          "rmse_mm": 44.4,
+          "signed_tan_deg": 14.47,
+          "rel_len_err_pct": 5.15,
+          "head_pen_pct": 0.008,
+          "obs_4v_iou": 0.8393,
+          "heldout_2v_iou": 0.8719,
+          "gen_gap_iou": -0.0327,
+          "worst_family_ho_iou": 0.7999,
+          "uncertainty_corr_r": 0.0,
+          "per_family": {
+            "straight_bob": {
+              "ho_iou": 0.8794,
+              "rmse_mm": 45.2
+            },
+            "straight_long_layered": {
+              "ho_iou": 0.8366,
+              "rmse_mm": 69.07
+            },
+            "wavy_shoulder": {
+              "ho_iou": 0.8625,
+              "rmse_mm": 46.35
+            },
+            "wavy_long_swept": {
+              "ho_iou": 0.8301,
+              "rmse_mm": 89.62
+            },
+            "curly_medium": {
+              "ho_iou": 0.8542,
+              "rmse_mm": 57.52
+            },
+            "coily_tight_crown": {
+              "ho_iou": 0.8911,
+              "rmse_mm": 18.82
+            },
+            "afro_round_volume": {
+              "ho_iou": 0.8875,
+              "rmse_mm": 21.3
+            },
+            "spiky_short_crop": {
+              "ho_iou": 0.9394,
+              "rmse_mm": 13.48
+            },
+            "short_side_sweep": {
+              "ho_iou": 0.8626,
+              "rmse_mm": 53.57
+            },
+            "cropped_buzz_fade": {
+              "ho_iou": 0.9478,
+              "rmse_mm": 3.24
+            },
+            "bangs_fringe_bob": {
+              "ho_iou": 0.8568,
+              "rmse_mm": 61.13
+            },
+            "receding_mature_short": {
+              "ho_iou": 0.917,
+              "rmse_mm": 18.88
+            },
+            "asymmetric_side_undercut": {
+              "ho_iou": 0.7999,
+              "rmse_mm": 54.46
+            },
+            "tied_low_bun_sweep": {
+              "ho_iou": 0.8975,
+              "rmse_mm": 36.44
+            }
+          }
+        },
+        "ood_val": {
+          "rmse_mm": 41.93,
+          "signed_tan_deg": 14.19,
+          "rel_len_err_pct": 7.96,
+          "head_pen_pct": 0.005,
+          "obs_4v_iou": 0.8452,
+          "heldout_2v_iou": 0.8698,
+          "gen_gap_iou": -0.0246,
+          "worst_family_ho_iou": 0.7879,
+          "uncertainty_corr_r": -0.0,
+          "per_family": {
+            "ood_shag_mullet_layered": {
+              "ho_iou": 0.7879,
+              "rmse_mm": 90.01
+            },
+            "ood_pixie_asymmetric_crop": {
+              "ho_iou": 0.8077,
+              "rmse_mm": 52.53
+            },
+            "ood_spiral_ringlets_long": {
+              "ho_iou": 0.8669,
+              "rmse_mm": 59.18
+            },
+            "ood_pompadour_high_loft": {
+              "ho_iou": 0.9334,
+              "rmse_mm": 11.78
+            },
+            "ood_curtain_bangs_wavy": {
+              "ho_iou": 0.8665,
+              "rmse_mm": 47.31
+            },
+            "ood_dense_coily_fade": {
+              "ho_iou": 0.9384,
+              "rmse_mm": 3.1
+            }
+          }
+        },
+        "train_time_s": 7.3
+      },
+      "5000": {
+        "in_family_val": {
+          "rmse_mm": 33.73,
+          "signed_tan_deg": 14.89,
+          "rel_len_err_pct": 5.53,
+          "head_pen_pct": 1.132,
+          "obs_4v_iou": 0.8464,
+          "heldout_2v_iou": 0.8738,
+          "gen_gap_iou": -0.0273,
+          "worst_family_ho_iou": 0.7976,
+          "uncertainty_corr_r": 0.0,
+          "per_family": {
+            "straight_bob": {
+              "ho_iou": 0.8808,
+              "rmse_mm": 32.52
+            },
+            "straight_long_layered": {
+              "ho_iou": 0.8383,
+              "rmse_mm": 54.54
+            },
+            "wavy_shoulder": {
+              "ho_iou": 0.8728,
+              "rmse_mm": 34.35
+            },
+            "wavy_long_swept": {
+              "ho_iou": 0.8395,
+              "rmse_mm": 68.25
+            },
+            "curly_medium": {
+              "ho_iou": 0.8415,
+              "rmse_mm": 45.12
+            },
+            "coily_tight_crown": {
+              "ho_iou": 0.8928,
+              "rmse_mm": 19.06
+            },
+            "afro_round_volume": {
+              "ho_iou": 0.8946,
+              "rmse_mm": 22.1
+            },
+            "spiky_short_crop": {
+              "ho_iou": 0.9421,
+              "rmse_mm": 11.82
+            },
+            "short_side_sweep": {
+              "ho_iou": 0.8594,
+              "rmse_mm": 36.28
+            },
+            "cropped_buzz_fade": {
+              "ho_iou": 0.9464,
+              "rmse_mm": 3.79
+            },
+            "bangs_fringe_bob": {
+              "ho_iou": 0.8625,
+              "rmse_mm": 43.53
+            },
+            "receding_mature_short": {
+              "ho_iou": 0.9155,
+              "rmse_mm": 13.86
+            },
+            "asymmetric_side_undercut": {
+              "ho_iou": 0.7976,
+              "rmse_mm": 39.22
+            },
+            "tied_low_bun_sweep": {
+              "ho_iou": 0.8978,
+              "rmse_mm": 29.06
+            }
+          }
+        },
+        "ood_val": {
+          "rmse_mm": 33.01,
+          "signed_tan_deg": 14.57,
+          "rel_len_err_pct": 7.87,
+          "head_pen_pct": 0.716,
+          "obs_4v_iou": 0.8492,
+          "heldout_2v_iou": 0.8698,
+          "gen_gap_iou": -0.0206,
+          "worst_family_ho_iou": 0.7923,
+          "uncertainty_corr_r": 0.0,
+          "per_family": {
+            "ood_shag_mullet_layered": {
+              "ho_iou": 0.7923,
+              "rmse_mm": 72.66
+            },
+            "ood_pixie_asymmetric_crop": {
+              "ho_iou": 0.8087,
+              "rmse_mm": 38.7
+            },
+            "ood_spiral_ringlets_long": {
+              "ho_iou": 0.8465,
+              "rmse_mm": 48.04
+            },
+            "ood_pompadour_high_loft": {
+              "ho_iou": 0.937,
+              "rmse_mm": 10.75
+            },
+            "ood_curtain_bangs_wavy": {
+              "ho_iou": 0.8721,
+              "rmse_mm": 34.12
+            },
+            "ood_dense_coily_fade": {
+              "ho_iou": 0.9391,
+              "rmse_mm": 3.39
+            }
+          }
+        },
+        "train_time_s": 8.4
+      },
+      "10000": {
+        "in_family_val": {
+          "rmse_mm": 28.41,
+          "signed_tan_deg": 14.26,
+          "rel_len_err_pct": 5.26,
+          "head_pen_pct": 1.282,
+          "obs_4v_iou": 0.8553,
+          "heldout_2v_iou": 0.8765,
+          "gen_gap_iou": -0.0212,
+          "worst_family_ho_iou": 0.8115,
+          "uncertainty_corr_r": -0.0,
+          "per_family": {
+            "straight_bob": {
+              "ho_iou": 0.8793,
+              "rmse_mm": 27.38
+            },
+            "straight_long_layered": {
+              "ho_iou": 0.8392,
+              "rmse_mm": 41.18
+            },
+            "wavy_shoulder": {
+              "ho_iou": 0.8776,
+              "rmse_mm": 29.36
+            },
+            "wavy_long_swept": {
+              "ho_iou": 0.8389,
+              "rmse_mm": 52.71
+            },
+            "curly_medium": {
+              "ho_iou": 0.8458,
+              "rmse_mm": 37.17
+            },
+            "coily_tight_crown": {
+              "ho_iou": 0.8924,
+              "rmse_mm": 18.84
+            },
+            "afro_round_volume": {
+              "ho_iou": 0.8961,
+              "rmse_mm": 22.25
+            },
+            "spiky_short_crop": {
+              "ho_iou": 0.9435,
+              "rmse_mm": 11.35
+            },
+            "short_side_sweep": {
+              "ho_iou": 0.8635,
+              "rmse_mm": 30.27
+            },
+            "cropped_buzz_fade": {
+              "ho_iou": 0.9446,
+              "rmse_mm": 3.48
+            },
+            "bangs_fringe_bob": {
+              "ho_iou": 0.8656,
+              "rmse_mm": 35.94
+            },
+            "receding_mature_short": {
+              "ho_iou": 0.9189,
+              "rmse_mm": 12.34
+            },
+            "asymmetric_side_undercut": {
+              "ho_iou": 0.8115,
+              "rmse_mm": 36.28
+            },
+            "tied_low_bun_sweep": {
+              "ho_iou": 0.9016,
+              "rmse_mm": 26.29
+            }
+          }
+        },
+        "ood_val": {
+          "rmse_mm": 27.87,
+          "signed_tan_deg": 13.87,
+          "rel_len_err_pct": 7.35,
+          "head_pen_pct": 0.822,
+          "obs_4v_iou": 0.8562,
+          "heldout_2v_iou": 0.8736,
+          "gen_gap_iou": -0.0174,
+          "worst_family_ho_iou": 0.796,
+          "uncertainty_corr_r": -0.0,
+          "per_family": {
+            "ood_shag_mullet_layered": {
+              "ho_iou": 0.796,
+              "rmse_mm": 56.22
+            },
+            "ood_pixie_asymmetric_crop": {
+              "ho_iou": 0.8182,
+              "rmse_mm": 35.76
+            },
+            "ood_spiral_ringlets_long": {
+              "ho_iou": 0.8451,
+              "rmse_mm": 40.55
+            },
+            "ood_pompadour_high_loft": {
+              "ho_iou": 0.9372,
+              "rmse_mm": 10.68
+            },
+            "ood_curtain_bangs_wavy": {
+              "ho_iou": 0.8778,
+              "rmse_mm": 28.84
+            },
+            "ood_dense_coily_fade": {
+              "ho_iou": 0.9433,
+              "rmse_mm": 3.27
+            }
+          }
+        },
+        "train_time_s": 10.8
+      }
+    },
+    "v5_local_patch": {
+      "2000": {
+        "in_family_val": {
+          "rmse_mm": 23.02,
+          "signed_tan_deg": 13.52,
+          "rel_len_err_pct": 6.35,
+          "head_pen_pct": 0.924,
+          "obs_4v_iou": 0.8524,
+          "heldout_2v_iou": 0.8669,
+          "gen_gap_iou": -0.0145,
+          "worst_family_ho_iou": 0.7994,
+          "uncertainty_corr_r": 0.729,
+          "per_family": {
+            "straight_bob": {
+              "ho_iou": 0.8768,
+              "rmse_mm": 21.51
+            },
+            "straight_long_layered": {
+              "ho_iou": 0.8424,
+              "rmse_mm": 33.71
+            },
+            "wavy_shoulder": {
+              "ho_iou": 0.8765,
+              "rmse_mm": 22.31
+            },
+            "wavy_long_swept": {
+              "ho_iou": 0.8259,
+              "rmse_mm": 40.07
+            },
+            "curly_medium": {
+              "ho_iou": 0.8252,
+              "rmse_mm": 31.2
+            },
+            "coily_tight_crown": {
+              "ho_iou": 0.886,
+              "rmse_mm": 20.02
+            },
+            "afro_round_volume": {
+              "ho_iou": 0.8661,
+              "rmse_mm": 23.36
+            },
+            "spiky_short_crop": {
+              "ho_iou": 0.94,
+              "rmse_mm": 10.49
+            },
+            "short_side_sweep": {
+              "ho_iou": 0.8562,
+              "rmse_mm": 24.04
+            },
+            "cropped_buzz_fade": {
+              "ho_iou": 0.932,
+              "rmse_mm": 4.25
+            },
+            "bangs_fringe_bob": {
+              "ho_iou": 0.859,
+              "rmse_mm": 27.58
+            },
+            "receding_mature_short": {
+              "ho_iou": 0.904,
+              "rmse_mm": 10.76
+            },
+            "asymmetric_side_undercut": {
+              "ho_iou": 0.7994,
+              "rmse_mm": 26.5
+            },
+            "tied_low_bun_sweep": {
+              "ho_iou": 0.8837,
+              "rmse_mm": 22.44
+            }
+          }
+        },
+        "ood_val": {
+          "rmse_mm": 22.78,
+          "signed_tan_deg": 13.53,
+          "rel_len_err_pct": 9.25,
+          "head_pen_pct": 0.667,
+          "obs_4v_iou": 0.8528,
+          "heldout_2v_iou": 0.8661,
+          "gen_gap_iou": -0.0133,
+          "worst_family_ho_iou": 0.7832,
+          "uncertainty_corr_r": 0.749,
+          "per_family": {
+            "ood_shag_mullet_layered": {
+              "ho_iou": 0.7832,
+              "rmse_mm": 48.61
+            },
+            "ood_pixie_asymmetric_crop": {
+              "ho_iou": 0.8179,
+              "rmse_mm": 23.46
+            },
+            "ood_spiral_ringlets_long": {
+              "ho_iou": 0.8436,
+              "rmse_mm": 33.25
+            },
+            "ood_pompadour_high_loft": {
+              "ho_iou": 0.9327,
+              "rmse_mm": 10.8
+            },
+            "ood_curtain_bangs_wavy": {
+              "ho_iou": 0.8703,
+              "rmse_mm": 22.29
+            },
+            "ood_dense_coily_fade": {
+              "ho_iou": 0.9281,
+              "rmse_mm": 4.2
+            }
+          }
+        },
+        "train_time_s": 13.7
+      },
+      "5000": {
+        "in_family_val": {
+          "rmse_mm": 18.61,
+          "signed_tan_deg": 12.55,
+          "rel_len_err_pct": 4.83,
+          "head_pen_pct": 0.996,
+          "obs_4v_iou": 0.8789,
+          "heldout_2v_iou": 0.8886,
+          "gen_gap_iou": -0.0097,
+          "worst_family_ho_iou": 0.8452,
+          "uncertainty_corr_r": 0.736,
+          "per_family": {
+            "straight_bob": {
+              "ho_iou": 0.8916,
+              "rmse_mm": 18.97
+            },
+            "straight_long_layered": {
+              "ho_iou": 0.8529,
+              "rmse_mm": 29.18
+            },
+            "wavy_shoulder": {
+              "ho_iou": 0.8933,
+              "rmse_mm": 17.77
+            },
+            "wavy_long_swept": {
+              "ho_iou": 0.8567,
+              "rmse_mm": 30.8
+            },
+            "curly_medium": {
+              "ho_iou": 0.8551,
+              "rmse_mm": 25.4
+            },
+            "coily_tight_crown": {
+              "ho_iou": 0.8917,
+              "rmse_mm": 18.63
+            },
+            "afro_round_volume": {
+              "ho_iou": 0.8936,
+              "rmse_mm": 21.35
+            },
+            "spiky_short_crop": {
+              "ho_iou": 0.9512,
+              "rmse_mm": 10.1
+            },
+            "short_side_sweep": {
+              "ho_iou": 0.8843,
+              "rmse_mm": 18.17
+            },
+            "cropped_buzz_fade": {
+              "ho_iou": 0.9441,
+              "rmse_mm": 3.4
+            },
+            "bangs_fringe_bob": {
+              "ho_iou": 0.8784,
+              "rmse_mm": 22.06
+            },
+            "receding_mature_short": {
+              "ho_iou": 0.9248,
+              "rmse_mm": 8.57
+            },
+            "asymmetric_side_undercut": {
+              "ho_iou": 0.8452,
+              "rmse_mm": 17.44
+            },
+            "tied_low_bun_sweep": {
+              "ho_iou": 0.9051,
+              "rmse_mm": 17.98
+            }
+          }
+        },
+        "ood_val": {
+          "rmse_mm": 18.63,
+          "signed_tan_deg": 12.58,
+          "rel_len_err_pct": 6.94,
+          "head_pen_pct": 0.736,
+          "obs_4v_iou": 0.8805,
+          "heldout_2v_iou": 0.8873,
+          "gen_gap_iou": -0.0068,
+          "worst_family_ho_iou": 0.7989,
+          "uncertainty_corr_r": 0.733,
+          "per_family": {
+            "ood_shag_mullet_layered": {
+              "ho_iou": 0.7989,
+              "rmse_mm": 41.9
+            },
+            "ood_pixie_asymmetric_crop": {
+              "ho_iou": 0.859,
+              "rmse_mm": 15.99
+            },
+            "ood_spiral_ringlets_long": {
+              "ho_iou": 0.858,
+              "rmse_mm": 27.16
+            },
+            "ood_pompadour_high_loft": {
+              "ho_iou": 0.9453,
+              "rmse_mm": 9.52
+            },
+            "ood_curtain_bangs_wavy": {
+              "ho_iou": 0.8941,
+              "rmse_mm": 18.69
+            },
+            "ood_dense_coily_fade": {
+              "ho_iou": 0.9477,
+              "rmse_mm": 3.16
+            }
+          }
+        },
+        "train_time_s": 19.9
+      },
+      "10000": {
+        "in_family_val": {
+          "rmse_mm": 15.39,
+          "signed_tan_deg": 12.16,
+          "rel_len_err_pct": 3.68,
+          "head_pen_pct": 0.666,
+          "obs_4v_iou": 0.8894,
+          "heldout_2v_iou": 0.8957,
+          "gen_gap_iou": -0.0064,
+          "worst_family_ho_iou": 0.8529,
+          "uncertainty_corr_r": 0.735,
+          "per_family": {
+            "straight_bob": {
+              "ho_iou": 0.9003,
+              "rmse_mm": 14.9
+            },
+            "straight_long_layered": {
+              "ho_iou": 0.8623,
+              "rmse_mm": 24.28
+            },
+            "wavy_shoulder": {
+              "ho_iou": 0.8987,
+              "rmse_mm": 13.5
+            },
+            "wavy_long_swept": {
+              "ho_iou": 0.8677,
+              "rmse_mm": 23.16
+            },
+            "curly_medium": {
+              "ho_iou": 0.8529,
+              "rmse_mm": 21.91
+            },
+            "coily_tight_crown": {
+              "ho_iou": 0.888,
+              "rmse_mm": 19.49
+            },
+            "afro_round_volume": {
+              "ho_iou": 0.8911,
+              "rmse_mm": 22.64
+            },
+            "spiky_short_crop": {
+              "ho_iou": 0.9524,
+              "rmse_mm": 7.47
+            },
+            "short_side_sweep": {
+              "ho_iou": 0.887,
+              "rmse_mm": 16.25
+            },
+            "cropped_buzz_fade": {
+              "ho_iou": 0.9534,
+              "rmse_mm": 3.22
+            },
+            "bangs_fringe_bob": {
+              "ho_iou": 0.8886,
+              "rmse_mm": 17.47
+            },
+            "receding_mature_short": {
+              "ho_iou": 0.9251,
+              "rmse_mm": 7.82
+            },
+            "asymmetric_side_undercut": {
+              "ho_iou": 0.8697,
+              "rmse_mm": 12.46
+            },
+            "tied_low_bun_sweep": {
+              "ho_iou": 0.9123,
+              "rmse_mm": 15.4
+            }
+          }
+        },
+        "ood_val": {
+          "rmse_mm": 15.28,
+          "signed_tan_deg": 12.12,
+          "rel_len_err_pct": 5.74,
+          "head_pen_pct": 0.572,
+          "obs_4v_iou": 0.8881,
+          "heldout_2v_iou": 0.8933,
+          "gen_gap_iou": -0.0053,
+          "worst_family_ho_iou": 0.8107,
+          "uncertainty_corr_r": 0.698,
+          "per_family": {
+            "ood_shag_mullet_layered": {
+              "ho_iou": 0.8107,
+              "rmse_mm": 34.14
+            },
+            "ood_pixie_asymmetric_crop": {
+              "ho_iou": 0.8753,
+              "rmse_mm": 11.86
+            },
+            "ood_spiral_ringlets_long": {
+              "ho_iou": 0.8602,
+              "rmse_mm": 24.14
+            },
+            "ood_pompadour_high_loft": {
+              "ho_iou": 0.9418,
+              "rmse_mm": 8.03
+            },
+            "ood_curtain_bangs_wavy": {
+              "ho_iou": 0.8995,
+              "rmse_mm": 14.58
+            },
+            "ood_dense_coily_fade": {
+              "ho_iou": 0.9522,
+              "rmse_mm": 3.0
+            }
+          }
+        },
+        "train_time_s": 27.9
+      }
+    }
+  },
+  "multi_hypothesis_2v_ood": {
+    "n_eval_ood": 32,
+    "input_views": 2,
+    "m_hypotheses": 4,
+    "selection_criterion": "observed_2v_silhouette_only_zero_leakage",
+    "heldout_2v_iou_single_mean": 0.8844,
+    "heldout_2v_iou_multi_hyp": 0.8806,
+    "epistemic_std_mean_mm": 6.58
+  },
+  "winning_checkpoint_sha256": "06cd03e607d3737c8fcbb37a",
+  "elapsed_s": 91.6
+}

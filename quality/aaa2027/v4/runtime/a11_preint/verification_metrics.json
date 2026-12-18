@@ -1,0 +1,723 @@
+{
+  "candidate_id": "a11_preint_d00",
+  "lod0_glb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod0.glb",
+  "lod0_sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b",
+  "page_errors": [],
+  "split_body_material_audit": {
+    "total_meshes": 19,
+    "fallback_count": 0,
+    "body_shader": "skin",
+    "torso_shader": "skin",
+    "torso_mesh_name": "hero_torso_limbs_mesh"
+  },
+  "a00": {
+    "max_camera_err_deg": 0,
+    "aov_labelled_ok": true
+  },
+  "a03": {
+    "max_abs_weight_delta": 0,
+    "channels_checked": 397
+  },
+  "a04_eye": {
+    "well_formed": true,
+    "details": {
+      "well_formed": true,
+      "failures": [],
+      "tolerances": {
+        "pupil_axis_deg_max": 12,
+        "pupil_rim_cv_max": 0.15,
+        "iris_outside_shell_mm_max": 0.05,
+        "cornea_protrusion_mm_min": 0,
+        "lr_pupil_radius_ratio_max": 1.1
+      }
+    }
+  },
+  "a05_oral": {
+    "parts_labelled": true,
+    "teeth_gums_tris": 13074,
+    "tongue_tris": 3328,
+    "dental_nonrigid_mm": 0.000035,
+    "per_dental": {
+      "maxillary_teeth": 0,
+      "mandibular_teeth": 0.000035,
+      "maxillary_gums": 0,
+      "mandibular_gums": 0.000001
+    },
+    "open_pose_penetration_mm": 0,
+    "by_pose": {
+      "rest": 0,
+      "jaw_0.5": 0,
+      "jaw_1.0": 0,
+      "viseme_aa_0.5": 0,
+      "viseme_aa_1.0": 0,
+      "viseme_O_0.5": 0,
+      "viseme_O_1.0": 0,
+      "viseme_EE": 0,
+      "viseme_FF": 0,
+      "viseme_MM": 0,
+      "smile_jaw": 0
+    },
+    "closed_mouth_bleed_pixels": 0
+  },
+  "a06_wrinkles": {
+    "neutral_lab_de": 0,
+    "neutral_by_light": {
+      "neutral_diffuse": 0,
+      "hard_side": 0,
+      "backlight": 0,
+      "daylight": 0,
+      "low_light": 0
+    },
+    "normal_delta_deg": 3.4818,
+    "normal_by_expr": {
+      "brow_raise": 9.0797,
+      "frown": 3.4818,
+      "squint": 3.722,
+      "smile": 5.2527
+    },
+    "asymmetry_ratio": 12.616,
+    "asymmetry_by_expr": {
+      "mouthSmileLeft": 14325.758,
+      "browOuterUpLeft": 197.684,
+      "eyeSquintRight": 12.616,
+      "browDownLeft": 65.541
+    }
+  },
+  "a07_lod_and_mem": {
+    "facial_controls_retained": true,
+    "facial_fiber_continuity": true,
+    "oral_present": true,
+    "static_morph_texture_mib": 146.752,
+    "rows": [
+      {
+        "lod": 0,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_a05_gums_lower",
+          "rex_thorbo_a05_gums_upper",
+          "rex_thorbo_a05_oral_cavity_mouth",
+          "rex_thorbo_a05_teeth_lower",
+          "rex_thorbo_a05_teeth_upper",
+          "rex_thorbo_a05_tongue"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 1,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 2,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 3,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": true,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": true
+      },
+      {
+        "lod": 4,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": true,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": true
+      }
+    ],
+    "live_morph_texture_mib": 148.26,
+    "live_morph_texture_count": 14,
+    "silhouette_iou_min": 0.997335,
+    "bidirectional_boundaries": [
+      {
+        "transition": "lod0->lod1",
+        "distM": 1.05,
+        "iou": 0.998623,
+        "px_a": 304214,
+        "px_b": 303939
+      },
+      {
+        "transition": "lod1->lod2",
+        "distM": 1.65,
+        "iou": 0.997925,
+        "px_a": 201302,
+        "px_b": 201096
+      },
+      {
+        "transition": "lod2->lod3",
+        "distM": 2.45,
+        "iou": 0.997678,
+        "px_a": 164021,
+        "px_b": 163834
+      },
+      {
+        "transition": "lod3->lod4",
+        "distM": 3.4,
+        "iou": 0.997335,
+        "px_a": 133425,
+        "px_b": 133409
+      },
+      {
+        "transition": "lod4->lod3",
+        "distM": 3.4,
+        "iou": 0.997335,
+        "px_a": 133409,
+        "px_b": 133425
+      },
+      {
+        "transition": "lod3->lod2",
+        "distM": 2.45,
+        "iou": 0.997678,
+        "px_a": 163834,
+        "px_b": 164021
+      },
+      {
+        "transition": "lod2->lod1",
+        "distM": 1.65,
+        "iou": 0.997925,
+        "px_a": 201096,
+        "px_b": 201302
+      },
+      {
+        "transition": "lod1->lod0",
+        "distM": 1.05,
+        "iou": 0.998623,
+        "px_a": 303939,
+        "px_b": 304214
+      }
+    ],
+    "reload_10x": {
+      "warmup": {
+        "rendererTextures": 71,
+        "rendererGeometries": 25,
+        "liveTotalBytes": 375055541,
+        "liveTotalMiB": 357.681
+      },
+      "after_10": {
+        "rendererTextures": 71,
+        "rendererGeometries": 25,
+        "liveTotalBytes": 375055541,
+        "liveTotalMiB": 357.681
+      },
+      "texture_count_growth": 0,
+      "live_bytes_growth_pct": 0
+    }
+  },
+  "a08_skin": {
+    "uv_seam_de_p99": 1.209,
+    "uv_seam_groups": 65,
+    "neck_band_de_max": 0.599,
+    "neck_vertices": 148
+  },
+  "a09_fibers": {
+    "max_root_gap_mm": 0.2612,
+    "root_vertices": 216,
+    "by_pose": {
+      "rest": 0.2401,
+      "blink": 0.2401,
+      "browInnerUp": 0.2401,
+      "browOuterUp": 0.2401,
+      "browDown": 0.2404,
+      "squint": 0.2405,
+      "combo_blink_browDown": 0.2612
+    },
+    "beard_shimmer_16f": {
+      "frames": 16,
+      "mean_mad": 0.005649,
+      "max_mad": 0.00577
+    }
+  },
+  "a10_optics_and_cycles": {
+    "skin_pixels": 295731,
+    "neutral_cycles_vs_webgpu_mean_lab_de": 4.8219,
+    "neutral_cycles_vs_webgpu_p95_lab_de": 7.4456,
+    "backlit_ear_luma_ratio": 1.3629,
+    "backlit_ear_rb_ratio": 4.3102,
+    "zero_light_skin_max": 0,
+    "dielectric_max_reflectance": 1,
+    "cycles_elapsed_s": 11.93
+  },
+  "visual_captures": {
+    "a11_bust_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_bust_lit.png",
+    "a11_bust_clay": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_bust_clay.png",
+    "a11_bust_normals": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_bust_normals.png",
+    "a11_45_left": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_45_left.png",
+    "a11_profile_left": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_profile_left.png",
+    "a11_back_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_back_albedo.png",
+    "a11_back_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_back_lit.png",
+    "a11_closeup_eyes": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_closeup_eyes.png",
+    "a11_closeup_eyes_raking": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_closeup_eyes_raking.png",
+    "a11_closeup_eyes_blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_closeup_eyes_blink.png",
+    "a11_closeup_beard": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_closeup_beard.png",
+    "a11_mouth_viseme_aa": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_mouth_viseme_aa.png",
+    "a11_mouth_viseme_O": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\a11_mouth_viseme_O.png"
+  },
+  "provenance": {
+    "subject": {
+      "asset": "a11_preint_d00",
+      "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+      "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+    },
+    "evaluator": {
+      "name": "tools/v4/runtime/a11_preint_verification.mjs",
+      "version": "2",
+      "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+    },
+    "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+  },
+  "criterion_results": {
+    "A00.camera.preset_angle_max_err_deg": {
+      "criterion": "A00.camera.preset_angle_max_err_deg",
+      "value": 0,
+      "n": 6,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A00.aov.radiance_vs_parameter_labelled": {
+      "criterion": "A00.aov.radiance_vs_parameter_labelled",
+      "value": true,
+      "n": 17,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A03.control_order.max_abs_weight_delta": {
+      "criterion": "A03.control_order.max_abs_weight_delta",
+      "value": 0,
+      "n": 397,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A04.eye.assembly_well_formed": {
+      "criterion": "A04.eye.assembly_well_formed",
+      "value": true,
+      "n": 2,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A05.oral.parts_labelled": {
+      "criterion": "A05.oral.parts_labelled",
+      "value": true,
+      "n": 6,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A05.oral.teeth_gums_tris": {
+      "criterion": "A05.oral.teeth_gums_tris",
+      "value": 13074,
+      "n": 4,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A05.oral.tongue_tris": {
+      "criterion": "A05.oral.tongue_tris",
+      "value": 3328,
+      "n": 1,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A05.oral.dental_nonrigid_mm": {
+      "criterion": "A05.oral.dental_nonrigid_mm",
+      "value": 0.000035,
+      "n": 2,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A05.oral.open_pose_penetration_mm": {
+      "criterion": "A05.oral.open_pose_penetration_mm",
+      "value": 0,
+      "n": 11,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A06.wrinkle.neutral_lab_de": {
+      "criterion": "A06.wrinkle.neutral_lab_de",
+      "value": 0,
+      "n": 5,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A06.wrinkle.normal_delta_deg": {
+      "criterion": "A06.wrinkle.normal_delta_deg",
+      "value": 3.4818,
+      "n": 4,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A06.wrinkle.asymmetry_ratio": {
+      "criterion": "A06.wrinkle.asymmetry_ratio",
+      "value": 12.616,
+      "n": 4,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.lod.facial_controls_retained": {
+      "criterion": "A07.lod.facial_controls_retained",
+      "value": true,
+      "n": 5,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.lod.facial_fiber_continuity": {
+      "criterion": "A07.lod.facial_fiber_continuity",
+      "value": true,
+      "n": 5,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.lod.oral_present": {
+      "criterion": "A07.lod.oral_present",
+      "value": true,
+      "n": 5,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.lod.silhouette_iou_min": {
+      "criterion": "A07.lod.silhouette_iou_min",
+      "value": 0.997335,
+      "n": 8,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.mem.morph_texture_mib": {
+      "criterion": "A07.mem.morph_texture_mib",
+      "value": 148.26,
+      "n": 14,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.mem.reload_growth_pct": {
+      "criterion": "A07.mem.reload_growth_pct",
+      "value": 0,
+      "n": 10,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.mem.reload_texture_count_growth": {
+      "criterion": "A07.mem.reload_texture_count_growth",
+      "value": 0,
+      "n": 10,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A08.skin.uv_seam_de_p99": {
+      "criterion": "A08.skin.uv_seam_de_p99",
+      "value": 1.209,
+      "n": 65,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A08.skin.neck_band_de_max": {
+      "criterion": "A08.skin.neck_band_de_max",
+      "value": 0.599,
+      "n": 148,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A09.brow.max_root_gap_mm": {
+      "criterion": "A09.brow.max_root_gap_mm",
+      "value": 0.2612,
+      "n": 216,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "a11_preint_d00",
+          "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+          "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/a11_preint_verification.mjs",
+          "version": "2",
+          "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    }
+  }
+}

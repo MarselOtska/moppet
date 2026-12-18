@@ -1,0 +1,968 @@
+{
+  "schema": "moppet.v4.runtime_cb17/2",
+  "label": "forma_workflow",
+  "url": "http://127.0.0.1:8793/p/nfgames.moppet/web/studio.html?dl-debug=1&asset=C%3A%5CUsers%5CPublic%5CDocuments%5CGithub%5Cmodel-workflow%5Cmoppet%5Cquality%5Caaa2027%5Cgolden-assets%5Crex_thorbo_ni_v2%5Cruntime%5Chero_lod0.glb",
+  "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+  "pageErrors": [],
+  "consoleErrors": [],
+  "summary": {
+    "cycles": 10,
+    "emptyBeforeRendererTextures": 55,
+    "emptyBeforeLiveGpuMiB": 185.946,
+    "rendererTextureCountWarmup": 76,
+    "rendererTextureCountAfter10": 156,
+    "rendererTextureCountGrowth": 80,
+    "rendererTextureGrowthPerCycle": 8,
+    "liveGpuTextureCountWarmup": 77,
+    "liveGpuTextureCountAfter10": 157,
+    "liveGpuTextureCountGrowth": 80,
+    "liveGpuTotalMiBWarmup": 704.749,
+    "liveGpuTotalMiBAfter10": 1731.416,
+    "liveGpuTotalGrowthPct": 145.678,
+    "afterUnload0LiveGpuMiB": 1315.279,
+    "afterUnload0RendererTextures": 143,
+    "unloadDeltaVsEmptyTextures": 88,
+    "unloadDeltaVsEmptyMiB": 1129.333,
+    "ownerDeltas": {
+      "lighting_env_post": {
+        "warmupCount": 7,
+        "after10Count": 7,
+        "deltaCount": 0,
+        "warmupMiB": 48.249,
+        "after10MiB": 48.249,
+        "deltaMiB": 0
+      },
+      "render_attachment": {
+        "warmupCount": 59,
+        "after10Count": 139,
+        "deltaCount": 80,
+        "warmupMiB": 307.284,
+        "after10MiB": 1333.951,
+        "deltaMiB": 1026.667
+      },
+      "morph_data_array": {
+        "warmupCount": 11,
+        "after10Count": 11,
+        "deltaCount": 0,
+        "warmupMiB": 319.283,
+        "after10MiB": 319.283,
+        "deltaMiB": 0
+      },
+      "small_uniform_or_staging_buffer": {
+        "warmupCount": 196,
+        "after10Count": 196,
+        "deltaCount": 0,
+        "warmupMiB": 0.682,
+        "after10MiB": 0.682,
+        "deltaMiB": 0
+      },
+      "geometry_buffer_large": {
+        "warmupCount": 24,
+        "after10Count": 24,
+        "deltaCount": 0,
+        "warmupMiB": 29.251,
+        "after10MiB": 29.251,
+        "deltaMiB": 0
+      }
+    }
+  },
+  "emptyBefore": {
+    "label": "empty_0_before",
+    "rendererGeometries": 6,
+    "rendererTextures": 55,
+    "activeStandardSlotTextures": 0,
+    "activeCustomNodeDebugMapTextures": 0,
+    "usedJSHeapMiB": 623.703,
+    "gpu": {
+      "liveTextureCount": 56,
+      "liveTextureBytes": 194728887,
+      "liveTextureMiB": 185.708,
+      "liveBufferCount": 65,
+      "liveBufferBytes": 249740,
+      "liveBufferMiB": 0.238,
+      "liveTotalBytes": 194978627,
+      "liveTotalMiB": 185.946,
+      "createdTexCount": 70,
+      "destroyedTexCount": 14,
+      "createdBufCount": 257,
+      "destroyedBufCount": 192,
+      "byOwner": {
+        "lighting_env_post": {
+          "count": 7,
+          "bytes": 50592752,
+          "sampleSpecs": [
+            "256x256x6:rgba16float@init",
+            "256x256x1:depth24plus@init",
+            "256x256x6:rgba16float@init",
+            "2048x2048x1:rgba8unorm@init"
+          ],
+          "MiB": 48.249
+        },
+        "render_attachment": {
+          "count": 45,
+          "bytes": 142555079,
+          "sampleSpecs": [
+            "660x678x1:depth24plus@init",
+            "442x454x1:rgba16float@init",
+            "442x454x1:depth24plus@init",
+            "660x678x1:rgba16float@init"
+          ],
+          "MiB": 135.951
+        },
+        "morph_data_array": {
+          "count": 4,
+          "bytes": 1581056,
+          "sampleSpecs": [
+            "32x32x32:rgba32float@init",
+            "32x32x32:rgba32float@init",
+            "32x32x32:rgba32float@init",
+            "8x8x8:rgba32float@init"
+          ],
+          "MiB": 1.508
+        },
+        "small_uniform_or_staging_buffer": {
+          "count": 63,
+          "bytes": 115340,
+          "sampleSpecs": [],
+          "MiB": 0.11
+        },
+        "geometry_buffer_large": {
+          "count": 2,
+          "bytes": 134400,
+          "sampleSpecs": [],
+          "MiB": 0.128
+        }
+      }
+    }
+  },
+  "afterWarmup": {
+    "label": "after_warmup",
+    "rendererGeometries": 19,
+    "rendererTextures": 76,
+    "activeStandardSlotTextures": 6,
+    "activeCustomNodeDebugMapTextures": 14,
+    "usedJSHeapMiB": 643.127,
+    "gpu": {
+      "liveTextureCount": 77,
+      "liveTextureBytes": 707595943,
+      "liveTextureMiB": 674.816,
+      "liveBufferCount": 220,
+      "liveBufferBytes": 31387188,
+      "liveBufferMiB": 29.933,
+      "liveTotalBytes": 738983131,
+      "liveTotalMiB": 704.749,
+      "createdTexCount": 91,
+      "destroyedTexCount": 14,
+      "createdBufCount": 418,
+      "destroyedBufCount": 198,
+      "byOwner": {
+        "lighting_env_post": {
+          "count": 7,
+          "bytes": 50592752,
+          "sampleSpecs": [
+            "256x256x6:rgba16float@init",
+            "256x256x1:depth24plus@init",
+            "256x256x6:rgba16float@init",
+            "2048x2048x1:rgba8unorm@init"
+          ],
+          "MiB": 48.249
+        },
+        "render_attachment": {
+          "count": 59,
+          "bytes": 322211095,
+          "sampleSpecs": [
+            "660x678x1:depth24plus@init",
+            "442x454x1:rgba16float@init",
+            "442x454x1:depth24plus@init",
+            "660x678x1:rgba16float@init"
+          ],
+          "MiB": 307.284
+        },
+        "morph_data_array": {
+          "count": 11,
+          "bytes": 334792096,
+          "sampleSpecs": [
+            "32x32x32:rgba32float@init",
+            "32x32x32:rgba32float@init",
+            "32x32x32:rgba32float@init",
+            "8x8x8:rgba32float@init"
+          ],
+          "MiB": 319.283
+        },
+        "small_uniform_or_staging_buffer": {
+          "count": 196,
+          "bytes": 715468,
+          "sampleSpecs": [],
+          "MiB": 0.682
+        },
+        "geometry_buffer_large": {
+          "count": 24,
+          "bytes": 30671720,
+          "sampleSpecs": [],
+          "MiB": 29.251
+        }
+      }
+    }
+  },
+  "cycles": [
+    {
+      "label": "cycle_1",
+      "rendererGeometries": 19,
+      "rendererTextures": 84,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 634.443,
+      "gpu": {
+        "liveTextureCount": 85,
+        "liveTextureBytes": 815249735,
+        "liveTextureMiB": 777.483,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 846636923,
+        "liveTotalMiB": 807.416,
+        "createdTexCount": 112,
+        "destroyedTexCount": 27,
+        "createdBufCount": 579,
+        "destroyedBufCount": 359,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 67,
+            "bytes": 429864887,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 409.951
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_2",
+      "rendererGeometries": 19,
+      "rendererTextures": 92,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 642.753,
+      "gpu": {
+        "liveTextureCount": 93,
+        "liveTextureBytes": 922903527,
+        "liveTextureMiB": 880.149,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 954290715,
+        "liveTotalMiB": 910.083,
+        "createdTexCount": 133,
+        "destroyedTexCount": 40,
+        "createdBufCount": 740,
+        "destroyedBufCount": 520,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 75,
+            "bytes": 537518679,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 512.618
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_3",
+      "rendererGeometries": 19,
+      "rendererTextures": 100,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 649.723,
+      "gpu": {
+        "liveTextureCount": 101,
+        "liveTextureBytes": 1030557319,
+        "liveTextureMiB": 982.816,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1061944507,
+        "liveTotalMiB": 1012.749,
+        "createdTexCount": 154,
+        "destroyedTexCount": 53,
+        "createdBufCount": 901,
+        "destroyedBufCount": 681,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 83,
+            "bytes": 645172471,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 615.284
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_4",
+      "rendererGeometries": 19,
+      "rendererTextures": 108,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 643.343,
+      "gpu": {
+        "liveTextureCount": 109,
+        "liveTextureBytes": 1138211111,
+        "liveTextureMiB": 1085.483,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1169598299,
+        "liveTotalMiB": 1115.416,
+        "createdTexCount": 175,
+        "destroyedTexCount": 66,
+        "createdBufCount": 1062,
+        "destroyedBufCount": 842,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 91,
+            "bytes": 752826263,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 717.951
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_5",
+      "rendererGeometries": 19,
+      "rendererTextures": 116,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 643.452,
+      "gpu": {
+        "liveTextureCount": 117,
+        "liveTextureBytes": 1245864903,
+        "liveTextureMiB": 1188.149,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1277252091,
+        "liveTotalMiB": 1218.083,
+        "createdTexCount": 196,
+        "destroyedTexCount": 79,
+        "createdBufCount": 1223,
+        "destroyedBufCount": 1003,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 99,
+            "bytes": 860480055,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 820.618
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_6",
+      "rendererGeometries": 19,
+      "rendererTextures": 124,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 643.087,
+      "gpu": {
+        "liveTextureCount": 125,
+        "liveTextureBytes": 1353518695,
+        "liveTextureMiB": 1290.816,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1384905883,
+        "liveTotalMiB": 1320.749,
+        "createdTexCount": 217,
+        "destroyedTexCount": 92,
+        "createdBufCount": 1384,
+        "destroyedBufCount": 1164,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 107,
+            "bytes": 968133847,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 923.284
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_7",
+      "rendererGeometries": 19,
+      "rendererTextures": 132,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 637.654,
+      "gpu": {
+        "liveTextureCount": 133,
+        "liveTextureBytes": 1461172487,
+        "liveTextureMiB": 1393.483,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1492559675,
+        "liveTotalMiB": 1423.416,
+        "createdTexCount": 238,
+        "destroyedTexCount": 105,
+        "createdBufCount": 1545,
+        "destroyedBufCount": 1325,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 115,
+            "bytes": 1075787639,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 1025.951
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_8",
+      "rendererGeometries": 19,
+      "rendererTextures": 140,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 643.059,
+      "gpu": {
+        "liveTextureCount": 141,
+        "liveTextureBytes": 1568826279,
+        "liveTextureMiB": 1496.149,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1600213467,
+        "liveTotalMiB": 1526.082,
+        "createdTexCount": 259,
+        "destroyedTexCount": 118,
+        "createdBufCount": 1706,
+        "destroyedBufCount": 1486,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 123,
+            "bytes": 1183441431,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 1128.618
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_9",
+      "rendererGeometries": 19,
+      "rendererTextures": 148,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 643.563,
+      "gpu": {
+        "liveTextureCount": 149,
+        "liveTextureBytes": 1676480071,
+        "liveTextureMiB": 1598.816,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1707867259,
+        "liveTotalMiB": 1628.749,
+        "createdTexCount": 280,
+        "destroyedTexCount": 131,
+        "createdBufCount": 1867,
+        "destroyedBufCount": 1647,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 131,
+            "bytes": 1291095223,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 1231.284
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    },
+    {
+      "label": "cycle_10",
+      "rendererGeometries": 19,
+      "rendererTextures": 156,
+      "activeStandardSlotTextures": 6,
+      "activeCustomNodeDebugMapTextures": 14,
+      "usedJSHeapMiB": 643.214,
+      "gpu": {
+        "liveTextureCount": 157,
+        "liveTextureBytes": 1784133863,
+        "liveTextureMiB": 1701.483,
+        "liveBufferCount": 220,
+        "liveBufferBytes": 31387188,
+        "liveBufferMiB": 29.933,
+        "liveTotalBytes": 1815521051,
+        "liveTotalMiB": 1731.416,
+        "createdTexCount": 301,
+        "destroyedTexCount": 144,
+        "createdBufCount": 2028,
+        "destroyedBufCount": 1808,
+        "byOwner": {
+          "lighting_env_post": {
+            "count": 7,
+            "bytes": 50592752,
+            "sampleSpecs": [
+              "256x256x6:rgba16float@init",
+              "256x256x1:depth24plus@init",
+              "256x256x6:rgba16float@init",
+              "2048x2048x1:rgba8unorm@init"
+            ],
+            "MiB": 48.249
+          },
+          "render_attachment": {
+            "count": 139,
+            "bytes": 1398749015,
+            "sampleSpecs": [
+              "660x678x1:depth24plus@init",
+              "442x454x1:rgba16float@init",
+              "442x454x1:depth24plus@init",
+              "660x678x1:rgba16float@init"
+            ],
+            "MiB": 1333.951
+          },
+          "morph_data_array": {
+            "count": 11,
+            "bytes": 334792096,
+            "sampleSpecs": [
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "32x32x32:rgba32float@init",
+              "8x8x8:rgba32float@init"
+            ],
+            "MiB": 319.283
+          },
+          "small_uniform_or_staging_buffer": {
+            "count": 196,
+            "bytes": 715468,
+            "sampleSpecs": [],
+            "MiB": 0.682
+          },
+          "geometry_buffer_large": {
+            "count": 24,
+            "bytes": 30671720,
+            "sampleSpecs": [],
+            "MiB": 29.251
+          }
+        }
+      }
+    }
+  ],
+  "afterUnload0": {
+    "label": "after_unload_0",
+    "rendererGeometries": 6,
+    "rendererTextures": 143,
+    "activeStandardSlotTextures": 0,
+    "activeCustomNodeDebugMapTextures": 0,
+    "usedJSHeapMiB": 643.86,
+    "gpu": {
+      "liveTextureCount": 144,
+      "liveTextureBytes": 1378920599,
+      "liveTextureMiB": 1315.041,
+      "liveBufferCount": 65,
+      "liveBufferBytes": 249740,
+      "liveBufferMiB": 0.238,
+      "liveTotalBytes": 1379170339,
+      "liveTotalMiB": 1315.279,
+      "createdTexCount": 301,
+      "destroyedTexCount": 157,
+      "createdBufCount": 2028,
+      "destroyedBufCount": 1963,
+      "byOwner": {
+        "lighting_env_post": {
+          "count": 7,
+          "bytes": 50592752,
+          "sampleSpecs": [
+            "256x256x6:rgba16float@init",
+            "256x256x1:depth24plus@init",
+            "256x256x6:rgba16float@init",
+            "2048x2048x1:rgba8unorm@init"
+          ],
+          "MiB": 48.249
+        },
+        "render_attachment": {
+          "count": 133,
+          "bytes": 1326746791,
+          "sampleSpecs": [
+            "660x678x1:depth24plus@init",
+            "442x454x1:rgba16float@init",
+            "442x454x1:depth24plus@init",
+            "660x678x1:rgba16float@init"
+          ],
+          "MiB": 1265.284
+        },
+        "morph_data_array": {
+          "count": 4,
+          "bytes": 1581056,
+          "sampleSpecs": [
+            "32x32x32:rgba32float@init",
+            "32x32x32:rgba32float@init",
+            "32x32x32:rgba32float@init",
+            "8x8x8:rgba32float@init"
+          ],
+          "MiB": 1.508
+        },
+        "small_uniform_or_staging_buffer": {
+          "count": 63,
+          "bytes": 115340,
+          "sampleSpecs": [],
+          "MiB": 0.11
+        },
+        "geometry_buffer_large": {
+          "count": 2,
+          "bytes": 134400,
+          "sampleSpecs": [],
+          "MiB": 0.128
+        }
+      }
+    }
+  }
+}

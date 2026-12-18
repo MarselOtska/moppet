@@ -1,0 +1,69 @@
+{
+  "warning": "CUSTODIAN ONLY \u2014 DO NOT OPEN BEFORE HUMAN BLINDED SCORING IS COMPLETE!",
+  "items": [
+    {
+      "blind_id": "BLIND_ITEM_01",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_01.png",
+      "sha256": "34b339c94fedca74cfa067675489d05925a0ca990ffc41a8fbddd17f2d948683",
+      "true_label": "v6_cleanroom_control_spiky",
+      "group": "rex_static",
+      "role": "cleanroom_control"
+    },
+    {
+      "blind_id": "BLIND_ITEM_02",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_02.png",
+      "sha256": "78cca0ac5a235fcee4b241fac4cce5d2ceb84d6f9993cb8ce369492a2f59e0a6",
+      "true_label": "v6_candidate_rex_front",
+      "group": "rex_static",
+      "role": "candidate_v6"
+    },
+    {
+      "blind_id": "BLIND_ITEM_03",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_03.png",
+      "sha256": "c5d904657654384acccf7d4908494dafcbe8943fc04154ef15d8ad432b4670ac",
+      "true_label": "v5_baseline_vela_front",
+      "group": "vela_static",
+      "role": "baseline_v5"
+    },
+    {
+      "blind_id": "BLIND_ITEM_04",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_04.png",
+      "sha256": "f75cda4b3f052172e2cafc2aa975d7a22f7b55bf656ed9e4e78e2917416b5aaa",
+      "true_label": "v5_baseline_rex_front",
+      "group": "rex_static",
+      "role": "baseline_v5"
+    },
+    {
+      "blind_id": "BLIND_ITEM_05",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_05.png",
+      "sha256": "b4010e74f4e5a23d51ea8a64355b1cfbd962a5669ef405411f4b0a5ca6b7c61d",
+      "true_label": "v6_cleanroom_control_bob",
+      "group": "vela_static",
+      "role": "cleanroom_control"
+    },
+    {
+      "blind_id": "BLIND_ITEM_06",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_06.png",
+      "sha256": "ea1424896dbf9fba17df777c09540d84c7e2e3246acec64118daa76f51bca335",
+      "true_label": "v6_candidate_vela_front",
+      "group": "vela_static",
+      "role": "candidate_v6"
+    },
+    {
+      "blind_id": "BLIND_ITEM_07",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_07.png",
+      "sha256": "646563df1d1a5593d63503b6f90a8faa2d81e19c78170434294203da9b5845f4",
+      "true_label": "v6_degraded_negative_helmet",
+      "group": "vela_static",
+      "role": "negative_control_220um"
+    },
+    {
+      "blind_id": "BLIND_ITEM_08",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_08.png",
+      "sha256": "6f6649a615b3f6201c452b9c8a5426920f10c99092d4e24cf86478559d4f54af",
+      "true_label": "v6_hero_cycles_swaps",
+      "group": "retarget_swaps",
+      "role": "candidate_v6_retarget"
+    }
+  ]
+}

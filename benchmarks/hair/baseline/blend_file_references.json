@@ -1,0 +1,45 @@
+{
+ "worktree_root": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-moppet",
+ "files": {
+  "benchmarks/hair/data/stored_baseline/thorbo_iter2/02_track1_cycles/thorbo_iter2_track1_125k_cycles.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  },
+  "benchmarks/hair/data/stored_baseline/thorbo_v5_hair_beard/02_track1_cycles/thorbo_v5_hair_and_3d_beard.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  },
+  "benchmarks/hair/data/stored_baseline/vela_iter5/02_track1_cycles/vela_iter5_track1_125k_cycles.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  },
+  "benchmarks/hair/data/stored_baseline/vela_iter7_gpt26/02_track1_cycles/vela_iter7_gpt26_track1_cycles.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  },
+  "out/hair_v2_vela/00_base/skin_baked_ear_aligned.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  },
+  "out/rexThorbo_bald/03_skin/skin_baked.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  },
+  "out/rexThorbo_bald/03_skin/studio_bald/studio_bald_scene.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  },
+  "out/rexThorbo_bald_clean_v5/03_skin/skin_baked.blend": {
+   "references": 8,
+   "packed": 8,
+   "outside_the_mirror": []
+  }
+ }
+}

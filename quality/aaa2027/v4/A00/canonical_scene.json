@@ -1,0 +1,103 @@
+{
+ "schema": "moppet.v4.canonical_scene/1",
+ "source_profile": {
+  "path": "quality/aaa2027/evaluation-profile.yaml",
+  "sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "key": "canonical_render_profile"
+ },
+ "camera": {
+  "sensor_fit": "HORIZONTAL",
+  "sensor_width_mm": 36.0,
+  "focal_length_mm": 85.0,
+  "portrait_distance_m": 0.85,
+  "closeup_distance_m": 0.38,
+  "resolution_px": [
+   1024,
+   1024
+  ],
+  "contact_sheet_tile_px": 512,
+  "derived_hfov_deg": 23.913,
+  "target": "head_center = midpoint of cornea centres, lowered 0.005 m (Studio convention)",
+  "projection": "perspective"
+ },
+ "frame": "metres / {\"up\": \"+Z\", \"front\": \"-Y\", \"left\": \"+X\"}",
+ "pose": {
+  "expression": "neutral, all controls 0",
+  "gaze": "0,0",
+  "pupil": "reference 0.45 max ratio per R04 config (record actual)",
+  "neck": "0"
+ },
+ "color": {
+  "working_space": "Linear Rec.709",
+  "reference_view_transform": "AgX",
+  "runtime_tone_mapping": "ACESFilmic / directed-lighting displayOf",
+  "exposure_ev": 0.0,
+  "white_balance_k": 5600
+ },
+ "lighting_rigs": [
+  "neutral_diffuse",
+  "hard_side",
+  "backlight",
+  "daylight",
+  "low_light"
+ ],
+ "views": [
+  "front",
+  "45_left",
+  "45_right",
+  "profile_left",
+  "profile_right",
+  "back",
+  "closeup_eyes_lips"
+ ],
+ "view_angles_deg": {
+  "front": 0,
+  "45_left": 45,
+  "45_right": -45,
+  "profile_left": 90,
+  "profile_right": -90,
+  "back": 180
+ },
+ "offline": {
+  "renderer": "Blender 5.3 Cycles OptiX (64 spp, OpenImageDenoise)",
+  "samples": 64,
+  "view_transform": "AgX",
+  "denoiser": "OpenImageDenoise"
+ },
+ "runtime": {
+  "renderer": "Three.js r187 WebGPU + directed-lighting + Directed Workbench",
+  "resolution": [
+   1024,
+   1024
+  ]
+ },
+ "radiance_vs_parameter_passes": {
+  "radiance": [
+   "beauty",
+   "direct",
+   "indirect",
+   "emission (SSS emissive term in WebGPU)"
+  ],
+  "parameter_previews_not_radiance": [
+   "albedo",
+   "roughness",
+   "specular (packed channel composite)",
+   "sss (strength mask)",
+   "thickness (packed red)",
+   "normal",
+   "depth (non-metric unless stated)",
+   "mesh/material id"
+  ]
+ },
+ "rules": [
+  "Every visual evidence record names this file and its SHA-256.",
+  "A capture that deviates (camera, samples, view transform) is labelled with the deviation and is not canonical.",
+  "Exact signed view angle goes in each filename; the Studio 45 presets currently produce 42 deg (CB-20) and are non-canonical until fixed."
+ ],
+ "historical_audit_conditions": {
+  "note": "Codex audit 2026-12-12; retained for comparison only, NOT canonical",
+  "studio_camera": "28 deg vertical FOV, 0.72 m radius, common anchor",
+  "cycles": "Standard view transform, OptiX, 16 samples, denoised",
+  "delta_e": "DeltaE76 on 8-bit display RGB, crop x358-665 y305-730"
+ }
+}

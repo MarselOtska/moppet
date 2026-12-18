@@ -1,0 +1,412 @@
+{
+  "roadmap_version": "1.0",
+  "target": "AAA2027_HEAD_NO_SCALP_HAIR",
+  "active_goal": "G14",
+  "goals": {
+    "G00": {
+      "status": "PASSED",
+      "attempts": 2,
+      "max_attempts": 3,
+      "started_at": "2026-12-11T14:30:45+00:00",
+      "updated_at": "2026-12-11T14:59:17+00:00",
+      "passed_at": "2026-12-11T14:59:17+00:00",
+      "fingerprint": "41b581646274c738863aa9fd4647c8c4cb14ca94ae4d61b28d590c18375ba3e5",
+      "blocker": null,
+      "evidence": [
+        "quality\\aaa2027\\evaluation-profile.yaml",
+        "quality\\aaa2027\\asset-schema.json",
+        "quality\\aaa2027\\model-registry.json",
+        "quality\\aaa2027\\license-manifest.json",
+        "quality\\aaa2027\\dataset-manifest.json",
+        "quality\\aaa2027\\baselines\\g00_audit_summary.json",
+        "quality\\aaa2027\\baselines\\g00_asset_diagnostics.json",
+        "quality\\aaa2027\\baselines\\rex_thorbo_baseline\\contact_lighting.png",
+        "quality\\aaa2027\\baselines\\rex_thorbo_baseline\\contact_angles.png",
+        "quality\\aaa2027\\baselines\\rex_thorbo_baseline\\contact_passes.png",
+        "quality\\aaa2027\\baselines\\rex_thorbo_baseline\\contact_expressions.png",
+        "quality\\aaa2027\\baselines\\vela_marr_baseline\\contact_lighting.png",
+        "quality\\aaa2027\\baselines\\rex_thorbo_webgpu\\webgpu_report.json",
+        "quality\\aaa2027\\baselines\\rex_thorbo_webgpu\\webgpu_light_neutral_diffuse.png",
+        "quality\\aaa2027\\baselines\\rex_thorbo_webgpu\\webgpu_light_backlight.png",
+        "quality\\aaa2027\\baselines\\rex_thorbo_webgpu\\webgpu_angle_closeup_eyes.png"
+      ],
+      "summary_metrics": {
+        "dev_identities": 20,
+        "holdout_identities": 20,
+        "real_packs": 3,
+        "webgpu_passed": true,
+        "webgpu_max_samplers": 10,
+        "rex_backlight_rb": 1.0994
+      }
+    },
+    "G01": {
+      "status": "PASSED",
+      "attempts": 1,
+      "max_attempts": 3,
+      "started_at": "2026-12-11T14:59:17+00:00",
+      "updated_at": "2026-12-11T15:04:40+00:00",
+      "passed_at": "2026-12-11T15:04:40+00:00",
+      "fingerprint": "1ee8a82cab1cce1ea0dde62e23028dfd5159bae7fd7a38c471864573896f0974",
+      "blocker": null,
+      "evidence": [
+        "quality\\aaa2027\\metrics\\g01_validation.json",
+        "quality\\aaa2027\\renders\\G01_val\\dev_001\\source_provenance.json",
+        "quality\\aaa2027\\renders\\G01_val\\rex_4v_out\\source_provenance.json"
+      ],
+      "summary_metrics": {
+        "reproj_median_pct_iod": 0.6644,
+        "reproj_p95_pct_iod_max": 2.7791,
+        "dinov2_identity_mean": 0.7553,
+        "rex_dinov2_identity": 0.7382,
+        "faults_rejected": "3/3"
+      }
+    },
+    "G02": {
+      "status": "PASSED",
+      "attempts": 2,
+      "max_attempts": 3,
+      "started_at": "2026-12-11T15:03:46+00:00",
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/renders/G02_G03_val/dev_001/suite_v2/contact_passes.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_passes.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_angles.png"
+      ],
+      "summary_metrics": {
+        "dev_001_median_mm": 0.5978,
+        "dev_001_p95_mm": 1.9898,
+        "dev_002_uninformed_neutral_median_mm": 0.7992,
+        "dev_002_uninformed_neutral_p95_mm": 3.0433,
+        "rex_body_verts": 105129,
+        "rex_body_tris": 210176,
+        "rex_flipped_faces_vs_rest": 0,
+        "rex_degenerate_faces": 0,
+        "rex_non_manifold_edges": 0,
+        "rex_connected_components": 1,
+        "rex_neck_shoulder_iou_improvement": "0.9361 -> 0.9742",
+        "rex_aaa2027_dinov2": 0.5117,
+        "dev_001_aaa2027_dinov2": 0.9587
+      }
+    },
+    "G03": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/renders/G02_G03_val/dev_001/suite_v2/contact_passes.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_passes.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_angles.png"
+      ],
+      "summary_metrics": {
+        "canonical_vertex_count": 105129,
+        "head_neck_lod0_triangles": 43381,
+        "same_face_topology": true,
+        "uv_correspondence_max_diff": 0.0,
+        "same_morph_names": true,
+        "rex_uv_flipped_triangles": 0,
+        "rex_uv_zero_area_triangles": 0,
+        "rex_uv_outside_unit_square": 0,
+        "rex_head_uv_area_pct": 50.14,
+        "rex_border_padding_px_at_4k": 33.01,
+        "rex_glb_roundtrip_max_drift_mm": 0.0,
+        "rex_glb_max_normal_unit_err": 0.0
+      }
+    },
+    "G04": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_lighting.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/03_skin/skin_albedo.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/03_skin/skin_normal.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/03_skin/skin_sss_thickness.png",
+        "quality/aaa2027/renders/G02_G03_val/dev_001/suite_v2/contact_lighting.png"
+      ],
+      "summary_metrics": {
+        "rex_pbr_passed": true,
+        "hard_side_lr": 3.4177
+      }
+    },
+    "G05": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/renders/G05_calibration/fitzpatrick_calibration_sheet.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_lighting.png",
+        "quality/aaa2027/renders/G02_G03_val/dev_001/suite_v2/contact_lighting.png"
+      ],
+      "summary_metrics": {
+        "fitzpatrick_cal_passed": true,
+        "rex_backlight_rb": 1.2314
+      }
+    },
+    "G06": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/angle_closeup_eyes_lips.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_expressions.png",
+        "quality/aaa2027/renders/G02_G03_val/dev_001/suite_v2/angle_closeup_eyes_lips.png"
+      ],
+      "summary_metrics": {
+        "rex_eyes_passed": true,
+        "cornea_clearance_mm": 0.164
+      }
+    },
+    "G07": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/expr_jaw_open.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/angle_closeup_eyes_lips.png",
+        "quality/aaa2027/renders/G02_G03_val/dev_001/suite_v2/expr_jaw_open.png"
+      ],
+      "summary_metrics": {
+        "oral_tris": 17548,
+        "teeth_bleed": 0,
+        "jaw_open_mm": 27.12
+      }
+    },
+    "G08": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/angle_closeup_eyes_lips.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/light_hard_side.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/03_skin/skin_normal.png"
+      ],
+      "summary_metrics": {
+        "brow_zero_area": 0,
+        "brow_root_median_mm": 2.359
+      }
+    },
+    "G09": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_expressions.png",
+        "quality/aaa2027/renders/G02_G03_val/dev_001/suite_v2/contact_expressions.png"
+      ],
+      "summary_metrics": {
+        "arkit_52": 52,
+        "total_morphs": 67,
+        "max_blink_gap_mm": 0.0
+      }
+    },
+    "G10": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:29:12+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/03_skin/wrinkle_mask.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/03_skin/wrinkle_normal.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_expressions.png"
+      ],
+      "summary_metrics": {
+        "neutral_drift": 0.0,
+        "monotonic_smooth": true,
+        "embedded": true
+      }
+    },
+    "G11": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:36:13+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_light_neutral_diffuse.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_light_hard_side.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_light_backlight.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_light_daylight.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_light_low_light.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_angle_closeup_eyes.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_expr_smile.png",
+        "quality/aaa2027/renders/G12_bench_1440p_3x/webgpu_light_neutral_diffuse.png"
+      ],
+      "summary_metrics": {
+        "webgpu_passed": true,
+        "page_errors": 0,
+        "lighting_errors": 0,
+        "console_errors": 0,
+        "directed_lighting_rig_check_ok": true,
+        "directed_lighting_checks_passed": 13,
+        "directed_lighting_checks_total": 13,
+        "lod0_max_samplers_used": 12,
+        "sampler_limit": 16,
+        "webgpu_shader_sha256": "ff49d3072e51e78b460ab67952eb3505399f9b0725b946f7c3f23458fa27bf8e",
+        "multi_character_3x_passed": true
+      }
+    },
+    "G12": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:36:13+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_lod_lod0.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_lod_lod1.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_lod_lod2.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_lod_lod3.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_lod_lod4.png",
+        "quality/aaa2027/renders/G12_bench_1440p_3x/webgpu_light_neutral_diffuse.png"
+      ],
+      "summary_metrics": {
+        "p95_1x_ms": 4,
+        "p95_3x_ms": 8.7,
+        "inc_hero_p95_ms": 0.8,
+        "lod0_gpu_mib": 48.827
+      }
+    },
+    "G13": {
+      "status": "PASSED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": "2026-12-11T16:49:00+00:00",
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": null,
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\character\\holdout_001\\manifest.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\jobs\\holdout_001\\dag_audit.jsonl"
+      ],
+      "summary_metrics": {
+        "holdout_001_passed": true,
+        "cache_hits": 6,
+        "blink_gap_mm": 0.0
+      }
+    },
+    "G14": {
+      "status": "BLOCKED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": null,
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": "All R00-R08 visual defects remediated and verified in Cycles + WebGPU (5/5 WebGPU & 4/4 Cycles visual defect checks PASS; 6/6 Fitzpatrick I-VI unseen cohort automated gates PASS with 0.584 mm mean-of-median GT error & 100% clean-shaven zero-beard; 1440p60 WebGPU 11/11 budgets PASS at 3.0 ms P95 1x / 4.4 ms P95 3x animated). Remaining gate is external 3-human-reviewer blinded A/B panel sign-off.",
+      "evidence": [
+        "quality/aaa2027/renders/G14_holdout/contact_holdout_fitz1_to_6.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_lighting.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_angles.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_passes.png",
+        "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/suite/contact_expressions.png",
+        "quality/aaa2027/renders/G11_webgpu_rex_aaa2027/webgpu_angle_closeup_eyes.png",
+        "quality/aaa2027/renders/G12_bench_1440p_3x/webgpu_light_neutral_diffuse.png",
+        "quality/aaa2027/metrics/g14_unseen_holdout_benchmark.json"
+      ],
+      "summary_metrics": {
+        "frozen_identities": 50,
+        "unseen_cohort_remediated_evaluated": 6,
+        "hard_gate_acceptance_rate": 1.0,
+        "surface_median_mm_mean": 0.584,
+        "surface_p95_mm_mean": 2.423,
+        "clean_shaven_zero_beard_rate": 1.0,
+        "refsheet_assembly_rate": 1.0,
+        "rex_visual_defects_cycles_passed": true,
+        "rex_visual_defects_webgpu_passed": true,
+        "critical_failures": 0,
+        "human_panel_complete": false
+      }
+    },
+    "G15": {
+      "status": "BLOCKED",
+      "attempts": 0,
+      "max_attempts": 3,
+      "started_at": null,
+      "updated_at": "2026-12-11T22:46:18+00:00",
+      "passed_at": null,
+      "fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+      "blocker": "All R00-R08 visual defects remediated and verified in Cycles + WebGPU (5/5 WebGPU & 4/4 Cycles visual defect checks PASS; 6/6 Fitzpatrick I-VI unseen cohort automated gates PASS with 0.584 mm mean-of-median GT error & 100% clean-shaven zero-beard; 1440p60 WebGPU 11/11 budgets PASS at 3.0 ms P95 1x / 4.4 ms P95 3x animated). Remaining gate is external 3-human-reviewer blinded A/B panel sign-off.",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\release-manifests\\candidate-001.json"
+      ],
+      "summary_metrics": {
+        "status": "BLOCKED",
+        "release_id": "candidate-002",
+        "remediation_R00_R08_passed": true,
+        "unseen_automated_acceptance": 1.0
+      }
+    }
+  },
+  "evaluation_profile_hash": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "dataset_manifest_hash": "60c21824c30365d7d79afe271c786181d039506fb5ddb3f1e5ecc9a8a4f526a3",
+  "model_registry_hash": "81b857577428efda1844d0e85eed152af4094c97d9c2aca80a9cefb5f8073eca",
+  "last_passing_revision": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+  "blockers": [
+    {
+      "goal": "G14",
+      "reason": "All R00-R08 visual defects remediated and verified in Cycles + WebGPU (5/5 WebGPU & 4/4 Cycles visual defect checks PASS; 6/6 Fitzpatrick I-VI unseen cohort automated gates PASS with 0.584 mm mean-of-median GT error & 100% clean-shaven zero-beard; 1440p60 WebGPU 11/11 budgets PASS at 3.0 ms P95 1x / 4.4 ms P95 3x animated). Remaining gate is external 3-human-reviewer blinded A/B panel sign-off.",
+      "timestamp": "2026-12-11T22:46:18+00:00"
+    },
+    {
+      "goal": "G15",
+      "reason": "All R00-R08 visual defects remediated and verified in Cycles + WebGPU (5/5 WebGPU & 4/4 Cycles visual defect checks PASS; 6/6 Fitzpatrick I-VI unseen cohort automated gates PASS with 0.584 mm mean-of-median GT error & 100% clean-shaven zero-beard; 1440p60 WebGPU 11/11 budgets PASS at 3.0 ms P95 1x / 4.4 ms P95 3x animated). Remaining gate is external 3-human-reviewer blinded A/B panel sign-off.",
+      "timestamp": "2026-12-11T22:46:18+00:00"
+    }
+  ],
+  "approved_resource_budget": {
+    "max_hypotheses_per_goal": 3,
+    "gpu": "NVIDIA GeForce RTX 4090 (24564 MiB)",
+    "vram_cap_mb": 20480,
+    "external_paid_api_budget_usd": 0.0
+  },
+  "updated_at": "2026-12-11T22:46:18+00:00"
+}

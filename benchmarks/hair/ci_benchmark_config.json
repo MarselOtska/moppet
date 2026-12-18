@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "contract": "Moppet Hair Engine v4 Permanent CI & GPU Integration Regression Contract",
+  "policy": {
+    "never_exclude_failing_tests": true,
+    "require_clean_git_for_certification": true,
+    "sealed_set_single_use_only": true,
+    "next_fresh_sealed_seed_range": [1000000, 1099999]
+  },
+  "fast_ci_pr_gate": {
+    "trigger": "every_pull_request_and_push",
+    "command": "python benchmarks/hair/run_ci_fast_regression.py",
+    "includes": [
+      "ruff check src/moppet/hair tests/unit --select E9,F63,F7,F82",
+      "node --check web/moppet-hair-webgpu.js",
+      "pytest tests/unit -q (geometry, projection, CUDA gradients, pigment, Cycles config, beard, Bishop frames, ADMM Cosserat, Alembic export, WebGPU cards, deterministic packaging, static AST/leakage audit)"
+    ],
+    "target_runtime_s": 30
+  },
+  "scheduled_gpu_integration": {
+    "trigger": "nightly_rtx4090_runner",
+    "hardware_required": "NVIDIA RTX 4090 + Blender 5.3.0 + Unreal Engine 5.9 + Chrome WebGPU",
+    "jobs": [
+      {"name": "backend_parity_goal12", "command": "python benchmarks/hair/run_goal12_backend_parity.py", "gate": "sil_iou >= 0.93"},
+      {"name": "adversarial_audit_goal13", "command": "python benchmarks/hair/run_goal13_adversarial_audit.py", "gate": "char_branches == 0 && p5_hits == 0"},
+      {"name": "dynamics_fidelity_goal14", "command": "python benchmarks/hair/run_goal14_dynamics_fidelity.py", "gate": "root_drift_mm <= 0.1 && child_pen_pct <= 0.1"},
+      {"name": "unreal_59_live_cook_goal15", "command": "python benchmarks/hair/run_goal15_unreal_verification.py", "gate": "missing_roots == 0 && cook_exit == 0"},
+      {"name": "chrome_webgpu_1080p_goal16", "command": "python benchmarks/hair/run_goal16_browser_webgpu.py", "gate": "p95_ms <= 16.7 && fallback_verified"},
+      {"name": "packaging_lod_batch_goal17", "command": "python benchmarks/hair/run_goal17_packaging_lod_scale.py", "gate": "deterministic == true && lod_iou >= 0.93"}
+    ]
+  },
+  "release_certification_command": {
+    "note": "Run ONCE on a frozen commit using a FRESH unexposed sealed seed range (seeds 900001..900012 were exposed & retired on eb2c893).",
+    "command": "python benchmarks/hair/run_goal18_sealed_certification.py --unlock-sealed-once"
+  }
+}

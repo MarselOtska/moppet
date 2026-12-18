@@ -1,0 +1,230 @@
+{
+  "schema_version": "2.0",
+  "release_name": "moppet-hair-engine-v5.0-rc1",
+  "release_classification": "ENGINEERING_PASS / VISUAL_AND_LEGAL_SIGNOFF_PENDING",
+  "review_status": "SELF_CHECKED",
+  "branch": "agy-crybaby",
+  "baseline_commit": "f8b84fc48a27d14dd5c00fc07e5243fcde9c95fa",
+  "v42_candidate_commit": "45154c0203c499fdf85e5062b29031433288a690",
+  "v5_sealed_v3_evaluated_commit": "9a2c6e2edeb882fbdd7c49f628cd022af800ca52",
+  "v5_sealed_v3_retired_commit": "8b02426",
+  "checkpoints": {
+    "spectral_pca_vit_v1_mit.pt": {
+      "path": "benchmarks/hair/runs/goal07_priors/spectral_pca_vit_v1_mit.pt",
+      "sha256": "8f5fa3523b9da532d476b868c81656e26ba02818f96d48ea78cd61f62e056992",
+      "license": "MIT (800 train grooms, Goal 06 v1)"
+    },
+    "spectral_pca_vit_v2_mit.pt": {
+      "path": "benchmarks/hair/runs/goal07_priors_v2/spectral_pca_vit_v2_mit.pt",
+      "sha256": "e10766e998b6511a7f1930c482974f67a0684970b4a67f5a5b6a89e5c858435e",
+      "license": "MIT (2,000 clean-room train grooms, Goal 07 v2)"
+    },
+    "v5_local_patch_prior_10k.pt": {
+      "path": "benchmarks/hair/runs/goal24_priors_10k/v5_local_patch_prior_10k.pt",
+      "sha256": "06cd03e607d3737c8fcbb37a",
+      "license": "MIT (10,000 clean-room procedural synthetic grooms, Goal 24 V5)"
+    },
+    "hair_motion_student_v5.pt": {
+      "path": "benchmarks/hair/runs/goal28_motion/hair_motion_student_v5.pt",
+      "license": "MIT (Goal 28 contact/Eulerian dynamics distillation student)"
+    }
+  },
+  "goals_summary": {
+    "v4_passed": [
+      "00",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19"
+    ],
+    "v4_partial_superseded_by_v5": [
+      "18"
+    ],
+    "v5_passed": [
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+    ],
+    "blocked": []
+  },
+  "v5_headline_metrics": {
+    "goal22_hierarchical_heldout_03_04_iou": {
+      "vela": {
+        "v42": 0.825,
+        "v5": 0.847
+      },
+      "thorbo": {
+        "v42": 0.817,
+        "v5": 0.829
+      }
+    },
+    "goal23_vela_bishop_lock_contrast_gain_5lights": "1.85x mean (washout solved)",
+    "goal23_thorbo_bishop_studio_de00": {
+      "v42": 6.61,
+      "v5": 5.85
+    },
+    "goal24_10k_ood_scaling": {
+      "rmse_mm": [
+        22.78,
+        18.63,
+        15.28
+      ],
+      "vs_global_10k_pct": -45.2,
+      "epistemic_unc_r": 0.698
+    },
+    "goal26_retargeting_12_transfers": {
+      "max_root_error_mm": 0.0,
+      "p95_length_error_pct": 0.0,
+      "guide_interior_penetrations": 0
+    },
+    "goal27_skeletal_and_42k_beard_rig": {
+      "scalp_root_drift_mm": 0.0,
+      "beard_root_drift_mm": 0.0,
+      "mouth_crossings": 0,
+      "min_frame_det": 1.0
+    },
+    "goal28_contact_motion_11_regimes": {
+      "max_root_drift_mm": 0.0002,
+      "max_stretch_pct": 0.028,
+      "child_125k_pen_pct": 0.0,
+      "min_vol_ratio": 1.019
+    },
+    "goal29_analytic_rasterizer_1080p": {
+      "p50_ms": [
+        7.9,
+        14.8
+      ],
+      "temporal_shimmer_reduction_pct": [
+        68.0,
+        70.0
+      ],
+      "lod_iou": [
+        0.9801,
+        0.9602,
+        0.9378
+      ]
+    },
+    "goal30_live_engines": {
+      "ue59_cooked_packages": 655,
+      "ue59_missing_roots_all_3": 0,
+      "blender53_usd_curves": 2050,
+      "blender53_gltf_bones": 17,
+      "chrome_1080p_webgpu_fps": [
+        312.5,
+        322.6
+      ]
+    },
+    "goal32_fresh_sealed_v3_single_run": {
+      "band": "1100000..1199999 (RETIRED_PERMANENTLY)",
+      "report_sha256": "60ed42928cdda371d4cc2f3ba7a5df849338e55b47d15190feda24ff29c3ea7d",
+      "heldout_2v_iou_mean": 0.9027,
+      "heldout_2v_iou_worst_identity": 0.8094,
+      "gen_gap_iou": -0.0186,
+      "rmse_3d_mean_mm": 15.11,
+      "signed_tangent_med_deg": 12.73,
+      "sealed_6_topo_max_root_mm": 0.0,
+      "sealed_6_topo_max_pen": 0,
+      "sealed_6_rig_max_drift_mm": 0.0
+    },
+    "goal33_reusable_library": {
+      "manifest": "benchmarks/hair/library/v5/library_manifest.json",
+      "n_styles": 6,
+      "cross_character_bindings": 12,
+      "max_root_error_mm": 0.0,
+      "max_guide_penetrations": 0,
+      "full_unit_suite": "241 passed, 8 skipped, 0 failed",
+      "permanent_ci": "PASS"
+    }
+  },
+  "closed_issues": [
+    {
+      "id": "ISSUE-G18-03",
+      "closed_in": "8a96d06 / 9c10276",
+      "evidence": "Adaptive buzz/sparse LOD floor reached 0.9801 mean / 0.9490 worst"
+    },
+    {
+      "id": "ISSUE-G13-01",
+      "closed_in": "8a96d06",
+      "evidence": "Medial-only nape_hem_lift + lay_depth restored Vela Front 03-01"
+    },
+    {
+      "id": "ISSUE-G18-01/02",
+      "closed_in": "3707116 / 8b02426",
+      "evidence": "Goal 24 10K clean-room corpus + V5LocalPatchPriorNet closed generalization gap (-0.0186) and lifted fresh single-run sealed-v3 24-ID HO_IoU to 0.9027 (worst 0.8094)"
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "ISSUE-G18-04",
+      "severity": "Blocker_Commercial",
+      "goals": [
+        "00",
+        "13",
+        "31",
+        "32"
+      ],
+      "summary": "Independent reviewer audit (currently SELF_CHECKED), legal disposition of legacy pre-V5 P1-P4/P6-P8 (PENDING_HUMAN_LEGAL_REVIEW), and principal human visual signoff via Goal 31 blinded kit (VISUAL_SIGNOFF_PENDING)"
+    },
+    {
+      "id": "ISSUE-G32-TAN",
+      "severity": "Low_Stretch",
+      "goals": [
+        "24",
+        "32"
+      ],
+      "summary": "Sealed-v3 sparse 32px conditioning signed tangent median is 12.73 deg (passes <=15 deg dev target; 10 deg stretch requires higher-res conditioning encoder)"
+    },
+    {
+      "id": "ISSUE-G14-01",
+      "severity": "Low",
+      "goals": [
+        "14",
+        "28"
+      ],
+      "summary": "Route <7 cm stiff crops or OOD clips automatically to deterministic Cosserat/contact teacher via OOD fallback"
+    }
+  ],
+  "next_unused_sealed_band": [
+    1200000,
+    1299999
+  ],
+  "rollback": {
+    "baseline_main": "git checkout f8b84fc48a27d14dd5c00fc07e5243fcde9c95fa",
+    "v42_rc2_frozen": "git checkout 45154c0203c499fdf85e5062b29031433288a690",
+    "v5_sealed_v3_evaluated": "git checkout 9a2c6e2edeb882fbdd7c49f628cd022af800ca52"
+  },
+  "v6_release": {
+    "release_tag": "moppet-hair-v6.0-rc1",
+    "commit": "2d3beb7f3e8e396e69f5291685d3e013c229fdac",
+    "release_status": "ENGINEERING_PASS / VISUAL_AND_LEGAL_SIGNOFF_PENDING",
+    "review_status": "SELF_CHECKED",
+    "aaa_certified": false,
+    "manifest_path": "benchmarks/hair/release/release_manifest_v6.json",
+    "library_manifest_path": "benchmarks/hair/v6/library/library_manifest_v6.json"
+  }
+}

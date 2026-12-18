@@ -1,0 +1,39 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A00.publisher.no_literal_verdicts",
+ "role": "implementation",
+ "subject": {
+  "asset": "pipeline",
+  "path": "tools/publish_next_iteration_reports.py",
+  "sha256": "c13483a2c64462a657f679b228a3b9f58c8ab7247040782b4eec9a62271fd32d"
+ },
+ "evaluator": {
+  "name": "tools/v4/a00_checks.py",
+  "version": "3",
+  "source_sha256": "f9331294e7a8ee2374eb0102be0a4f3e7c4d241c5599398d978ba520b91dba1e"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": true,
+  "unit": "bool",
+  "denominator": "every status assignment in tools/publish_next_iteration_reports.py",
+  "frame": "n/a",
+  "sample_domain": "static scan of publisher source",
+  "n": 1,
+  "source": {
+   "artifact": "quality/aaa2027/v4/A00/checks-r3/a00_checks.json",
+   "pointer": "/criteria/A00.publisher.no_literal_verdicts"
+  }
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/A00/checks-r3/a00_checks.json",
+   "sha256": "5a6d3212b2d60c95c1f460754a0988e02d1f9b7a3bbc37faaf63a5178d6acc2b"
+  }
+ ],
+ "notes": "",
+ "created_at": "2026-12-13T02:12:07+00:00",
+ "extra": {
+  "coverage": "full"
+ }
+}

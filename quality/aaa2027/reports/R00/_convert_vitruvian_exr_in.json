@@ -1,0 +1,21 @@
+{
+  "src_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K",
+  "dst_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\.cache\\vitruvian_cc0\\textures\\4K_png",
+  "max_dim": 2048,
+  "files": {
+    "Mouth_Color.1008.exr": "srgb",
+    "Mouth_Roughness.1008.exr": "linear",
+    "Mouth_Height.1008.exr": "height",
+    "Skin_Roughness.1001.exr": "linear",
+    "Skin_Roughness.1002.exr": "linear",
+    "Skin_Roughness.1003.exr": "linear",
+    "Skin_Roughness.1004.exr": "linear",
+    "Skin_Height.1001.exr": "height",
+    "Skin_Height.1002.exr": "height",
+    "Skin_Height.1003.exr": "height",
+    "Skin_Height.1004.exr": "height",
+    "Skin_Age_Height.1001.exr": "height",
+    "Sclera_Color.1005.exr": "srgb",
+    "Iris_Color.1007.exr": "srgb"
+  }
+}

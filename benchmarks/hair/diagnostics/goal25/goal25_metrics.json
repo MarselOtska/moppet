@@ -1,0 +1,55 @@
+{
+  "goal": "25",
+  "review_status": "SELF_CHECKED",
+  "assets": {
+    "vela_bob": {
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal25_assets\\vela_bob_v5.cbhair",
+      "size_kb": 270.0,
+      "n_tensors": 18,
+      "n_guides": 2048,
+      "n_ctrl": 8,
+      "n_primary_locks": 56,
+      "mean_diameter_um": 63.53,
+      "mean_length_cm": 16.01,
+      "asset_hash": "94384ab38e2ab3a7e66042a7"
+    },
+    "thorbo_spiky": {
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal25_assets\\thorbo_spiky_v5.cbhair",
+      "size_kb": 270.46,
+      "n_tensors": 18,
+      "n_guides": 2048,
+      "n_ctrl": 8,
+      "n_primary_locks": 128,
+      "mean_diameter_um": 75.63,
+      "mean_length_cm": 5.01,
+      "asset_hash": "49278ae1b29b361e6c9ec920"
+    }
+  },
+  "semantic_edits": [
+    {
+      "edit": "Original Canonical",
+      "asset_hash": "94384ab38e2ab3a7e66042a7",
+      "mean_len_cm": 16.01
+    },
+    {
+      "edit": "Trim Hem -3.8cm",
+      "asset_hash": "c64b26c4c0434744f947d90b",
+      "mean_len_cm": 12.43
+    },
+    {
+      "edit": "Part Shift -> Right",
+      "asset_hash": "57ec4948ca23815caf72f945",
+      "mean_len_cm": 16.01
+    },
+    {
+      "edit": "Material -> Espresso",
+      "asset_hash": "3fa69d8c5efb74e0d08aea90",
+      "mean_len_cm": 16.01
+    },
+    {
+      "edit": "Comb Side Swept",
+      "asset_hash": "db91bef6f8ddfd1aa7d3307e",
+      "mean_len_cm": 16.01
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "moppet.v4.evidence/1",
+  "criterion_id": "A01.cache.tampered_reuse",
+  "role": "implementation",
+  "subject": {
+    "asset": "pipeline_dag_cache",
+    "path": "src/moppet/aaa2027/dag_service.py",
+    "sha256": "ec3c68d703d1da1c5497ab7a515bc23d7f2543032e816bce20133658562e67f4"
+  },
+  "evaluator": {
+    "name": "src/moppet/aaa2027/dag_service.py",
+    "version": "3",
+    "source_sha256": "ec3c68d703d1da1c5497ab7a515bc23d7f2543032e816bce20133658562e67f4"
+  },
+  "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "measured": {
+    "value": 0,
+    "unit": "stages",
+    "denominator": "fault-injected stage artifacts returned as cached success",
+    "frame": "n/a",
+    "sample_domain": "corrupt, truncate, delete, replace each artifact",
+    "n": 17,
+    "source": {
+      "artifact": "quality/aaa2027/v4/A01/fault_matrix_report.json",
+      "pointer": "/criterion_results/A01.cache.tampered_reuse"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "quality/aaa2027/v4/A01/fault_matrix_report.json",
+      "sha256": "a3e00cb02d8dfbf1e0f04e6bad847366e4d114941b650cb1e1f704521961b9ed"
+    }
+  ],
+  "notes": "All 17 A01 fault and reproducibility scenarios (Codex cache_probe tamper, corrupt, truncate, delete, replace, manifest removal, version bumps, fit_pipe name + runtime determinism env + torch/CUDA invalidation, nondeterministic stage no-silent-reuse guard, GLB tolerance comparator, mid-write interrupt, diamond branch isolation, cache-off & golden guard) executed cleanly with 0 tampered cache hits.",
+  "created_at": "2026-12-13T04:28:13+00:00",
+  "extra": {
+    "coverage": "full"
+  }
+}

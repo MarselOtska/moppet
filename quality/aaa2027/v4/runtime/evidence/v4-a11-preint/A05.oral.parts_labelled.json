@@ -1,0 +1,47 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A05.oral.parts_labelled",
+ "role": "implementation",
+ "subject": {
+  "asset": "a11_preint_d00",
+  "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_d00/hero_lod0.glb",
+  "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a11_preint_verification.mjs",
+  "version": "2",
+  "source_sha256": "8dd58ba05c862ddf0ed41ccdd340d85e32f06fb2d944bb82224075de67fc2c59"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": true,
+  "unit": "bool",
+  "denominator": "oral assembly primitives",
+  "frame": "asset local metres, Z up, front -Y, rest = bind pose",
+  "sample_domain": "maxillary teeth, mandibular teeth, gums, tongue, cavity declared as separate parts",
+  "n": 6,
+  "source": {
+   "artifact": "quality/aaa2027/v4/runtime/a11_preint/verification_metrics.json",
+   "pointer": "/criterion_results/A05.oral.parts_labelled"
+  }
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/a11_preint/verification_metrics.json",
+   "sha256": "844db2b9b9fc1a43deb9145e023b2e1c0053760eb7bdeeb364133bc998263ebc"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a11_preint/captures/a11_front_neutral.png",
+   "sha256": "d606215d395d5cf088bf46938ff591e8e775f665242c4ce79be3bcef1b0211fc"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a11_preint/captures/a11_bust_lit.png",
+   "sha256": "38e838a8df98510e9cab84f84d6f73e278173b51b9ef71880b5b5bdbf41a62cb"
+  }
+ ],
+ "notes": "6-part rigid oral assembly preserved on unified a11_preint_d00",
+ "created_at": "2026-12-13T05:52:45+00:00",
+ "extra": {
+  "coverage": "full"
+ }
+}

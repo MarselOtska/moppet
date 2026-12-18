@@ -1,0 +1,49 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A04.lid.max_closure_gap_mm",
+ "role": "implementation",
+ "subject": {
+  "asset": "rex_thorbo_ni_v1",
+  "path": "quality/aaa2027/golden-assets/rex_thorbo_ni_v1/runtime/hero_lod0.glb",
+  "sha256": "7b740cb2edf09269728ab814e3ca80c6c5944f02a821093708add4f9869736a7"
+ },
+ "evaluator": {
+  "name": "tools/v4/a00_replay.py",
+  "version": "5",
+  "source_sha256": "0c1e9d02aa5635dac1d21667446e7b1df736d5567ee6c41e1fa4f2331a087258",
+  "deps": [
+   {
+    "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+    "sha256": "990780f12adf8a44d7f4367a48880cd498923fe268bc36293c8a0c11e3449c5f"
+   },
+   {
+    "path": "src/moppet/aaa2027/v4/glb_scene.py",
+    "sha256": "756c520d39eec8bb2cb07c4d9f7b45d5c250f1b9f105dd03edba5e5546a8922d"
+   },
+   {
+    "path": "src/moppet/core/mesh_io.py",
+    "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+   }
+  ]
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 2.137,
+  "unit": "mm",
+  "denominator": "every upper-margin vertex, distance to the lower-lid surface at full blink",
+  "frame": "asset local metres, Z up, front -Y, rest = bind pose",
+  "sample_domain": "eyeBlink{L,R}=1, alone and combined",
+  "n": null
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/A00/replay/rex_thorbo_ni_v1/report.json",
+   "sha256": "28818b1810f1e6ebec00c64e6db959dcac36ea0fe58a8f89586d275d05bac227"
+  }
+ ],
+ "notes": "margin = visible lid edges (geom_metrics.lid_front_edges: per lateral column, the opening gap among skin outside the globe); the posterior ring gap is reported as a diagnostic only",
+ "created_at": "2026-12-12T23:51:00+00:00",
+ "extra": {
+  "coverage": "full"
+ }
+}

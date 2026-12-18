@@ -1,0 +1,32 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A00.publisher.no_literal_verdicts",
+ "role": "implementation",
+ "subject": {
+  "asset": "pipeline",
+  "path": "tools/publish_next_iteration_reports.py",
+  "sha256": "c13483a2c64462a657f679b228a3b9f58c8ab7247040782b4eec9a62271fd32d"
+ },
+ "evaluator": {
+  "name": "tools/v4/a00_checks.py",
+  "version": "1",
+  "source_sha256": "b9e40a6bbe45f13fb75bc7601c747b25e824257fa50cd8cbceb91e5bbca49b87"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": true,
+  "unit": "bool",
+  "denominator": "every status assignment in tools/publish_next_iteration_reports.py",
+  "frame": "n/a",
+  "sample_domain": "static scan of publisher source",
+  "n": null
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/A00/checks/a00_checks.json",
+   "sha256": "54acde6691874f4ab4178997f7665c03467e2bdd84c460623fce3ab0aa7bf026"
+  }
+ ],
+ "notes": "",
+ "created_at": "2026-12-12T23:06:11+00:00"
+}

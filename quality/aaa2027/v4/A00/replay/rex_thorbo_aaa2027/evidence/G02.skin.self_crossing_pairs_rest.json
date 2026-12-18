@@ -1,0 +1,49 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "G02.skin.self_crossing_pairs_rest",
+ "role": "implementation",
+ "subject": {
+  "asset": "rex_thorbo_aaa2027",
+  "path": "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/runtime/hero_lod0.glb",
+  "sha256": "537965264a7d89f64bc54ab753e52c950a4e8c1df10553c647c68bbe2a55f871"
+ },
+ "evaluator": {
+  "name": "tools/v4/a00_replay.py",
+  "version": "5",
+  "source_sha256": "0c1e9d02aa5635dac1d21667446e7b1df736d5567ee6c41e1fa4f2331a087258",
+  "deps": [
+   {
+    "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+    "sha256": "990780f12adf8a44d7f4367a48880cd498923fe268bc36293c8a0c11e3449c5f"
+   },
+   {
+    "path": "src/moppet/aaa2027/v4/glb_scene.py",
+    "sha256": "756c520d39eec8bb2cb07c4d9f7b45d5c250f1b9f105dd03edba5e5546a8922d"
+   },
+   {
+    "path": "src/moppet/core/mesh_io.py",
+    "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+   }
+  ]
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 227,
+  "unit": "triangle pairs",
+  "denominator": "head-level skin triangle pairs (z >= neck cut) after welding, excluding pairs that share a welded vertex",
+  "frame": "asset local metres, Z up, front -Y, rest = bind pose",
+  "sample_domain": "rest pose, LOD0 skin primitive",
+  "n": 48424
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/A00/replay/rex_thorbo_aaa2027/report.json",
+   "sha256": "427c5e424bdf126ca9371e737f7666a025ffeda835d5e0e3b4cf79c9c136d8d6"
+  }
+ ],
+ "notes": "",
+ "created_at": "2026-12-12T23:51:15+00:00",
+ "extra": {
+  "coverage": "full"
+ }
+}

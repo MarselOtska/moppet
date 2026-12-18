@@ -1,0 +1,7 @@
+{
+  "candidate": "a06_staged_d00",
+  "base_candidate": "a05_staged_d00",
+  "source_blend": "quality/aaa2027/v4/A02/candidates/d00_ni_v2_deterministic/03_skin/skin_baked.blend",
+  "worktree_branch": "v4-a06-dynamic-skin",
+  "purpose": "Staged Plan V4 A06 (CB-12 + CB-13 + CB-14) mesh-UV strain-aligned dynamic wrinkles + 3-DOF neck + timed speech on top of A05 6-part rigid oral assembly; GLB/PNGs gitignored under /quality/aaa2027/v4/*/candidates/*/*"
+}

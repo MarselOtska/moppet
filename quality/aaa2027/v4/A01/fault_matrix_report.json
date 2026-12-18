@@ -1,0 +1,142 @@
+{
+  "schema_version": "moppet.v4.a01_cache_report/1",
+  "generated_at": "2026-12-13T04:28:13+00:00",
+  "total_cases": 17,
+  "passed_cases": 17,
+  "tampered_reused_stages": 0,
+  "cases": [
+    {
+      "case": "codex_cache_probe_tamper_rebuild",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "codex_cache_probe_tamper_fail_mode",
+      "passed": true,
+      "tampered_reused": false,
+      "error_code": "ERR_CACHE_INTEGRITY_FAILED"
+    },
+    {
+      "case": "corrupt_same_size",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "truncate_zero",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "truncate_partial",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "delete_artifact",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "replace_artifact",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "delete_manifest",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "version_changes_invalidate",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "interrupt_and_resume",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "diamond_dag_branch_isolation",
+      "passed": true,
+      "tampered_reused": false,
+      "counts": {
+        "ingest": 1,
+        "face": 2,
+        "detail": 2,
+        "groom": 1
+      },
+      "cached": {
+        "ingest": true,
+        "face": false,
+        "detail": false,
+        "groom": true
+      }
+    },
+    {
+      "case": "fresh_root_cache_off_and_golden_guard",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "runtime_determinism_env_invalidation",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "nondeterministic_stage_no_silent_reuse",
+      "passed": true,
+      "tampered_reused": false,
+      "error_code": "ERR_NONDETERMINISTIC_CACHE_REUSE_FORBIDDEN"
+    },
+    {
+      "case": "glb_reproducibility_tolerance_comparator",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "fit_pipe_name_invalidation",
+      "passed": true,
+      "tampered_reused": false
+    },
+    {
+      "case": "cc0_prior_provenance_and_env_validation",
+      "passed": true,
+      "tampered_reused": false
+    }
+  ],
+  "criterion_results": {
+    "A01.cache.tampered_reuse": {
+      "criterion": "A01.cache.tampered_reuse",
+      "value": 0,
+      "n": 17,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "pipeline_dag_cache",
+          "path": "src/moppet/aaa2027/dag_service.py",
+          "sha256": "ec3c68d703d1da1c5497ab7a515bc23d7f2543032e816bce20133658562e67f4"
+        },
+        "evaluator": {
+          "name": "src/moppet/aaa2027/dag_service.py",
+          "version": "3",
+          "source_sha256": "ec3c68d703d1da1c5497ab7a515bc23d7f2543032e816bce20133658562e67f4"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    }
+  },
+  "provenance": {
+    "subject": {
+      "asset": "pipeline_dag_cache",
+      "path": "src/moppet/aaa2027/dag_service.py",
+      "sha256": "ec3c68d703d1da1c5497ab7a515bc23d7f2543032e816bce20133658562e67f4"
+    },
+    "evaluator": {
+      "name": "src/moppet/aaa2027/dag_service.py",
+      "version": "3",
+      "source_sha256": "ec3c68d703d1da1c5497ab7a515bc23d7f2543032e816bce20133658562e67f4"
+    },
+    "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+  }
+}

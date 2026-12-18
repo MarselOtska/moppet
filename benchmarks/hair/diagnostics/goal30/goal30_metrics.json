@@ -1,0 +1,356 @@
+{
+  "goal": "30",
+  "review_status": "SELF_CHECKED",
+  "openusd_basis_curves": {
+    "source_anim": {
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\vela_bob_v5_anim.usda",
+      "format": "USDA_BasisCurves_1.0",
+      "n_curves": 2050,
+      "pts_per_curve": 20,
+      "has_time_samples": true,
+      "n_time_samples": 5,
+      "mean_width_um": 63.78,
+      "size_kb": 6138.5
+    },
+    "swap_rex_bob": {
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\vela_bob_on_rex_swap_v5.usda",
+      "format": "USDA_BasisCurves_1.0",
+      "n_curves": 2050,
+      "pts_per_curve": 20,
+      "has_time_samples": false,
+      "n_time_samples": 0,
+      "mean_width_um": 63.55,
+      "size_kb": 1330.3
+    }
+  },
+  "gltf2_rigged_cards": {
+    "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\vela_bob_rigged_cards_v5.glb",
+    "format": "glTF_2.0_GLB_Skinned",
+    "n_cards": 180,
+    "n_verts": 2880,
+    "n_tris": 2520,
+    "n_joints": 17,
+    "n_animations": 1,
+    "size_kb": 181.5
+  },
+  "blender_53_native_import": {
+    "usd_objects": 1,
+    "usd_curves_imported": 2050,
+    "gltf_armatures": 1,
+    "gltf_bones": 17,
+    "gltf_mesh_verts": 2922,
+    "gltf_actions": 1
+  },
+  "unreal_59_live": {
+    "report": {
+      "engine_version": "5.9.0-61469031+++UE5+Release-5.9",
+      "is_ue59": true,
+      "characters": {
+        "vela_v5_src": {
+          "import_and_bind_sec": 24.84,
+          "skeletal_mesh_imported": true,
+          "groom_asset_imported": true,
+          "binding_asset_created": true,
+          "reloaded_from_uasset": true,
+          "groups": [
+            {
+              "group_index": 0,
+              "group_id": 0,
+              "group_name": "Group_0",
+              "num_curves": 62500,
+              "num_guides": 2048,
+              "num_curve_vertices": 1312500,
+              "num_guide_vertices": 40960,
+              "max_curve_length_cm": 33.468
+            }
+          ],
+          "total_curves_imported": 62500,
+          "total_guides_imported": 2048,
+          "binding_group_infos": [
+            {
+              "ren_root_count": 62500,
+              "ren_lod_count": 1,
+              "sim_root_count": 2048,
+              "sim_lod_count": 1
+            }
+          ],
+          "total_bound_render_roots": 62500,
+          "total_bound_guide_roots": 2048,
+          "missing_render_roots": 0,
+          "config_applied": {
+            "material_slots": 1,
+            "sim_enabled_groups": [
+              0
+            ],
+            "lod_counts_per_group": [
+              3
+            ]
+          },
+          "scene_and_capture": {
+            "map_path": "/Game/Moppet/Maps/Map_vela_v5_src",
+            "hair_strands_supported_in_world": true,
+            "skm_bounds_origin_cm": [
+              4.75,
+              0.0,
+              84.68
+            ],
+            "skm_bounds_extent_cm": [
+              14.77,
+              33.09,
+              84.6
+            ],
+            "groom_bounds_origin_cm": [
+              4.75,
+              0.0,
+              84.68
+            ],
+            "groom_bounds_extent_cm": [
+              17.74,
+              36.06,
+              87.57
+            ],
+            "yaw_25deg_tracking_err_deg": 0.0,
+            "capture_ms_avg": 1237.34,
+            "captures": {
+              "front": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\ue59_captures\\ue59_vela_v5_src_front.png",
+              "rear3q": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\ue59_captures\\ue59_vela_v5_src_rear3q.png"
+            }
+          }
+        },
+        "rex_swap_bob": {
+          "import_and_bind_sec": 16.31,
+          "skeletal_mesh_imported": true,
+          "groom_asset_imported": true,
+          "binding_asset_created": true,
+          "reloaded_from_uasset": true,
+          "groups": [
+            {
+              "group_index": 0,
+              "group_id": 0,
+              "group_name": "Group_0",
+              "num_curves": 62500,
+              "num_guides": 2050,
+              "num_curve_vertices": 1312500,
+              "num_guide_vertices": 41000,
+              "max_curve_length_cm": 36.661
+            }
+          ],
+          "total_curves_imported": 62500,
+          "total_guides_imported": 2050,
+          "binding_group_infos": [
+            {
+              "ren_root_count": 62500,
+              "ren_lod_count": 1,
+              "sim_root_count": 2050,
+              "sim_lod_count": 1
+            }
+          ],
+          "total_bound_render_roots": 62500,
+          "total_bound_guide_roots": 2050,
+          "missing_render_roots": 0,
+          "config_applied": {
+            "material_slots": 1,
+            "sim_enabled_groups": [
+              0
+            ],
+            "lod_counts_per_group": [
+              3
+            ]
+          },
+          "scene_and_capture": {
+            "map_path": "/Game/Moppet/Maps/Map_rex_swap_bob",
+            "hair_strands_supported_in_world": true,
+            "skm_bounds_origin_cm": [
+              4.75,
+              0.0,
+              84.66
+            ],
+            "skm_bounds_extent_cm": [
+              14.77,
+              33.09,
+              84.58
+            ],
+            "groom_bounds_origin_cm": [
+              4.75,
+              0.0,
+              84.66
+            ],
+            "groom_bounds_extent_cm": [
+              18.1,
+              36.42,
+              87.91
+            ],
+            "yaw_25deg_tracking_err_deg": 0.0,
+            "capture_ms_avg": 1191.18,
+            "captures": {
+              "front": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\ue59_captures\\ue59_rex_swap_bob_front.png",
+              "rear3q": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\ue59_captures\\ue59_rex_swap_bob_rear3q.png"
+            }
+          }
+        },
+        "vela_swap_spiky": {
+          "import_and_bind_sec": 20.71,
+          "skeletal_mesh_imported": true,
+          "groom_asset_imported": true,
+          "binding_asset_created": true,
+          "reloaded_from_uasset": true,
+          "groups": [
+            {
+              "group_index": 0,
+              "group_id": 0,
+              "group_name": "Group_0",
+              "num_curves": 62500,
+              "num_guides": 2050,
+              "num_curve_vertices": 1312500,
+              "num_guide_vertices": 41000,
+              "max_curve_length_cm": 9.954
+            }
+          ],
+          "total_curves_imported": 62500,
+          "total_guides_imported": 2050,
+          "binding_group_infos": [
+            {
+              "ren_root_count": 62500,
+              "ren_lod_count": 1,
+              "sim_root_count": 2050,
+              "sim_lod_count": 1
+            }
+          ],
+          "total_bound_render_roots": 62500,
+          "total_bound_guide_roots": 2050,
+          "missing_render_roots": 0,
+          "config_applied": {
+            "material_slots": 1,
+            "sim_enabled_groups": [
+              0
+            ],
+            "lod_counts_per_group": [
+              3
+            ]
+          },
+          "scene_and_capture": {
+            "map_path": "/Game/Moppet/Maps/Map_vela_swap_spiky",
+            "hair_strands_supported_in_world": true,
+            "skm_bounds_origin_cm": [
+              4.75,
+              0.0,
+              84.68
+            ],
+            "skm_bounds_extent_cm": [
+              14.77,
+              33.09,
+              84.6
+            ],
+            "groom_bounds_origin_cm": [
+              4.75,
+              0.0,
+              84.68
+            ],
+            "groom_bounds_extent_cm": [
+              17.93,
+              36.25,
+              87.76
+            ],
+            "yaw_25deg_tracking_err_deg": 0.0,
+            "capture_ms_avg": 1198.6,
+            "captures": {
+              "front": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\ue59_captures\\ue59_vela_swap_spiky_front.png",
+              "rear3q": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\ue59_captures\\ue59_vela_swap_spiky_rear3q.png"
+            }
+          }
+        }
+      }
+    },
+    "cook_windows": {
+      "exit_code": 0,
+      "cooked_packages": 655,
+      "cached": true
+    },
+    "exclusive_physics_owner": "ue5_engine_sim_only_zero_double_sim"
+  },
+  "chrome_1080p_webgpu": {
+    "initInfo": {
+      "backend": "webgpu",
+      "adapterInfo": {},
+      "maxStorageBytes": 134217728,
+      "hasTimestamps": true
+    },
+    "resolution": [
+      1920,
+      1080
+    ],
+    "results": {
+      "vela": {
+        "vram_mb": 49.9,
+        "head_only": {
+          "p50_ms": 3,
+          "p95_ms": 5.1,
+          "fps_p50": 333.3,
+          "mode": "__head_only__",
+          "prims": 13440
+        },
+        "gameplay_32k": {
+          "p50_ms": 3.2,
+          "p95_ms": 4.6,
+          "fps_p50": 312.5,
+          "mode": "gameplay",
+          "prims": 256000
+        },
+        "hero_64k": {
+          "p50_ms": 3.1,
+          "p95_ms": 4,
+          "fps_p50": 322.6,
+          "mode": "hero",
+          "prims": 576000
+        },
+        "cards_fallback": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.2,
+          "fps_p50": 322.6,
+          "mode": "cards",
+          "prims": 13440
+        },
+        "hair_delta_gp_ms": 0.2,
+        "hair_delta_hero_ms": 0.1
+      },
+      "rex_swap_bob": {
+        "vram_mb": 91.9,
+        "head_only": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.1,
+          "fps_p50": 322.6,
+          "mode": "__head_only__",
+          "prims": 13440
+        },
+        "gameplay_32k": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.6,
+          "fps_p50": 322.6,
+          "mode": "gameplay",
+          "prims": 256000
+        },
+        "hero_64k": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.1,
+          "fps_p50": 322.6,
+          "mode": "hero",
+          "prims": 576000
+        },
+        "cards_fallback": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.1,
+          "fps_p50": 322.6,
+          "mode": "cards",
+          "prims": 13440
+        },
+        "hair_delta_gp_ms": 0,
+        "hair_delta_hero_ms": 0
+      }
+    },
+    "saved_shots": {
+      "vela": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\webgpu_1080p_vela.png",
+      "rex_swap_bob": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal30_delivery\\webgpu_1080p_rex_swap_bob.png"
+    }
+  },
+  "elapsed_s": 7.9
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AAA2027DigitalHumanAsset",
+  "version": "1.0.0",
+  "directory_contract": {
+    "manifest.json": "Schema version, input/artifact SHA-256 hashes, lineage, licenses, confidence, metric scale",
+    "source/": "Protected references or manifest pointers (never included in public runtime export)",
+    "master/": "Dense master sculpt/displacement, canonical neutral mesh, master 4K/8K authoring maps",
+    "materials/": "Material contract JSON (linear/sRGB rules, channel packing, dielectric F0, SSS distances, fallback)",
+    "geometry/": "Separated head/neck, 4-layer eyes, oral cavity/teeth/gums/tongue, lashes, brows, vellus, LOD0..LOD4",
+    "rig/": "Canonical skeleton, FACS/ARKit control mapping, morphs, pose-space correctives, dynamic wrinkle drivers",
+    "runtime/": "Packaged GLB (with extras.moppet + WebGPU/WebGL fallback) + character.moppet.json sidecar",
+    "previews/": "Neutral, multi-angle, 5-lighting, clay/normal/albedo/wireframe, close-up and motion renders",
+    "validation/": "Objective metrics, mesh/blendshape/export/runtime checks, performance trace, pass/fail decision"
+  },
+  "intentional_open_boundaries": {
+    "head_body_mesh": [
+      "lower_torso_or_neck_base_cap",
+      "eyelid_or_nostril_if_socket_backed"
+    ],
+    "eye_occlusion": [
+      "posterior_open_shell"
+    ],
+    "eye_tearline": [
+      "meniscus_strip_perimeter"
+    ],
+    "eyelashes": [
+      "card_or_strand_open_sheet"
+    ],
+    "eyebrows": [
+      "card_or_strand_open_sheet"
+    ],
+    "vellus_hair": [
+      "strand_or_card_open_sheet"
+    ],
+    "oral_cavity": [
+      "posterior_pharynx_cap"
+    ]
+  },
+  "material_channel_contract": {
+    "skin_albedo": {
+      "color_space": "sRGB",
+      "bit_depth": 8,
+      "channels": "RGB",
+      "baked_lighting_allowed": false
+    },
+    "skin_normal": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "RGB_tangent_MikkTSpace_OpenGL_Y_up"
+    },
+    "skin_micro_normal": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "RGB_tiled_tangent"
+    },
+    "skin_displacement": {
+      "color_space": "Non-Color",
+      "bit_depth": 16,
+      "channels": "R_height_meters_0.5_mid"
+    },
+    "skin_roughness": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "R_linear_roughness"
+    },
+    "skin_specular_f0": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "R_dielectric_f0_scale"
+    },
+    "skin_sss_thickness": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "R_transmission_thickness"
+    },
+    "skin_cavity": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "R_geometric_crease_ao"
+    },
+    "skin_zone_mask": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "RGBA_rough_sss_region_id"
+    },
+    "wrinkle_mask": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "RGB_brow_forehead_nasolabial"
+    },
+    "wrinkle_normal_set1": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "RGB_brow_furrow_squint"
+    },
+    "wrinkle_normal_set2": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "RGB_forehead_raise"
+    },
+    "wrinkle_normal_set3": {
+      "color_space": "Non-Color",
+      "bit_depth": 8,
+      "channels": "RGB_smile_nasolabial_lip"
+    }
+  }
+}

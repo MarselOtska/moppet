@@ -1,0 +1,101 @@
+{
+ "description": "Legacy hair baselines to freeze and replay for /goal 00. Paths under 'runs' are relative to live_root.",
+ "live_root": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet",
+ "external_roots": {
+  "comfy_input_characters": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters",
+  "gemini_brain": "C:\\Users\\user\\.gemini\\antigravity-cli\\brain"
+ },
+ "runs": {
+  "vela_iter5": {
+   "character": "vela_marr",
+   "driver": "out/hair_v3_engine/vela/04b_run_vela_v3_iter5_360_perfection.py",
+   "argv": [],
+   "output_dir": "out/hair_v3_engine/vela_iter5",
+   "inputs": [
+    "out/hair_v2_vela/00_base/step0_report.json",
+    "out/hair_v2_vela/00_base/canonical_scalp.npz",
+    "out/hair_v2_vela/00_base/face_fitted_ear_aligned.npz",
+    "out/hair_v2_vela/00_base/skin_baked_ear_aligned.blend"
+   ],
+   "fit_views": [
+    "03-01-front-head",
+    "03-02-45-degree-head",
+    "03-03-profile-head",
+    "03-05-back-head"
+   ],
+   "dev_validation_views": [
+    "03-04-3-quartes-back-head"
+   ]
+  },
+  "thorbo_iter2": {
+   "character": "rex_thorbo",
+   "driver": "out/hair_v3_engine/thorbo/01_run_thorbo_v3_tracks123.py",
+   "argv": [
+    "--iter-name",
+    "thorbo_iter2"
+   ],
+   "output_dir": "out/hair_v3_engine/thorbo_iter2",
+   "inputs": [
+    "out/hair_v3_engine/thorbo/00_base/step0_report.json",
+    "out/hair_v3_engine/thorbo/00_base/canonical_scalp.npz",
+    "out/hair_v3_engine/thorbo/00_prepare_thorbo_step0.py"
+   ],
+   "fit_views": [
+    "03-01-head-front",
+    "03-02-head-45-degree",
+    "03-03-head-profile",
+    "03-05-head-back"
+   ],
+   "dev_validation_views": [
+    "03-04-head-3quarter-back"
+   ]
+  },
+  "vela_iter7_gpt26": {
+   "character": "vela_marr",
+   "driver": "out/hair_v3_engine/vela/04e_run_vela_v3_iter7_gpt26_6view.py",
+   "argv": [],
+   "output_dir": "out/hair_v3_engine/vela_iter7_gpt26",
+   "inputs": [
+    "out/hair_v3_engine/vela_gpt26_hair_refs",
+    "out/hair_v2_vela/00_base/face_fitted_ear_aligned.npz",
+    "out/hair_v2_vela/00_base/skin_baked_ear_aligned.blend",
+    "out/hair_v3_engine/vela_motion/vela_hair_motion_net_v2.pt"
+   ],
+   "fit_views": "all six views are fitted; this run has no development-validation view",
+   "dev_validation_views": []
+  },
+  "thorbo_v5_hair_beard": {
+   "character": "rex_thorbo",
+   "driver": "out/hair_v3_engine/thorbo/01b_run_thorbo_v5_hair_and_3d_beard.py",
+   "argv": [],
+   "output_dir": "out/hair_v3_engine/thorbo_v5_hair_beard",
+   "inputs": [
+    "out/hair_v3_engine/thorbo/00_prepare_thorbo_step0.py",
+    "out/rexThorbo_bald_clean_v5/03_skin/studio_bald",
+    "out/rexThorbo_bald_clean_v5/02_face/face_fitted.npz",
+    "out/rexThorbo_bald_clean_v5/01_base/landmark_map.json",
+    "out/rexThorbo_bald/00_ingest/03-01-head-front/masks",
+    "out/rexThorbo_bald/00_ingest/03-02-head-45-degree/masks",
+    "out/rexThorbo_bald/00_ingest/03-03-head-profile/masks",
+    "out/rexThorbo_bald/00_ingest/03-04-head-3quarter-back/masks",
+    "out/rexThorbo_bald/00_ingest/03-05-head-back/masks"
+   ],
+   "external_inputs": [
+    "C:\\Users\\user\\.gemini\\antigravity-cli\\brain\\547ebf39-8f1d-4d0a-988f-7c27644d7627\\scratch\\rex_refs"
+   ],
+   "fit_views": [
+    "03-01-head-front",
+    "03-02-head-45-degree",
+    "03-03-head-profile",
+    "03-05-head-back"
+   ],
+   "dev_validation_views": [
+    "03-04-head-3quarter-back"
+   ]
+  }
+ },
+ "allowed_outside_paths": [
+  "C:\\Program Files\\Blender Foundation"
+ ],
+ "allowed_outside_paths_reason": "the installed Blender executable the drivers look up; its version is recorded in each run's environment.json"
+}

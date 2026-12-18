@@ -1,0 +1,53 @@
+{
+  "schema_version": "next-iteration.eval-profile.v1",
+  "frozen_at": "2026-12-11T23:23:02.044128+00:00",
+  "scope": "head, eyes, eyelids, mouth, ears, neck, visible shoulder skin, beard, brows, lashes, vellus hair",
+  "scope_exclusions": [
+    "scalp hairstyle",
+    "full-body certification"
+  ],
+  "original_g14_thresholds": {
+    "weighted_visual_mean_min": 9.0,
+    "per_dimension_mean_min": 8.5,
+    "per_asset_p10_min": 8.5,
+    "blinded_comparable_or_better_min": 0.8,
+    "automatic_acceptance_rate_min": 0.95,
+    "per_asset_floor_min": 8.5,
+    "per_asset_dimension_floor_min": 8.0,
+    "critical_failures_max": 0
+  },
+  "enhanced_2026_27_proposed_profile": {
+    "status": "FROZEN_PROPOSED_TARGET_PRE_OPTIMIZATION",
+    "weighted_visual_mean_min": 9.5,
+    "per_dimension_mean_min": 9.0,
+    "per_asset_p10_min": 9.0,
+    "blinded_comparable_or_better_min": 0.95,
+    "automatic_acceptance_rate_min": 0.95,
+    "per_asset_floor_min": 8.5,
+    "per_asset_dimension_floor_min": 8.0,
+    "critical_failures_max": 0
+  },
+  "hard_numerical_gates": {
+    "calibrated_landmark_reproj_median_pct_iod_max": 2.0,
+    "calibrated_landmark_reproj_p95_pct_iod_max": 5.0,
+    "calibrated_gt_surface_median_mm_max": 1.5,
+    "calibrated_gt_surface_p95_mm_max": 4.0,
+    "blink_closure_residual_gap_mm_max": 0.5,
+    "desktop_1440p60_whole_scene_p95_ms_max": 16.67,
+    "incremental_hero_cost_p95_ms_max": 2.0,
+    "hero_resident_gpu_mib_max": 256.0,
+    "webgpu_max_samplers_max": 12
+  },
+  "rubric_weights": {
+    "identity_and_proportions": 0.12,
+    "anatomical_geometry_face_neck": 0.14,
+    "base_textures_and_relightability": 0.1,
+    "skin_shader_lighting_response": 0.14,
+    "eyes_and_eyelid_integration": 0.14,
+    "mouth_and_lips": 0.08,
+    "tertiary_detail": 0.08,
+    "facial_animation_and_dynamic_materials": 0.15,
+    "temporal_stability_and_lod_continuity": 0.05
+  },
+  "data_splits_ref": "quality/aaa2027/dataset-manifest.json"
+}

@@ -1,0 +1,16 @@
+{
+  "family": "rex_thorbo_ni_v2",
+  "from_stage": "fit_face",
+  "copied_stages": [
+    "ingest",
+    "base"
+  ],
+  "json_rewritten": 6,
+  "overrides": [],
+  "timings_s": {
+    "fit_face": 168.46,
+    "skin": 151.94,
+    "lod_chain": 38.34,
+    "total_s": 358.75
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "goal": "29",
+  "review_status": "SELF_CHECKED",
+  "characters": {
+    "vela": {
+      "n_strands_gp": 47500,
+      "bishop_512_p50_ms": 19.51,
+      "bishop_512_p95_ms": 30.89,
+      "bishop_vram_mb": 891.0,
+      "analytic_line_512_p50_ms": 18.2,
+      "analytic_line_512_p95_ms": 18.34,
+      "analytic_line_vram_mb": 725.9,
+      "analytic_line_1080p_p50_ms": 14.82,
+      "analytic_line_1080p_p95_ms": 19.28,
+      "vram_1080p_mb": 1012.9,
+      "cross_rasterizer_iou": 0.8988,
+      "orbit_shimmer_raw": 0.0036,
+      "orbit_shimmer_temporal": 0.00115,
+      "shimmer_reduction_pct": 68.0,
+      "mean_disocclusion_pct": 33.97
+    },
+    "thorbo": {
+      "n_strands_gp": 47500,
+      "bishop_512_p50_ms": 7.25,
+      "bishop_512_p95_ms": 7.57,
+      "bishop_vram_mb": 412.7,
+      "analytic_line_512_p50_ms": 7.5,
+      "analytic_line_512_p95_ms": 14.3,
+      "analytic_line_vram_mb": 446.7,
+      "analytic_line_1080p_p50_ms": 7.87,
+      "analytic_line_1080p_p95_ms": 8.0,
+      "vram_1080p_mb": 640.3,
+      "cross_rasterizer_iou": 0.9214,
+      "orbit_shimmer_raw": 0.00228,
+      "orbit_shimmer_temporal": 0.00068,
+      "shimmer_reduction_pct": 70.0,
+      "mean_disocclusion_pct": 37.6
+    }
+  },
+  "adaptive_lod": [
+    {
+      "lod_level": 0,
+      "dist_m": 0.65,
+      "n_strands": 125000,
+      "n_segments": 2375000,
+      "radius_scale": 1.0,
+      "silhouette_iou_vs_lod0": 1.0,
+      "p50_ms": 40.06,
+      "p95_ms": 40.33
+    },
+    {
+      "lod_level": 1,
+      "dist_m": 1.5,
+      "n_strands": 47500,
+      "n_segments": 617500,
+      "radius_scale": 1.62,
+      "silhouette_iou_vs_lod0": 0.9801,
+      "p50_ms": 16.23,
+      "p95_ms": 16.5
+    },
+    {
+      "lod_level": 2,
+      "dist_m": 2.8,
+      "n_strands": 20000,
+      "n_segments": 180000,
+      "radius_scale": 2.5,
+      "silhouette_iou_vs_lod0": 0.9602,
+      "p50_ms": 10.19,
+      "p95_ms": 10.24
+    },
+    {
+      "lod_level": 3,
+      "dist_m": 4.5,
+      "n_strands": 8000,
+      "n_segments": 56000,
+      "radius_scale": 3.95,
+      "silhouette_iou_vs_lod0": 0.9378,
+      "p50_ms": 6.23,
+      "p95_ms": 6.37
+    }
+  ],
+  "elapsed_s": 3.3
+}

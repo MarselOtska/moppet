@@ -1,0 +1,100 @@
+{
+  "ckpt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal07_priors_v2\\spectral_pca_vit_v2_mit.pt",
+  "ckpt_sha256": "e10766e998b6511a7f1930c482974f67a0684970b4a67f5a5b6a89e5c858435e",
+  "n_train_grooms": 2000,
+  "lfo_val": [
+    {
+      "family": "val_shag_mullet",
+      "raw_v2": {
+        "tr_iou": 0.7885,
+        "ho_iou": 0.8305,
+        "gap": 0.0,
+        "bleed_w_pct": 46.42,
+        "vis_depth_med_mm": 31.32,
+        "vis_tan2d_med_deg": 13.17,
+        "err_3d_med_mm": 26.35,
+        "tan_3d_med_deg": 17.46
+      },
+      "refined_v2": {
+        "tr_iou": 0.9509,
+        "ho_iou": 0.9043,
+        "gap": 0.0466,
+        "bleed_w_pct": 13.89,
+        "vis_depth_med_mm": 27.33,
+        "vis_tan2d_med_deg": 15.92,
+        "err_3d_med_mm": 29.31,
+        "tan_3d_med_deg": 23.79
+      }
+    },
+    {
+      "family": "val_pixie_asymmetric",
+      "raw_v2": {
+        "tr_iou": 0.7331,
+        "ho_iou": 0.7836,
+        "gap": 0.0,
+        "bleed_w_pct": 9.14,
+        "vis_depth_med_mm": 10.07,
+        "vis_tan2d_med_deg": 11.97,
+        "err_3d_med_mm": 8.66,
+        "tan_3d_med_deg": 15.12
+      },
+      "refined_v2": {
+        "tr_iou": 0.9503,
+        "ho_iou": 0.8972,
+        "gap": 0.0531,
+        "bleed_w_pct": 5.04,
+        "vis_depth_med_mm": 12.5,
+        "vis_tan2d_med_deg": 17.91,
+        "err_3d_med_mm": 11.59,
+        "tan_3d_med_deg": 22.86
+      }
+    },
+    {
+      "family": "val_spiral_ringlets",
+      "raw_v2": {
+        "tr_iou": 0.725,
+        "ho_iou": 0.7942,
+        "gap": 0.0,
+        "bleed_w_pct": 27.52,
+        "vis_depth_med_mm": 26.56,
+        "vis_tan2d_med_deg": 45.55,
+        "err_3d_med_mm": 13.35,
+        "tan_3d_med_deg": 56.91
+      },
+      "refined_v2": {
+        "tr_iou": 0.9638,
+        "ho_iou": 0.934,
+        "gap": 0.0298,
+        "bleed_w_pct": 1.58,
+        "vis_depth_med_mm": 28.95,
+        "vis_tan2d_med_deg": 42.41,
+        "err_3d_med_mm": 15.99,
+        "tan_3d_med_deg": 56.37
+      }
+    },
+    {
+      "family": "val_high_volume_blowout",
+      "raw_v2": {
+        "tr_iou": 0.8138,
+        "ho_iou": 0.8198,
+        "gap": 0.0,
+        "bleed_w_pct": 39.63,
+        "vis_depth_med_mm": 38.83,
+        "vis_tan2d_med_deg": 14.71,
+        "err_3d_med_mm": 18.02,
+        "tan_3d_med_deg": 19.19
+      },
+      "refined_v2": {
+        "tr_iou": 0.9177,
+        "ho_iou": 0.8987,
+        "gap": 0.019,
+        "bleed_w_pct": 2.92,
+        "vis_depth_med_mm": 39.29,
+        "vis_tan2d_med_deg": 16.87,
+        "err_3d_med_mm": 22.46,
+        "tan_3d_med_deg": 20.97
+      }
+    }
+  ],
+  "elapsed_s": 19.7
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "v5_new_modules_license_spdx": "MIT",
+  "v5_new_modules_clean_room_verified": [
+    "src/moppet/hair/qc_artist_grooms.py",
+    "src/moppet/hair/hairstyle_semantics.py",
+    "src/moppet/hair/hierarchical_groom.py",
+    "src/moppet/hair/physical_material.py",
+    "src/moppet/hair/canonical_asset_v5.py",
+    "src/moppet/hair/retarget_groom.py",
+    "src/moppet/hair/rig_deformation.py",
+    "src/moppet/hair/prior_v5_10k.py",
+    "src/moppet/hair/contact_physics_v5.py",
+    "src/moppet/hair/strand_rasterizer_v5.py",
+    "src/moppet/hair/portable_exporters.py"
+  ],
+  "v5_training_corpus_provenance": "100% clean-room vectorized procedural synthetic grooms (MIT, 0 third-party datasets, 0 real photos)",
+  "legacy_pre_v5_legal_items": {
+    "P1_P4_P6_P8_status": "PENDING_HUMAN_LEGAL_REVIEW",
+    "details": "Unresolved pre-V5 legal signoff questions from legacy checkout (P1-P4, P6-P8) remain explicitly open for human counsel review; no commercial legal release clearance is self-certified by this run."
+  },
+  "visual_signoff_status": "ENGINEERING_PASS / VISUAL_SIGNOFF_PENDING",
+  "aaa_commercial_release_claimed": false
+}

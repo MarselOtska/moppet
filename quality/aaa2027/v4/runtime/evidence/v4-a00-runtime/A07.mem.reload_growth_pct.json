@@ -1,0 +1,39 @@
+{
+  "schema": "moppet.v4.evidence/1",
+  "criterion_id": "A07.mem.reload_growth_pct",
+  "role": "implementation",
+  "subject": {
+    "asset": "workbench_v4_a00_runtime",
+    "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+    "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+  },
+  "evaluator": {
+    "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+    "version": "1",
+    "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+  },
+  "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "measured": {
+    "value": 0,
+    "unit": "percent",
+    "denominator": "tracked live bytes (textures + buffers) after 10 load/unload cycles vs after warmup",
+    "frame": "runtime",
+    "sample_domain": "10 cycles, GPU work complete",
+    "n": 10,
+    "source": {
+      "artifact": "quality/aaa2027/v4/runtime/cb17/cb17_worktree_report.json",
+      "pointer": "/criterion_results/A07.mem.reload_growth_pct"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "quality/aaa2027/v4/runtime/cb17/cb17_worktree_report.json",
+      "sha256": "b0b457a061a8100f369751c9f401dbf777853506fe24c94659ee8b887137d39d"
+    }
+  ],
+  "notes": "CB-17 v4-a00-runtime 10-cycle reload live GPU bytes: 619.534 -> 619.534 MiB (0%); unload delta=0 MiB.",
+  "created_at": "2026-12-13T20:36:38+00:00",
+  "extra": {
+    "coverage": "full"
+  }
+}

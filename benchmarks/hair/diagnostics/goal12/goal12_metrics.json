@@ -1,0 +1,466 @@
+{
+  "goal": "12",
+  "device": "cuda",
+  "characters": {
+    "vela": {
+      "P0_legacy_cyl": {
+        "n_strands": 125000,
+        "mean_sil_iou_vs_cycles": 0.9065,
+        "worst_sil_iou_vs_cycles": 0.8408,
+        "mean_de00_vs_cycles": 5.74,
+        "mean_de00_vs_ref": 7.65,
+        "mean_frame_ms": 75.95,
+        "fps": 13.2,
+        "peak_vram_mb": 2675.3,
+        "per_view": {
+          "03-01-front-head": {
+            "sil_iou_vs_cycles": 0.8408,
+            "de00_vs_cycles": 6.09,
+            "de00_vs_ref": 7.32,
+            "frame_ms": 152.22
+          },
+          "03-02-45-degree-head": {
+            "sil_iou_vs_cycles": 0.8843,
+            "de00_vs_cycles": 5.73,
+            "de00_vs_ref": 6.5,
+            "frame_ms": 48.46
+          },
+          "03-03-profile-head": {
+            "sil_iou_vs_cycles": 0.9232,
+            "de00_vs_cycles": 5.21,
+            "de00_vs_ref": 7.43,
+            "frame_ms": 69.82
+          },
+          "03-05-back-head": {
+            "sil_iou_vs_cycles": 0.9462,
+            "de00_vs_cycles": 6.19,
+            "de00_vs_ref": 9.66,
+            "frame_ms": 67.73
+          },
+          "03-04-3-quartes-back-head": {
+            "sil_iou_vs_cycles": 0.9381,
+            "de00_vs_cycles": 5.48,
+            "de00_vs_ref": 7.35,
+            "frame_ms": 41.5
+          }
+        }
+      },
+      "P1_quality_cyl": {
+        "n_strands": 125000,
+        "mean_sil_iou_vs_cycles": 0.9549,
+        "worst_sil_iou_vs_cycles": 0.9125,
+        "mean_de00_vs_cycles": 6.75,
+        "mean_de00_vs_ref": 9.7,
+        "mean_frame_ms": 109.62,
+        "fps": 9.1,
+        "peak_vram_mb": 5425.0,
+        "per_view": {
+          "03-01-front-head": {
+            "sil_iou_vs_cycles": 0.9125,
+            "de00_vs_cycles": 6.93,
+            "de00_vs_ref": 8.42,
+            "frame_ms": 135.36
+          },
+          "03-02-45-degree-head": {
+            "sil_iou_vs_cycles": 0.9496,
+            "de00_vs_cycles": 7.13,
+            "de00_vs_ref": 8.45,
+            "frame_ms": 83.02
+          },
+          "03-03-profile-head": {
+            "sil_iou_vs_cycles": 0.9686,
+            "de00_vs_cycles": 6.23,
+            "de00_vs_ref": 9.55,
+            "frame_ms": 129.89
+          },
+          "03-05-back-head": {
+            "sil_iou_vs_cycles": 0.9753,
+            "de00_vs_cycles": 6.94,
+            "de00_vs_ref": 12.4,
+            "frame_ms": 123.61
+          },
+          "03-04-3-quartes-back-head": {
+            "sil_iou_vs_cycles": 0.9686,
+            "de00_vs_cycles": 6.51,
+            "de00_vs_ref": 9.71,
+            "frame_ms": 76.25
+          }
+        }
+      },
+      "P2_quality_bishop": {
+        "n_strands": 125000,
+        "mean_sil_iou_vs_cycles": 0.9554,
+        "worst_sil_iou_vs_cycles": 0.9135,
+        "mean_de00_vs_cycles": 6.75,
+        "mean_de00_vs_ref": 9.71,
+        "mean_frame_ms": 115.77,
+        "fps": 8.6,
+        "peak_vram_mb": 5406.5,
+        "per_view": {
+          "03-01-front-head": {
+            "sil_iou_vs_cycles": 0.9135,
+            "de00_vs_cycles": 6.93,
+            "de00_vs_ref": 8.42,
+            "frame_ms": 121.68
+          },
+          "03-02-45-degree-head": {
+            "sil_iou_vs_cycles": 0.9507,
+            "de00_vs_cycles": 7.15,
+            "de00_vs_ref": 8.47,
+            "frame_ms": 114.82
+          },
+          "03-03-profile-head": {
+            "sil_iou_vs_cycles": 0.9688,
+            "de00_vs_cycles": 6.23,
+            "de00_vs_ref": 9.55,
+            "frame_ms": 114.25
+          },
+          "03-05-back-head": {
+            "sil_iou_vs_cycles": 0.9758,
+            "de00_vs_cycles": 6.94,
+            "de00_vs_ref": 12.41,
+            "frame_ms": 115.92
+          },
+          "03-04-3-quartes-back-head": {
+            "sil_iou_vs_cycles": 0.968,
+            "de00_vs_cycles": 6.5,
+            "de00_vs_ref": 9.69,
+            "frame_ms": 112.21
+          }
+        }
+      },
+      "P3_fast_64k_lod": {
+        "n_strands": 64000,
+        "mean_sil_iou_vs_cycles": 0.9525,
+        "worst_sil_iou_vs_cycles": 0.9135,
+        "mean_de00_vs_cycles": 6.73,
+        "mean_de00_vs_ref": 9.61,
+        "mean_frame_ms": 47.0,
+        "fps": 21.3,
+        "peak_vram_mb": 1718.3,
+        "per_view": {
+          "03-01-front-head": {
+            "sil_iou_vs_cycles": 0.9135,
+            "de00_vs_cycles": 6.87,
+            "de00_vs_ref": 8.36,
+            "frame_ms": 50.25
+          },
+          "03-02-45-degree-head": {
+            "sil_iou_vs_cycles": 0.9438,
+            "de00_vs_cycles": 7.12,
+            "de00_vs_ref": 8.43,
+            "frame_ms": 47.91
+          },
+          "03-03-profile-head": {
+            "sil_iou_vs_cycles": 0.9626,
+            "de00_vs_cycles": 6.21,
+            "de00_vs_ref": 9.62,
+            "frame_ms": 45.31
+          },
+          "03-05-back-head": {
+            "sil_iou_vs_cycles": 0.9733,
+            "de00_vs_cycles": 6.9,
+            "de00_vs_ref": 12.06,
+            "frame_ms": 47.69
+          },
+          "03-04-3-quartes-back-head": {
+            "sil_iou_vs_cycles": 0.9691,
+            "de00_vs_cycles": 6.52,
+            "de00_vs_ref": 9.58,
+            "frame_ms": 43.83
+          }
+        }
+      },
+      "P4_gameplay_32k_lod": {
+        "n_strands": 32000,
+        "mean_sil_iou_vs_cycles": 0.9562,
+        "worst_sil_iou_vs_cycles": 0.92,
+        "mean_de00_vs_cycles": 6.7,
+        "mean_de00_vs_ref": 9.54,
+        "mean_frame_ms": 46.19,
+        "fps": 21.7,
+        "peak_vram_mb": 1068.4,
+        "per_view": {
+          "03-01-front-head": {
+            "sil_iou_vs_cycles": 0.92,
+            "de00_vs_cycles": 6.82,
+            "de00_vs_ref": 8.33,
+            "frame_ms": 45.51
+          },
+          "03-02-45-degree-head": {
+            "sil_iou_vs_cycles": 0.9482,
+            "de00_vs_cycles": 7.11,
+            "de00_vs_ref": 8.41,
+            "frame_ms": 46.5
+          },
+          "03-03-profile-head": {
+            "sil_iou_vs_cycles": 0.9663,
+            "de00_vs_cycles": 6.27,
+            "de00_vs_ref": 9.59,
+            "frame_ms": 44.96
+          },
+          "03-05-back-head": {
+            "sil_iou_vs_cycles": 0.975,
+            "de00_vs_cycles": 6.82,
+            "de00_vs_ref": 11.87,
+            "frame_ms": 50.13
+          },
+          "03-04-3-quartes-back-head": {
+            "sil_iou_vs_cycles": 0.9714,
+            "de00_vs_cycles": 6.48,
+            "de00_vs_ref": 9.49,
+            "frame_ms": 43.84
+          }
+        }
+      },
+      "bishop_12angle_orbit_max_luma_jump_u8": 6.55
+    },
+    "thorbo": {
+      "P0_legacy_cyl": {
+        "n_strands": 125000,
+        "mean_sil_iou_vs_cycles": 0.9119,
+        "worst_sil_iou_vs_cycles": 0.8855,
+        "mean_de00_vs_cycles": 7.13,
+        "mean_de00_vs_ref": 8.84,
+        "mean_frame_ms": 31.06,
+        "fps": 32.2,
+        "peak_vram_mb": 1593.4,
+        "per_view": {
+          "03-01-head-front": {
+            "sil_iou_vs_cycles": 0.8855,
+            "de00_vs_cycles": 6.07,
+            "de00_vs_ref": 8.82,
+            "frame_ms": 25.45
+          },
+          "03-02-head-45-degree": {
+            "sil_iou_vs_cycles": 0.8917,
+            "de00_vs_cycles": 7.3,
+            "de00_vs_ref": 9.41,
+            "frame_ms": 27.06
+          },
+          "03-03-head-profile": {
+            "sil_iou_vs_cycles": 0.9079,
+            "de00_vs_cycles": 7.08,
+            "de00_vs_ref": 8.11,
+            "frame_ms": 34.5
+          },
+          "03-05-head-back": {
+            "sil_iou_vs_cycles": 0.9441,
+            "de00_vs_cycles": 7.77,
+            "de00_vs_ref": 7.72,
+            "frame_ms": 31.52
+          },
+          "03-04-head-3quarter-back": {
+            "sil_iou_vs_cycles": 0.9305,
+            "de00_vs_cycles": 7.45,
+            "de00_vs_ref": 10.14,
+            "frame_ms": 36.79
+          }
+        }
+      },
+      "P1_quality_cyl": {
+        "n_strands": 125000,
+        "mean_sil_iou_vs_cycles": 0.9663,
+        "worst_sil_iou_vs_cycles": 0.9537,
+        "mean_de00_vs_cycles": 8.3,
+        "mean_de00_vs_ref": 10.09,
+        "mean_frame_ms": 57.28,
+        "fps": 17.5,
+        "peak_vram_mb": 2594.8,
+        "per_view": {
+          "03-01-head-front": {
+            "sil_iou_vs_cycles": 0.9537,
+            "de00_vs_cycles": 6.77,
+            "de00_vs_ref": 9.38,
+            "frame_ms": 82.79
+          },
+          "03-02-head-45-degree": {
+            "sil_iou_vs_cycles": 0.9591,
+            "de00_vs_cycles": 7.64,
+            "de00_vs_ref": 9.76,
+            "frame_ms": 53.88
+          },
+          "03-03-head-profile": {
+            "sil_iou_vs_cycles": 0.9652,
+            "de00_vs_cycles": 8.22,
+            "de00_vs_ref": 9.44,
+            "frame_ms": 49.05
+          },
+          "03-05-head-back": {
+            "sil_iou_vs_cycles": 0.9817,
+            "de00_vs_cycles": 8.91,
+            "de00_vs_ref": 9.22,
+            "frame_ms": 50.32
+          },
+          "03-04-head-3quarter-back": {
+            "sil_iou_vs_cycles": 0.9721,
+            "de00_vs_cycles": 9.93,
+            "de00_vs_ref": 12.65,
+            "frame_ms": 50.36
+          }
+        }
+      },
+      "P2_quality_bishop": {
+        "n_strands": 125000,
+        "mean_sil_iou_vs_cycles": 0.9664,
+        "worst_sil_iou_vs_cycles": 0.9539,
+        "mean_de00_vs_cycles": 8.28,
+        "mean_de00_vs_ref": 10.1,
+        "mean_frame_ms": 82.83,
+        "fps": 12.1,
+        "peak_vram_mb": 2575.8,
+        "per_view": {
+          "03-01-head-front": {
+            "sil_iou_vs_cycles": 0.9539,
+            "de00_vs_cycles": 6.76,
+            "de00_vs_ref": 9.38,
+            "frame_ms": 83.15
+          },
+          "03-02-head-45-degree": {
+            "sil_iou_vs_cycles": 0.9594,
+            "de00_vs_cycles": 7.63,
+            "de00_vs_ref": 9.77,
+            "frame_ms": 84.06
+          },
+          "03-03-head-profile": {
+            "sil_iou_vs_cycles": 0.965,
+            "de00_vs_cycles": 8.21,
+            "de00_vs_ref": 9.44,
+            "frame_ms": 83.12
+          },
+          "03-05-head-back": {
+            "sil_iou_vs_cycles": 0.9818,
+            "de00_vs_cycles": 8.91,
+            "de00_vs_ref": 9.22,
+            "frame_ms": 81.96
+          },
+          "03-04-head-3quarter-back": {
+            "sil_iou_vs_cycles": 0.9719,
+            "de00_vs_cycles": 9.91,
+            "de00_vs_ref": 12.66,
+            "frame_ms": 81.84
+          }
+        }
+      },
+      "P3_fast_64k_lod": {
+        "n_strands": 64000,
+        "mean_sil_iou_vs_cycles": 0.9605,
+        "worst_sil_iou_vs_cycles": 0.9473,
+        "mean_de00_vs_cycles": 8.4,
+        "mean_de00_vs_ref": 10.07,
+        "mean_frame_ms": 37.23,
+        "fps": 26.9,
+        "peak_vram_mb": 1178.6,
+        "per_view": {
+          "03-01-head-front": {
+            "sil_iou_vs_cycles": 0.9473,
+            "de00_vs_cycles": 6.99,
+            "de00_vs_ref": 9.31,
+            "frame_ms": 36.44
+          },
+          "03-02-head-45-degree": {
+            "sil_iou_vs_cycles": 0.9519,
+            "de00_vs_cycles": 7.73,
+            "de00_vs_ref": 9.65,
+            "frame_ms": 36.35
+          },
+          "03-03-head-profile": {
+            "sil_iou_vs_cycles": 0.9576,
+            "de00_vs_cycles": 8.19,
+            "de00_vs_ref": 9.39,
+            "frame_ms": 37.95
+          },
+          "03-05-head-back": {
+            "sil_iou_vs_cycles": 0.9775,
+            "de00_vs_cycles": 9.31,
+            "de00_vs_ref": 9.38,
+            "frame_ms": 37.24
+          },
+          "03-04-head-3quarter-back": {
+            "sil_iou_vs_cycles": 0.9681,
+            "de00_vs_cycles": 9.81,
+            "de00_vs_ref": 12.61,
+            "frame_ms": 38.17
+          }
+        }
+      },
+      "P4_gameplay_32k_lod": {
+        "n_strands": 32000,
+        "mean_sil_iou_vs_cycles": 0.9644,
+        "worst_sil_iou_vs_cycles": 0.9517,
+        "mean_de00_vs_cycles": 8.27,
+        "mean_de00_vs_ref": 10.02,
+        "mean_frame_ms": 35.68,
+        "fps": 28.0,
+        "peak_vram_mb": 901.7,
+        "per_view": {
+          "03-01-head-front": {
+            "sil_iou_vs_cycles": 0.9517,
+            "de00_vs_cycles": 6.71,
+            "de00_vs_ref": 9.38,
+            "frame_ms": 34.33
+          },
+          "03-02-head-45-degree": {
+            "sil_iou_vs_cycles": 0.9563,
+            "de00_vs_cycles": 7.75,
+            "de00_vs_ref": 9.67,
+            "frame_ms": 35.43
+          },
+          "03-03-head-profile": {
+            "sil_iou_vs_cycles": 0.9619,
+            "de00_vs_cycles": 8.13,
+            "de00_vs_ref": 9.4,
+            "frame_ms": 35.76
+          },
+          "03-05-head-back": {
+            "sil_iou_vs_cycles": 0.9802,
+            "de00_vs_cycles": 9.4,
+            "de00_vs_ref": 9.33,
+            "frame_ms": 36.13
+          },
+          "03-04-head-3quarter-back": {
+            "sil_iou_vs_cycles": 0.9719,
+            "de00_vs_cycles": 9.37,
+            "de00_vs_ref": 12.31,
+            "frame_ms": 36.75
+          }
+        }
+      },
+      "bishop_12angle_orbit_max_luma_jump_u8": 1.09
+    }
+  },
+  "asset_roundtrip": {
+    "vela": {
+      "cbhair_kb": 204.1,
+      "cbhair_max_coord_err_mm": 0.0,
+      "ply_32k_mb": 40.38,
+      "ply_sha256": "81a57fca4df3b7cc3afd60278dea4fb5f1afe04fa8de39061f1767ac5dd72f7d",
+      "ply_deterministic_sha256_match": true,
+      "ply_max_xyz_err_mm": 0.0
+    },
+    "thorbo": {
+      "cbhair_kb": 204.7,
+      "cbhair_max_coord_err_mm": 0.0,
+      "ply_32k_mb": 40.38,
+      "ply_sha256": "3ab2d1f7ac8cb134479e0db4d491b1386c33c51809a3e7c63f18a61580720f78",
+      "ply_deterministic_sha256_match": true,
+      "ply_max_xyz_err_mm": 0.0
+    }
+  },
+  "hairshadenet_audit": {
+    "param_count": 11333,
+    "fp16_kb": 22.13,
+    "train_seconds": 2.2,
+    "val_psnr_db_internal": 23.04,
+    "inference_ms_100k_pts": 1.46,
+    "unseen_lights_same_groom_vela": {
+      "mean_psnr_db": 23.31,
+      "mean_de00_med": 2.88
+    },
+    "unseen_groom_rex_geometry": {
+      "mean_psnr_db": 23.09,
+      "mean_de00_med": 3.37
+    }
+  },
+  "elapsed_s": 24.39
+}

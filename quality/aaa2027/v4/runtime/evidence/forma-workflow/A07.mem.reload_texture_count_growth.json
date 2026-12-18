@@ -1,0 +1,32 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A07.mem.reload_texture_count_growth",
+ "role": "implementation",
+ "subject": {
+  "asset": "rex_thorbo_ni_v2_forma_workflow",
+  "path": "quality/aaa2027/golden-assets/rex_thorbo_ni_v2/runtime/hero_lod0.glb",
+  "sha256": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/cb17_reload_lifecycle.mjs",
+  "version": "2",
+  "source_sha256": "10d975efdb70a58a987db3d96f5d474bda4039293492ca31c7c6b984ca57283e"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 80,
+  "unit": "textures",
+  "denominator": "renderer.info.memory.textures after 10 cycles minus after warmup",
+  "frame": "runtime",
+  "sample_domain": "10 cycles",
+  "n": 10
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/cb17/cb17_report.json",
+   "sha256": "42533270c79068263a61a5a558a8bbe904c4bbd25e00600a967d0ef62441d198"
+  }
+ ],
+ "notes": "CB-17 unmodified forma-workflow 10-cycle reload on NI v2: renderer.info.memory.textures grew 76 -> 156 (+80 total, +8/cycle; live GPU textures +80).",
+ "created_at": "2026-12-13T01:00:01+00:00"
+}

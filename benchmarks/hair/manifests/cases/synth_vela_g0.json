@@ -1,0 +1,1099 @@
+{
+ "name": "synth_vela_g0",
+ "character": "synthetic:vela_marr",
+ "units": {
+  "length": "metre",
+  "up_axis": "+Z",
+  "camera": "opencv world-to-camera, x right, y down, z forward"
+ },
+ "head_center": [
+  -1.931897155690759e-06,
+  -0.09825948512586734,
+  1.5617368946534709
+ ],
+ "synthetic": {
+  "source_case": "vela_4v",
+  "ground_truth_strands": "benchmarks/hair/data/synth/synth_vela_g0/ground_truth_strands.npz",
+  "n_strands": 125000,
+  "n_points": 16,
+  "coverage": {
+   "root_sigma_m": 0.0004,
+   "tip_sigma_m": 0.00017,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "coverage-v0 (legacy Track 2 width, fixed opacity 0.90)",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": false,
+   "supersample": 1,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": null,
+   "max_splat_length_m": null,
+   "max_segment_px": null
+  },
+  "colour_seed": 2026,
+  "limits": "references and scores come from the same coverage renderer; occluder of orbit views is the head mesh without clothing",
+  "built_with": "synth-case --source-case benchmarks/hair/manifests/cases/vela_4v.json --groom benchmarks/hair/runs/clean-g0-r1/vela_4v/groom --name synth_vela_g0"
+ },
+ "views": {
+  "03-01-front-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9996090292615317,
+     0.02240108417655805,
+     -0.016732604296185723
+    ],
+    [
+     -0.014327813553081058,
+     -0.1035120206567339,
+     -0.994524999855885
+    ],
+    [
+     -0.02401046391901079,
+     0.9943759113168796,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.03030917777126665,
+    1.5470775905004779,
+    1.0466670022760216
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/03-01-front-head/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-01-front-head/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-01-front-head/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-01-front-head/foreground.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-01-front-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-01-front-head.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/03-01-front-head/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-02-45-degree-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1536.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1536.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9029102101531779,
+     -0.42978359738519856,
+     -0.006261934188581425
+    ],
+    [
+     -0.040221531859880505,
+     -0.06997690911166232,
+     -0.9967374080298296
+    ],
+    [
+     0.4279431980718811,
+     0.9002162471372176,
+     -0.08046942036696363
+    ]
+   ],
+   "t": [
+    -6.47502173563637e-05,
+    1.5517099410066582,
+    0.8347049954921361
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/03-02-45-degree-head/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-02-45-degree-head/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-02-45-degree-head/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-02-45-degree-head/foreground.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-02-45-degree-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-02-45-degree-head.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/03-02-45-degree-head/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-03-profile-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.4203433719306278,
+     -0.9063113912497435,
+     -0.04371626430682639
+    ],
+    [
+     0.005792804961524867,
+     0.050858813224233024,
+     -0.9986890529729964
+    ],
+    [
+     0.9073466223470872,
+     0.4195390842440987,
+     0.026628250166982132
+    ]
+   ],
+   "t": [
+    0.03485847594316288,
+    1.5658125556487423,
+    0.865151203555065
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/03-03-profile-head/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-03-profile-head/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-03-profile-head/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-03-profile-head/foreground.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-03-profile-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-03-profile-head.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/03-03-profile-head/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-04-3-quartes-back-head": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.6903700077083879,
+     -0.723011315430479,
+     0.025374991944996237
+    ],
+    [
+     -0.07955613582531776,
+     0.04100906921686997,
+     -0.995986484594299
+    ],
+    [
+     0.7190688935764528,
+     -0.6896179333525587,
+     -0.08583141784499318
+    ]
+   ],
+   "t": [
+    -0.06226382353123987,
+    1.5623543350623905,
+    0.9654342159970087
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/03-04-3-quartes-back-head/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-04-3-quartes-back-head/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-04-3-quartes-back-head/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-04-3-quartes-back-head/foreground.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-04-3-quartes-back-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-04-3-quartes-back-head.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/03-04-3-quartes-back-head/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-05-back-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.9978201562937873,
+     0.06599193658199443,
+     0.0
+    ],
+    [
+     -0.006812478425361496,
+     -0.10300695265543944,
+     -0.9946573067355128
+    ],
+    [
+     -0.06563936190690733,
+     -0.9924891092655869,
+     0.10323198224220999
+    ]
+   ],
+   "t": [
+    -0.002461373283399292,
+    1.5277688436482264,
+    0.6051904246106491
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/03-05-back-head/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-05-back-head/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-05-back-head/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/03-05-back-head/foreground.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-05-back-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-05-back-head.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/03-05-back-head/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "orbit_y000": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.999859756980937,
+     0.0006973689759108368,
+     -0.016732604296185723
+    ],
+    [
+     -0.016571365131037158,
+     -0.10317661808445654,
+     -0.994524999855885
+    ],
+    [
+     -0.002419964403693103,
+     0.9946628067627571,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.028176582374712763,
+    1.5471105426502287,
+    1.0466952341854432
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y030": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.8655552652792713,
+     0.5005338177394184,
+     -0.016732604296185723
+    ],
+    [
+     0.037237085863362454,
+     -0.09763925490322287,
+     -0.994524999855885
+    ],
+    [
+     -0.49942715403123084,
+     0.8601932766542332,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.07728999501489148,
+    1.5476547450577651,
+    1.0334813672250862
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y030/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y030/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y030/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y030/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y030/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y030/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y030/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 30.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y060": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.4993259392415185,
+     0.8662526342551821,
+     -0.016732604296185723
+    ],
+    [
+     0.08106788977218571,
+     -0.06593953222109408,
+     -0.994524999855885
+    ],
+    [
+     -0.8626132410579264,
+     0.4952356527315262,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.11322463010917866,
+    1.5507696281637493,
+    0.9976201173675125
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y060/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y060/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y060/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y060/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y060/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y060/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y060/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 60.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y090": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.0006973689759107293,
+     0.999859756980937,
+     -0.016732604296185723
+    ],
+    [
+     0.10317661808445654,
+     -0.01657136513103717,
+     -0.994524999855885
+    ],
+    [
+     -0.9946628067627571,
+     -0.0024199644036929963,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.12635183120375298,
+    1.5556205615554155,
+    0.9487204775516298
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y090/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y090/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y090/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y090/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y090/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y090/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y090/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y120": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.5005338177394185,
+     0.8655552652792712,
+     -0.016732604296185723
+    ],
+    [
+     0.09763925490322285,
+     0.03723708586336247,
+     -0.994524999855885
+    ],
+    [
+     -0.8601932766542331,
+     -0.49942715403123095,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.11315417536644229,
+    1.5609077415479296,
+    0.8998850667762763
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y120/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y120/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y120/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y120/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y120/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y120/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y120/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 120.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y150": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.8662526342551821,
+     0.49932593924151863,
+     -0.016732604296185723
+    ],
+    [
+     0.0659395322210941,
+     0.08106788977218571,
+     -0.994524999855885
+    ],
+    [
+     -0.4952356527315263,
+     -0.8626132410579264,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.07716796382083792,
+    1.5652144725320591,
+    0.8641992939207505
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y150/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y150/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y150/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y150/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y150/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y150/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y150/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 150.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y180": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.999859756980937,
+     -0.0006973689759106737,
+     -0.016732604296185723
+    ],
+    [
+     0.016571365131037175,
+     0.10317661808445654,
+     -0.994524999855885
+    ],
+    [
+     0.0024199644036929408,
+     -0.9946628067627571,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.028035672889240075,
+    1.567386769418589,
+    0.8512251330029706
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 180.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y210": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.8655552652792713,
+     -0.5005338177394185,
+     -0.016732604296185723
+    ],
+    [
+     -0.03723708586336246,
+     0.09763925490322287,
+     -0.994524999855885
+    ],
+    [
+     0.4994271540312309,
+     -0.8601932766542332,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    -0.021077739750938667,
+    1.5668425670110526,
+    0.8644389999633275
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y210/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y210/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y210/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y210/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y210/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y210/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y210/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 210.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y240": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.49932593924151863,
+     -0.8662526342551821,
+     -0.016732604296185723
+    ],
+    [
+     -0.08106788977218571,
+     0.0659395322210941,
+     -0.994524999855885
+    ],
+    [
+     0.8626132410579264,
+     -0.4952356527315263,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    -0.05701237484522584,
+    1.5637276839050684,
+    0.9003002498209011
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y240/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y240/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y240/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y240/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y240/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y240/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y240/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 240.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y270": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.0006973689759110623,
+     -0.999859756980937,
+     -0.016732604296185723
+    ],
+    [
+     -0.10317661808445654,
+     0.016571365131037134,
+     -0.994524999855885
+    ],
+    [
+     0.9946628067627571,
+     0.002419964403693327,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    -0.07013957593980016,
+    1.5588767505134025,
+    0.9491998896367839
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y270/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y270/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y270/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y270/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y270/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y270/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y270/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 270.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y300": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.5005338177394181,
+     -0.8655552652792715,
+     -0.016732604296185723
+    ],
+    [
+     -0.09763925490322288,
+     -0.03723708586336241,
+     -0.994524999855885
+    ],
+    [
+     0.8601932766542334,
+     0.49942715403123056,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    -0.056941920102489496,
+    1.5535895705208884,
+    0.9980353004121373
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y300/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y300/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y300/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y300/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y300/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y300/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y300/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 300.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y330": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.8662526342551821,
+     -0.49932593924151863,
+     -0.016732604296185723
+    ],
+    [
+     -0.0659395322210941,
+     -0.08106788977218571,
+     -0.994524999855885
+    ],
+    [
+     0.4952356527315263,
+     0.8626132410579264,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    -0.0209557085568851,
+    1.5492828395367586,
+    1.0337210732676634
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y330/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y330/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y330/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y330/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y330/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y330/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y330/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 330.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y000_p+40": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.999859756980937,
+     0.000697368975910838,
+     -0.016732604296185723
+    ],
+    [
+     -0.011138879038950203,
+     -0.7183948029465438,
+     -0.6955464272592824
+    ],
+    [
+     -0.012505668465817068,
+     0.6956352641836872,
+     -0.7182862851818312
+    ]
+   ],
+   "t": [
+    0.028176582374712756,
+    1.0197336635256684,
+    1.9779930297012056
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000_p+40/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000_p+40/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000_p+40/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000_p+40/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000_p+40/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000_p+40/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y000_p+40/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 0.0,
+    "pitch_deg": 40.0,
+    "base_view": "03-01-front-head"
+   }
+  },
+  "orbit_y180_p+40": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.999859756980937,
+     -0.0006973689759106749,
+     -0.016732604296185723
+    ],
+    [
+     0.011138879038950321,
+     0.7183948029465438,
+     -0.6955464272592824
+    ],
+    [
+     0.012505668465816955,
+     -0.6956352641836872,
+     -0.7182862851818312
+    ]
+   ],
+   "t": [
+    0.02803567288924007,
+    1.1609119134732584,
+    1.8412875522323648
+   ],
+   "image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180_p+40/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180_p+40/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180_p+40/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180_p+40/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180_p+40/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180_p+40/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_vela_g0/orbit_y180_p+40/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 180.0,
+    "pitch_deg": 40.0,
+    "base_view": "03-01-front-head"
+   }
+  }
+ },
+ "head_mesh": "out/hair_v2_vela/00_base/face_fitted_ear_aligned.npz",
+ "scalp": "out/hair_v2_vela/00_base/canonical_scalp.npz",
+ "head_blend": "out/hair_v2_vela/00_base/skin_baked_ear_aligned.blend",
+ "studio_config": "out/hair_v2_vela/00_base/studio_bald/_render_studio_bald_in.json"
+}

@@ -1,0 +1,31 @@
+{
+  "candidate": "a09_staged_d00",
+  "base_candidate": "a08_staged_d00",
+  "brow_targets_count": 67,
+  "before_brow_max_root_gap_mm": {
+    "rest": 0.76,
+    "blink": 0.7599,
+    "browInnerUp": 0.7602,
+    "browOuterUp": 0.7913,
+    "browDown": 0.8091,
+    "combo_blink_browDown": 0.8074
+  },
+  "after_brow_max_root_gap_mm": {
+    "rest": 0.2801,
+    "blink": 0.2802,
+    "browInnerUp": 0.2801,
+    "browOuterUp": 0.2801,
+    "browDown": 0.281,
+    "combo_blink_browDown": 0.2804
+  },
+  "worst_after_brow_max_root_gap_mm": 0.281,
+  "beard_taper": {
+    "cards_tapered": 31000,
+    "median_root_width_mm_before": 1.553,
+    "median_root_width_mm_after": 1.46,
+    "median_tip_width_mm_before": 1.118,
+    "median_tip_width_mm_after": 0.87
+  },
+  "atlas_alpha_mean": 0.1315,
+  "elapsed_s": 3.47
+}

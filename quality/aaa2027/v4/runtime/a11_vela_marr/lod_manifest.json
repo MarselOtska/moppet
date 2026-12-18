@@ -1,0 +1,211 @@
+{
+  "schema_version": "aaa2027.lods.v1",
+  "candidate_id": "a11_preint_vela_marr",
+  "clean_shaven": true,
+  "lods": [
+    {
+      "lod": 0,
+      "name": "lod0",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod0.glb",
+      "sha256": "120b854161f04091a3c21888ef10fde6755688ddf6f5fc42cabb6f90e443eb92",
+      "file_size_mib": 33.111,
+      "total_triangles": 135164,
+      "head_neck_triangles": 34930,
+      "meshes": 18,
+      "morph_texture_mib": 23.607,
+      "morph_texture_bytes_per_mesh": {
+        "vela_marr_bald_v2_test_body": 21954560,
+        "vela_marr_bald_v2_test_eye_cornea_left": 0,
+        "vela_marr_bald_v2_test_eye_cornea_right": 0,
+        "vela_marr_bald_v2_test_eye_iris_left": 0,
+        "vela_marr_bald_v2_test_eye_iris_right": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_left": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_right": 0,
+        "vela_marr_bald_v2_test_eye_tearline_left": 0,
+        "vela_marr_bald_v2_test_eye_tearline_right": 0,
+        "vela_marr_bald_v2_test_eyebrows": 470016,
+        "vela_marr_bald_v2_test_eyelashes": 792576,
+        "vela_a05_teeth_upper": 0,
+        "vela_a05_teeth_lower": 228096,
+        "vela_a05_gums_upper": 0,
+        "vela_a05_gums_lower": 299904,
+        "vela_a05_oral_cavity_mouth": 239616,
+        "vela_a05_tongue": 768976,
+        "hero_torso_limbs_mesh": 0
+      }
+    },
+    {
+      "lod": 1,
+      "name": "lod1",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod1.glb",
+      "sha256": "38263a48951d763ad04fbb1f26a16197d7d3dfdb64dfa51c43f03df5680ceec5",
+      "file_size_mib": 35.58,
+      "total_triangles": 65577,
+      "head_neck_triangles": 14391,
+      "meshes": 13,
+      "morph_texture_mib": 30.896,
+      "morph_texture_bytes_per_mesh": {
+        "teeth_base": 600576,
+        "tongue01": 34112,
+        "vela_marr_bald_v2_test_body": 30736384,
+        "vela_marr_bald_v2_test_eye_cornea_left": 0,
+        "vela_marr_bald_v2_test_eye_cornea_right": 0,
+        "vela_marr_bald_v2_test_eye_iris_left": 0,
+        "vela_marr_bald_v2_test_eye_iris_right": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_left": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_right": 0,
+        "vela_marr_bald_v2_test_eye_tearline_left": 0,
+        "vela_marr_bald_v2_test_eye_tearline_right": 0,
+        "vela_marr_bald_v2_test_eyebrows": 398720,
+        "vela_marr_bald_v2_test_eyelashes": 626688
+      }
+    },
+    {
+      "lod": 2,
+      "name": "lod2",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod2.glb",
+      "sha256": "c5a609e4722cbcd3bb014413c83e4d285d4792d87388d472202a7087262511fb",
+      "file_size_mib": 15.986,
+      "total_triangles": 35015,
+      "head_neck_triangles": 6630,
+      "meshes": 13,
+      "morph_texture_mib": 17.94,
+      "morph_texture_bytes_per_mesh": {
+        "teeth_base": 408384,
+        "tongue01": 21840,
+        "vela_marr_bald_v2_test_body": 17563648,
+        "vela_marr_bald_v2_test_eye_cornea_left": 0,
+        "vela_marr_bald_v2_test_eye_cornea_right": 0,
+        "vela_marr_bald_v2_test_eye_iris_left": 0,
+        "vela_marr_bald_v2_test_eye_iris_right": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_left": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_right": 0,
+        "vela_marr_bald_v2_test_eye_tearline_left": 0,
+        "vela_marr_bald_v2_test_eye_tearline_right": 0,
+        "vela_marr_bald_v2_test_eyebrows": 323120,
+        "vela_marr_bald_v2_test_eyelashes": 494592
+      }
+    },
+    {
+      "lod": 3,
+      "name": "lod3",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod3.glb",
+      "sha256": "1333e6703f78950ac7b7f64fb0e6ef8d8c03543d5e2057754bda2887bf843a70",
+      "file_size_mib": 7.295,
+      "total_triangles": 16611,
+      "head_neck_triangles": 2855,
+      "meshes": 13,
+      "morph_texture_mib": 9.201,
+      "morph_texture_bytes_per_mesh": {
+        "teeth_base": 238080,
+        "tongue01": 11232,
+        "vela_marr_bald_v2_test_body": 8781824,
+        "vela_marr_bald_v2_test_eye_cornea_left": 0,
+        "vela_marr_bald_v2_test_eye_cornea_right": 0,
+        "vela_marr_bald_v2_test_eye_iris_left": 0,
+        "vela_marr_bald_v2_test_eye_iris_right": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_left": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_right": 0,
+        "vela_marr_bald_v2_test_eye_tearline_left": 0,
+        "vela_marr_bald_v2_test_eye_tearline_right": 0,
+        "vela_marr_bald_v2_test_eyebrows": 258624,
+        "vela_marr_bald_v2_test_eyelashes": 358656
+      }
+    },
+    {
+      "lod": 4,
+      "name": "lod4",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_vela_marr\\hero_lod4.glb",
+      "sha256": "872550ed7c8bff2477c48eb1b76a1822cdd552752bbf84082e3a4a63472f6098",
+      "file_size_mib": 3.972,
+      "total_triangles": 7730,
+      "head_neck_triangles": 1291,
+      "meshes": 11,
+      "morph_texture_mib": 3.709,
+      "morph_texture_bytes_per_mesh": {
+        "vela_marr_bald_v2_test_body": 3404672,
+        "vela_marr_bald_v2_test_eye_cornea_left": 0,
+        "vela_marr_bald_v2_test_eye_cornea_right": 0,
+        "vela_marr_bald_v2_test_eye_iris_left": 0,
+        "vela_marr_bald_v2_test_eye_iris_right": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_left": 0,
+        "vela_marr_bald_v2_test_eye_occlusion_right": 0,
+        "vela_marr_bald_v2_test_eye_tearline_left": 0,
+        "vela_marr_bald_v2_test_eye_tearline_right": 0,
+        "vela_marr_bald_v2_test_eyebrows": 202720,
+        "vela_marr_bald_v2_test_eyelashes": 281856
+      }
+    }
+  ],
+  "monotonic_triangle_decline": true,
+  "lod0_morph_texture_mib": 23.607,
+  "hero_budget_mib": 256.0,
+  "lod_continuity": {
+    "rows": [
+      {
+        "lod": 0,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "vela_a05_teeth_upper",
+          "vela_a05_teeth_lower",
+          "vela_a05_gums_upper",
+          "vela_a05_gums_lower",
+          "vela_a05_oral_cavity_mouth",
+          "vela_a05_tongue"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 1,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "teeth_base",
+          "tongue01"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 2,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "teeth_base",
+          "tongue01"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 3,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [
+          "teeth_base",
+          "tongue01"
+        ],
+        "oral_fallback": true
+      },
+      {
+        "lod": 4,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [],
+        "fiber_fallback": true,
+        "oral": [],
+        "oral_fallback": true
+      }
+    ],
+    "facial_controls_retained": true,
+    "facial_fiber_continuity": true,
+    "oral_present": true
+  }
+}

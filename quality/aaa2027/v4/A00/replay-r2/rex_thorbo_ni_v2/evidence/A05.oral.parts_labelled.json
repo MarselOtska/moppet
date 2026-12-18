@@ -1,0 +1,53 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A05.oral.parts_labelled",
+ "role": "implementation",
+ "subject": {
+  "asset": "rex_thorbo_ni_v2",
+  "path": "quality/aaa2027/golden-assets/rex_thorbo_ni_v2/runtime/hero_lod0.glb",
+  "sha256": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b"
+ },
+ "evaluator": {
+  "name": "tools/v4/a00_replay.py",
+  "version": "6",
+  "source_sha256": "05787d8508a570d5b5b3436e82652e45afeb0dd784188ec6b5b6a317c8a2e88c",
+  "deps": [
+   {
+    "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+    "sha256": "1530c3efbff43d72823cd68790199ceb52b59daba841770fbfd123a6a3263cec"
+   },
+   {
+    "path": "src/moppet/aaa2027/v4/glb_scene.py",
+    "sha256": "a420354bedd403d6a7db52242b8b486850e126be0b8d828fd7bbfdc75d985b84"
+   },
+   {
+    "path": "src/moppet/core/mesh_io.py",
+    "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+   }
+  ]
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": false,
+  "unit": "bool",
+  "denominator": "oral assembly primitives",
+  "frame": "asset local metres, Z up, front -Y, rest = bind pose",
+  "sample_domain": "maxillary teeth, mandibular teeth, gums, tongue, cavity declared as separate parts",
+  "n": 1,
+  "source": {
+   "artifact": "quality/aaa2027/v4/A00/replay-r2/rex_thorbo_ni_v2/report.json",
+   "pointer": "/criteria/A05.oral.parts_labelled"
+  }
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/A00/replay-r2/rex_thorbo_ni_v2/report.json",
+   "sha256": "f3732d5cef55a0daf3484125d4147c19d7699d1e44a1c1a82913d9fd951e2c57"
+  }
+ ],
+ "notes": "",
+ "created_at": "2026-12-13T01:52:28+00:00",
+ "extra": {
+  "coverage": "full"
+ }
+}

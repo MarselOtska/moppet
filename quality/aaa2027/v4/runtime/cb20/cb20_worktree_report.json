@@ -1,0 +1,289 @@
+{
+  "schema": "moppet.v4.runtime_cb20_worktree/1",
+  "provenance": {
+    "subject": {
+      "asset": "workbench_v4_a00_runtime",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+      "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+    },
+    "evaluator": {
+      "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+      "version": "1",
+      "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+    },
+    "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+  },
+  "canonical_scene_sha256": "06fdb7f97b4d1274f1178a20af139a5c41b184bc3b146b201e1316b27f5a8ae8",
+  "maxAngleErrDeg": 0.0002,
+  "maxYawErrDeg": 0,
+  "maxHfovErrDeg": 0.0002,
+  "aovRadiancesVsParamLabelled": true,
+  "views": {
+    "front": {
+      "preset": "front",
+      "isCanonical85mm": true,
+      "yawDeg": 0,
+      "pitchDeg": 0,
+      "distanceM": 0.85,
+      "vfovDeg": 23.9132,
+      "hfovDeg": 23.9132,
+      "focalMm36": 85,
+      "aspect": 1,
+      "position": [
+        -0.00002,
+        1.61485,
+        0.86206
+      ],
+      "target": [
+        -0.00002,
+        1.61485,
+        0.01206
+      ],
+      "yawErrDeg": 0,
+      "hfovErrDeg": 0.0002
+    },
+    "45_left": {
+      "preset": "45_left",
+      "isCanonical85mm": true,
+      "yawDeg": 45,
+      "pitchDeg": 0,
+      "distanceM": 0.85,
+      "vfovDeg": 23.9132,
+      "hfovDeg": 23.9132,
+      "focalMm36": 85,
+      "aspect": 1,
+      "position": [
+        0.60102,
+        1.61485,
+        0.6131
+      ],
+      "target": [
+        -0.00002,
+        1.61485,
+        0.01206
+      ],
+      "yawErrDeg": 0,
+      "hfovErrDeg": 0.0002
+    },
+    "45_right": {
+      "preset": "45_right",
+      "isCanonical85mm": true,
+      "yawDeg": -45,
+      "pitchDeg": 0,
+      "distanceM": 0.85,
+      "vfovDeg": 23.9132,
+      "hfovDeg": 23.9132,
+      "focalMm36": 85,
+      "aspect": 1,
+      "position": [
+        -0.60106,
+        1.61485,
+        0.6131
+      ],
+      "target": [
+        -0.00002,
+        1.61485,
+        0.01206
+      ],
+      "yawErrDeg": 0,
+      "hfovErrDeg": 0.0002
+    },
+    "profile_left": {
+      "preset": "profile_left",
+      "isCanonical85mm": true,
+      "yawDeg": 90,
+      "pitchDeg": 0,
+      "distanceM": 0.85,
+      "vfovDeg": 23.9132,
+      "hfovDeg": 23.9132,
+      "focalMm36": 85,
+      "aspect": 1,
+      "position": [
+        0.84998,
+        1.61485,
+        0.01206
+      ],
+      "target": [
+        -0.00002,
+        1.61485,
+        0.01206
+      ],
+      "yawErrDeg": 0,
+      "hfovErrDeg": 0.0002
+    },
+    "profile_right": {
+      "preset": "profile_right",
+      "isCanonical85mm": true,
+      "yawDeg": -90,
+      "pitchDeg": 0,
+      "distanceM": 0.85,
+      "vfovDeg": 23.9132,
+      "hfovDeg": 23.9132,
+      "focalMm36": 85,
+      "aspect": 1,
+      "position": [
+        -0.85002,
+        1.61485,
+        0.01206
+      ],
+      "target": [
+        -0.00002,
+        1.61485,
+        0.01206
+      ],
+      "yawErrDeg": 0,
+      "hfovErrDeg": 0.0002
+    },
+    "back": {
+      "preset": "back",
+      "isCanonical85mm": true,
+      "yawDeg": 180,
+      "pitchDeg": 0,
+      "distanceM": 0.85,
+      "vfovDeg": 23.9132,
+      "hfovDeg": 23.9132,
+      "focalMm36": 85,
+      "aspect": 1,
+      "position": [
+        -0.00002,
+        1.61485,
+        -0.83794
+      ],
+      "target": [
+        -0.00002,
+        1.61485,
+        0.01206
+      ],
+      "yawErrDeg": 0,
+      "hfovErrDeg": 0.0002
+    }
+  },
+  "aovCatalog": {
+    "lit": {
+      "classification": "radiance",
+      "label": "Beauty (Radiance)",
+      "description": "Full lit display-transformed radiance output"
+    },
+    "direct": {
+      "classification": "radiance",
+      "label": "Direct (Radiance)",
+      "description": "Direct directional lighting radiance (IBL/hemi zeroed)"
+    },
+    "indirect": {
+      "classification": "radiance",
+      "label": "Indirect (Radiance)",
+      "description": "Indirect IBL + hemisphere radiance (direct lights zeroed)"
+    },
+    "clay": {
+      "classification": "radiance",
+      "label": "Clay (Geometry Radiance)",
+      "description": "Neutral matte dielectric geometry lighting pass"
+    },
+    "albedo": {
+      "classification": "parameter_preview",
+      "label": "Albedo (Param)",
+      "description": "Parameter preview: unlit baseColor texture (non-radiance)"
+    },
+    "roughness": {
+      "classification": "parameter_preview",
+      "label": "Roughness (Param)",
+      "description": "Parameter preview: G-channel roughness map (non-radiance)"
+    },
+    "metalrough": {
+      "classification": "parameter_preview",
+      "label": "Metal/Rough (Param)",
+      "description": "Parameter preview: R=metalness, G=roughness (non-radiance)"
+    },
+    "specular": {
+      "classification": "parameter_preview",
+      "label": "Specular (Param)",
+      "description": "Parameter preview: packed F0 / oilZone / cavity composite (non-radiance)"
+    },
+    "sss": {
+      "classification": "parameter_preview",
+      "label": "SSS Mask (Param)",
+      "description": "Parameter preview: packed thickness * subsurface strength mask (non-radiance)"
+    },
+    "thickness": {
+      "classification": "parameter_preview",
+      "label": "Thickness (Param)",
+      "description": "Parameter preview: packed R-channel tissue thickness map (non-radiance)"
+    },
+    "ao": {
+      "classification": "parameter_preview",
+      "label": "AO/Cavity (Param)",
+      "description": "Parameter preview: contrast-stretched cavity/AO map (non-radiance)"
+    },
+    "masks": {
+      "classification": "parameter_preview",
+      "label": "Region Masks (Param)",
+      "description": "Parameter preview: wrinkle/region zone mask channels (non-radiance)"
+    },
+    "normals": {
+      "classification": "parameter_preview",
+      "label": "Normals (Param)",
+      "description": "Parameter preview: world-space shading normal remap (non-radiance)"
+    },
+    "depth": {
+      "classification": "parameter_preview",
+      "label": "Depth (Non-Metric)",
+      "description": "Parameter preview: normalized view-distance ramp (non-metric, non-radiance)"
+    },
+    "mesh_id": {
+      "classification": "parameter_preview",
+      "label": "Mesh ID (Param)",
+      "description": "Parameter preview: per-mesh flat ID palette (non-radiance)"
+    },
+    "sampler-heatmap": {
+      "classification": "parameter_preview",
+      "label": "Samplers (Diag)",
+      "description": "Parameter preview: material texture sampler heatmap (non-radiance)"
+    },
+    "pbr-validator": {
+      "classification": "parameter_preview",
+      "label": "PBR Valid (Diag)",
+      "description": "Parameter preview: PBR albedo/dielectric range validator (non-radiance)"
+    }
+  },
+  "pageErrors": [],
+  "criterion_results": {
+    "A00.camera.preset_angle_max_err_deg": {
+      "criterion": "A00.camera.preset_angle_max_err_deg",
+      "value": 0.0002,
+      "n": 6,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "workbench_v4_a00_runtime",
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+          "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+          "version": "1",
+          "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A00.aov.radiance_vs_parameter_labelled": {
+      "criterion": "A00.aov.radiance_vs_parameter_labelled",
+      "value": true,
+      "n": 17,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "workbench_v4_a00_runtime",
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+          "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+          "version": "1",
+          "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    }
+  }
+}

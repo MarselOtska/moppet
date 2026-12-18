@@ -1,0 +1,58 @@
+{
+  "schema": "moppet.v4.runtime_cb08_worktree/1",
+  "provenance": {
+    "subject": {
+      "asset": "workbench_v4_a00_runtime",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+      "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+    },
+    "evaluator": {
+      "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+      "version": "1",
+      "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+    },
+    "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+  },
+  "worst_max_abs_weight_delta": 0,
+  "n_channels": 482,
+  "pairs": {
+    "pair_1_gaze_down_15_and_neutral": {
+      "maxDelta": 0,
+      "totalCh": 482
+    },
+    "pair_2_gaze_right_25_and_smile": {
+      "maxDelta": 0,
+      "totalCh": 482
+    },
+    "pair_3_viseme_O_and_smile": {
+      "maxDelta": 0,
+      "totalCh": 482
+    },
+    "pair_4_blink_and_gaze_15_down12": {
+      "maxDelta": 0,
+      "totalCh": 482
+    }
+  },
+  "pageErrors": [],
+  "criterion_results": {
+    "A03.control_order.max_abs_weight_delta": {
+      "criterion": "A03.control_order.max_abs_weight_delta",
+      "value": 0,
+      "n": 482,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "workbench_v4_a00_runtime",
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+          "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+          "version": "1",
+          "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    }
+  }
+}

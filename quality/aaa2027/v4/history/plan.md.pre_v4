@@ -1,0 +1,60 @@
+# Moppet hair fidelity execution contract
+
+The December 11, 2026 roadmap supplied by the principal governs this work. Start with the first incomplete prerequisite in HAIR_GOAL_LEDGER.md. The historical handoff and proof sheets supply claims to test. Use the commands and evidence paths in HAIR_AGENT_HANDOFF.md to resume execution.
+
+## Scope and ownership
+
+The product reconstructs a scalp-anchored groom from reference images. Scalp, facial fibers, pigmentation, roots, animation and LOD must survive export. Cycles, cylindrical and Bishop renderers, cards and Unreal derive their representations from the canonical groom. Retain existing APIs or test their migration. Every implementation must run headlessly. Use independently authored code and document SPDX and source provenance for new data, code and weights. Resolve unknown rights before incorporation.
+
+Codex owns goals 00 through 12. An independent engineer resumes the first incomplete goal and owns goals 13 through 19. That engineer may reopen any earlier result. Each goal depends on the preceding gate.
+
+| Goal | Required evidence for the gate |
+|---|---|
+| 00 Baseline | Reproduce the development runs across active backends, record original and current source identities, input hashes, per-view metrics, cost and sheets. Record any blocker. |
+| 01 Evaluation | Analytic camera, color, depth and mask fixtures, manual pixel counts, leakage-free splits and reconciled bleed denominators. |
+| 02 Canonical parity | Unlit and common-light renders, lossless geometric round trips, root and coordinate fixtures, gradient checks and concrete causes for renderer differences. |
+| 03 Volume | Synthetic visible-depth and worst-view silhouette improvement without new clipping or development regression. |
+| 04 Roots | Bound surface-area-sampled roots, valid density and direction through the hairline and part, better boundaries without added bleed. |
+| 05 Guides | Improved synthetic tangent/depth and root-to-tip continuity. Compare adaptive capacity against the fixed-guide oracle. |
+| 06 Corpus | Deterministic, rights-documented procedural grooms, split by family, seed and head, known material and geometric ground truth, training smoke. |
+| 07 Priors | Compare rectified flow, spectral PCA and simple initialization under matched budgets. Demonstrate hidden-region improvement on unseen families. |
+| 08 Expansion | Better lock hierarchy and held-out silhouettes with optical density, root attachment and direction preserved. |
+| 09 Pigment | Stable intrinsic absorption and heterogeneous fiber color under held-out lighting. |
+| 10 Cycles | Physical bundle tests, convergence and five lighting environments with shared scene lighting and archived raw output. |
+| 11 Face | Beard, mustache and stubble density and transitions, lip/nostril exclusions, face binding, motion and scalp regression. |
+| 12 Gaussian parity | Track geometry, opacity, scattering, Bishop transport, export, runtime and temporal checks on shared canonical assets. |
+| 13 Independent reproduction | Clean checkout, rerun baseline/candidate, rights and leakage audit, worst-view review. |
+| 14 Dynamics | Teacher and student trajectories, stretch, root drift, penetration, settling and unseen-motion fallback. |
+| 15 Unreal | Unattended real editor import, binding, render, deformation and cooked load on the declared engine version. |
+| 16 Browser | Cards first, then verified GPU representation and fallback. Measure full-character 1080p frame time, temporal stability and LOD. |
+| 17 Packaging | Reproducible batch assets and runtime fallbacks, multi-character budgets, load/LOD error and compatibility. |
+| 18 Sealed validation | Freeze source, models, thresholds and sealed manifest. Single independent evaluation, blinded rubric and qualified visual signoff. |
+| 19 Release | Versioned provenance, model/data cards, CI and scheduled GPU certification, rollback, support matrix and clean-checkout reproduction. |
+
+## Experiment contract
+
+Freeze the head, cameras, framing, lights, exposure and output transform during a comparison. Version any justified alignment correction separately. Make inference general. Exclude artist-tuned identity presets, camera-specific vetoes, projected reference color at runtime and coverage inflation from production. Preserve hair that passes physically in front of ears. Keep observed RGB distinct from intrinsic pigment.
+
+For each goal, inspect the code, reproduce the control, state the hypothesis and gate before tuning, run a controlled ablation on both development subjects and relevant synthetic grooms, and inspect the worst views. Save inputs, configuration, per-view counts, timings, proof sheets and logs. Keep failing candidates off the default path. Commit passing goals, update the ledger and handoff, then proceed. Record the best evidence and first incomplete prerequisite when the budget is exhausted.
+
+For goal 00 use the existing four archived recipes and one RTX 4090. Allow up to 60 GPU-job minutes, three hypotheses and one paired repeat of the four-view fits. Charge overlapping job time to each job. Profile on-host replay time separately from production frame budgets. Future short experiments start with three hypotheses and 60 GPU-job minutes per goal. Set a separate budget from measured learning curves before scaling corpus or prior training.
+
+Goal 00 tests (1) archive rescoring against stored decimals, (2) reconstruction from inputs versus rendering saved strands, and (3) implicit renderer defaults against the saved Blender scene. Fixed-input checks compare decoded buffers. For paired refits use an initial numerical repeatability allowance of 0.005 absolute hair IoU, 0.10 percentage points bleed, 0.5 legacy palette distance and 0.5 dB PSNR per view. These are precision allowances for comparing two executions. Preserve raw deltas and mark excursions. Two repeats give an observed range, with no population confidence claim.
+
+## Evaluation and release
+
+Four calibrated views are the initial sparse target. Report one, two, four and six views separately. The previously exposed rear three-quarter views are development validation. All six aligned iter7 references were fitting inputs. Development coverage aims for Vela, Rex and eight additional diverse styles, subject to availability. The independent reviewer owns a sealed manifest targeting twelve unused identities including four unseen synthetic grooms, split by family and identity. Record real-image calibration uncertainty. Orbit views without ground truth provide visual checks only.
+
+| Measure | Development checkpoint | Release |
+|---|---|---|
+| Independent-view hair IoU, four inputs | Mean ≥ .85 | Mean ≥ .90, worst ≥ .80 |
+| Observed versus independent IoU gap | ≤ .08 | ≤ .05 |
+| Hair on visible non-hair skin | ≤ 1% per view | ≤ .5% per view |
+| Reliable unsigned tangent error | Median ≤ 15° | Median ≤ 10°, P90 ≤ 25° |
+| Synthetic visible depth error | Median ≤ 4 mm | Median ≤ 2 mm, P95 ≤ 6 mm |
+| Root drift and invalid data | ≤ .1 mm, zero detached roots and invalid values | Same plus no visible penetration |
+| Cross-backend silhouette IoU | ≥ .93 | ≥ .97 |
+| Matched/held-out-light color | Report backend and improve held-out light | ΔE00 median ≤ 3, matched-light P90 ≤ 6 |
+| Blinded visual rubric | ≥ 80/100 | ≥ 90/100 and every category ≥ 8/10 |
+
+Split scalp and facial hair, report alpha-threshold sensitivity, per-view numerators and denominators, depth-aware visible skin/ear labels, boundary and common-mask color metrics. Save HDR, alpha, depth, tangents, layer IDs, visibility, root and collision buffers when the backend supplies them. Use a 36-angle orbit plus high and low views, hairline/beard crops, relighting and motion clips. Score hairstyle identity (20), unseen geometry (15), roots/hairline (15), lock/strand detail (15), material (15), face integration (10) and motion (10). Weights sum to 100. An engineering pass without independent visual approval carries VISUAL_SIGNOFF_PENDING. Limit release claims to tested styles and platforms.

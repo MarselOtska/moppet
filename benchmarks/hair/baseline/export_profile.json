@@ -1,0 +1,46 @@
+{
+ "rex_4v": {
+  "groom_npz": {
+   "load_s": 0.11,
+   "save_s": 1.2,
+   "bytes": 24188960
+  },
+  "cbhair_v2": {
+   "save_s": 0.007,
+   "bytes": 111299
+  },
+  "alembic_ue": {
+   "save_s": 0.26,
+   "bytes": 59970645,
+   "info": {
+    "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-moppet\\.scratch\\export_profile\\rex_4v.abc",
+    "size_mb": 59.97,
+    "guide_count": 2048,
+    "render_strand_count": 125000,
+    "format": "Alembic Ogawa v1 (UE5 Groom v1.5, cm)"
+   }
+  }
+ },
+ "vela_4v": {
+  "groom_npz": {
+   "load_s": 0.11,
+   "save_s": 1.32,
+   "bytes": 24080633
+  },
+  "cbhair_v2": {
+   "save_s": 0.011,
+   "bytes": 113330
+  },
+  "alembic_ue": {
+   "save_s": 0.32,
+   "bytes": 59970645,
+   "info": {
+    "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-moppet\\.scratch\\export_profile\\vela_4v.abc",
+    "size_mb": 59.97,
+    "guide_count": 2048,
+    "render_strand_count": 125000,
+    "format": "Alembic Ogawa v1 (UE5 Groom v1.5, cm)"
+   }
+  }
+ }
+}

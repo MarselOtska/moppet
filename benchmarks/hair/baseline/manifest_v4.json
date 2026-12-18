@@ -1,0 +1,2369 @@
+{
+  "goal": "00",
+  "baseline_commit": "f8b84fc48a27d14dd5c00fc07e5243fcde9c95fa",
+  "branch": "agy-crybaby",
+  "timestamp_utc": "2026-12-11T16:23:21.207295+00:00",
+  "deterministic_seed": 2026,
+  "compute_budget_policy": {
+    "default_hypotheses_per_goal": 3,
+    "single_run_reference_wall_s": {
+      "vela_iter5": 2230.59,
+      "thorbo_iter2": 1222.66,
+      "thorbo_v5_hair_beard": 210.22,
+      "vela_iter7_gpt26": 313.35
+    },
+    "max_goal_gpu_minutes": 45,
+    "stochastic_tolerance_note": "Fixed numpy + torch seeds (2026); CUDA atomicAdd in rasterizer backward introduces <= 0.003 IoU / <= 0.15 dE run-to-run float non-associativity tolerance."
+  },
+  "missing_or_divergent_assets": [
+    "scalp_rectified_flow.py and spectral_pca_prior.py have NO trained checkpoints (untrained at baseline f8b84fc).",
+    "thorbo_v5_hair_beard saved JSON report (42k beard, c_scale=[0.1226,0.05,0.05], hl_gains=2.2/0.283/0.214) diverged from saved script 01b_run_thorbo_v5_hair_and_3d_beard.py (52k beard, c_scale>=0.45, hl_gains=1.15/1.05/1.25); baseline reproduces the verbatim saved script cleanly.",
+    "Original reported 'Hair dE' column in brief is per-view MEDIAN palette CIE76 distance (hair_dE_palette), NOT per-pixel CIEDE2000; per-pixel median CIE76 is 3-15x higher and reported explicitly in metrics.csv.",
+    "Original reported aggregate 'Skin bleed' averaged only the 4 training views while omitting held-out 03-04 (which had 66.8%-71.6% bleed on Vela Iter 5 due to diagonal visual-hull overhang over small exposed rear skin area).",
+    "render_studio_hair_cycles.py assigns root_cap_obj.pass_index = 5 (same as hair_obj), causing hair masks in capped runs (vela_iter7, thorbo_v5) to include the matte root cap."
+  ],
+  "runs": {
+    "vela_iter5": {
+      "run_name": "vela_iter5",
+      "character": "vela_marr",
+      "seed": 2026,
+      "n_train_views": 4,
+      "train_views": [
+        "03-01-front-head",
+        "03-02-45-degree-head",
+        "03-03-profile-head",
+        "03-05-back-head"
+      ],
+      "dev_val_views": [
+        "03-04-3-quartes-back-head"
+      ],
+      "style": {
+        "archetype": "draped",
+        "has_part": true,
+        "part_x_m": 0.025999254941940303,
+        "sweep_sign": -1.0,
+        "crown_loft_m": 0.013794474303722382,
+        "below_ear_hang_m": 0.1070399172604084,
+        "z_hair_min": 1.4642714373767376,
+        "z_hair_max": 1.7066336199641228,
+        "mean_shell_thickness_m": 0.05182847944442966,
+        "color_var_lab": 36.96292495727539
+      },
+      "trace_meta": {
+        "n_guides": 2048,
+        "n_ctrl": 8,
+        "n_eval": 24,
+        "archetype": "draped",
+        "has_part": true,
+        "part_x_m": 0.026,
+        "mean_length_cm": 15.15,
+        "p10_length_cm": 5.98,
+        "p90_length_cm": 24.89
+      },
+      "sculpt_meta_best": {
+        "best_per_view_iou": {
+          "03-01-front-head": 0.916,
+          "03-02-45-degree-head": 0.8931,
+          "03-03-profile-head": 0.969,
+          "03-05-back-head": 0.8029
+        },
+        "best_mean_iou": 0.8952
+      },
+      "expand_meta": {
+        "n_strands": 125000,
+        "n_eval": 16,
+        "n_meso_clumps": 600,
+        "archetype": "draped",
+        "penetration_pct": 0.0,
+        "root_drift_mm": 0.0,
+        "layer_counts": {
+          "undercoat": 31608,
+          "body": 56154,
+          "canopy": 29770,
+          "halo": 7468
+        },
+        "baby_hair_count": 650,
+        "flyaway_count": 6818
+      },
+      "timings": {
+        "volume_s": 4.65,
+        "style_s": 0.06,
+        "orient3d_s": 1.8,
+        "trace_s": 1.07,
+        "sculpt_s": 662.78,
+        "expand_s": 9.73,
+        "track2_s": 1125.04,
+        "track3_s": 25.36,
+        "track1_s": 395.71,
+        "export_abc_s": 0.44,
+        "total_s": 2230.59
+      },
+      "peak_vram_mb": 6680.4,
+      "tracks": {
+        "cycles": {
+          "train": {
+            "hair_iou": 0.8427,
+            "fg_iou": 0.9018,
+            "skin_bleed_pct": 0.987,
+            "nonhair_bleed_pct": 5.81,
+            "hair_dE_palette": 3.2775,
+            "hair_dE_pixel_med": 8.5875,
+            "psnr_full": 19.805,
+            "psnr_hair": 17.4425,
+            "skin_bleed_weighted_pct": 1.149
+          },
+          "dev_val": {
+            "hair_iou": 0.7617,
+            "fg_iou": 0.824,
+            "skin_bleed_pct": 64.84,
+            "nonhair_bleed_pct": 29.7,
+            "hair_dE_palette": 1.41,
+            "hair_dE_pixel_med": 8.3,
+            "psnr_full": 16.89,
+            "psnr_hair": 17.96,
+            "skin_bleed_weighted_pct": 64.84
+          },
+          "per_view": {
+            "03-01-front-head": {
+              "hair_iou": 0.8163,
+              "fg_iou": 0.9137,
+              "skin_bleed_pct": 1.035,
+              "nonhair_bleed_pct": 2.89,
+              "hair_dE_palette": 2.75,
+              "hair_dE_pixel_med": 9.52,
+              "psnr_full": 20.06,
+              "psnr_hair": 16.67,
+              "raw_counts": {
+                "hair_inter": 126721,
+                "hair_union": 155247,
+                "fg_inter": 328771,
+                "fg_union": 359823,
+                "skin_fp": 1763,
+                "skin_den": 170291,
+                "nonhair_fp": 4362,
+                "hair_gt_px": 150885
+              }
+            },
+            "03-02-45-degree-head": {
+              "hair_iou": 0.7644,
+              "fg_iou": 0.8669,
+              "skin_bleed_pct": 1.706,
+              "nonhair_bleed_pct": 1.95,
+              "hair_dE_palette": 2.92,
+              "hair_dE_pixel_med": 7.38,
+              "psnr_full": 21.13,
+              "psnr_hair": 18.44,
+              "raw_counts": {
+                "hair_inter": 115778,
+                "hair_union": 151455,
+                "fg_inter": 306372,
+                "fg_union": 353427,
+                "skin_fp": 2677,
+                "skin_den": 156952,
+                "nonhair_fp": 2894,
+                "hair_gt_px": 148561
+              }
+            },
+            "03-03-profile-head": {
+              "hair_iou": 0.9448,
+              "fg_iou": 0.9589,
+              "skin_bleed_pct": 0.749,
+              "nonhair_bleed_pct": 1.14,
+              "hair_dE_palette": 1.86,
+              "hair_dE_pixel_med": 7.13,
+              "psnr_full": 20.55,
+              "psnr_hair": 18.27,
+              "raw_counts": {
+                "hair_inter": 177050,
+                "hair_union": 187393,
+                "fg_inter": 323219,
+                "fg_union": 337074,
+                "skin_fp": 921,
+                "skin_den": 122955,
+                "nonhair_fp": 2120,
+                "hair_gt_px": 185273
+              }
+            },
+            "03-04-3-quartes-back-head": {
+              "hair_iou": 0.7617,
+              "fg_iou": 0.824,
+              "skin_bleed_pct": 64.84,
+              "nonhair_bleed_pct": 29.7,
+              "hair_dE_palette": 1.41,
+              "hair_dE_pixel_med": 8.3,
+              "psnr_full": 16.89,
+              "psnr_hair": 17.96,
+              "raw_counts": {
+                "hair_inter": 251335,
+                "hair_union": 329968,
+                "fg_inter": 317118,
+                "fg_union": 384875,
+                "skin_fp": 21907,
+                "skin_den": 33786,
+                "nonhair_fp": 75563,
+                "hair_gt_px": 254405
+              }
+            },
+            "03-05-back-head": {
+              "hair_iou": 0.8451,
+              "fg_iou": 0.8678,
+              "skin_bleed_pct": 0.458,
+              "nonhair_bleed_pct": 17.26,
+              "hair_dE_palette": 5.58,
+              "hair_dE_pixel_med": 10.32,
+              "psnr_full": 17.48,
+              "psnr_hair": 16.39,
+              "raw_counts": {
+                "hair_inter": 233352,
+                "hair_union": 276128,
+                "fg_inter": 310215,
+                "fg_union": 357485,
+                "skin_fp": 125,
+                "skin_den": 27309,
+                "nonhair_fp": 40646,
+                "hair_gt_px": 235482
+              }
+            }
+          },
+          "color_scale": [
+            1.0949,
+            0.8781,
+            0.842
+          ]
+        },
+        "gaussian": {
+          "train": {
+            "hair_iou": 0.885,
+            "fg_iou": 0.914,
+            "skin_bleed_pct": 1.2593,
+            "nonhair_bleed_pct": 7.555,
+            "hair_dE_palette": 0.8375,
+            "hair_dE_pixel_med": 3.2175,
+            "psnr_full": 22.9,
+            "psnr_hair": 24.735,
+            "skin_bleed_weighted_pct": 1.458
+          },
+          "dev_val": {
+            "hair_iou": 0.7344,
+            "fg_iou": 0.8027,
+            "skin_bleed_pct": 71.414,
+            "nonhair_bleed_pct": 35.28,
+            "hair_dE_palette": 2.2,
+            "hair_dE_pixel_med": 10.3,
+            "psnr_full": 16.55,
+            "psnr_hair": 16.6,
+            "skin_bleed_weighted_pct": 71.414
+          },
+          "per_view": {
+            "03-01-front-head": {
+              "hair_iou": 0.8808,
+              "fg_iou": 0.9339,
+              "skin_bleed_pct": 1.183,
+              "nonhair_bleed_pct": 4.26,
+              "hair_dE_palette": 1.18,
+              "hair_dE_pixel_med": 3.85,
+              "psnr_full": 22.22,
+              "psnr_hair": 22.14,
+              "raw_counts": {
+                "hair_inter": 138574,
+                "hair_union": 157319,
+                "fg_inter": 337640,
+                "fg_union": 361525,
+                "skin_fp": 2015,
+                "skin_den": 170291,
+                "nonhair_fp": 6434,
+                "hair_gt_px": 150885
+              }
+            },
+            "03-02-45-degree-head": {
+              "hair_iou": 0.8624,
+              "fg_iou": 0.903,
+              "skin_bleed_pct": 1.901,
+              "nonhair_bleed_pct": 2.7,
+              "hair_dE_palette": 0.78,
+              "hair_dE_pixel_med": 3.44,
+              "psnr_full": 23.16,
+              "psnr_hair": 23.12,
+              "raw_counts": {
+                "hair_inter": 131579,
+                "hair_union": 152571,
+                "fg_inter": 319737,
+                "fg_union": 354100,
+                "skin_fp": 2984,
+                "skin_den": 156952,
+                "nonhair_fp": 4010,
+                "hair_gt_px": 148561
+              }
+            },
+            "03-03-profile-head": {
+              "hair_iou": 0.9691,
+              "fg_iou": 0.9675,
+              "skin_bleed_pct": 1.495,
+              "nonhair_bleed_pct": 2.61,
+              "hair_dE_palette": 0.39,
+              "hair_dE_pixel_med": 3.23,
+              "psnr_full": 22.99,
+              "psnr_hair": 24.81,
+              "raw_counts": {
+                "hair_inter": 184242,
+                "hair_union": 190107,
+                "fg_inter": 327691,
+                "fg_union": 338690,
+                "skin_fp": 1838,
+                "skin_den": 122955,
+                "nonhair_fp": 4834,
+                "hair_gt_px": 185273
+              }
+            },
+            "03-04-3-quartes-back-head": {
+              "hair_iou": 0.7344,
+              "fg_iou": 0.8027,
+              "skin_bleed_pct": 71.414,
+              "nonhair_bleed_pct": 35.28,
+              "hair_dE_palette": 2.2,
+              "hair_dE_pixel_med": 10.3,
+              "psnr_full": 16.55,
+              "psnr_hair": 16.6,
+              "raw_counts": {
+                "hair_inter": 252736,
+                "hair_union": 344158,
+                "fg_inter": 318536,
+                "fg_union": 396821,
+                "skin_fp": 24128,
+                "skin_den": 33786,
+                "nonhair_fp": 89753,
+                "hair_gt_px": 254405
+              }
+            },
+            "03-05-back-head": {
+              "hair_iou": 0.8277,
+              "fg_iou": 0.8515,
+              "skin_bleed_pct": 0.458,
+              "nonhair_bleed_pct": 20.65,
+              "hair_dE_palette": 1.0,
+              "hair_dE_pixel_med": 2.35,
+              "psnr_full": 23.23,
+              "psnr_hair": 28.87,
+              "raw_counts": {
+                "hair_inter": 235163,
+                "hair_union": 284102,
+                "fg_inter": 311097,
+                "fg_union": 365340,
+                "skin_fp": 125,
+                "skin_den": 27309,
+                "nonhair_fp": 48620,
+                "hair_gt_px": 235482
+              }
+            }
+          },
+          "ply": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter5\\03_track2_gaussianhair\\vela_iter5_track2_gaussianhair.ply",
+            "n_gaussians": 1875000,
+            "size_mb": 127.5,
+            "mean_s_len_mm": 6.179,
+            "mean_s_rad_mm": 0.308
+          }
+        },
+        "bishop": {
+          "train": {
+            "hair_iou": 0.8822,
+            "fg_iou": 0.9132,
+            "skin_bleed_pct": 1.13,
+            "nonhair_bleed_pct": 7.1075,
+            "hair_dE_palette": 0.64,
+            "hair_dE_pixel_med": 3.935,
+            "psnr_full": 22.57,
+            "psnr_hair": 23.3775,
+            "skin_bleed_weighted_pct": 1.312
+          },
+          "dev_val": {
+            "hair_iou": 0.741,
+            "fg_iou": 0.8082,
+            "skin_bleed_pct": 70.363,
+            "nonhair_bleed_pct": 33.97,
+            "hair_dE_palette": 2.2,
+            "hair_dE_pixel_med": 10.24,
+            "psnr_full": 16.61,
+            "psnr_hair": 16.69,
+            "skin_bleed_weighted_pct": 70.363
+          },
+          "per_view": {
+            "03-01-front-head": {
+              "hair_iou": 0.8735,
+              "fg_iou": 0.931,
+              "skin_bleed_pct": 1.102,
+              "nonhair_bleed_pct": 3.95,
+              "hair_dE_palette": 0.78,
+              "hair_dE_pixel_med": 4.63,
+              "psnr_full": 22.0,
+              "psnr_hair": 21.35,
+              "raw_counts": {
+                "hair_inter": 137008,
+                "hair_union": 156844,
+                "fg_inter": 336315,
+                "fg_union": 361228,
+                "skin_fp": 1876,
+                "skin_den": 170291,
+                "nonhair_fp": 5959,
+                "hair_gt_px": 150885
+              }
+            },
+            "03-02-45-degree-head": {
+              "hair_iou": 0.8545,
+              "fg_iou": 0.8999,
+              "skin_bleed_pct": 1.84,
+              "nonhair_bleed_pct": 2.47,
+              "hair_dE_palette": 0.78,
+              "hair_dE_pixel_med": 4.17,
+              "psnr_full": 22.85,
+              "psnr_hair": 22.03,
+              "raw_counts": {
+                "hair_inter": 130093,
+                "hair_union": 152236,
+                "fg_inter": 318463,
+                "fg_union": 353884,
+                "skin_fp": 2888,
+                "skin_den": 156952,
+                "nonhair_fp": 3675,
+                "hair_gt_px": 148561
+              }
+            },
+            "03-03-profile-head": {
+              "hair_iou": 0.9704,
+              "fg_iou": 0.9681,
+              "skin_bleed_pct": 1.12,
+              "nonhair_bleed_pct": 1.92,
+              "hair_dE_palette": 0.0,
+              "hair_dE_pixel_med": 3.85,
+              "psnr_full": 22.7,
+              "psnr_hair": 23.56,
+              "raw_counts": {
+                "hair_inter": 183227,
+                "hair_union": 188823,
+                "fg_inter": 327191,
+                "fg_union": 337979,
+                "skin_fp": 1377,
+                "skin_den": 122955,
+                "nonhair_fp": 3550,
+                "hair_gt_px": 185273
+              }
+            },
+            "03-04-3-quartes-back-head": {
+              "hair_iou": 0.741,
+              "fg_iou": 0.8082,
+              "skin_bleed_pct": 70.363,
+              "nonhair_bleed_pct": 33.97,
+              "hair_dE_palette": 2.2,
+              "hair_dE_pixel_med": 10.24,
+              "psnr_full": 16.61,
+              "psnr_hair": 16.69,
+              "raw_counts": {
+                "hair_inter": 252535,
+                "hair_union": 340815,
+                "fg_inter": 318292,
+                "fg_union": 393842,
+                "skin_fp": 23773,
+                "skin_den": 33786,
+                "nonhair_fp": 86410,
+                "hair_gt_px": 254405
+              }
+            },
+            "03-05-back-head": {
+              "hair_iou": 0.8305,
+              "fg_iou": 0.8539,
+              "skin_bleed_pct": 0.458,
+              "nonhair_bleed_pct": 20.09,
+              "hair_dE_palette": 1.0,
+              "hair_dE_pixel_med": 3.09,
+              "psnr_full": 22.73,
+              "psnr_hair": 26.57,
+              "raw_counts": {
+                "hair_inter": 234834,
+                "hair_union": 282779,
+                "fg_inter": 310912,
+                "fg_union": 364096,
+                "skin_fp": 125,
+                "skin_den": 27309,
+                "nonhair_fp": 47297,
+                "hair_gt_px": 235482
+              }
+            }
+          },
+          "fps_768": 18.47,
+          "cbhair": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter5\\04_track3_hybrid\\vela_iter5_unified.cbhair",
+            "size_kb": 122.62,
+            "n_guides": 2048,
+            "n_ctrl": 8
+          },
+          "physics": {
+            "static_rest_sag_mean_mm": 0.0137,
+            "static_rest_sag_max_mm": 0.3944,
+            "mean_stretch_err_pct": 0.0,
+            "max_stretch_err_pct": 0.0004,
+            "mean_tip_sway_mm": 12.43,
+            "peak_tip_sway_mm": 142.59,
+            "lock_separation_index": 0.961,
+            "root_drift_mm": 0.0
+          }
+        }
+      },
+      "exports": {
+        "ue5_abc": {
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter5\\vela_iter5_ue5_groom.abc",
+          "size_mb": 59.97,
+          "guide_count": 2048,
+          "render_strand_count": 125000,
+          "format": "Alembic Ogawa v1 (UE5 Groom v1.5, cm)"
+        },
+        "cbhair_kb": 122.62,
+        "ply_mb": 121.59
+      },
+      "input_files": {
+        "base_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+        "face_fitted_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\face_fitted_ear_aligned.npz",
+        "canonical_scalp_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\canonical_scalp.npz",
+        "studio_render_cfg": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\_render_studio_bald_in.json",
+        "ref_03-01-front-head": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-01-front-head.png",
+        "ref_03-02-45-degree-head": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-02-45-degree-head.png",
+        "ref_03-03-profile-head": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-03-profile-head.png",
+        "ref_03-04-3-quartes-back-head": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-04-3-quartes-back-head.png",
+        "ref_03-05-back-head": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-05-back-head.png"
+      },
+      "proof_sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter5\\proof_sheet.png"
+    },
+    "thorbo_iter2": {
+      "run_name": "thorbo_iter2",
+      "character": "rex_thorbo",
+      "seed": 2026,
+      "n_train_views": 4,
+      "train_views": [
+        "03-01-head-front",
+        "03-02-head-45-degree",
+        "03-03-head-profile",
+        "03-05-head-back"
+      ],
+      "dev_val_views": [
+        "03-04-head-3quarter-back"
+      ],
+      "style": {
+        "archetype": "spiky_short",
+        "has_part": false,
+        "part_x_m": 5.960464477539063e-08,
+        "sweep_sign": -1.0,
+        "crown_loft_m": 0.03534618578851223,
+        "below_ear_hang_m": 0.008003131486475468,
+        "z_hair_min": 1.526873572729528,
+        "z_hair_max": 1.7277790661901236,
+        "mean_shell_thickness_m": 0.03851955192197588,
+        "color_var_lab": 36.027259826660156
+      },
+      "trace_meta": {
+        "n_guides": 2048,
+        "n_ctrl": 8,
+        "n_eval": 24,
+        "archetype": "spiky_short",
+        "has_part": false,
+        "part_x_m": 0.0,
+        "mean_length_cm": 4.39,
+        "p10_length_cm": 2.47,
+        "p90_length_cm": 6.17
+      },
+      "sculpt_meta_best": {
+        "best_per_view_iou": {
+          "03-01-head-front": 0.9309,
+          "03-02-head-45-degree": 0.9374,
+          "03-03-head-profile": 0.9474,
+          "03-05-head-back": 0.9741
+        },
+        "best_mean_iou": 0.9475
+      },
+      "expand_meta": {
+        "n_strands": 125000,
+        "n_eval": 16,
+        "n_meso_clumps": 720,
+        "archetype": "spiky_short",
+        "penetration_pct": 0.0,
+        "root_drift_mm": 0.0,
+        "layer_counts": {
+          "undercoat": 31595,
+          "body": 56173,
+          "canopy": 29772,
+          "halo": 7460
+        },
+        "baby_hair_count": 640,
+        "flyaway_count": 6820
+      },
+      "kept_strands_t1": 125000,
+      "timings": {
+        "volume_s": 4.25,
+        "style_s": 0.03,
+        "orient3d_s": 1.03,
+        "trace_s": 1.1,
+        "sculpt_s": 826.79,
+        "expand_s": 11.02,
+        "track2_s": 305.84,
+        "track3_s": 15.33,
+        "track1_s": 51.91,
+        "export_abc_s": 0.44,
+        "total_s": 1222.66
+      },
+      "peak_vram_mb": 4791.4,
+      "tracks": {
+        "cycles": {
+          "train": {
+            "hair_iou": 0.8826,
+            "fg_iou": 0.9621,
+            "skin_bleed_pct": 0.1893,
+            "nonhair_bleed_pct": 1.695,
+            "hair_dE_palette": 5.1725,
+            "hair_dE_pixel_med": 10.32,
+            "psnr_full": 21.935,
+            "psnr_hair": 18.745,
+            "skin_bleed_weighted_pct": 0.147
+          },
+          "dev_val": {
+            "hair_iou": 0.8079,
+            "fg_iou": 0.9123,
+            "skin_bleed_pct": 9.423,
+            "nonhair_bleed_pct": 14.21,
+            "hair_dE_palette": 6.52,
+            "hair_dE_pixel_med": 12.04,
+            "psnr_full": 20.09,
+            "psnr_hair": 17.39,
+            "skin_bleed_weighted_pct": 9.423
+          },
+          "per_view": {
+            "03-01-head-front": {
+              "hair_iou": 0.8271,
+              "fg_iou": 0.9619,
+              "skin_bleed_pct": 0.095,
+              "nonhair_bleed_pct": 1.99,
+              "hair_dE_palette": 4.64,
+              "hair_dE_pixel_med": 9.97,
+              "psnr_full": 23.23,
+              "psnr_hair": 19.05,
+              "raw_counts": {
+                "hair_inter": 42986,
+                "hair_union": 51974,
+                "fg_inter": 298258,
+                "fg_union": 310058,
+                "skin_fp": 89,
+                "skin_den": 93726,
+                "nonhair_fp": 1016,
+                "hair_gt_px": 50958
+              }
+            },
+            "03-02-head-45-degree": {
+              "hair_iou": 0.8641,
+              "fg_iou": 0.9494,
+              "skin_bleed_pct": 0.049,
+              "nonhair_bleed_pct": 1.72,
+              "hair_dE_palette": 5.43,
+              "hair_dE_pixel_med": 11.34,
+              "psnr_full": 21.32,
+              "psnr_hair": 18.03,
+              "raw_counts": {
+                "hair_inter": 43942,
+                "hair_union": 50852,
+                "fg_inter": 292624,
+                "fg_union": 308230,
+                "skin_fp": 46,
+                "skin_den": 94547,
+                "nonhair_fp": 860,
+                "hair_gt_px": 49992
+              }
+            },
+            "03-03-head-profile": {
+              "hair_iou": 0.8946,
+              "fg_iou": 0.9628,
+              "skin_bleed_pct": 0.193,
+              "nonhair_bleed_pct": 2.1,
+              "hair_dE_palette": 6.0,
+              "hair_dE_pixel_med": 9.91,
+              "psnr_full": 20.8,
+              "psnr_hair": 18.87,
+              "raw_counts": {
+                "hair_inter": 55217,
+                "hair_union": 61720,
+                "fg_inter": 293990,
+                "fg_union": 305358,
+                "skin_fp": 175,
+                "skin_den": 90511,
+                "nonhair_fp": 1267,
+                "hair_gt_px": 60453
+              }
+            },
+            "03-04-head-3quarter-back": {
+              "hair_iou": 0.8079,
+              "fg_iou": 0.9123,
+              "skin_bleed_pct": 9.423,
+              "nonhair_bleed_pct": 14.21,
+              "hair_dE_palette": 6.52,
+              "hair_dE_pixel_med": 12.04,
+              "psnr_full": 20.09,
+              "psnr_hair": 17.39,
+              "raw_counts": {
+                "hair_inter": 85542,
+                "hair_union": 105884,
+                "fg_inter": 305085,
+                "fg_union": 334426,
+                "skin_fp": 5002,
+                "skin_den": 53081,
+                "nonhair_fp": 13173,
+                "hair_gt_px": 92711
+              }
+            },
+            "03-05-head-back": {
+              "hair_iou": 0.9447,
+              "fg_iou": 0.9745,
+              "skin_bleed_pct": 0.42,
+              "nonhair_bleed_pct": 0.97,
+              "hair_dE_palette": 4.62,
+              "hair_dE_pixel_med": 10.06,
+              "psnr_full": 22.39,
+              "psnr_hair": 19.03,
+              "raw_counts": {
+                "hair_inter": 85177,
+                "hair_union": 90163,
+                "fg_inter": 289757,
+                "fg_union": 297326,
+                "skin_fp": 153,
+                "skin_den": 36390,
+                "nonhair_fp": 867,
+                "hair_gt_px": 89296
+              }
+            }
+          },
+          "color_scale": [
+            0.3854,
+            0.36,
+            0.36
+          ]
+        },
+        "gaussian": {
+          "train": {
+            "hair_iou": 0.9391,
+            "fg_iou": 0.9723,
+            "skin_bleed_pct": 0.4848,
+            "nonhair_bleed_pct": 3.3625,
+            "hair_dE_palette": 0.9175,
+            "hair_dE_pixel_med": 4.1475,
+            "psnr_full": 22.4775,
+            "psnr_hair": 25.4125,
+            "skin_bleed_weighted_pct": 0.401
+          },
+          "dev_val": {
+            "hair_iou": 0.7838,
+            "fg_iou": 0.9089,
+            "skin_bleed_pct": 14.041,
+            "nonhair_bleed_pct": 21.31,
+            "hair_dE_palette": 5.05,
+            "hair_dE_pixel_med": 14.19,
+            "psnr_full": 18.93,
+            "psnr_hair": 15.67,
+            "skin_bleed_weighted_pct": 14.041
+          },
+          "per_view": {
+            "03-01-head-front": {
+              "hair_iou": 0.9079,
+              "fg_iou": 0.9728,
+              "skin_bleed_pct": 0.303,
+              "nonhair_bleed_pct": 3.92,
+              "hair_dE_palette": 1.62,
+              "hair_dE_pixel_med": 5.14,
+              "psnr_full": 23.57,
+              "psnr_hair": 23.07,
+              "raw_counts": {
+                "hair_inter": 48078,
+                "hair_union": 52955,
+                "fg_inter": 301689,
+                "fg_union": 310109,
+                "skin_fp": 284,
+                "skin_den": 93726,
+                "nonhair_fp": 1997,
+                "hair_gt_px": 50958
+              }
+            },
+            "03-02-head-45-degree": {
+              "hair_iou": 0.9366,
+              "fg_iou": 0.9596,
+              "skin_bleed_pct": 0.283,
+              "nonhair_bleed_pct": 3.95,
+              "hair_dE_palette": 0.0,
+              "hair_dE_pixel_med": 4.52,
+              "psnr_full": 21.86,
+              "psnr_hair": 24.84,
+              "raw_counts": {
+                "hair_inter": 48670,
+                "hair_union": 51967,
+                "fg_inter": 295889,
+                "fg_union": 308362,
+                "skin_fp": 268,
+                "skin_den": 94547,
+                "nonhair_fp": 1975,
+                "hair_gt_px": 49992
+              }
+            },
+            "03-03-head-profile": {
+              "hair_iou": 0.943,
+              "fg_iou": 0.9737,
+              "skin_bleed_pct": 0.408,
+              "nonhair_bleed_pct": 3.61,
+              "hair_dE_palette": 0.78,
+              "hair_dE_pixel_med": 3.4,
+              "psnr_full": 21.38,
+              "psnr_hair": 26.27,
+              "raw_counts": {
+                "hair_inter": 59066,
+                "hair_union": 62634,
+                "fg_inter": 297364,
+                "fg_union": 305410,
+                "skin_fp": 369,
+                "skin_den": 90511,
+                "nonhair_fp": 2181,
+                "hair_gt_px": 60453
+              }
+            },
+            "03-04-head-3quarter-back": {
+              "hair_iou": 0.7838,
+              "fg_iou": 0.9089,
+              "skin_bleed_pct": 14.041,
+              "nonhair_bleed_pct": 21.31,
+              "hair_dE_palette": 5.05,
+              "hair_dE_pixel_med": 14.19,
+              "psnr_full": 18.93,
+              "psnr_hair": 15.67,
+              "raw_counts": {
+                "hair_inter": 88150,
+                "hair_union": 112472,
+                "fg_inter": 307335,
+                "fg_union": 338130,
+                "skin_fp": 7453,
+                "skin_den": 53081,
+                "nonhair_fp": 19761,
+                "hair_gt_px": 92711
+              }
+            },
+            "03-05-head-back": {
+              "hair_iou": 0.9687,
+              "fg_iou": 0.983,
+              "skin_bleed_pct": 0.945,
+              "nonhair_bleed_pct": 1.97,
+              "hair_dE_palette": 1.27,
+              "hair_dE_pixel_med": 3.53,
+              "psnr_full": 23.1,
+              "psnr_hair": 27.47,
+              "raw_counts": {
+                "hair_inter": 88210,
+                "hair_union": 91058,
+                "fg_inter": 292385,
+                "fg_union": 297430,
+                "skin_fp": 344,
+                "skin_den": 36390,
+                "nonhair_fp": 1762,
+                "hair_gt_px": 89296
+              }
+            }
+          },
+          "ply": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_iter2\\03_track2_gaussianhair\\thorbo_iter2_track2_gaussianhair.ply",
+            "n_gaussians": 1875000,
+            "size_mb": 127.5,
+            "mean_s_len_mm": 2.083,
+            "mean_s_rad_mm": 0.27
+          }
+        },
+        "bishop": {
+          "train": {
+            "hair_iou": 0.9346,
+            "fg_iou": 0.9702,
+            "skin_bleed_pct": 0.4015,
+            "nonhair_bleed_pct": 2.79,
+            "hair_dE_palette": 1.3075,
+            "hair_dE_pixel_med": 5.275,
+            "psnr_full": 22.325,
+            "psnr_hair": 23.4575,
+            "skin_bleed_weighted_pct": 0.323
+          },
+          "dev_val": {
+            "hair_iou": 0.7907,
+            "fg_iou": 0.9099,
+            "skin_bleed_pct": 13.11,
+            "nonhair_bleed_pct": 19.73,
+            "hair_dE_palette": 4.31,
+            "hair_dE_pixel_med": 13.58,
+            "psnr_full": 19.13,
+            "psnr_hair": 16.03,
+            "skin_bleed_weighted_pct": 13.11
+          },
+          "per_view": {
+            "03-01-head-front": {
+              "hair_iou": 0.899,
+              "fg_iou": 0.9706,
+              "skin_bleed_pct": 0.25,
+              "nonhair_bleed_pct": 3.38,
+              "hair_dE_palette": 1.84,
+              "hair_dE_pixel_med": 6.34,
+              "psnr_full": 23.39,
+              "psnr_hair": 21.63,
+              "raw_counts": {
+                "hair_inter": 47358,
+                "hair_union": 52678,
+                "fg_inter": 300961,
+                "fg_union": 310088,
+                "skin_fp": 234,
+                "skin_den": 93726,
+                "nonhair_fp": 1720,
+                "hair_gt_px": 50958
+              }
+            },
+            "03-02-head-45-degree": {
+              "hair_iou": 0.9335,
+              "fg_iou": 0.9575,
+              "skin_bleed_pct": 0.171,
+              "nonhair_bleed_pct": 3.05,
+              "hair_dE_palette": 1.07,
+              "hair_dE_pixel_med": 5.88,
+              "psnr_full": 21.74,
+              "psnr_hair": 22.96,
+              "raw_counts": {
+                "hair_inter": 48091,
+                "hair_union": 51515,
+                "fg_inter": 295172,
+                "fg_union": 308284,
+                "skin_fp": 162,
+                "skin_den": 94547,
+                "nonhair_fp": 1523,
+                "hair_gt_px": 49992
+              }
+            },
+            "03-03-head-profile": {
+              "hair_iou": 0.9386,
+              "fg_iou": 0.9714,
+              "skin_bleed_pct": 0.352,
+              "nonhair_bleed_pct": 3.08,
+              "hair_dE_palette": 0.78,
+              "hair_dE_pixel_med": 4.43,
+              "psnr_full": 21.26,
+              "psnr_hair": 24.19,
+              "raw_counts": {
+                "hair_inter": 58489,
+                "hair_union": 62315,
+                "fg_inter": 296653,
+                "fg_union": 305381,
+                "skin_fp": 319,
+                "skin_den": 90511,
+                "nonhair_fp": 1862,
+                "hair_gt_px": 60453
+              }
+            },
+            "03-04-head-3quarter-back": {
+              "hair_iou": 0.7907,
+              "fg_iou": 0.9099,
+              "skin_bleed_pct": 13.11,
+              "nonhair_bleed_pct": 19.73,
+              "hair_dE_palette": 4.31,
+              "hair_dE_pixel_med": 13.58,
+              "psnr_full": 19.13,
+              "psnr_hair": 16.03,
+              "raw_counts": {
+                "hair_inter": 87769,
+                "hair_union": 111003,
+                "fg_inter": 306887,
+                "fg_union": 337261,
+                "skin_fp": 6959,
+                "skin_den": 53081,
+                "nonhair_fp": 18292,
+                "hair_gt_px": 92711
+              }
+            },
+            "03-05-head-back": {
+              "hair_iou": 0.9672,
+              "fg_iou": 0.9814,
+              "skin_bleed_pct": 0.833,
+              "nonhair_bleed_pct": 1.65,
+              "hair_dE_palette": 1.54,
+              "hair_dE_pixel_med": 4.45,
+              "psnr_full": 22.91,
+              "psnr_hair": 25.05,
+              "raw_counts": {
+                "hair_inter": 87793,
+                "hair_union": 90766,
+                "fg_inter": 291849,
+                "fg_union": 297385,
+                "skin_fp": 303,
+                "skin_den": 36390,
+                "nonhair_fp": 1470,
+                "hair_gt_px": 89296
+              }
+            }
+          },
+          "fps_768": 21.98,
+          "cbhair": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_iter2\\04_track3_hybrid\\thorbo_iter2_unified.cbhair",
+            "size_kb": 121.79,
+            "n_guides": 2048,
+            "n_ctrl": 8
+          },
+          "physics": {
+            "static_rest_sag_mean_mm": 0.0098,
+            "static_rest_sag_max_mm": 0.3483,
+            "mean_stretch_err_pct": 0.0008,
+            "max_stretch_err_pct": 23.3417,
+            "mean_tip_sway_mm": 7.05,
+            "peak_tip_sway_mm": 93.52,
+            "lock_separation_index": 1.173,
+            "root_drift_mm": 0.0
+          }
+        }
+      },
+      "exports": {
+        "ue5_abc": {
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_iter2\\thorbo_iter2_ue5_groom.abc",
+          "size_mb": 59.97,
+          "guide_count": 2048,
+          "render_strand_count": 125000,
+          "format": "Alembic Ogawa v1 (UE5 Groom v1.5, cm)"
+        },
+        "cbhair_kb": 121.79,
+        "ply_mb": 121.59
+      },
+      "input_files": {
+        "base_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald\\03_skin\\skin_baked.blend",
+        "face_fitted_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald\\02_face\\face_fitted.npz",
+        "canonical_scalp_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\canonical_scalp.npz",
+        "studio_render_cfg": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\studio_render_cfg_5view.json",
+        "ref_03-01-head-front": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-01-head-front.png",
+        "ref_03-02-head-45-degree": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-02-head-45-degree.png",
+        "ref_03-03-head-profile": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-03-head-profile.png",
+        "ref_03-04-head-3quarter-back": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-04-head-3quarter-back.png",
+        "ref_03-05-head-back": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-05-head-back.png"
+      },
+      "proof_sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_iter2\\proof_sheet.png"
+    },
+    "thorbo_v5_hair_beard": {
+      "run_name": "thorbo_v5_hair_beard",
+      "character": "rex_thorbo_v5",
+      "seed": 2026,
+      "n_train_views": 4,
+      "train_views": [
+        "03-01-head-front",
+        "03-02-head-45-degree",
+        "03-03-head-profile",
+        "03-05-head-back"
+      ],
+      "dev_val_views": [
+        "03-04-head-3quarter-back"
+      ],
+      "audit_note": "Saved script 01b uses 52k beard strands, c_scale clamp [0.45,2.0], hl_gains front=1.15/back=1.25; saved JSON report had post-hoc recalibrated values (42k beard, c_scale=[0.1226,0.05,0.05], hl_gains front=2.2/side=0.283/back=0.214).",
+      "style": {
+        "archetype": "medium_layered",
+        "has_part": true,
+        "part_x_m": 0.029994952231645583,
+        "sweep_sign": -1.0,
+        "crown_loft_m": 0.015863284468650818,
+        "below_ear_hang_m": 0.012533203698694706,
+        "z_hair_min": 1.524055584333837,
+        "z_hair_max": 1.705827221274376,
+        "mean_shell_thickness_m": 0.03957596506249438,
+        "color_var_lab": 35.877681732177734
+      },
+      "beard_stats": {
+        "n_strands": 52000,
+        "n_pts": 6,
+        "active_beard_tris": 2993,
+        "silver_fraction_pct": 26.7,
+        "mean_len_mm": 7.98,
+        "p90_len_mm": 10.89
+      },
+      "trace_meta": {
+        "n_guides": 2048,
+        "n_ctrl": 8,
+        "n_eval": 24,
+        "archetype": "medium_layered",
+        "has_part": true,
+        "part_x_m": 0.03,
+        "mean_length_cm": 9.29,
+        "p10_length_cm": 3.36,
+        "p90_length_cm": 16.98
+      },
+      "sculpt_meta_best": {
+        "best_per_view_iou": {
+          "03-01-head-front": 0.92,
+          "03-02-head-45-degree": 0.9162,
+          "03-03-head-profile": 0.9426,
+          "03-05-head-back": 0.9588
+        },
+        "best_mean_iou": 0.9344
+      },
+      "expand_meta": {
+        "n_strands": 125000,
+        "n_eval": 16,
+        "n_meso_clumps": 220,
+        "archetype": "medium_layered",
+        "penetration_pct": 0.0,
+        "root_drift_mm": 0.0,
+        "layer_counts": {
+          "undercoat": 31581,
+          "body": 56140,
+          "canopy": 29789,
+          "halo": 7490
+        },
+        "baby_hair_count": 674,
+        "flyaway_count": 6816
+      },
+      "timings": {
+        "beard_s": 0.49,
+        "volume_s": 4.66,
+        "style_s": 0.02,
+        "orient3d_s": 0.16,
+        "trace_s": 1.3,
+        "sculpt_s": 99.19,
+        "expand_s": 18.2,
+        "track2_s": 40.98,
+        "track3_s": 0.64,
+        "track1_s": 39.49,
+        "export_abc_s": 0.29,
+        "total_s": 210.22
+      },
+      "peak_vram_mb": 5459.3,
+      "tracks": {
+        "cycles": {
+          "train": {
+            "hair_iou": 0.8803,
+            "fg_iou": 0.9517,
+            "skin_bleed_pct": 0.3955,
+            "nonhair_bleed_pct": 2.2125,
+            "hair_dE_palette": 26.3475,
+            "hair_dE_pixel_med": 27.04,
+            "psnr_full": 17.7375,
+            "psnr_hair": 10.635,
+            "skin_bleed_weighted_pct": 0.306
+          },
+          "dev_val": {
+            "hair_iou": 0.7411,
+            "fg_iou": 0.8806,
+            "skin_bleed_pct": 4.131,
+            "nonhair_bleed_pct": 23.71,
+            "hair_dE_palette": 22.41,
+            "hair_dE_pixel_med": 22.61,
+            "psnr_full": 16.77,
+            "psnr_hair": 12.22,
+            "skin_bleed_weighted_pct": 4.131
+          },
+          "per_view": {
+            "03-01-head-front": {
+              "hair_iou": 0.843,
+              "fg_iou": 0.9578,
+              "skin_bleed_pct": 0.144,
+              "nonhair_bleed_pct": 2.38,
+              "hair_dE_palette": 15.08,
+              "hair_dE_pixel_med": 20.1,
+              "psnr_full": 18.81,
+              "psnr_hair": 12.1,
+              "raw_counts": {
+                "hair_inter": 43337,
+                "hair_union": 51410,
+                "fg_inter": 298036,
+                "fg_union": 311183,
+                "skin_fp": 132,
+                "skin_den": 91948,
+                "nonhair_fp": 1194,
+                "hair_gt_px": 50216
+              }
+            },
+            "03-02-head-45-degree": {
+              "hair_iou": 0.8778,
+              "fg_iou": 0.9418,
+              "skin_bleed_pct": 0.366,
+              "nonhair_bleed_pct": 3.73,
+              "hair_dE_palette": 16.58,
+              "hair_dE_pixel_med": 20.9,
+              "psnr_full": 18.61,
+              "psnr_hair": 11.7,
+              "raw_counts": {
+                "hair_inter": 42208,
+                "hair_union": 48085,
+                "fg_inter": 289122,
+                "fg_union": 306995,
+                "skin_fp": 355,
+                "skin_den": 96919,
+                "nonhair_fp": 1730,
+                "hair_gt_px": 46355
+              }
+            },
+            "03-03-head-profile": {
+              "hair_iou": 0.8736,
+              "fg_iou": 0.948,
+              "skin_bleed_pct": 0.268,
+              "nonhair_bleed_pct": 1.54,
+              "hair_dE_palette": 31.53,
+              "hair_dE_pixel_med": 29.56,
+              "psnr_full": 17.53,
+              "psnr_hair": 9.95,
+              "raw_counts": {
+                "hair_inter": 53574,
+                "hair_union": 61329,
+                "fg_inter": 289122,
+                "fg_union": 304979,
+                "skin_fp": 232,
+                "skin_den": 86582,
+                "nonhair_fp": 928,
+                "hair_gt_px": 60401
+              }
+            },
+            "03-04-head-3quarter-back": {
+              "hair_iou": 0.7411,
+              "fg_iou": 0.8806,
+              "skin_bleed_pct": 4.131,
+              "nonhair_bleed_pct": 23.71,
+              "hair_dE_palette": 22.41,
+              "hair_dE_pixel_med": 22.61,
+              "psnr_full": 16.77,
+              "psnr_hair": 12.22,
+              "raw_counts": {
+                "hair_inter": 78786,
+                "hair_union": 106306,
+                "fg_inter": 307577,
+                "fg_union": 349288,
+                "skin_fp": 2557,
+                "skin_den": 61901,
+                "nonhair_fp": 20376,
+                "hair_gt_px": 85930
+              }
+            },
+            "03-05-head-back": {
+              "hair_iou": 0.9267,
+              "fg_iou": 0.9592,
+              "skin_bleed_pct": 0.804,
+              "nonhair_bleed_pct": 1.2,
+              "hair_dE_palette": 42.2,
+              "hair_dE_pixel_med": 37.6,
+              "psnr_full": 16.0,
+              "psnr_hair": 8.79,
+              "raw_counts": {
+                "hair_inter": 86027,
+                "hair_union": 92829,
+                "fg_inter": 278848,
+                "fg_union": 290704,
+                "skin_fp": 202,
+                "skin_den": 25114,
+                "nonhair_fp": 1101,
+                "hair_gt_px": 91728
+              }
+            }
+          },
+          "color_scale": [
+            0.45,
+            0.45,
+            0.45
+          ]
+        },
+        "gaussian": {
+          "train": {
+            "hair_iou": 0.9336,
+            "fg_iou": 0.9629,
+            "skin_bleed_pct": 0.6723,
+            "nonhair_bleed_pct": 3.815,
+            "hair_dE_palette": 0.83,
+            "hair_dE_pixel_med": 5.465,
+            "psnr_full": 21.3925,
+            "psnr_hair": 23.3575,
+            "skin_bleed_weighted_pct": 0.494
+          },
+          "dev_val": {
+            "hair_iou": 0.7317,
+            "fg_iou": 0.8797,
+            "skin_bleed_pct": 6.664,
+            "nonhair_bleed_pct": 29.26,
+            "hair_dE_palette": 1.41,
+            "hair_dE_pixel_med": 11.93,
+            "psnr_full": 17.34,
+            "psnr_hair": 16.74,
+            "skin_bleed_weighted_pct": 6.664
+          },
+          "per_view": {
+            "03-01-head-front": {
+              "hair_iou": 0.9081,
+              "fg_iou": 0.9672,
+              "skin_bleed_pct": 0.268,
+              "nonhair_bleed_pct": 4.0,
+              "hair_dE_palette": 1.47,
+              "hair_dE_pixel_med": 6.29,
+              "psnr_full": 21.44,
+              "psnr_hair": 22.1,
+              "raw_counts": {
+                "hair_inter": 47426,
+                "hair_union": 52223,
+                "fg_inter": 301042,
+                "fg_union": 311258,
+                "skin_fp": 246,
+                "skin_den": 91948,
+                "nonhair_fp": 2007,
+                "hair_gt_px": 50216
+              }
+            },
+            "03-02-head-45-degree": {
+              "hair_iou": 0.9279,
+              "fg_iou": 0.95,
+              "skin_bleed_pct": 0.299,
+              "nonhair_bleed_pct": 5.52,
+              "hair_dE_palette": 0.0,
+              "hair_dE_pixel_med": 5.9,
+              "psnr_full": 21.11,
+              "psnr_hair": 23.52,
+              "raw_counts": {
+                "hair_inter": 45384,
+                "hair_union": 48913,
+                "fg_inter": 291847,
+                "fg_union": 307206,
+                "skin_fp": 290,
+                "skin_den": 96919,
+                "nonhair_fp": 2558,
+                "hair_gt_px": 46355
+              }
+            },
+            "03-03-head-profile": {
+              "hair_iou": 0.9414,
+              "fg_iou": 0.9631,
+              "skin_bleed_pct": 0.677,
+              "nonhair_bleed_pct": 3.37,
+              "hair_dE_palette": 0.78,
+              "hair_dE_pixel_med": 4.81,
+              "psnr_full": 21.02,
+              "psnr_hair": 23.52,
+              "raw_counts": {
+                "hair_inter": 58778,
+                "hair_union": 62438,
+                "fg_inter": 293795,
+                "fg_union": 305055,
+                "skin_fp": 586,
+                "skin_den": 86582,
+                "nonhair_fp": 2037,
+                "hair_gt_px": 60401
+              }
+            },
+            "03-04-head-3quarter-back": {
+              "hair_iou": 0.7317,
+              "fg_iou": 0.8797,
+              "skin_bleed_pct": 6.664,
+              "nonhair_bleed_pct": 29.26,
+              "hair_dE_palette": 1.41,
+              "hair_dE_pixel_med": 11.93,
+              "psnr_full": 17.34,
+              "psnr_hair": 16.74,
+              "raw_counts": {
+                "hair_inter": 81270,
+                "hair_union": 111070,
+                "fg_inter": 309720,
+                "fg_union": 352074,
+                "skin_fp": 4125,
+                "skin_den": 61901,
+                "nonhair_fp": 25140,
+                "hair_gt_px": 85930
+              }
+            },
+            "03-05-head-back": {
+              "hair_iou": 0.9569,
+              "fg_iou": 0.9712,
+              "skin_bleed_pct": 1.445,
+              "nonhair_bleed_pct": 2.37,
+              "hair_dE_palette": 1.07,
+              "hair_dE_pixel_med": 4.86,
+              "psnr_full": 22.0,
+              "psnr_hair": 24.29,
+              "raw_counts": {
+                "hair_inter": 89852,
+                "hair_union": 93901,
+                "fg_inter": 282489,
+                "fg_union": 290854,
+                "skin_fp": 363,
+                "skin_den": 25114,
+                "nonhair_fp": 2173,
+                "hair_gt_px": 91728
+              }
+            }
+          },
+          "ply": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_v5_hair_beard\\03_track2_gaussianhair\\thorbo_v5_track2_gaussianhair.ply",
+            "n_gaussians": 1875000,
+            "size_mb": 127.5,
+            "mean_s_len_mm": 3.684,
+            "mean_s_rad_mm": 0.285
+          }
+        },
+        "bishop": {
+          "train": {
+            "hair_iou": 0.9305,
+            "fg_iou": 0.9613,
+            "skin_bleed_pct": 0.5677,
+            "nonhair_bleed_pct": 3.2675,
+            "hair_dE_palette": 1.0775,
+            "hair_dE_pixel_med": 6.1275,
+            "psnr_full": 21.32,
+            "psnr_hair": 22.5925,
+            "skin_bleed_weighted_pct": 0.401
+          },
+          "dev_val": {
+            "hair_iou": 0.7358,
+            "fg_iou": 0.8803,
+            "skin_bleed_pct": 6.023,
+            "nonhair_bleed_pct": 28.06,
+            "hair_dE_palette": 1.41,
+            "hair_dE_pixel_med": 11.76,
+            "psnr_full": 17.4,
+            "psnr_hair": 16.89,
+            "skin_bleed_weighted_pct": 6.023
+          },
+          "per_view": {
+            "03-01-head-front": {
+              "hair_iou": 0.903,
+              "fg_iou": 0.9656,
+              "skin_bleed_pct": 0.215,
+              "nonhair_bleed_pct": 3.44,
+              "hair_dE_palette": 1.47,
+              "hair_dE_pixel_med": 6.96,
+              "psnr_full": 21.36,
+              "psnr_hair": 21.38,
+              "raw_counts": {
+                "hair_inter": 46904,
+                "hair_union": 51941,
+                "fg_inter": 300525,
+                "fg_union": 311217,
+                "skin_fp": 198,
+                "skin_den": 91948,
+                "nonhair_fp": 1725,
+                "hair_gt_px": 50216
+              }
+            },
+            "03-02-head-45-degree": {
+              "hair_iou": 0.9272,
+              "fg_iou": 0.9489,
+              "skin_bleed_pct": 0.229,
+              "nonhair_bleed_pct": 4.8,
+              "hair_dE_palette": 0.39,
+              "hair_dE_pixel_med": 6.63,
+              "psnr_full": 21.06,
+              "psnr_hair": 22.61,
+              "raw_counts": {
+                "hair_inter": 45042,
+                "hair_union": 48580,
+                "fg_inter": 291434,
+                "fg_union": 307134,
+                "skin_fp": 222,
+                "skin_den": 96919,
+                "nonhair_fp": 2225,
+                "hair_gt_px": 46355
+              }
+            },
+            "03-03-head-profile": {
+              "hair_iou": 0.936,
+              "fg_iou": 0.9608,
+              "skin_bleed_pct": 0.529,
+              "nonhair_bleed_pct": 2.74,
+              "hair_dE_palette": 1.18,
+              "hair_dE_pixel_med": 5.43,
+              "psnr_full": 20.95,
+              "psnr_hair": 22.91,
+              "raw_counts": {
+                "hair_inter": 58081,
+                "hair_union": 62053,
+                "fg_inter": 293053,
+                "fg_union": 305005,
+                "skin_fp": 458,
+                "skin_den": 86582,
+                "nonhair_fp": 1652,
+                "hair_gt_px": 60401
+              }
+            },
+            "03-04-head-3quarter-back": {
+              "hair_iou": 0.7358,
+              "fg_iou": 0.8803,
+              "skin_bleed_pct": 6.023,
+              "nonhair_bleed_pct": 28.06,
+              "hair_dE_palette": 1.41,
+              "hair_dE_pixel_med": 11.76,
+              "psnr_full": 17.4,
+              "psnr_hair": 16.89,
+              "raw_counts": {
+                "hair_inter": 80963,
+                "hair_union": 110038,
+                "fg_inter": 309449,
+                "fg_union": 351510,
+                "skin_fp": 3728,
+                "skin_den": 61901,
+                "nonhair_fp": 24108,
+                "hair_gt_px": 85930
+              }
+            },
+            "03-05-head-back": {
+              "hair_iou": 0.9559,
+              "fg_iou": 0.9699,
+              "skin_bleed_pct": 1.298,
+              "nonhair_bleed_pct": 2.09,
+              "hair_dE_palette": 1.27,
+              "hair_dE_pixel_med": 5.49,
+              "psnr_full": 21.91,
+              "psnr_hair": 23.47,
+              "raw_counts": {
+                "hair_inter": 89517,
+                "hair_union": 93645,
+                "fg_inter": 282058,
+                "fg_union": 290819,
+                "skin_fp": 326,
+                "skin_den": 25114,
+                "nonhair_fp": 1917,
+                "hair_gt_px": 91728
+              }
+            }
+          },
+          "cbhair": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_v5_hair_beard\\04_track3_hybrid\\thorbo_v5_unified.cbhair",
+            "size_kb": 121.79,
+            "n_guides": 2048,
+            "n_ctrl": 8
+          }
+        }
+      },
+      "exports": {
+        "ue5_abc": {
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_v5_hair_beard\\thorbo_v5_ue5_groom.abc",
+          "size_mb": 59.97,
+          "guide_count": 2048,
+          "render_strand_count": 125000,
+          "format": "Alembic Ogawa v1 (UE5 Groom v1.5, cm)"
+        },
+        "cbhair_kb": 121.79,
+        "ply_mb": 121.59
+      },
+      "input_files": {
+        "base_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald_clean_v5\\03_skin\\skin_baked.blend",
+        "face_fitted_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald_clean_v5\\02_face\\face_fitted.npz",
+        "scalp_template_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\assets\\scalp\\canonical_scalp_male_v2.npz",
+        "studio_render_cfg": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\studio_render_cfg_5view.json",
+        "ref_03-01-head-front": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-01-head-front.png",
+        "ref_03-02-head-45-degree": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-02-head-45-degree.png",
+        "ref_03-03-head-profile": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-03-head-profile.png",
+        "ref_03-04-head-3quarter-back": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-04-head-3quarter-back.png",
+        "ref_03-05-head-back": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-05-head-back.png"
+      },
+      "proof_sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_thorbo_v5_hair_beard\\proof_sheet.png"
+    },
+    "vela_iter7_gpt26": {
+      "run_name": "vela_iter7_gpt26",
+      "character": "vela_marr_gpt26_6view",
+      "seed": 2026,
+      "n_train_views": 6,
+      "train_views": [
+        "03-01-front-head",
+        "03-02-45-degree-head",
+        "03-03-profile-head",
+        "03-04-3-quartes-back-head",
+        "03-05-back-head",
+        "03-06-left-profile-head"
+      ],
+      "dev_val_views": [],
+      "audit_note": "All 6 views are fitted during reconstruction and optimization; zero held-out validation views.",
+      "style": {
+        "archetype": "draped",
+        "has_part": true,
+        "part_x_m": 0.03199961629509926,
+        "sweep_sign": -1.0,
+        "crown_loft_m": 0.005,
+        "below_ear_hang_m": 0.06378174386918545,
+        "z_hair_min": 1.472562426701188,
+        "z_hair_max": 1.679845872335136,
+        "mean_shell_thickness_m": 0.0446734167913889,
+        "color_var_lab": 33.5648307800293
+      },
+      "trace_meta": {
+        "n_guides": 2048,
+        "n_ctrl": 8,
+        "n_eval": 24,
+        "archetype": "draped",
+        "has_part": true,
+        "part_x_m": 0.032,
+        "mean_length_cm": 13.14,
+        "p10_length_cm": 5.75,
+        "p90_length_cm": 21.82
+      },
+      "sculpt_meta_best": {
+        "best_per_view_iou": {
+          "03-01-front-head": 0.8785,
+          "03-02-45-degree-head": 0.9238,
+          "03-03-profile-head": 0.9457,
+          "03-04-3-quartes-back-head": 0.9283,
+          "03-05-back-head": 0.7889,
+          "03-06-left-profile-head": 0.9568
+        },
+        "best_mean_iou": 0.9037
+      },
+      "expand_meta": {
+        "n_strands": 125000,
+        "n_eval": 16,
+        "n_meso_clumps": 180,
+        "archetype": "draped",
+        "penetration_pct": 0.016,
+        "root_drift_mm": 0.0,
+        "layer_counts": {
+          "undercoat": 31573,
+          "body": 56136,
+          "canopy": 29807,
+          "halo": 7484
+        },
+        "baby_hair_count": 639,
+        "flyaway_count": 6845
+      },
+      "kept_strands_t1": 125000,
+      "timings": {
+        "volume_s": 4.67,
+        "style_s": 0.03,
+        "orient3d_s": 0.23,
+        "trace_s": 1.4,
+        "sculpt_s": 90.21,
+        "expand_s": 19.34,
+        "track2_s": 78.79,
+        "track3_s": 14.66,
+        "track1_s": 98.23,
+        "export_abc_s": 0.29,
+        "total_s": 313.35
+      },
+      "peak_vram_mb": 6418.6,
+      "tracks": {
+        "cycles": {
+          "train": {
+            "hair_iou": 0.8336,
+            "fg_iou": 0.9338,
+            "skin_bleed_pct": 3.1275,
+            "nonhair_bleed_pct": 4.56,
+            "hair_dE_palette": 8.0,
+            "hair_dE_pixel_med": 10.2567,
+            "psnr_full": 20.6983,
+            "psnr_hair": 16.5483,
+            "skin_bleed_weighted_pct": 1.82
+          },
+          "dev_val": {},
+          "per_view": {
+            "03-01-front-head": {
+              "hair_iou": 0.6198,
+              "fg_iou": 0.8494,
+              "skin_bleed_pct": 1.639,
+              "nonhair_bleed_pct": 5.71,
+              "hair_dE_palette": 11.04,
+              "hair_dE_pixel_med": 11.55,
+              "psnr_full": 19.53,
+              "psnr_hair": 14.95,
+              "raw_counts": {
+                "hair_inter": 89630,
+                "hair_union": 144610,
+                "fg_inter": 291679,
+                "fg_union": 343377,
+                "skin_fp": 2912,
+                "skin_den": 177700,
+                "nonhair_fp": 7805,
+                "hair_gt_px": 136805
+              }
+            },
+            "03-02-45-degree-head": {
+              "hair_iou": 0.7289,
+              "fg_iou": 0.9025,
+              "skin_bleed_pct": 0.233,
+              "nonhair_bleed_pct": 3.33,
+              "hair_dE_palette": 3.25,
+              "hair_dE_pixel_med": 9.07,
+              "psnr_full": 21.5,
+              "psnr_hair": 17.2,
+              "raw_counts": {
+                "hair_inter": 88464,
+                "hair_union": 121369,
+                "fg_inter": 284425,
+                "fg_union": 315143,
+                "skin_fp": 363,
+                "skin_den": 155461,
+                "nonhair_fp": 3914,
+                "hair_gt_px": 117455
+              }
+            },
+            "03-03-profile-head": {
+              "hair_iou": 0.9175,
+              "fg_iou": 0.981,
+              "skin_bleed_pct": 1.298,
+              "nonhair_bleed_pct": 1.32,
+              "hair_dE_palette": 4.51,
+              "hair_dE_pixel_med": 9.56,
+              "psnr_full": 21.91,
+              "psnr_hair": 17.18,
+              "raw_counts": {
+                "hair_inter": 137232,
+                "hair_union": 149574,
+                "fg_inter": 286424,
+                "fg_union": 291963,
+                "skin_fp": 1773,
+                "skin_den": 136625,
+                "nonhair_fp": 1943,
+                "hair_gt_px": 147631
+              }
+            },
+            "03-04-3-quartes-back-head": {
+              "hair_iou": 0.9487,
+              "fg_iou": 0.972,
+              "skin_bleed_pct": 1.051,
+              "nonhair_bleed_pct": 2.2,
+              "hair_dE_palette": 10.68,
+              "hair_dE_pixel_med": 10.07,
+              "psnr_full": 20.93,
+              "psnr_hair": 17.27,
+              "raw_counts": {
+                "hair_inter": 195859,
+                "hair_union": 206442,
+                "fg_inter": 264757,
+                "fg_union": 272388,
+                "skin_fp": 595,
+                "skin_den": 56621,
+                "nonhair_fp": 4452,
+                "hair_gt_px": 201990
+              }
+            },
+            "03-05-back-head": {
+              "hair_iou": 0.8705,
+              "fg_iou": 0.9219,
+              "skin_bleed_pct": 13.092,
+              "nonhair_bleed_pct": 12.86,
+              "hair_dE_palette": 10.74,
+              "hair_dE_pixel_med": 11.38,
+              "psnr_full": 18.38,
+              "psnr_hair": 15.98,
+              "raw_counts": {
+                "hair_inter": 221608,
+                "hair_union": 254571,
+                "fg_inter": 311839,
+                "fg_union": 338275,
+                "skin_fp": 5133,
+                "skin_den": 39206,
+                "nonhair_fp": 29007,
+                "hair_gt_px": 225564
+              }
+            },
+            "03-06-left-profile-head": {
+              "hair_iou": 0.916,
+              "fg_iou": 0.9759,
+              "skin_bleed_pct": 1.452,
+              "nonhair_bleed_pct": 1.94,
+              "hair_dE_palette": 7.78,
+              "hair_dE_pixel_med": 9.91,
+              "psnr_full": 21.94,
+              "psnr_hair": 16.71,
+              "raw_counts": {
+                "hair_inter": 124257,
+                "hair_union": 135648,
+                "fg_inter": 266443,
+                "fg_union": 273024,
+                "skin_fp": 1912,
+                "skin_den": 131677,
+                "nonhair_fp": 2583,
+                "hair_gt_px": 133065
+              }
+            }
+          },
+          "color_scale": [
+            0.4704,
+            0.42,
+            0.42
+          ],
+          "hair_light_gains": {
+            "front": 1.048,
+            "side": 1.265,
+            "back": 1.546,
+            "top": 1.05
+          }
+        },
+        "gaussian": {
+          "train": {
+            "hair_iou": 0.8723,
+            "fg_iou": 0.9441,
+            "skin_bleed_pct": 3.1075,
+            "nonhair_bleed_pct": 5.8367,
+            "hair_dE_palette": 0.735,
+            "hair_dE_pixel_med": 3.4683,
+            "psnr_full": 25.0417,
+            "psnr_hair": 24.815,
+            "skin_bleed_weighted_pct": 1.77
+          },
+          "dev_val": {},
+          "per_view": {
+            "03-01-front-head": {
+              "hair_iou": 0.6853,
+              "fg_iou": 0.8752,
+              "skin_bleed_pct": 1.582,
+              "nonhair_bleed_pct": 6.49,
+              "hair_dE_palette": 1.07,
+              "hair_dE_pixel_med": 5.06,
+              "psnr_full": 21.68,
+              "psnr_hair": 21.07,
+              "raw_counts": {
+                "hair_inter": 99831,
+                "hair_union": 145683,
+                "fg_inter": 301494,
+                "fg_union": 344478,
+                "skin_fp": 2812,
+                "skin_den": 177700,
+                "nonhair_fp": 8878,
+                "hair_gt_px": 136805
+              }
+            },
+            "03-02-45-degree-head": {
+              "hair_iou": 0.803,
+              "fg_iou": 0.9273,
+              "skin_bleed_pct": 0.556,
+              "nonhair_bleed_pct": 4.53,
+              "hair_dE_palette": 1.54,
+              "hair_dE_pixel_med": 3.8,
+              "psnr_full": 24.06,
+              "psnr_hair": 23.91,
+              "raw_counts": {
+                "hair_inter": 98583,
+                "hair_union": 122771,
+                "fg_inter": 292988,
+                "fg_union": 315959,
+                "skin_fp": 864,
+                "skin_den": 155461,
+                "nonhair_fp": 5316,
+                "hair_gt_px": 117455
+              }
+            },
+            "03-03-profile-head": {
+              "hair_iou": 0.9699,
+              "fg_iou": 0.9916,
+              "skin_bleed_pct": 0.919,
+              "nonhair_bleed_pct": 1.89,
+              "hair_dE_palette": 0.39,
+              "hair_dE_pixel_med": 3.25,
+              "psnr_full": 26.97,
+              "psnr_hair": 25.78,
+              "raw_counts": {
+                "hair_inter": 145898,
+                "hair_union": 150428,
+                "fg_inter": 290747,
+                "fg_union": 293197,
+                "skin_fp": 1256,
+                "skin_den": 136625,
+                "nonhair_fp": 2797,
+                "hair_gt_px": 147631
+              }
+            },
+            "03-04-3-quartes-back-head": {
+              "hair_iou": 0.9612,
+              "fg_iou": 0.9751,
+              "skin_bleed_pct": 1.342,
+              "nonhair_bleed_pct": 3.56,
+              "hair_dE_palette": 0.0,
+              "hair_dE_pixel_med": 2.75,
+              "psnr_full": 27.33,
+              "psnr_hair": 26.72,
+              "raw_counts": {
+                "hair_inter": 201059,
+                "hair_union": 209171,
+                "fg_inter": 268021,
+                "fg_union": 274871,
+                "skin_fp": 760,
+                "skin_den": 56621,
+                "nonhair_fp": 7181,
+                "hair_gt_px": 201990
+              }
+            },
+            "03-05-back-head": {
+              "hair_iou": 0.8621,
+              "fg_iou": 0.9125,
+              "skin_bleed_pct": 13.095,
+              "nonhair_bleed_pct": 15.46,
+              "hair_dE_palette": 1.41,
+              "hair_dE_pixel_med": 2.86,
+              "psnr_full": 23.27,
+              "psnr_hair": 26.41,
+              "raw_counts": {
+                "hair_inter": 224520,
+                "hair_union": 260433,
+                "fg_inter": 314000,
+                "fg_union": 344112,
+                "skin_fp": 5134,
+                "skin_den": 39206,
+                "nonhair_fp": 34869,
+                "hair_gt_px": 225564
+              }
+            },
+            "03-06-left-profile-head": {
+              "hair_iou": 0.9522,
+              "fg_iou": 0.9829,
+              "skin_bleed_pct": 1.151,
+              "nonhair_bleed_pct": 3.09,
+              "hair_dE_palette": 0.0,
+              "hair_dE_pixel_med": 3.09,
+              "psnr_full": 26.94,
+              "psnr_hair": 25.0,
+              "raw_counts": {
+                "hair_inter": 130618,
+                "hair_union": 137180,
+                "fg_inter": 270092,
+                "fg_union": 274800,
+                "skin_fp": 1515,
+                "skin_den": 131677,
+                "nonhair_fp": 4115,
+                "hair_gt_px": 133065
+              }
+            }
+          },
+          "ply": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter7_gpt26\\03_track2_gaussianhair\\vela_iter7_gpt26_track2_gaussianhair.ply",
+            "n_gaussians": 1875000,
+            "size_mb": 127.5,
+            "mean_s_len_mm": 5.156,
+            "mean_s_rad_mm": 0.312
+          }
+        },
+        "bishop": {
+          "train": {
+            "hair_iou": 0.8693,
+            "fg_iou": 0.9431,
+            "skin_bleed_pct": 2.9197,
+            "nonhair_bleed_pct": 5.3433,
+            "hair_dE_palette": 1.0417,
+            "hair_dE_pixel_med": 4.01,
+            "psnr_full": 24.6283,
+            "psnr_hair": 23.7733,
+            "skin_bleed_weighted_pct": 1.528
+          },
+          "dev_val": {},
+          "per_view": {
+            "03-01-front-head": {
+              "hair_iou": 0.6794,
+              "fg_iou": 0.8718,
+              "skin_bleed_pct": 1.23,
+              "nonhair_bleed_pct": 5.74,
+              "hair_dE_palette": 1.16,
+              "hair_dE_pixel_med": 5.58,
+              "psnr_full": 21.47,
+              "psnr_hair": 20.54,
+              "raw_counts": {
+                "hair_inter": 98280,
+                "hair_union": 144662,
+                "fg_inter": 299985,
+                "fg_union": 344106,
+                "skin_fp": 2185,
+                "skin_den": 177700,
+                "nonhair_fp": 7857,
+                "hair_gt_px": 136805
+              }
+            },
+            "03-02-45-degree-head": {
+              "hair_iou": 0.7953,
+              "fg_iou": 0.9241,
+              "skin_bleed_pct": 0.26,
+              "nonhair_bleed_pct": 3.86,
+              "hair_dE_palette": 1.54,
+              "hair_dE_pixel_med": 4.31,
+              "psnr_full": 23.75,
+              "psnr_hair": 23.07,
+              "raw_counts": {
+                "hair_inter": 97020,
+                "hair_union": 121991,
+                "fg_inter": 291716,
+                "fg_union": 315661,
+                "skin_fp": 404,
+                "skin_den": 155461,
+                "nonhair_fp": 4536,
+                "hair_gt_px": 117455
+              }
+            },
+            "03-03-profile-head": {
+              "hair_iou": 0.9661,
+              "fg_iou": 0.9913,
+              "skin_bleed_pct": 0.829,
+              "nonhair_bleed_pct": 1.49,
+              "hair_dE_palette": 1.07,
+              "hair_dE_pixel_med": 3.81,
+              "psnr_full": 26.36,
+              "psnr_hair": 24.48,
+              "raw_counts": {
+                "hair_inter": 144743,
+                "hair_union": 149828,
+                "fg_inter": 290231,
+                "fg_union": 292776,
+                "skin_fp": 1133,
+                "skin_den": 136625,
+                "nonhair_fp": 2197,
+                "hair_gt_px": 147631
+              }
+            },
+            "03-04-3-quartes-back-head": {
+              "hair_iou": 0.9599,
+              "fg_iou": 0.9747,
+              "skin_bleed_pct": 1.289,
+              "nonhair_bleed_pct": 3.35,
+              "hair_dE_palette": 0.0,
+              "hair_dE_pixel_med": 3.29,
+              "psnr_full": 26.72,
+              "psnr_hair": 25.38,
+              "raw_counts": {
+                "hair_inter": 200390,
+                "hair_union": 208759,
+                "fg_inter": 267561,
+                "fg_union": 274514,
+                "skin_fp": 730,
+                "skin_den": 56621,
+                "nonhair_fp": 6769,
+                "hair_gt_px": 201990
+              }
+            },
+            "03-05-back-head": {
+              "hair_iou": 0.8632,
+              "fg_iou": 0.9136,
+              "skin_bleed_pct": 13.097,
+              "nonhair_bleed_pct": 15.18,
+              "hair_dE_palette": 1.41,
+              "hair_dE_pixel_med": 3.4,
+              "psnr_full": 22.96,
+              "psnr_hair": 25.09,
+              "raw_counts": {
+                "hair_inter": 224274,
+                "hair_union": 259808,
+                "fg_inter": 313808,
+                "fg_union": 343489,
+                "skin_fp": 5135,
+                "skin_den": 39206,
+                "nonhair_fp": 34244,
+                "hair_gt_px": 225564
+              }
+            },
+            "03-06-left-profile-head": {
+              "hair_iou": 0.9517,
+              "fg_iou": 0.9829,
+              "skin_bleed_pct": 0.813,
+              "nonhair_bleed_pct": 2.44,
+              "hair_dE_palette": 1.07,
+              "hair_dE_pixel_med": 3.67,
+              "psnr_full": 26.51,
+              "psnr_hair": 24.08,
+              "raw_counts": {
+                "hair_inter": 129726,
+                "hair_union": 136308,
+                "fg_inter": 269733,
+                "fg_union": 274412,
+                "skin_fp": 1070,
+                "skin_den": 131677,
+                "nonhair_fp": 3243,
+                "hair_gt_px": 133065
+              }
+            }
+          },
+          "fps_768": 19.45,
+          "cbhair": {
+            "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter7_gpt26\\04_track3_hybrid\\vela_iter7_gpt26_unified.cbhair",
+            "size_kb": 122.74,
+            "n_guides": 2048,
+            "n_ctrl": 8
+          },
+          "physics": {
+            "static_rest_sag_mean_mm": 0.0148,
+            "static_rest_sag_max_mm": 0.5025,
+            "mean_stretch_err_pct": 0.0,
+            "max_stretch_err_pct": 0.0005,
+            "mean_tip_sway_mm": 13.92,
+            "peak_tip_sway_mm": 147.32,
+            "lock_separation_index": 0.951,
+            "root_drift_mm": 0.0
+          }
+        }
+      },
+      "exports": {
+        "ue5_abc": {
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter7_gpt26\\vela_iter7_gpt26_ue5_groom.abc",
+          "size_mb": 59.97,
+          "guide_count": 2048,
+          "render_strand_count": 125000,
+          "format": "Alembic Ogawa v1 (UE5 Groom v1.5, cm)"
+        },
+        "cbhair_kb": 122.74,
+        "ply_mb": 121.59
+      },
+      "input_files": {
+        "base_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+        "face_fitted_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\face_fitted_ear_aligned.npz",
+        "canonical_scalp_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\canonical_scalp_gpt26.npz",
+        "cameras_6view": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\cameras_6view.json",
+        "ref_03-01-front-head": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-01-front-head.png",
+        "ref_03-02-45-degree-head": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-02-45-degree-head.png",
+        "ref_03-03-profile-head": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-03-profile-head.png",
+        "ref_03-04-3-quartes-back-head": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-04-3-quartes-back-head.png",
+        "ref_03-05-back-head": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-05-back-head.png",
+        "ref_03-06-left-profile-head": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-06-left-profile-head.png"
+      },
+      "proof_sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\baseline_vela_iter7_gpt26\\proof_sheet.png"
+    }
+  },
+  "input_hashes": {
+    "vela_iter5": {
+      "base_blend": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+        "exists": true,
+        "sha256": "4041c3dfb07206cbd612f1bb0bd98301fb7e8e58d7603ab4d7ee891744c46c07",
+        "bytes": 31113856
+      },
+      "face_fitted_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\face_fitted_ear_aligned.npz",
+        "exists": true,
+        "sha256": "c8b8db89312cc940a2f46a92f4d1436a8e4ed4fe33e7e0a093332cc3609f4002",
+        "bytes": 1861158
+      },
+      "canonical_scalp_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\canonical_scalp.npz",
+        "exists": true,
+        "sha256": "8f422cb94259dd7ddac2f615d305897ff4ab6494870c4404f3917b1728e01da2",
+        "bytes": 187217
+      },
+      "studio_render_cfg": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\studio_bald\\_render_studio_bald_in.json",
+        "exists": true,
+        "sha256": "6f096aca12ca97d184571b2de447328f675a0f982d0eb22554ae4c653268272b",
+        "bytes": 12175
+      },
+      "ref_03-01-front-head": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-01-front-head.png",
+        "exists": true,
+        "sha256": "fedb84580a9175622d7271d2ad7556f76ba91608acd5ee9d4e01c2d86b3380d6",
+        "bytes": 2490483
+      },
+      "ref_03-02-45-degree-head": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-02-45-degree-head.png",
+        "exists": true,
+        "sha256": "9cf77dd5f84a3bfc3d179e6337682f2fd8d49afa0b73050fa308d02eabc82bf1",
+        "bytes": 2458212
+      },
+      "ref_03-03-profile-head": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-03-profile-head.png",
+        "exists": true,
+        "sha256": "e083e9c532b31bd4bba9bf4e8215d2c551ad97a58f4b559b3d862d3fb875e95b",
+        "bytes": 2447929
+      },
+      "ref_03-04-3-quartes-back-head": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-04-3-quartes-back-head.png",
+        "exists": true,
+        "sha256": "de539b751aa75275dd8fb0e04ef18c15bec60068bb0caf00ab8fed4e8fe69e35",
+        "bytes": 2443092
+      },
+      "ref_03-05-back-head": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\vela_marr\\03-05-back-head.png",
+        "exists": true,
+        "sha256": "392ce4fc78f30a80b998b79941a9ef69e95a45372cdb8da881d4816557ab3979",
+        "bytes": 2297625
+      }
+    },
+    "thorbo_iter2": {
+      "base_blend": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald\\03_skin\\skin_baked.blend",
+        "exists": true,
+        "sha256": "d910c250244d8a5f0bb12cef1ca54a05c6f393681f16627446ecce6b18af85d3",
+        "bytes": 32690599
+      },
+      "face_fitted_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald\\02_face\\face_fitted.npz",
+        "exists": true,
+        "sha256": "12ec9ce9dd53fd7ea918ab1b42cf6a65f53ecfc4fc12caf71df4ffaa32729e89",
+        "bytes": 9235652
+      },
+      "canonical_scalp_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\canonical_scalp.npz",
+        "exists": true,
+        "sha256": "2011dc34d53a67ed90a6fc540e3b7e3321cd382fa2c637697bd49cd71ba5832c",
+        "bytes": 154372
+      },
+      "studio_render_cfg": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo\\00_base\\studio_render_cfg_5view.json",
+        "exists": true,
+        "sha256": "b812a7a7b387e56c72205e18584e207b5b85897005fe6701b95efaaef51b241b",
+        "bytes": 5942
+      },
+      "ref_03-01-head-front": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-01-head-front.png",
+        "exists": true,
+        "sha256": "3f73607892e58152c3b04336bc3e39c7312e5c81bf332b517c98234576dcc538",
+        "bytes": 1543806
+      },
+      "ref_03-02-head-45-degree": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-02-head-45-degree.png",
+        "exists": true,
+        "sha256": "f27d0b7a65ad669e7c05539b8d49d0297be35d7b149a1ecfd8a3ea71b9105c86",
+        "bytes": 1530957
+      },
+      "ref_03-03-head-profile": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-03-head-profile.png",
+        "exists": true,
+        "sha256": "dd45af31d76bd61897821e5bab40aeae8feb1f3018db93090d14e981a494146f",
+        "bytes": 1534260
+      },
+      "ref_03-04-head-3quarter-back": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-04-head-3quarter-back.png",
+        "exists": true,
+        "sha256": "620e3feaf636a1dce608cf8b80feb35771e45026872a4e297dc33dc4ff56dfcd",
+        "bytes": 1602896
+      },
+      "ref_03-05-head-back": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-05-head-back.png",
+        "exists": true,
+        "sha256": "c308eed8fe24b2b37df4cc39a134a7aad6772e37a9b788bbc1ba1f8680685620",
+        "bytes": 1515412
+      }
+    },
+    "thorbo_v5_hair_beard": {
+      "base_blend": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald_clean_v5\\03_skin\\skin_baked.blend",
+        "exists": true,
+        "sha256": "2a844cd14513a118894ad6badea68a8a5b7ec6629edec927a8bdfda0d9a74c29",
+        "bytes": 31225647
+      },
+      "face_fitted_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\rexThorbo_bald_clean_v5\\02_face\\face_fitted.npz",
+        "exists": true,
+        "sha256": "a630f77d0eee1317f032f1dc9025f954dbbfc32308847cabfe13b3fe8d11dbbc",
+        "bytes": 9240072
+      },
+      "scalp_template_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\assets\\scalp\\canonical_scalp_male_v2.npz",
+        "exists": true,
+        "sha256": "0c8849c0c06e38c3c7e3394c643e9b4051b4f35069c92aac7eb48c0af9014a44",
+        "bytes": 160534
+      },
+      "studio_render_cfg": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\studio_render_cfg_5view.json",
+        "exists": true,
+        "sha256": "f62d4e4293546bcbb34548031fef3a949b17fe78b4dd42cf22bbbd0e7951611d",
+        "bytes": 11876
+      },
+      "ref_03-01-head-front": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-01-head-front.png",
+        "exists": true,
+        "sha256": "3f73607892e58152c3b04336bc3e39c7312e5c81bf332b517c98234576dcc538",
+        "bytes": 1543806
+      },
+      "ref_03-02-head-45-degree": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-02-head-45-degree.png",
+        "exists": true,
+        "sha256": "f27d0b7a65ad669e7c05539b8d49d0297be35d7b149a1ecfd8a3ea71b9105c86",
+        "bytes": 1530957
+      },
+      "ref_03-03-head-profile": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-03-head-profile.png",
+        "exists": true,
+        "sha256": "dd45af31d76bd61897821e5bab40aeae8feb1f3018db93090d14e981a494146f",
+        "bytes": 1534260
+      },
+      "ref_03-04-head-3quarter-back": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-04-head-3quarter-back.png",
+        "exists": true,
+        "sha256": "620e3feaf636a1dce608cf8b80feb35771e45026872a4e297dc33dc4ff56dfcd",
+        "bytes": 1602896
+      },
+      "ref_03-05-head-back": {
+        "path": "C:\\Users\\user\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\input\\characters\\rex_thorbo\\03-05-head-back.png",
+        "exists": true,
+        "sha256": "c308eed8fe24b2b37df4cc39a134a7aad6772e37a9b788bbc1ba1f8680685620",
+        "bytes": 1515412
+      }
+    },
+    "vela_iter7_gpt26": {
+      "base_blend": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+        "exists": true,
+        "sha256": "4041c3dfb07206cbd612f1bb0bd98301fb7e8e58d7603ab4d7ee891744c46c07",
+        "bytes": 31113856
+      },
+      "face_fitted_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v2_vela\\00_base\\face_fitted_ear_aligned.npz",
+        "exists": true,
+        "sha256": "c8b8db89312cc940a2f46a92f4d1436a8e4ed4fe33e7e0a093332cc3609f4002",
+        "bytes": 1861158
+      },
+      "canonical_scalp_npz": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\canonical_scalp_gpt26.npz",
+        "exists": true,
+        "sha256": "9ff12334518dbfa214beeeb613b9219bb7c8d1afb9f10f37e8877b50bbf707d1",
+        "bytes": 175346
+      },
+      "cameras_6view": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\cameras_6view.json",
+        "exists": true,
+        "sha256": "e9d7eb576d1ce31a76db8b834f9cc4a3c9afbb19330cd8fc2c1ffcafe5a88b0e",
+        "bytes": 9340
+      },
+      "ref_03-01-front-head": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-01-front-head.png",
+        "exists": true,
+        "sha256": "d365503fdcbd41cb524a164fe24ebf15abc432e714a155eafdf92ca129393067",
+        "bytes": 837989
+      },
+      "ref_03-02-45-degree-head": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-02-45-degree-head.png",
+        "exists": true,
+        "sha256": "cb24dfb3ac3c2fd891b105cb8a75ff12f062d86ce97df407b9a470d7beeb9532",
+        "bytes": 779065
+      },
+      "ref_03-03-profile-head": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-03-profile-head.png",
+        "exists": true,
+        "sha256": "d5d9b5039495e01c6023e5247036585329007e956e182aa6a1910136707edc90",
+        "bytes": 786146
+      },
+      "ref_03-04-3-quartes-back-head": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-04-3-quartes-back-head.png",
+        "exists": true,
+        "sha256": "29a904c90da2657afda572e62210d77174db2c62295b2fb5ed7a218b0e40adf5",
+        "bytes": 789650
+      },
+      "ref_03-05-back-head": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-05-back-head.png",
+        "exists": true,
+        "sha256": "6c39bcf949bf4a6c4d506606a95f340f3f1b53db6622da2fbcfe7cc665675ca1",
+        "bytes": 867450
+      },
+      "ref_03-06-left-profile-head": {
+        "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\hair_v3_engine\\vela_gpt26_hair_refs\\gpt26_aligned\\gpt26_aligned_03-06-left-profile-head.png",
+        "exists": true,
+        "sha256": "4fb1d8cc8d2b34a0a0e0fe1864916b54d9bf75ed9dc0e75bf8ff5fd4d7302809",
+        "bytes": 762469
+      }
+    }
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-11T16:23:21.207295+00:00",
+    "repo_root": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby",
+    "moppet_module": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\src\\moppet\\__init__.py",
+    "git_commit": "f8b84fc48a27d14dd5c00fc07e5243fcde9c95fa",
+    "git_branch": "agy-crybaby",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.13 (main, Jul 23 2026, 14:44:57) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 621.47",
+    "blender_path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    "blender_version": "Blender 5.3.0",
+    "unreal_5_9_path": "C:\\Users\\user\\Epic Games\\UE_5.9",
+    "unreal_editor_cmd": "C:\\Users\\user\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor-Cmd.exe",
+    "unit_convention": "meters (Z-up, -Y forward in Blender/Moppet; UE5 Alembic exported in cm via (-y, -x, z)*100)",
+    "canonical_data_model": {
+      "guides": "2048 clamped cubic B-splines (8 control points -> 24 eval knots, 0.0 mm root drift)",
+      "strands": "125000 explicit polylines (16 knots, 4 logical layers: undercoat/body/canopy/halo)",
+      "scalp": "256x256 canonical Lambert azimuthal UV, 6 anatomical zones, topological ear pinna exclusion",
+      "exports": [
+        ".blend (Cycles CURVES)",
+        ".ply (3DGS)",
+        ".cbhair v2 (quantized guides ~122KB)",
+        ".abc (Ogawa v1 UE5 Groom v1.5)"
+      ]
+    },
+    "packages": {
+      "numpy": "2.5.4",
+      "cv2": "5.1.0"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "moppet.v4.runtime_cb17_worktree/1",
+  "provenance": {
+    "subject": {
+      "asset": "workbench_v4_a00_runtime",
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+      "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+    },
+    "evaluator": {
+      "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+      "version": "1",
+      "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+    },
+    "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+  },
+  "emptyBefore": {
+    "rendererTextures": 49,
+    "liveTextureCount": 51,
+    "liveTotalBytes": 105528943,
+    "liveTotalMiB": 100.64
+  },
+  "warmup": {
+    "rendererTextures": 70,
+    "liveTextureCount": 72,
+    "liveTotalBytes": 649628295,
+    "liveTotalMiB": 619.534
+  },
+  "after10": {
+    "rendererTextures": 70,
+    "liveTextureCount": 72,
+    "liveTotalBytes": 649628295,
+    "liveTotalMiB": 619.534
+  },
+  "afterUnload": {
+    "rendererTextures": 49,
+    "liveTextureCount": 51,
+    "liveTotalBytes": 105528943,
+    "liveTotalMiB": 100.64
+  },
+  "summary": {
+    "rendererTextureCountWarmup": 70,
+    "rendererTextureCountAfter10": 70,
+    "rendererTextureCountGrowth": 0,
+    "liveGpuTextureCountGrowth": 0,
+    "liveGpuTotalMiBWarmup": 619.534,
+    "liveGpuTotalMiBAfter10": 619.534,
+    "liveGpuTotalGrowthPct": 0,
+    "afterUnload0LiveGpuMiB": 100.64,
+    "unloadDeltaVsEmptyTextures": 0,
+    "unloadDeltaVsEmptyMiB": 0
+  },
+  "pageErrors": [],
+  "criterion_results": {
+    "A07.mem.reload_texture_count_growth": {
+      "criterion": "A07.mem.reload_texture_count_growth",
+      "value": 0,
+      "n": 10,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "workbench_v4_a00_runtime",
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+          "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+          "version": "1",
+          "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    },
+    "A07.mem.reload_growth_pct": {
+      "criterion": "A07.mem.reload_growth_pct",
+      "value": 0,
+      "n": 10,
+      "coverage": "full",
+      "provenance": {
+        "subject": {
+          "asset": "workbench_v4_a00_runtime",
+          "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench-antigravity\\plugins\\moppet\\web\\studio.js",
+          "sha256": "5bdde9b7e239f8b8aa58fbce49aac86a65956183b9a8599c257a1abaa0bcb32f"
+        },
+        "evaluator": {
+          "name": "tools/v4/runtime/refresh_v4_a00_worktree_evidence.mjs",
+          "version": "1",
+          "source_sha256": "4546f9c8f8591bfa57c51830ffb83ad8d6140620bf2b635197a5adaf33f184c9"
+        },
+        "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+      }
+    }
+  }
+}

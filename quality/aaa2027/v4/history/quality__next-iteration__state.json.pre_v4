@@ -1,0 +1,280 @@
+{
+  "schema_version": "next-iteration.state.v1",
+  "plan": "MOPPET_AAA_2027_NEXT_ITERATION",
+  "status": "BLOCKED",
+  "active_goal": "R09.1",
+  "updated_at": "2026-12-12T07:04:11+00:00",
+  "owner": "autonomous-agent",
+  "reference_manifest": "quality/next-iteration/reference-manifest.json",
+  "evaluation_profile": "quality/next-iteration/evaluation-profile.json",
+  "goals": {
+    "R00.1": {
+      "goal_id": "R00.1",
+      "original_gates": [
+        "G00",
+        "G13",
+        "G14",
+        "G15"
+      ],
+      "depends_on": [],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "attempts": 1,
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\dataset-manifest.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\reference-manifest.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\evaluation-profile.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\eval_summary_ni_v2.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\aov_albedo.png"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R00.1\\report.json"
+    },
+    "R04.1": {
+      "goal_id": "R04.1",
+      "original_gates": [
+        "G06",
+        "G09",
+        "G11"
+      ],
+      "depends_on": [
+        "R00.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R04.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R04.1\\compare_r041_eyes_ni_v2.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\eye_blink_100.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\eye_oblique_macro.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\blink_cycle_24fps.gif",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\gaze_pursuit_24fps.gif"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R04.1\\report.json"
+    },
+    "R02.1": {
+      "goal_id": "R02.1",
+      "original_gates": [
+        "G04"
+      ],
+      "depends_on": [
+        "R04.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R02.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R02.1\\compare_r021_skin_ni_v2.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\light_orbit_360_24fps.gif",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\03_skin\\skin_albedo.png"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R02.1\\report.json"
+    },
+    "R06.1": {
+      "goal_id": "R06.1",
+      "original_gates": [
+        "G08"
+      ],
+      "depends_on": [
+        "R02.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\compare_r061_groom_ni_v2.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\cam_closeup_beard.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\cam_profile_left.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\03_skin\\beard_obs\\beard_density_uv.png"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\report.json"
+    },
+    "R03.1": {
+      "goal_id": "R03.1",
+      "original_gates": [
+        "G05",
+        "G11"
+      ],
+      "depends_on": [
+        "R06.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\compare_r031_optics_ni_v2.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\cycles_parity_ni_v2\\contact_r00_aovs.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\cycles_parity_ni_v2\\contact_r02_light360.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\aov_sss.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\aov_thickness.png"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\report.json"
+    },
+    "R01.1": {
+      "goal_id": "R01.1",
+      "original_gates": [
+        "G02",
+        "G03"
+      ],
+      "depends_on": [
+        "R03.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R01.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\ni_v2_qa_validation.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\cycles_parity_ni_v2\\contact_r00_aovs.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R09.1\\r091_unseen_cohort_50.json"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R01.1\\report.json"
+    },
+    "R01.2": {
+      "goal_id": "R01.2",
+      "original_gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "depends_on": [
+        "R01.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R01.2\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R01.2\\r012_multiview_identity.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R01.2\\input_rejection_report.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R01.2\\rex_reprojection_overlays.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\reports\\G01\\threshold_check.json"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R01.2\\report.json"
+    },
+    "R05.1": {
+      "goal_id": "R05.1",
+      "original_gates": [
+        "G07",
+        "G09"
+      ],
+      "depends_on": [
+        "R01.2"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R05.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R05.1\\compare_r051_oral_mechanics_ni_v2.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\expr_jaw_open.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\candidate_webgpu_ni_v2\\mouth_oblique_jaw_open.png",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\cycles_parity_ni_v2\\contact_r05_mouth_isolation.png"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R05.1\\report.json"
+    },
+    "R07.1": {
+      "goal_id": "R07.1",
+      "original_gates": [
+        "G09",
+        "G10"
+      ],
+      "depends_on": [
+        "R05.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\blink_cycle_24fps.gif",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\gaze_pursuit_24fps.gif",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\speech_expression_arc_24fps.gif",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\light_orbit_360_24fps.gif",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\motion_clips_ni_v2\\motion_telemetry.json"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R07.1\\report.json"
+    },
+    "R08.1": {
+      "goal_id": "R08.1",
+      "original_gates": [
+        "G11",
+        "G12",
+        "G13"
+      ],
+      "depends_on": [
+        "R07.1"
+      ],
+      "state": "PASSED",
+      "lifecycle": "VISUAL_PASS",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R08.1\\3ec6b4ac2646\\report.json",
+      "status": "VISUAL_PASS",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R08.1\\r081_shipping_benchmark_ni_v2.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\lod_manifest.json"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R08.1\\report.json"
+    },
+    "R09.1": {
+      "goal_id": "R09.1",
+      "original_gates": [
+        "G14"
+      ],
+      "depends_on": [
+        "R08.1"
+      ],
+      "state": "BLOCKED",
+      "lifecycle": "BLOCKED",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R09.1\\3ec6b4ac2646\\report.json",
+      "status": "BLOCKED",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R09.1\\r091_unseen_cohort_50.json"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R09.1\\report.json"
+    },
+    "R10.1": {
+      "goal_id": "R10.1",
+      "original_gates": [
+        "G15"
+      ],
+      "depends_on": [
+        "R09.1"
+      ],
+      "state": "BLOCKED",
+      "lifecycle": "BLOCKED",
+      "candidate_hash": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+      "report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R10.1\\3ec6b4ac2646\\report.json",
+      "status": "BLOCKED",
+      "evidence": [
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\release-manifests\\candidate-004.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\model-registry.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\license-manifest.json",
+        "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\state.json"
+      ],
+      "latest_report": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R10.1\\report.json"
+    }
+  },
+  "certified": false,
+  "pipeline_fingerprint": "33662ea772e1b0aa4c23b7eb9869abd63b7cd00837bd052b83ffa1bf0a90686a",
+  "candidate_glb_sha256": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b",
+  "webgpu_shader_sha256": "32fd8f4ce8b1b0a0b441c62156789a714f3954aad571db2aaccce4aac4d30cef",
+  "release_manifest": "quality/aaa2027/release-manifests/candidate-004.json",
+  "certification_status": "NOT_CERTIFIED"
+}

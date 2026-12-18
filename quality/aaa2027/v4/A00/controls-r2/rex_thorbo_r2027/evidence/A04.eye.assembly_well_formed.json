@@ -1,0 +1,53 @@
+{
+  "schema": "moppet.v4.evidence/1",
+  "criterion_id": "A04.eye.assembly_well_formed",
+  "role": "implementation",
+  "subject": {
+    "asset": "rex_thorbo_r2027",
+    "path": "quality/aaa2027/golden-assets/rex_thorbo_r2027/runtime/hero_lod0.glb",
+    "sha256": "9677cec173bc105676e3dcbe0853a6dbec6c4c54942e62030047b684a05c753d"
+  },
+  "evaluator": {
+    "name": "tools/v4/a00_controls.py",
+    "version": "2",
+    "source_sha256": "b71a8662458bc53204d67f31bed789d2b5d52b558ff2dd9d76ab8894aea4fd30",
+    "deps": [
+      {
+        "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+        "sha256": "1530c3efbff43d72823cd68790199ceb52b59daba841770fbfd123a6a3263cec"
+      },
+      {
+        "path": "src/moppet/aaa2027/v4/glb_scene.py",
+        "sha256": "a420354bedd403d6a7db52242b8b486850e126be0b8d828fd7bbfdc75d985b84"
+      },
+      {
+        "path": "src/moppet/core/mesh_io.py",
+        "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+      }
+    ]
+  },
+  "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "measured": {
+    "value": true,
+    "unit": "bool",
+    "denominator": "both eyes: parts present, pupil axis, pupil rim circularity, iris enclosed by the corneal shell, corneal protrusion, outward winding, left/right pupil ratio (geom_metrics.EYE_TOLERANCES)",
+    "frame": "project frame, rest pose",
+    "sample_domain": "runtime LOD0 eye meshes and iris baseColor texture",
+    "n": 2,
+    "source": {
+      "artifact": "quality/aaa2027/v4/A00/controls-r2/rex_thorbo_r2027/report.json",
+      "pointer": "/criteria/A04.eye.assembly_well_formed"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "quality/aaa2027/v4/A00/controls-r2/rex_thorbo_r2027/report.json",
+      "sha256": "d1e409531c4b131a581e310ebe9a548ac7d0aa31b25a40ee71a0a13709c150f3"
+    }
+  ],
+  "notes": "all conditions met",
+  "created_at": "2026-12-13T01:52:50+00:00",
+  "extra": {
+    "coverage": "full"
+  }
+}

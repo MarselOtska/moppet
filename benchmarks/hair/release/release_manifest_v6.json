@@ -1,0 +1,329 @@
+{
+  "schema_version": "6.0.0",
+  "release_tag": "moppet-hair-v6.0-rc1",
+  "commit": "2d3beb7f3e8e396e69f5291685d3e013c229fdac",
+  "generated_at_utc": "2026-12-12T15:50:06Z",
+  "release_status": "ENGINEERING_PASS / VISUAL_AND_LEGAL_SIGNOFF_PENDING",
+  "review_status": "SELF_CHECKED",
+  "aaa_certified": false,
+  "roadmap_coverage": "Goals 00-19 (V4) + Goals 20-33 (V5) + Goals 34-63 (V6)",
+  "provenance_and_legal": {
+    "v5_and_v6_new_modules_license": "MIT (100% clean-room independently authored code; zero copied restricted shaders/weights/assets)",
+    "legacy_pre_v5_items_P1_to_P4_P6_to_P8": "PENDING_HUMAN_LEGAL_REVIEW",
+    "external_third_party_artist_controls": "BLOCKED_DATA (0 external commercial artist groom files on disk; clean-room diagnostic controls used without claiming external artist parity)",
+    "character_name_branches_in_v6_code": 0
+  },
+  "sealed_certification_audit": {
+    "retired_bands": [
+      [
+        900000,
+        999999
+      ],
+      [
+        1000000,
+        1099999
+      ],
+      [
+        1100000,
+        1199999
+      ],
+      [
+        1200000,
+        1299999
+      ]
+    ],
+    "next_unused_band": [
+      1300000,
+      1399999
+    ],
+    "sealed_v4_single_run": {
+      "goals": "60-62",
+      "sealed_band": "1,200,000..1,299,999",
+      "single_run_only": true,
+      "frozen_candidate_commit": "2d3beb7f3e8e396e69f5291685d3e013c229fdac",
+      "checkpoint_sha256": "06cd03e607d3737c8fcbb37a",
+      "review_status": "SELF_CHECKED",
+      "release_status": "ENGINEERING_PASS_VISUAL_AND_LEGAL_SIGNOFF_PENDING",
+      "goal60_unseen_reconstruction_30ids": {
+        "n_unseen_identities": 30,
+        "seed_range": [
+          1200001,
+          1200030
+        ],
+        "families": [
+          "sealed_v4_asym_layered_bob",
+          "sealed_v4_high_taper_spiky",
+          "sealed_v4_tight_coily_crown",
+          "sealed_v4_long_wavy_curtain",
+          "sealed_v4_swept_pompadour_fade",
+          "sealed_v4_receding_textured_crop"
+        ],
+        "view_budgets": {
+          "1_view": {
+            "obs_iou_mean": 0.8959,
+            "heldout_iou_mean": 0.9101,
+            "heldout_iou_worst_id": 0.7716,
+            "gen_gap": -0.0142,
+            "rmse_3d_mm": 13.32,
+            "signed_tangent_med_deg": 13.45,
+            "head_pen_pct": 0.6269
+          },
+          "2_view": {
+            "obs_iou_mean": 0.8917,
+            "heldout_iou_mean": 0.9082,
+            "heldout_iou_worst_id": 0.7633,
+            "gen_gap": -0.0164,
+            "rmse_3d_mm": 13.47,
+            "signed_tangent_med_deg": 12.91,
+            "head_pen_pct": 0.5599
+          },
+          "4_view_primary": {
+            "obs_iou_mean": 0.8934,
+            "heldout_iou_mean": 0.911,
+            "heldout_iou_worst_id": 0.7755,
+            "gen_gap": -0.0176,
+            "rmse_3d_mm": 13.14,
+            "signed_tangent_med_deg": 12.74,
+            "head_pen_pct": 0.5432
+          }
+        }
+      },
+      "goal61_unseen_retargeting_12topos": {
+        "n_unseen_target_heads": 12,
+        "distinct_topology_hashes": 12,
+        "total_transfers": 24,
+        "max_root_err_mm": 0.0,
+        "max_len_p95_pct": 0.0,
+        "min_spiky_ant_tip_dz_mm": 33.1,
+        "non_humanoid_rejected": true
+      },
+      "goal62_unseen_motion_and_rig": {
+        "unseen_motion_10ms_gust_double_whip": {
+          "n_frames": 40,
+          "n_guides": 2048,
+          "max_root_drift_mm": 0.00015,
+          "max_stretch_pct": 0.0064,
+          "mean_volume_ratio": 1.0578,
+          "min_volume_ratio": 0.9813,
+          "total_guide_head_pen": 1035,
+          "mean_contact_impulse_mm": 0.3527,
+          "has_nan": false
+        },
+        "unseen_extreme_combined_rig": {
+          "scalp_root_err_mm": 0.0,
+          "beard_root_err_mm": 0.0,
+          "min_det": 1.0
+        }
+      },
+      "elapsed_s": 11.4
+    }
+  },
+  "milestone_summary": {
+    "M0_causal_audit_and_cycles_cal": {
+      "goals": "34, 35(PARTIAL), 51a, 59a",
+      "s1_lossless_mm": 0.0,
+      "distinct_procedural_scalp_geometries": 36,
+      "eight_lights_exr": true
+    },
+    "M1_static_hero_recovery": {
+      "goals": "36-45, 51b",
+      "vela_v6": {
+        "n_strands": 125000,
+        "mean_diam_um": 56.98,
+        "baby_hair_count": 1358,
+        "flyaway_count": 6922,
+        "cross_part_bindings": 0,
+        "max_root_drift_mm": 0.0
+      },
+      "vela_iou": {
+        "obs_4v": 0.7042,
+        "heldout_0304": 0.8032
+      },
+      "thorbo_v6": {
+        "n_bristles": 30570,
+        "is_stubble_mode": true,
+        "mean_len_mm": 2.97,
+        "inferred_chin_silver_frac": 0.52,
+        "inferred_jaw_silver_frac": 0.24,
+        "actual_silver_pct": 27.11,
+        "mouth_crossings": 0
+      },
+      "thorbo_iou": {
+        "obs_4v": 0.789,
+        "heldout_0304": 0.7451
+      }
+    },
+    "M2_retarget_12heads_4topos_rig_optimizer": {
+      "goals": "46-50",
+      "v6_06_blunt_fringe_fixed": true,
+      "real_heads": 12,
+      "distinct_topologies": 10,
+      "max_root_mm": 0.0,
+      "max_len_p95_pct": 0.0,
+      "independent_rig_max_scalp_mm": 0.0,
+      "independent_rig_max_beard_mm": 0.0
+    },
+    "M3_runtime_motion_engines_perf": {
+      "goal52_rt_8light_status": "PARTIAL (Rex median dE00 11.59->10.07, linear log err -25%; Vela worst dE00 15.78->15.03; single-pass dual-scatter remains above 2.5 dE00 vs 32-bounce Cycles)",
+      "goal53_54_motion_1080p": {
+        "mp4_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\v6\\diagnostics\\m3_motion\\goal54_v6_fullhead_1080p_24fps_motion.mp4",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "fps": 24,
+        "n_frames": 48,
+        "full_head_and_shoulders_visible": true
+      },
+      "goal55_temporal_lod": {
+        "orbit_disocc_legacy_fullframe_pct": 0.0,
+        "orbit_disocc_v6_hair_mask_pct": 0.56,
+        "scene_cut_disocc_pct": 38.69,
+        "raw_shimmer_mae": 0.00687,
+        "taa_shimmer_mae": 0.00368,
+        "shimmer_reduction_pct": 46.4,
+        "adaptive_lod": [
+          {
+            "lod": 0,
+            "dist_m": 0.75,
+            "n_strands": 125000,
+            "iou_vs_lod0": 1.0
+          },
+          {
+            "lod": 1,
+            "dist_m": 1.3,
+            "n_strands": 47500,
+            "iou_vs_lod0": 0.9726
+          },
+          {
+            "lod": 2,
+            "dist_m": 2.6,
+            "n_strands": 20000,
+            "iou_vs_lod0": 0.9462
+          },
+          {
+            "lod": 3,
+            "dist_m": 4.5,
+            "n_strands": 8000,
+            "iou_vs_lod0": 0.93
+          }
+        ],
+        "worst_lod_iou": 0.93
+      },
+      "goal56_57_58_engines_perf": {
+        "ue59_status": "PASS",
+        "ue59_cook": {
+          "exit_code": 0,
+          "cooked_packages": 655,
+          "elapsed_s": 23.1
+        },
+        "blender_usd_gltf": {
+          "usd_curves": 2050,
+          "gltf_bones": 17,
+          "gltf_verts": 2922,
+          "gltf_actions": 1
+        },
+        "webgpu_fallback": "canvas2d_cards_fallback",
+        "multichar_1080p_perf": {
+          "1_char_hero": {
+            "n_characters": 1,
+            "total_strands": 125000,
+            "total_p50_ms": 57.22,
+            "total_p95_ms": 59.21,
+            "total_p99_ms": 59.33,
+            "hair_delta_p50_ms": 56.3,
+            "stage_shade_ms": 20.74,
+            "stage_project_raster_ms": 35.26,
+            "fps_p50": 17.5,
+            "meets_60fps_p95": false,
+            "peak_vram_mb": 2850.3,
+            "steady_vram_mb": 556.0
+          },
+          "4_chars_mixed_lod": {
+            "n_characters": 4,
+            "total_strands": 240000,
+            "total_p50_ms": 139.32,
+            "total_p95_ms": 140.87,
+            "total_p99_ms": 141.07,
+            "hair_delta_p50_ms": 138.4,
+            "stage_shade_ms": 66.2,
+            "stage_project_raster_ms": 72.29,
+            "fps_p50": 7.2,
+            "meets_60fps_p95": false,
+            "peak_vram_mb": 2767.0,
+            "steady_vram_mb": 556.0
+          },
+          "8_chars_crowd_lod": {
+            "n_characters": 8,
+            "total_strands": 284000,
+            "total_p50_ms": 222.59,
+            "total_p95_ms": 225.38,
+            "total_p99_ms": 225.42,
+            "hair_delta_p50_ms": 221.67,
+            "stage_shade_ms": 127.7,
+            "stage_project_raster_ms": 93.85,
+            "fps_p50": 4.5,
+            "meets_60fps_p95": false,
+            "peak_vram_mb": 2718.0,
+            "steady_vram_mb": 556.0
+          }
+        }
+      }
+    },
+    "M4_blinded_visual_kit_and_sealed_v4": {
+      "goal59_blinded_items": 8,
+      "goal59_status": "VISUAL_SIGNOFF_PENDING",
+      "goal60_62_sealed_v4_4v": {
+        "obs_iou_mean": 0.8934,
+        "heldout_iou_mean": 0.911,
+        "heldout_iou_worst_id": 0.7755,
+        "gen_gap": -0.0176,
+        "rmse_3d_mm": 13.14,
+        "signed_tangent_med_deg": 12.74,
+        "head_pen_pct": 0.5432
+      },
+      "goal61_sealed_retarget": {
+        "n_unseen_target_heads": 12,
+        "distinct_topology_hashes": 12,
+        "total_transfers": 24,
+        "max_root_err_mm": 0.0,
+        "max_len_p95_pct": 0.0,
+        "min_spiky_ant_tip_dz_mm": 33.1,
+        "non_humanoid_rejected": true
+      }
+    }
+  },
+  "permanent_ci_regression": {
+    "schema_version": "1.0",
+    "overall_pass": true,
+    "elapsed_s": 82.42,
+    "checks": {
+      "ruff_critical_lint": {
+        "pass": true,
+        "exit_code": 0,
+        "elapsed_s": 0.1,
+        "tail": "All checks passed!"
+      },
+      "webgpu_js_syntax": {
+        "pass": true,
+        "exit_code": 0,
+        "elapsed_s": 0.04,
+        "tail": ""
+      },
+      "pytest_full_unit_suite": {
+        "pass": true,
+        "exit_code": 0,
+        "elapsed_s": 82.26,
+        "tail": "..............................................s......................... [ 28%]\n........................................................................ [ 56%]\n........................................sss......s......s...........s... [ 84%]\n....s...................................                                 [100%]\n248 passed, 8 skipped in 80.39s (0:01:20)"
+      }
+    }
+  },
+  "remaining_open_items": [
+    "Independent qualified human visual scoring & principal approval on benchmarks/hair/v6/reviews/blinded_eval_v6/ (Goal 59).",
+    "Commissioned or licensed third-party artist hero groom controls (Goal 35 BLOCKED_DATA).",
+    "Human legal disposition on legacy pre-V5 provenance items P1-P4, P6-P8.",
+    "Hardware ray-traced or multi-bounce neural shading path to close Goal 52 real-time vs 32-bounce Cycles gap toward <=2.5 dE00.",
+    "Improving real-photo sparse-view base guide initialization to close observed/held-out IoU on imperfect AI-generated captures."
+  ],
+  "elapsed_s": 0.28
+}

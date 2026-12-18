@@ -1,0 +1,1342 @@
+{
+ "asset": "rex_thorbo_aaa2027",
+ "lod0": "quality/aaa2027/golden-assets/rex_thorbo_aaa2027/runtime/hero_lod0.glb",
+ "head_cut_z_m": 1.44,
+ "head_tris": 48424,
+ "evaluator_version": "5",
+ "socket_interior_rest_verts": {
+  "Left": 432,
+  "Right": 424
+ },
+ "poses": {
+  "rest": {
+   "pairs": 227,
+   "candidates": 324064,
+   "depth_mm_max": 0.3121,
+   "depth_mm_p95": 0.1979,
+   "worst": [
+    {
+     "faces": [
+      11927,
+      13260
+     ],
+     "depth_mm": 0.3121,
+     "at_m": [
+      -0.00903,
+      -0.07437,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11927,
+      13261
+     ],
+     "depth_mm": 0.3121,
+     "at_m": [
+      -0.00903,
+      -0.07437,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12360,
+      12659
+     ],
+     "depth_mm": 0.2844,
+     "at_m": [
+      0.0082,
+      -0.07485,
+      1.56236
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13263
+     ],
+     "depth_mm": 0.2748,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56226
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13262
+     ],
+     "depth_mm": 0.2748,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56226
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 227
+   },
+   "new_vs_rest": 0,
+   "gone_vs_rest": 0,
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 8.312,
+     "closure_gap_median_mm": 6.837,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.362,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 8.626,
+     "closure_gap_median_mm": 6.993,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.857,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    }
+   }
+  },
+  "blink_0.25": {
+   "pairs": 228,
+   "candidates": 321728,
+   "depth_mm_max": 0.3134,
+   "depth_mm_p95": 0.1973,
+   "worst": [
+    {
+     "faces": [
+      11927,
+      13261
+     ],
+     "depth_mm": 0.3134,
+     "at_m": [
+      -0.00903,
+      -0.07437,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11927,
+      13260
+     ],
+     "depth_mm": 0.3134,
+     "at_m": [
+      -0.00903,
+      -0.07437,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12360,
+      12659
+     ],
+     "depth_mm": 0.2829,
+     "at_m": [
+      0.0082,
+      -0.07485,
+      1.56236
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13262
+     ],
+     "depth_mm": 0.2734,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56226
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13263
+     ],
+     "depth_mm": 0.2734,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56226
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 227,
+    "eye_L": 1
+   },
+   "new_vs_rest": 3,
+   "gone_vs_rest": 2,
+   "new_by_region": {
+    "mouth": 2,
+    "eye_L": 1
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 6.177,
+     "closure_gap_median_mm": 5.193,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.038,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 6.657,
+     "closure_gap_median_mm": 5.443,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.21,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    }
+   }
+  },
+  "blink_0.5": {
+   "pairs": 289,
+   "candidates": 320538,
+   "depth_mm_max": 0.3147,
+   "depth_mm_p95": 0.1737,
+   "worst": [
+    {
+     "faces": [
+      11927,
+      13261
+     ],
+     "depth_mm": 0.3147,
+     "at_m": [
+      -0.00903,
+      -0.07438,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11927,
+      13260
+     ],
+     "depth_mm": 0.3147,
+     "at_m": [
+      -0.00903,
+      -0.07438,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12360,
+      12659
+     ],
+     "depth_mm": 0.2815,
+     "at_m": [
+      0.0082,
+      -0.07485,
+      1.56236
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13262
+     ],
+     "depth_mm": 0.272,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56226
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13263
+     ],
+     "depth_mm": 0.272,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56226
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 227,
+    "eye_R": 35,
+    "eye_L": 27
+   },
+   "new_vs_rest": 66,
+   "gone_vs_rest": 4,
+   "new_by_region": {
+    "eye_R": 35,
+    "eye_L": 27,
+    "mouth": 4
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 4.464,
+     "closure_gap_median_mm": 3.509,
+     "ring_gap_max_mm_DIAGNOSTIC": 9.456,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 4.982,
+     "closure_gap_median_mm": 4.22,
+     "ring_gap_max_mm_DIAGNOSTIC": 9.47,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    }
+   }
+  },
+  "blink_0.75": {
+   "pairs": 503,
+   "candidates": 321357,
+   "depth_mm_max": 0.316,
+   "depth_mm_p95": 0.1439,
+   "worst": [
+    {
+     "faces": [
+      11927,
+      13260
+     ],
+     "depth_mm": 0.316,
+     "at_m": [
+      -0.00903,
+      -0.07438,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11927,
+      13261
+     ],
+     "depth_mm": 0.316,
+     "at_m": [
+      -0.00903,
+      -0.07438,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12360,
+      12659
+     ],
+     "depth_mm": 0.2801,
+     "at_m": [
+      0.0082,
+      -0.07485,
+      1.56236
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13263
+     ],
+     "depth_mm": 0.2706,
+     "at_m": [
+      -0.00842,
+      -0.07484,
+      1.56226
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13262
+     ],
+     "depth_mm": 0.2706,
+     "at_m": [
+      -0.00842,
+      -0.07484,
+      1.56226
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 227,
+    "eye_L": 203,
+    "eye_R": 73
+   },
+   "new_vs_rest": 281,
+   "gone_vs_rest": 5,
+   "new_by_region": {
+    "eye_L": 203,
+    "eye_R": 73,
+    "mouth": 5
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 3.668,
+     "closure_gap_median_mm": 1.999,
+     "ring_gap_max_mm_DIAGNOSTIC": 8.574,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 4.036,
+     "closure_gap_median_mm": 3.156,
+     "ring_gap_max_mm_DIAGNOSTIC": 8.576,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    }
+   }
+  },
+  "blink_1.0": {
+   "pairs": 811,
+   "candidates": 324894,
+   "depth_mm_max": 0.4505,
+   "depth_mm_p95": 0.2322,
+   "worst": [
+    {
+     "faces": [
+      28335,
+      29301
+     ],
+     "depth_mm": 0.4505,
+     "at_m": [
+      0.02655,
+      -0.05911,
+      1.63074
+     ],
+     "region": "eye_L"
+    },
+    {
+     "faces": [
+      21197,
+      21236
+     ],
+     "depth_mm": 0.4158,
+     "at_m": [
+      -0.03041,
+      -0.05916,
+      1.63014
+     ],
+     "region": "eye_R"
+    },
+    {
+     "faces": [
+      28334,
+      29299
+     ],
+     "depth_mm": 0.3804,
+     "at_m": [
+      0.02688,
+      -0.05922,
+      1.63095
+     ],
+     "region": "eye_L"
+    },
+    {
+     "faces": [
+      28334,
+      29300
+     ],
+     "depth_mm": 0.3549,
+     "at_m": [
+      0.02688,
+      -0.05922,
+      1.63095
+     ],
+     "region": "eye_L"
+    },
+    {
+     "faces": [
+      28335,
+      29300
+     ],
+     "depth_mm": 0.3549,
+     "at_m": [
+      0.02655,
+      -0.05911,
+      1.63074
+     ],
+     "region": "eye_L"
+    }
+   ],
+   "by_region": {
+    "eye_R": 317,
+    "eye_L": 267,
+    "mouth": 227
+   },
+   "new_vs_rest": 589,
+   "gone_vs_rest": 5,
+   "new_by_region": {
+    "eye_R": 317,
+    "eye_L": 267,
+    "mouth": 5
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 3.892,
+     "closure_gap_median_mm": 1.857,
+     "ring_gap_max_mm_DIAGNOSTIC": 7.667,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 3.825,
+     "closure_gap_median_mm": 2.846,
+     "ring_gap_max_mm_DIAGNOSTIC": 7.681,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    }
+   }
+  },
+  "squint": {
+   "pairs": 227,
+   "candidates": 322067,
+   "depth_mm_max": 0.3134,
+   "depth_mm_p95": 0.1992,
+   "worst": [
+    {
+     "faces": [
+      11927,
+      13260
+     ],
+     "depth_mm": 0.3134,
+     "at_m": [
+      -0.00903,
+      -0.07438,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11927,
+      13261
+     ],
+     "depth_mm": 0.3134,
+     "at_m": [
+      -0.00903,
+      -0.07438,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12360,
+      12659
+     ],
+     "depth_mm": 0.2836,
+     "at_m": [
+      0.0082,
+      -0.07485,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13262
+     ],
+     "depth_mm": 0.2735,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56227
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13263
+     ],
+     "depth_mm": 0.2735,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56227
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 227
+   },
+   "new_vs_rest": 4,
+   "gone_vs_rest": 4,
+   "new_by_region": {
+    "mouth": 4
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 5.962,
+     "closure_gap_median_mm": 4.739,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.155,
+     "socket_cap_exposed_verts": 12,
+     "socket_cap_exposed_max_mm": 0.295
+    },
+    "Right": {
+     "closure_gap_max_mm": 6.375,
+     "closure_gap_median_mm": 5.114,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.197,
+     "socket_cap_exposed_verts": 20,
+     "socket_cap_exposed_max_mm": 0.532
+    }
+   }
+  },
+  "lookDown": {
+   "pairs": 242,
+   "candidates": 322883,
+   "depth_mm_max": 0.307,
+   "depth_mm_p95": 0.1861,
+   "worst": [
+    {
+     "faces": [
+      11927,
+      13261
+     ],
+     "depth_mm": 0.307,
+     "at_m": [
+      -0.00903,
+      -0.07436,
+      1.56236
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11927,
+      13260
+     ],
+     "depth_mm": 0.307,
+     "at_m": [
+      -0.00903,
+      -0.07436,
+      1.56236
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12360,
+      12659
+     ],
+     "depth_mm": 0.29,
+     "at_m": [
+      0.0082,
+      -0.07484,
+      1.56236
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13262
+     ],
+     "depth_mm": 0.2799,
+     "at_m": [
+      -0.00842,
+      -0.07482,
+      1.56225
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13263
+     ],
+     "depth_mm": 0.2799,
+     "at_m": [
+      -0.00842,
+      -0.07482,
+      1.56225
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 221,
+    "eye_L": 16,
+    "eye_R": 5
+   },
+   "new_vs_rest": 21,
+   "gone_vs_rest": 6,
+   "new_by_region": {
+    "eye_L": 16,
+    "eye_R": 5
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 7.499,
+     "closure_gap_median_mm": 6.637,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.573,
+     "socket_cap_exposed_verts": 5,
+     "socket_cap_exposed_max_mm": 0.17
+    },
+    "Right": {
+     "closure_gap_max_mm": 8.371,
+     "closure_gap_median_mm": 7.31,
+     "ring_gap_max_mm_DIAGNOSTIC": 11.134,
+     "socket_cap_exposed_verts": 3,
+     "socket_cap_exposed_max_mm": 0.147
+    }
+   }
+  },
+  "lookUp": {
+   "pairs": 227,
+   "candidates": 325395,
+   "depth_mm_max": 0.3141,
+   "depth_mm_p95": 0.2,
+   "worst": [
+    {
+     "faces": [
+      11927,
+      13261
+     ],
+     "depth_mm": 0.3141,
+     "at_m": [
+      -0.00903,
+      -0.07437,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11927,
+      13260
+     ],
+     "depth_mm": 0.3141,
+     "at_m": [
+      -0.00903,
+      -0.07437,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12360,
+      12659
+     ],
+     "depth_mm": 0.2822,
+     "at_m": [
+      0.0082,
+      -0.07485,
+      1.56237
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13262
+     ],
+     "depth_mm": 0.2728,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56227
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11926,
+      13263
+     ],
+     "depth_mm": 0.2728,
+     "at_m": [
+      -0.00842,
+      -0.07483,
+      1.56227
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 227
+   },
+   "new_vs_rest": 6,
+   "gone_vs_rest": 6,
+   "new_by_region": {
+    "mouth": 6
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 10.854,
+     "closure_gap_median_mm": 8.726,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.248,
+     "socket_cap_exposed_verts": 17,
+     "socket_cap_exposed_max_mm": 0.168
+    },
+    "Right": {
+     "closure_gap_max_mm": 10.824,
+     "closure_gap_median_mm": 8.452,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.723,
+     "socket_cap_exposed_verts": 12,
+     "socket_cap_exposed_max_mm": 0.143
+    }
+   }
+  },
+  "smile": {
+   "pairs": 253,
+   "candidates": 331511,
+   "depth_mm_max": 0.2641,
+   "depth_mm_p95": 0.2078,
+   "worst": [
+    {
+     "faces": [
+      11962,
+      13471
+     ],
+     "depth_mm": 0.2641,
+     "at_m": [
+      -0.01264,
+      -0.07238,
+      1.56444
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12345,
+      12514
+     ],
+     "depth_mm": 0.2442,
+     "at_m": [
+      0.01382,
+      -0.07486,
+      1.56395
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12345,
+      12515
+     ],
+     "depth_mm": 0.2442,
+     "at_m": [
+      0.01382,
+      -0.07486,
+      1.56395
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12344,
+      12515
+     ],
+     "depth_mm": 0.2428,
+     "at_m": [
+      0.01445,
+      -0.07473,
+      1.56413
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12351,
+      12562
+     ],
+     "depth_mm": 0.2412,
+     "at_m": [
+      0.01178,
+      -0.07585,
+      1.56365
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 253
+   },
+   "new_vs_rest": 248,
+   "gone_vs_rest": 222,
+   "new_by_region": {
+    "mouth": 248
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 8.181,
+     "closure_gap_median_mm": 6.766,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.358,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 8.497,
+     "closure_gap_median_mm": 6.908,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.834,
+     "socket_cap_exposed_verts": 3,
+     "socket_cap_exposed_max_mm": 0.024
+    }
+   }
+  },
+  "jawOpen": {
+   "pairs": 19,
+   "candidates": 329672,
+   "depth_mm_max": 0.2709,
+   "depth_mm_p95": 0.1794,
+   "worst": [
+    {
+     "faces": [
+      14270,
+      14331
+     ],
+     "depth_mm": 0.2709,
+     "at_m": [
+      -0.02126,
+      -0.05987,
+      1.54708
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12081,
+      13930
+     ],
+     "depth_mm": 0.1693,
+     "at_m": [
+      -0.02127,
+      -0.06408,
+      1.55108
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      14269,
+      14331
+     ],
+     "depth_mm": 0.1605,
+     "at_m": [
+      -0.02116,
+      -0.06004,
+      1.54669
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11872,
+      11882
+     ],
+     "depth_mm": 0.0884,
+     "at_m": [
+      -0.02107,
+      -0.0609,
+      1.54595
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11872,
+      11883
+     ],
+     "depth_mm": 0.0642,
+     "at_m": [
+      -0.02107,
+      -0.0609,
+      1.54595
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 19
+   },
+   "new_vs_rest": 19,
+   "gone_vs_rest": 227,
+   "new_by_region": {
+    "mouth": 19
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 8.264,
+     "closure_gap_median_mm": 6.794,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.36,
+     "socket_cap_exposed_verts": 9,
+     "socket_cap_exposed_max_mm": 0.233
+    },
+    "Right": {
+     "closure_gap_max_mm": 8.592,
+     "closure_gap_median_mm": 6.963,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.839,
+     "socket_cap_exposed_verts": 14,
+     "socket_cap_exposed_max_mm": 0.251
+    }
+   }
+  },
+  "viseme_aa": {
+   "pairs": 0,
+   "candidates": 328467,
+   "new_vs_rest": 0,
+   "gone_vs_rest": 227,
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 8.267,
+     "closure_gap_median_mm": 6.801,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.359,
+     "socket_cap_exposed_verts": 1,
+     "socket_cap_exposed_max_mm": 0.033
+    },
+    "Right": {
+     "closure_gap_max_mm": 8.587,
+     "closure_gap_median_mm": 6.956,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.837,
+     "socket_cap_exposed_verts": 3,
+     "socket_cap_exposed_max_mm": 0.029
+    }
+   }
+  },
+  "viseme_O": {
+   "pairs": 0,
+   "candidates": 321622,
+   "new_vs_rest": 0,
+   "gone_vs_rest": 227,
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 8.309,
+     "closure_gap_median_mm": 6.835,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.361,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 8.624,
+     "closure_gap_median_mm": 6.992,
+     "ring_gap_max_mm_DIAGNOSTIC": 10.856,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    }
+   }
+  },
+  "blink_smile_jaw": {
+   "pairs": 588,
+   "candidates": 331532,
+   "depth_mm_max": 0.4161,
+   "depth_mm_p95": 0.266,
+   "worst": [
+    {
+     "faces": [
+      29418,
+      39019
+     ],
+     "depth_mm": 0.4161,
+     "at_m": [
+      0.03121,
+      -0.05905,
+      1.63045
+     ],
+     "region": "eye_L"
+    },
+    {
+     "faces": [
+      29423,
+      39017
+     ],
+     "depth_mm": 0.405,
+     "at_m": [
+      0.03241,
+      -0.0578,
+      1.63054
+     ],
+     "region": "eye_L"
+    },
+    {
+     "faces": [
+      29423,
+      39016
+     ],
+     "depth_mm": 0.4026,
+     "at_m": [
+      0.03241,
+      -0.0578,
+      1.63054
+     ],
+     "region": "eye_L"
+    },
+    {
+     "faces": [
+      34799,
+      41191
+     ],
+     "depth_mm": 0.352,
+     "at_m": [
+      0.02846,
+      -0.05699,
+      1.63124
+     ],
+     "region": "eye_L"
+    },
+    {
+     "faces": [
+      34798,
+      41191
+     ],
+     "depth_mm": 0.3485,
+     "at_m": [
+      0.02903,
+      -0.0571,
+      1.63131
+     ],
+     "region": "eye_L"
+    }
+   ],
+   "by_region": {
+    "eye_R": 313,
+    "eye_L": 275
+   },
+   "new_vs_rest": 588,
+   "gone_vs_rest": 227,
+   "new_by_region": {
+    "eye_R": 313,
+    "eye_L": 275
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 3.873,
+     "closure_gap_median_mm": 2.001,
+     "ring_gap_max_mm_DIAGNOSTIC": 7.578,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    },
+    "Right": {
+     "closure_gap_max_mm": 3.785,
+     "closure_gap_median_mm": 2.833,
+     "ring_gap_max_mm_DIAGNOSTIC": 7.599,
+     "socket_cap_exposed_verts": 0,
+     "socket_cap_exposed_max_mm": 0.0
+    }
+   }
+  },
+  "squint_smile": {
+   "pairs": 277,
+   "candidates": 330389,
+   "depth_mm_max": 0.2584,
+   "depth_mm_p95": 0.1974,
+   "worst": [
+    {
+     "faces": [
+      12351,
+      12562
+     ],
+     "depth_mm": 0.2584,
+     "at_m": [
+      0.01177,
+      -0.07586,
+      1.56366
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11962,
+      13471
+     ],
+     "depth_mm": 0.2572,
+     "at_m": [
+      -0.01264,
+      -0.07239,
+      1.56445
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      11790,
+      13695
+     ],
+     "depth_mm": 0.2482,
+     "at_m": [
+      -0.0135,
+      -0.07525,
+      1.56377
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12345,
+      12514
+     ],
+     "depth_mm": 0.2272,
+     "at_m": [
+      0.01382,
+      -0.07487,
+      1.56396
+     ],
+     "region": "mouth"
+    },
+    {
+     "faces": [
+      12345,
+      12515
+     ],
+     "depth_mm": 0.2272,
+     "at_m": [
+      0.01382,
+      -0.07487,
+      1.56396
+     ],
+     "region": "mouth"
+    }
+   ],
+   "by_region": {
+    "mouth": 255,
+    "eye_R": 11,
+    "eye_L": 11
+   },
+   "new_vs_rest": 272,
+   "gone_vs_rest": 222,
+   "new_by_region": {
+    "mouth": 250,
+    "eye_R": 11,
+    "eye_L": 11
+   },
+   "lids": {
+    "Left": {
+     "closure_gap_max_mm": 5.217,
+     "closure_gap_median_mm": 4.113,
+     "ring_gap_max_mm_DIAGNOSTIC": 9.532,
+     "socket_cap_exposed_verts": 10,
+     "socket_cap_exposed_max_mm": 0.346
+    },
+    "Right": {
+     "closure_gap_max_mm": 5.706,
+     "closure_gap_median_mm": 4.457,
+     "ring_gap_max_mm_DIAGNOSTIC": 9.671,
+     "socket_cap_exposed_verts": 16,
+     "socket_cap_exposed_max_mm": 0.578
+    }
+   }
+  }
+ },
+ "oral": {
+  "primitives": [
+   "rex_thorbo_aaa2027_mouth"
+  ],
+  "parts_labelled": false,
+  "rigidity": {
+   "rex_thorbo_aaa2027_mouth": {
+    "components": [
+     {
+      "component": 0,
+      "verts": 10244,
+      "tris": 17548,
+      "controls_moving": 48,
+      "worst_nonrigid_rms_mm": 10.303,
+      "worst_control": "jawOpen"
+     }
+    ],
+    "n_components": 1
+   }
+  }
+ },
+ "lod": {
+  "rows": [
+   {
+    "lod": 0,
+    "skin_controls": 67,
+    "arkit_missing": 0,
+    "fibers": [],
+    "fiber_fallback": false,
+    "oral": [
+     "rex_thorbo_aaa2027_mouth"
+    ],
+    "oral_fallback": false
+   },
+   {
+    "lod": 1,
+    "skin_controls": 0,
+    "arkit_missing": 52,
+    "fibers": [],
+    "fiber_fallback": false,
+    "oral": [
+     "rex_thorbo_aaa2027_mouth"
+    ],
+    "oral_fallback": false
+   },
+   {
+    "lod": 2,
+    "skin_controls": 0,
+    "arkit_missing": 52,
+    "fibers": [],
+    "fiber_fallback": false,
+    "oral": [
+     "rex_thorbo_aaa2027_mouth"
+    ],
+    "oral_fallback": false
+   },
+   {
+    "lod": 3,
+    "skin_controls": 0,
+    "arkit_missing": 52,
+    "fibers": [],
+    "fiber_fallback": false,
+    "oral": [
+     "rex_thorbo_aaa2027_mouth"
+    ],
+    "oral_fallback": false
+   },
+   {
+    "lod": 4,
+    "skin_controls": 0,
+    "arkit_missing": 52,
+    "fibers": [],
+    "fiber_fallback": false,
+    "oral": [],
+    "oral_fallback": false
+   }
+  ],
+  "facial_controls_retained": false,
+  "facial_fiber_continuity": false,
+  "oral_present": false
+ },
+ "morph_texture_bytes": {
+  "per_mesh": {
+   "rex_thorbo_aaa2027_body_hd_mesh": 175636480,
+   "rex_thorbo_aaa2027_eye_cornea_left": 0,
+   "rex_thorbo_aaa2027_eye_cornea_right": 0,
+   "rex_thorbo_aaa2027_eye_iris_left": 0,
+   "rex_thorbo_aaa2027_eye_iris_right": 0,
+   "rex_thorbo_aaa2027_eye_occlusion_left": 0,
+   "rex_thorbo_aaa2027_eye_occlusion_right": 0,
+   "rex_thorbo_aaa2027_eye_tearline_left": 0,
+   "rex_thorbo_aaa2027_eye_tearline_right": 0,
+   "rex_thorbo_aaa2027_eyebrows": 86400,
+   "rex_thorbo_aaa2027_eyelashes": 1026048,
+   "rex_thorbo_aaa2027_mouth": 13172736
+  },
+  "total_bytes": 189921664,
+  "total_MiB": 181.123,
+  "total_MB_decimal": 189.922
+ },
+ "elapsed_s": 13.7
+}

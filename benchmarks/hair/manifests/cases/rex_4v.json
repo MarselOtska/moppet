@@ -1,0 +1,288 @@
+{
+ "name": "rex_4v",
+ "character": "rex_thorbo",
+ "units": {
+  "length": "metre",
+  "up_axis": "+Z",
+  "camera": "opencv world-to-camera, x right, y down, z forward"
+ },
+ "head_center": [
+  6.443243023568357e-07,
+  -0.09893426299095154,
+  1.5621236562728882
+ ],
+ "source_step0_report": "out/hair_v3_engine/thorbo/00_base/step0_report.json",
+ "views": {
+  "03-01-head-front": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9996929182368522,
+     0.014994381031773031,
+     -0.019729109573450268
+    ],
+    [
+     -0.018918301061498385,
+     -0.05241699153063024,
+     -0.9984460710943907
+    ],
+    [
+     -0.016005221399084453,
+     0.9985127077490564,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.051702157881015745,
+    1.5231588225638315,
+    0.8675267892737221
+   ],
+   "image": "out/_external/comfy_input_characters/rex_thorbo/03-01-head-front.png",
+   "hair_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-01-head-front/hair.png",
+   "skin_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-01-head-front/skin.png",
+   "foreground_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-01-head-front/head_silhouette.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-01-head-front.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-01-head-front_depth.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/rex_4v_confidence/03-01-head-front.png",
+   "hair_unexplained_by_other_views": 0.00137,
+   "ear_mask": "benchmarks/hair/manifests/cases/rex_4v_labels/ear_03-01-head-front.png"
+  },
+  "03-02-head-45-degree": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9316781878665285,
+     -0.3610724899940365,
+     -0.04003012894368979
+    ],
+    [
+     -0.04855181978635251,
+     -0.014556627669823526,
+     -0.9987145865492882
+    ],
+    [
+     0.3600256588761079,
+     0.9324241317986083,
+     -0.031092818952868966
+    ]
+   ],
+   "t": [
+    0.05395326999544502,
+    1.526396512243658,
+    0.8442705892623242
+   ],
+   "image": "out/_external/comfy_input_characters/rex_thorbo/03-02-head-45-degree.png",
+   "hair_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-02-head-45-degree/hair.png",
+   "skin_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-02-head-45-degree/skin.png",
+   "foreground_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-02-head-45-degree/head_silhouette.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-02-head-45-degree.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-02-head-45-degree_depth.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/rex_4v_confidence/03-02-head-45-degree.png",
+   "hair_unexplained_by_other_views": 0.0,
+   "ear_mask": "benchmarks/hair/manifests/cases/rex_4v_labels/ear_03-02-head-45-degree.png"
+  },
+  "03-03-head-profile": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1804.8000000000002,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1804.8000000000002,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.6107359066763383,
+     0.7871074874544697,
+     0.08639129290236996
+    ],
+    [
+     0.0988707856557314,
+     0.03244582447614661,
+     -0.9945711820769196
+    ],
+    [
+     -0.7856374609449638,
+     0.6159619076429768,
+     -0.05800610565083144
+    ]
+   ],
+   "t": [
+    -0.0873560383358887,
+    1.5216933811150983,
+    1.1551653914588746
+   ],
+   "image": "out/_external/comfy_input_characters/rex_thorbo/03-03-head-profile.png",
+   "hair_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-03-head-profile/hair.png",
+   "skin_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-03-head-profile/skin.png",
+   "foreground_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-03-head-profile/head_silhouette.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-03-head-profile.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-03-head-profile_depth.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/rex_4v_confidence/03-03-head-profile.png",
+   "hair_unexplained_by_other_views": 0.00104,
+   "ear_mask": "benchmarks/hair/manifests/cases/rex_4v_labels/ear_03-03-head-profile.png"
+  },
+  "03-04-head-3quarter-back": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     492.33670609669275
+    ],
+    [
+     0.0,
+     1344.0,
+     313.17710037995664
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.5460587185618001,
+     -0.8377469044303565,
+     0.0
+    ],
+    [
+     -0.025332786763555652,
+     0.016512372656408317,
+     -0.9995426911663394
+    ],
+    [
+     0.8373637953705886,
+     -0.5458090010861043,
+     -0.030239188744936286
+    ]
+   ],
+   "t": [
+    -0.08288152072386554,
+    1.5630429390671283,
+    0.8232354297077878
+   ],
+   "image": "out/_external/comfy_input_characters/rex_thorbo/03-04-head-3quarter-back.png",
+   "hair_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-04-head-3quarter-back/hair.png",
+   "skin_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-04-head-3quarter-back/skin.png",
+   "foreground_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-04-head-3quarter-back/head_silhouette.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-04-head-3quarter-back.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-04-head-3quarter-back_depth.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/rex_4v_confidence/03-04-head-3quarter-back.png",
+   "hair_unexplained_by_other_views": 0.00423,
+   "ear_mask": "benchmarks/hair/manifests/cases/rex_4v_labels/ear_03-04-head-3quarter-back.png"
+  },
+  "03-05-head-back": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1536.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1536.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ]
+   ],
+   "t": [
+    0.012,
+    1.52171,
+    0.8508
+   ],
+   "image": "out/_external/comfy_input_characters/rex_thorbo/03-05-head-back.png",
+   "hair_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-05-head-back/hair.png",
+   "skin_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-05-head-back/skin.png",
+   "foreground_mask": "out/hair_v3_engine/thorbo/00_base/masks_v3/03-05-head-back/head_silhouette.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-05-head-back.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-05-head-back_depth.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/rex_4v_confidence/03-05-head-back.png",
+   "hair_unexplained_by_other_views": 0.0,
+   "ear_mask": "benchmarks/hair/manifests/cases/rex_4v_labels/ear_03-05-head-back.png"
+  }
+ },
+ "head_blend": "out/rexThorbo_bald/03_skin/skin_baked.blend",
+ "studio_config": "out/hair_v3_engine/thorbo/00_base/studio_render_cfg_5view.json",
+ "head_mesh": "out/rexThorbo_bald/02_face/face_fitted.npz",
+ "scalp": "out/hair_v3_engine/thorbo/00_base/canonical_scalp.npz",
+ "ear_vertex_count": 2532,
+ "ear_label_source": "base-topology label (assets/scalp/canonical_scalp_female_v2.npz)"
+}

@@ -1,0 +1,169 @@
+{
+  "goal": "A08",
+  "candidate": "a08_staged_d00",
+  "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a08_staged_d00\\hero_lod0.glb",
+  "page_errors": [],
+  "metrics": {
+    "candidate": {
+      "albedo_shape": [
+        4096,
+        4096,
+        3
+      ],
+      "head_neck_vertices": 38521,
+      "neck_vertices": 249,
+      "metallic_factor": 0,
+      "regional_normal_anisotropy": 1.0213,
+      "head_neck": {
+        "seam_de": {
+          "n": 65,
+          "p50": 0.211,
+          "p99": 1.447,
+          "max": 1.943
+        },
+        "band_de": {
+          "n": 5533,
+          "p50": 2.753,
+          "p99": 15.809,
+          "max": 28.734
+        },
+        "band_worst_position": [
+          -0.018510352355568166,
+          -0.06975948905489963,
+          1.561516622272858
+        ],
+        "radius_m": 0.02,
+        "stride": 4
+      },
+      "neck_region": {
+        "seam_de": {
+          "n": 1,
+          "p50": 0.279,
+          "p99": 0.279,
+          "max": 0.279
+        },
+        "band_de": {
+          "n": 148,
+          "p50": 0.266,
+          "p99": 0.532,
+          "max": 0.543
+        },
+        "band_worst_position": [
+          -0.03824065317357808,
+          0.00620302200923053,
+          1.495669088287146
+        ],
+        "radius_m": 0.02,
+        "stride": 1
+      }
+    },
+    "baseline_ni_v2_negative_control": {
+      "albedo_shape": [
+        2048,
+        2048,
+        3
+      ],
+      "head_neck_vertices": 38522,
+      "neck_vertices": 249,
+      "metallic_factor": 0,
+      "regional_normal_anisotropy": 1.0374,
+      "head_neck": {
+        "seam_de": {
+          "n": 65,
+          "p50": 1.37,
+          "p99": 4.51,
+          "max": 5.781
+        },
+        "band_de": {
+          "n": 5533,
+          "p50": 2.791,
+          "p99": 15.066,
+          "max": 29.675
+        },
+        "band_worst_position": [
+          -0.024110489313972448,
+          -0.06865785811400606,
+          1.5618862432181013
+        ],
+        "radius_m": 0.02,
+        "stride": 4
+      },
+      "neck_region": {
+        "seam_de": {
+          "n": 1,
+          "p50": 1.376,
+          "p99": 1.376,
+          "max": 1.376
+        },
+        "band_de": {
+          "n": 148,
+          "p50": 0.899,
+          "p99": 3.581,
+          "max": 5.266
+        },
+        "band_worst_position": [
+          2.6004308744733093e-7,
+          0.10537478758754848,
+          1.5132771365179167
+        ],
+        "radius_m": 0.02,
+        "stride": 1
+      }
+    },
+    "anterior_face_preservation": {
+      "verts": 20034,
+      "mean_lab_de": 0,
+      "p95_lab_de": 0,
+      "max_lab_de": 0
+    }
+  },
+  "gates": {
+    "A08_skin_uv_seam_de_p99": {
+      "value": 1.447,
+      "threshold_max": 3,
+      "pass": true
+    },
+    "A08_skin_neck_band_de_max": {
+      "value": 0.543,
+      "threshold_max": 4,
+      "pass": true
+    },
+    "negative_control_ni_v2_caught": true,
+    "anterior_face_preserved": true,
+    "dielectric_metallic_zero": true
+  },
+  "captures": {
+    "before_ni_v2": {
+      "back_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_back_albedo.png",
+      "back_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_back_lit.png",
+      "135_left_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_135_left_albedo.png",
+      "135_left_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_135_left_lit.png",
+      "135_right_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_135_right_albedo.png",
+      "135_right_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_135_right_lit.png",
+      "profile_left_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_profile_left_albedo.png",
+      "profile_left_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_profile_left_lit.png",
+      "front_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_front_albedo.png",
+      "front_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_front_lit.png",
+      "closeup_nape_back_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_closeup_nape_back_albedo.png",
+      "closeup_nape_back_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_closeup_nape_back_lit.png",
+      "back_raking": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_back_raking.png",
+      "front_raking": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\before_ni_v2_front_raking.png"
+    },
+    "after_a08": {
+      "back_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_back_albedo.png",
+      "back_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_back_lit.png",
+      "135_left_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_135_left_albedo.png",
+      "135_left_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_135_left_lit.png",
+      "135_right_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_135_right_albedo.png",
+      "135_right_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_135_right_lit.png",
+      "profile_left_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_profile_left_albedo.png",
+      "profile_left_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_profile_left_lit.png",
+      "front_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_front_albedo.png",
+      "front_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_front_lit.png",
+      "closeup_nape_back_albedo": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_closeup_nape_back_albedo.png",
+      "closeup_nape_back_lit": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_closeup_nape_back_lit.png",
+      "back_raking": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_back_raking.png",
+      "front_raking": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a08\\captures\\after_a08_front_raking.png"
+    }
+  }
+}

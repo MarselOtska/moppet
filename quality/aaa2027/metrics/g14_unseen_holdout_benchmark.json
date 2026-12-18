@@ -1,0 +1,260 @@
+{
+  "elapsed_s": 1441.43,
+  "cohort_evaluated_count": 6,
+  "frozen_cohort_total_identities": 50,
+  "automated_hard_gate_acceptance_rate": 1.0,
+  "accepted_count": 6,
+  "failed_count": 0,
+  "critical_failures_total": 0,
+  "bootstrap_95ci": {
+    "surface_median_mm": {
+      "mean": 0.5643,
+      "median": 0.5873,
+      "ci95_lo": 0.4996,
+      "ci95_hi": 0.63,
+      "min": 0.4382,
+      "max": 0.6756
+    },
+    "surface_p95_mm": {
+      "mean": 1.9574,
+      "median": 1.9716,
+      "ci95_lo": 1.6343,
+      "ci95_hi": 2.2805,
+      "min": 1.322,
+      "max": 2.6068
+    },
+    "dinov2_identity_cosine": {
+      "mean": 0.8492,
+      "median": 0.8477,
+      "ci95_lo": 0.8112,
+      "ci95_hi": 0.8874,
+      "min": 0.7779,
+      "max": 0.9319
+    },
+    "blink_gap_mm": {
+      "mean": 0.0005,
+      "median": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0015,
+      "min": 0.0,
+      "max": 0.003
+    }
+  },
+  "subgroup_by_fitzpatrick": {
+    "Fitzpatrick_1": {
+      "id": "holdout_005",
+      "accepted": true,
+      "median_mm": 0.6297,
+      "p95_mm": 2.2633,
+      "dinov2": 0.8107,
+      "blink_gap_mm": 0.0
+    },
+    "Fitzpatrick_2": {
+      "id": "holdout_006",
+      "accepted": true,
+      "median_mm": 0.4382,
+      "p95_mm": 1.322,
+      "dinov2": 0.7779,
+      "blink_gap_mm": 0.0
+    },
+    "Fitzpatrick_3": {
+      "id": "holdout_001",
+      "accepted": true,
+      "median_mm": 0.4679,
+      "p95_mm": 1.6094,
+      "dinov2": 0.8243,
+      "blink_gap_mm": 0.0
+    },
+    "Fitzpatrick_4": {
+      "id": "holdout_002",
+      "accepted": true,
+      "median_mm": 0.5892,
+      "p95_mm": 2.0123,
+      "dinov2": 0.871,
+      "blink_gap_mm": 0.003
+    },
+    "Fitzpatrick_5": {
+      "id": "holdout_003",
+      "accepted": true,
+      "median_mm": 0.5854,
+      "p95_mm": 2.6068,
+      "dinov2": 0.8796,
+      "blink_gap_mm": 0.0
+    },
+    "Fitzpatrick_6": {
+      "id": "holdout_004",
+      "accepted": true,
+      "median_mm": 0.6756,
+      "p95_mm": 1.9308,
+      "dinov2": 0.9319,
+      "blink_gap_mm": 0.0
+    }
+  },
+  "worst_cases": {
+    "highest_surface_p95_mm": "holdout_003",
+    "lowest_dinov2_identity": "holdout_006"
+  },
+  "contact_sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\renders\\G14_holdout\\contact_holdout_fitz1_to_6.png",
+  "per_subject": {
+    "holdout_005": {
+      "demographics": {
+        "fitzpatrick": 1,
+        "age_years": 58,
+        "gender_param": 0.2,
+        "skin_tone_factor": 0.02
+      },
+      "accepted_hard_gates": true,
+      "critical_failures": [],
+      "surface_median_mm": 0.6297,
+      "surface_p95_mm": 2.2633,
+      "surface_gate_passed": true,
+      "dinov2_identity_cosine": 0.8107,
+      "dinov2_backend": "facebook/dinov2-large",
+      "blink_gap_mm": 0.0,
+      "teeth_bleed_verts": 0,
+      "uv_flipped_tris": 0,
+      "flipped_faces_vs_rest": 0,
+      "relighting": {
+        "hard_side_lr_ratio": 17.041
+      },
+      "elapsed_s": 261.44
+    },
+    "holdout_006": {
+      "demographics": {
+        "fitzpatrick": 2,
+        "age_years": 24,
+        "gender_param": 0.0,
+        "skin_tone_factor": 0.2159
+      },
+      "accepted_hard_gates": true,
+      "critical_failures": [],
+      "surface_median_mm": 0.4382,
+      "surface_p95_mm": 1.322,
+      "surface_gate_passed": true,
+      "dinov2_identity_cosine": 0.7779,
+      "dinov2_backend": "facebook/dinov2-large",
+      "blink_gap_mm": 0.0,
+      "teeth_bleed_verts": 0,
+      "uv_flipped_tris": 0,
+      "flipped_faces_vs_rest": 0,
+      "relighting": {
+        "hard_side_lr_ratio": 17.795
+      },
+      "elapsed_s": 231.17
+    },
+    "holdout_001": {
+      "demographics": {
+        "fitzpatrick": 3,
+        "age_years": 24,
+        "gender_param": 0.0,
+        "skin_tone_factor": 0.3731
+      },
+      "accepted_hard_gates": true,
+      "critical_failures": [],
+      "surface_median_mm": 0.4679,
+      "surface_p95_mm": 1.6094,
+      "surface_gate_passed": true,
+      "dinov2_identity_cosine": 0.8243,
+      "dinov2_backend": "facebook/dinov2-large",
+      "blink_gap_mm": 0.0,
+      "teeth_bleed_verts": 0,
+      "uv_flipped_tris": 0,
+      "flipped_faces_vs_rest": 0,
+      "relighting": {
+        "hard_side_lr_ratio": 21.726
+      },
+      "elapsed_s": 250.5
+    },
+    "holdout_002": {
+      "demographics": {
+        "fitzpatrick": 4,
+        "age_years": 46,
+        "gender_param": 0.8,
+        "skin_tone_factor": 0.547
+      },
+      "accepted_hard_gates": true,
+      "critical_failures": [],
+      "surface_median_mm": 0.5892,
+      "surface_p95_mm": 2.0123,
+      "surface_gate_passed": true,
+      "dinov2_identity_cosine": 0.871,
+      "dinov2_backend": "facebook/dinov2-large",
+      "blink_gap_mm": 0.003,
+      "teeth_bleed_verts": 0,
+      "uv_flipped_tris": 0,
+      "flipped_faces_vs_rest": 0,
+      "relighting": {
+        "hard_side_lr_ratio": 20.022
+      },
+      "elapsed_s": 238.63
+    },
+    "holdout_003": {
+      "demographics": {
+        "fitzpatrick": 5,
+        "age_years": 68,
+        "gender_param": 1.0,
+        "skin_tone_factor": 0.735
+      },
+      "accepted_hard_gates": true,
+      "critical_failures": [],
+      "surface_median_mm": 0.5854,
+      "surface_p95_mm": 2.6068,
+      "surface_gate_passed": true,
+      "dinov2_identity_cosine": 0.8796,
+      "dinov2_backend": "facebook/dinov2-large",
+      "blink_gap_mm": 0.0,
+      "teeth_bleed_verts": 0,
+      "uv_flipped_tris": 0,
+      "flipped_faces_vs_rest": 0,
+      "relighting": {
+        "hard_side_lr_ratio": 24.487
+      },
+      "elapsed_s": 229.45
+    },
+    "holdout_004": {
+      "demographics": {
+        "fitzpatrick": 6,
+        "age_years": 34,
+        "gender_param": 0.5,
+        "skin_tone_factor": 0.98
+      },
+      "accepted_hard_gates": true,
+      "critical_failures": [],
+      "surface_median_mm": 0.6756,
+      "surface_p95_mm": 1.9308,
+      "surface_gate_passed": true,
+      "dinov2_identity_cosine": 0.9319,
+      "dinov2_backend": "facebook/dinov2-large",
+      "blink_gap_mm": 0.0,
+      "teeth_bleed_verts": 0,
+      "uv_flipped_tris": 0,
+      "flipped_faces_vs_rest": 0,
+      "relighting": {
+        "hard_side_lr_ratio": 35.376
+      },
+      "elapsed_s": 230.03
+    }
+  },
+  "limited_view_challenging_real_test": {
+    "subject": "zyra_oon_real (3 club/town photos)",
+    "input_mode": "full_body_pack",
+    "valid_views": 3,
+    "uncertainty_flags": [],
+    "observed_regions": [
+      "auxiliary_view",
+      "brows",
+      "eyes",
+      "face_front",
+      "lips",
+      "neck_anterior"
+    ],
+    "inferred_regions": [
+      "ears_posterior",
+      "neck_posterior",
+      "profile_nasal_depth",
+      "rear_cranium",
+      "uncalibrated_regions"
+    ],
+    "rejected_or_low_confidence_handled_explicitly": true
+  }
+}

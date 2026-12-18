@@ -1,0 +1,1725 @@
+{
+  "schema_version": "moppet.v4.a11_preint_build/1",
+  "candidate_id": "a11_preint_d00",
+  "sources": {
+    "lod0_base_a09_staged": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a09_staged_d00\\hero_lod0.glb",
+    "lod0_base_sha256": "b4590b0c08bdd220b98210bf535b6cdf4a65187a378b22e1e0cdb8c763b48d87",
+    "lod1_4_base_a07_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a07_staged_d00"
+  },
+  "subsystems_integrated": [
+    "A05_6part_rigid_oral_assembly",
+    "A06_bilateral_dynamic_wrinkles_and_neck",
+    "A07_static_torso_split_and_67morph_lod0_4",
+    "A08_seam_and_nape_continuous_4k_skin_albedo",
+    "A09_conformal_brow_pin_and_slender_tapered_fibers",
+    "A10_calibrated_eye_and_skin_material_contract",
+    "A11.3_aaa_visual_fidelity_map_and_sampler_upgrades",
+    "A11.4_webgpu_bc7_textures_skin_coherence_brows_tongue_and_cylindrical_hair_normals"
+  ],
+  "lod0_split_stats": {
+    "orig_body_verts": 186728,
+    "head_body_verts": 42572,
+    "head_body_tris": 48544,
+    "torso_static_verts": 144316,
+    "torso_static_tris": 161632,
+    "dynamic_torso_cut_z_m": 1.4402,
+    "pruned_aux_morphs": {
+      "rex_thorbo_ni_v2_eye_tearline_left": {
+        "before": 67,
+        "after": 27
+      },
+      "rex_thorbo_ni_v2_eye_tearline_right": {
+        "before": 67,
+        "after": 25
+      }
+    },
+    "texture_vram_cleanup": {
+      "stripped_extension_textures": [
+        "rex_thorbo_ni_v2_skin.KHR_materials_clearcoat.clearcoatTexture",
+        "rex_thorbo_ni_v2_skin.KHR_materials_specular.specularTexture"
+      ],
+      "resized_images": [
+        {
+          "label": "oral:rex_thorbo_a05_gums_mat",
+          "name": "mouth_albedo_calibrated",
+          "from_size": [
+            2048,
+            2048
+          ],
+          "to_max_dim": 1024,
+          "saved_kb": 2018.4
+        },
+        {
+          "label": "oral:rex_thorbo_a05_gums_mat",
+          "name": "mouth_roughness_calibrated",
+          "from_size": [
+            2048,
+            2048
+          ],
+          "to_max_dim": 1024,
+          "saved_kb": 865.1
+        },
+        {
+          "label": "oral:rex_thorbo_a05_gums_mat",
+          "name": "Mouth_Height.1008",
+          "from_size": [
+            2048,
+            2048
+          ],
+          "to_max_dim": 1024,
+          "saved_kb": 1131.6
+        },
+        {
+          "label": "skin_roughness",
+          "name": "skin_roughness",
+          "from_size": [
+            4096,
+            4096
+          ],
+          "to_max_dim": 2048,
+          "saved_kb": 8545.4
+        }
+      ],
+      "textures_before": 27,
+      "textures_after": 14,
+      "images_before": 20,
+      "images_after": 14
+    },
+    "brow_deladder": {
+      "applied": true,
+      "n_components": 12,
+      "collapsed_shells": 12
+    },
+    "aaa_fidelity_upgrades": {
+      "lod_idx": 0,
+      "oral_normal_repairs": [
+        {
+          "material": "rex_thorbo_a05_gums_mat",
+          "image_idx": 0,
+          "converted_from_grayscale_height": true,
+          "rg_diff_before": 0.0,
+          "min_b_before": 0.0275,
+          "min_b_after": 0.8353
+        }
+      ],
+      "iris_sclera_upgrades": [
+        {
+          "material": "rex_thorbo_ni_v2_iris",
+          "image_idx": 8,
+          "iris_radius_uv": 0.1675,
+          "iris_deshadowed_frac": 0.028,
+          "vessel_coverage_frac": 0.0145,
+          "sclera_mean_rgb": [
+            0.776,
+            0.727,
+            0.707
+          ]
+        }
+      ],
+      "skin_normal_deworm": {
+        "midband_rms_before": 0.02069,
+        "midband_rms_after": 0.01321,
+        "mean_keep_weight": 0.4942,
+        "lip_pleats_applied": true,
+        "tpdf_dithered": true
+      },
+      "skin_roughness_deworm": {
+        "midband_g_std_before": 0.00608,
+        "midband_g_std_after": 0.00463,
+        "beard_matted_frac": 0.1168
+      },
+      "pbr_packed_beard_matte": {
+        "beard_oil_zeroed_frac": 0.1168
+      },
+      "cellular_micro_normal_applied": true,
+      "skin_albedo_deworm": {
+        "midband_L_std_before": 3.3462,
+        "midband_L_std_after": 2.8441,
+        "freckle_protect_frac": 0.0825
+      },
+      "philtrum_smudge_repair": {
+        "applied": true,
+        "repaired_pixels": 2423,
+        "max_smudge_weight": 0.2237
+      },
+      "brow_and_eyelid_spoke_cleanup": {
+        "applied": true,
+        "brow_suppression": {
+          "applied": true,
+          "effective_suppression": 0.92,
+          "fore_ref_texels_work": 14742,
+          "suppressed_texels_gt30_work": 464,
+          "max_weight": 0.92
+        },
+        "eyelid_spoke_repaired_px": 238086
+      },
+      "skin_albedo_post_a08": {
+        "uv_seam_de_p99": 0.855,
+        "uv_seam_de_max": 1.032,
+        "neck_band_de_max": 0.433,
+        "neck_band_de_p99": 0.396,
+        "neck_band_worst_position": [
+          -0.03824065317357808,
+          0.00620302200923053,
+          1.495669088287146
+        ]
+      },
+      "facial_hair_atlas_upgrades": [
+        {
+          "material": "rex_thorbo_ni_v2_facial_hair",
+          "image_idx": 11,
+          "upgraded_multitone": true,
+          "mean_preserving": true
+        }
+      ],
+      "facial_hair_color0_sanitize": {
+        "applied": true,
+        "glare_repaired_verts": 6555,
+        "shadow_lifted_verts": 69544,
+        "min_lum_floor": 0.055
+      },
+      "philtrum_mustache_backfill": {
+        "applied": false,
+        "bin_counts": [
+          119,
+          234,
+          670,
+          1002,
+          1005,
+          767,
+          293,
+          171
+        ],
+        "reason": "philtrum_density_balanced"
+      },
+      "upper_cheek_stray_prune": {
+        "applied": true,
+        "cards_before": 31000,
+        "cards_after": 30985,
+        "pruned_upper_cheek_strays": 15
+      },
+      "oral_papilla_and_tongue": {
+        "applied": true,
+        "papilla_lifted_verts": 265,
+        "tongue_cleft_relaxed": true,
+        "cleft_depth_before_mm": 1.565
+      },
+      "eyelash_atlas_upgrades": [
+        {
+          "material": "rex_thorbo_ni_v2_eyelash",
+          "image_idx": 10,
+          "tapered_lashes": true,
+          "tip_at_top": true,
+          "mean_alpha_before": 0.1314,
+          "mean_alpha_after": 0.1156
+        }
+      ],
+      "secondary_morph_pruning": {
+        "rex_thorbo_ni_v2_eye_tearline_left": {
+          "before": 27,
+          "after": 21,
+          "dropped": [
+            [
+              "eyeLookUpRight",
+              0.019
+            ],
+            [
+              "eyeSquintRight",
+              0.044
+            ],
+            [
+              "jawRight",
+              0.021
+            ],
+            [
+              "mouthRight",
+              0.018
+            ],
+            [
+              "tongueOut",
+              0.028
+            ],
+            [
+              "viseme_sil",
+              0.036
+            ]
+          ]
+        },
+        "rex_thorbo_ni_v2_eye_tearline_right": {
+          "before": 25,
+          "after": 21,
+          "dropped": [
+            [
+              "eyeLookUpLeft",
+              0.019
+            ],
+            [
+              "eyeSquintLeft",
+              0.044
+            ],
+            [
+              "tongueOut",
+              0.028
+            ],
+            [
+              "viseme_sil",
+              0.036
+            ]
+          ]
+        },
+        "rex_thorbo_ni_v2_eyebrows": {
+          "before": 50,
+          "after": 39,
+          "dropped": [
+            [
+              "mouthFunnel",
+              0.02
+            ],
+            [
+              "mouthFrownLeft",
+              0.027
+            ],
+            [
+              "mouthFrownRight",
+              0.022
+            ],
+            [
+              "mouthShrugLower",
+              0.011
+            ],
+            [
+              "mouthLowerDownLeft",
+              0.013
+            ],
+            [
+              "tongueOut",
+              0.039
+            ],
+            [
+              "viseme_sil",
+              0.021
+            ],
+            [
+              "viseme_FF",
+              0.02
+            ],
+            [
+              "viseme_DD",
+              0.02
+            ],
+            [
+              "viseme_kk",
+              0.05
+            ],
+            [
+              "viseme_RR",
+              0.01
+            ]
+          ]
+        },
+        "rex_thorbo_ni_v2_eyelashes": {
+          "before": 51,
+          "after": 42,
+          "dropped": [
+            [
+              "mouthFunnel",
+              0.023
+            ],
+            [
+              "mouthShrugLower",
+              0.012
+            ],
+            [
+              "mouthLowerDownLeft",
+              0.017
+            ],
+            [
+              "mouthLowerDownRight",
+              0.013
+            ],
+            [
+              "tongueOut",
+              0.048
+            ],
+            [
+              "viseme_sil",
+              0.024
+            ],
+            [
+              "viseme_FF",
+              0.03
+            ],
+            [
+              "viseme_DD",
+              0.03
+            ],
+            [
+              "viseme_RR",
+              0.016
+            ]
+          ]
+        },
+        "rex_thorbo_ni_v2_facial_hair": {
+          "before": 57,
+          "after": 50,
+          "dropped": [
+            [
+              "eyeBlinkLeft",
+              0.084
+            ],
+            [
+              "eyeLookDownLeft",
+              0.03
+            ],
+            [
+              "browDownLeft",
+              0.574
+            ],
+            [
+              "browDownRight",
+              0.572
+            ],
+            [
+              "browInnerUp",
+              0.117
+            ],
+            [
+              "browOuterUpLeft",
+              0.049
+            ],
+            [
+              "browOuterUpRight",
+              0.048
+            ]
+          ]
+        }
+      },
+      "eyebrow_atlas_upgrades": [
+        {
+          "material": "rex_thorbo_ni_v2_eyebrow",
+          "image_idx": 9,
+          "feathered_hairs": 2400,
+          "brow_rgb_srgb": [
+            0.293,
+            0.198,
+            0.146
+          ],
+          "max_alpha": 0.88,
+          "coherent_herringbone_flow": true
+        }
+      ],
+      "eyelash_tip_lift": {
+        "extended": false,
+        "reach_before_mm": 7.994
+      },
+      "eyelash_blink_rotation": {
+        "applied": true,
+        "updated_targets": [
+          "eyeBlinkLeft",
+          "eyeBlinkRight",
+          "eyeSquintLeft",
+          "eyeSquintRight"
+        ],
+        "blink_pitch_deg": -48.0
+      },
+      "conform_facial_hair_normals": {
+        "applied": true,
+        "verts": 123940,
+        "flipped_aligned": 61,
+        "tangents_reorthonormalized": true,
+        "mat_rough_updated": 2
+      },
+      "hair_clamp_samplers_updated": 3
+    },
+    "head_bbox_parity_err_mm": 0.0
+  },
+  "lower_lod_upgrades": {
+    "lod1": {
+      "skin_albedo_max_dim": 2048,
+      "skin_albedo_mime": "image/png",
+      "a06_wrinkles_updated": true,
+      "fiber_atlas_max_dim": 1024,
+      "beard_taper": {
+        "cards_tapered": 17050,
+        "median_root_width_mm_before": 1.552,
+        "median_root_width_mm_after": 1.459,
+        "median_tip_width_mm_before": 1.117,
+        "median_tip_width_mm_after": 0.869
+      },
+      "brow_pinned_before_mm": 0.7612,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "rex_thorbo_ni_v2_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "rex_thorbo_ni_v2_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": [
+          {
+            "label": "skin_roughness",
+            "name": "skin_roughness",
+            "from_size": [
+              2048,
+              2048
+            ],
+            "to_max_dim": 1024,
+            "saved_kb": 2278.9
+          },
+          {
+            "label": "oral:rex_thorbo_ni_v2_mouth",
+            "name": "mouth_albedo_calibrated",
+            "from_size": [
+              2048,
+              2048
+            ],
+            "to_max_dim": 512,
+            "saved_kb": 2652.0
+          },
+          {
+            "label": "oral:rex_thorbo_ni_v2_mouth",
+            "name": "mouth_roughness_calibrated",
+            "from_size": [
+              2048,
+              2048
+            ],
+            "to_max_dim": 512,
+            "saved_kb": 1051.8
+          },
+          {
+            "label": "oral:rex_thorbo_ni_v2_mouth",
+            "name": "Mouth_Height.1008",
+            "from_size": [
+              2048,
+              2048
+            ],
+            "to_max_dim": 512,
+            "saved_kb": 1396.7
+          }
+        ]
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 1,
+        "oral_normal_repairs": [
+          {
+            "material": "rex_thorbo_ni_v2_mouth",
+            "image_idx": 9,
+            "converted_from_grayscale_height": true,
+            "rg_diff_before": 0.0,
+            "min_b_before": 0.0314,
+            "min_b_after": 0.8392
+          }
+        ],
+        "iris_sclera_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_iris",
+            "image_idx": 5,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 2048
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 2048
+        },
+        "pbr_packed_beard_matte": {
+          "propagated_max_dim": 2048
+        },
+        "cellular_micro_normal_applied": true,
+        "facial_hair_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_facial_hair",
+            "image_idx": 8,
+            "propagated_max_dim": 1024
+          }
+        ],
+        "facial_hair_color0_sanitize": {
+          "applied": true,
+          "glare_repaired_verts": 3676,
+          "shadow_lifted_verts": 38215,
+          "min_lum_floor": 0.055
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyelash",
+            "image_idx": 7,
+            "propagated_max_dim": 512
+          }
+        ],
+        "secondary_morph_pruning": {
+          "rex_thorbo_ni_v2_eye_tearline_left": {
+            "before": 27,
+            "after": 21,
+            "dropped": [
+              [
+                "eyeLookUpRight",
+                0.019
+              ],
+              [
+                "eyeSquintRight",
+                0.044
+              ],
+              [
+                "jawRight",
+                0.021
+              ],
+              [
+                "mouthRight",
+                0.018
+              ],
+              [
+                "tongueOut",
+                0.028
+              ],
+              [
+                "viseme_sil",
+                0.036
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eye_tearline_right": {
+            "before": 25,
+            "after": 21,
+            "dropped": [
+              [
+                "eyeLookUpLeft",
+                0.019
+              ],
+              [
+                "eyeSquintLeft",
+                0.044
+              ],
+              [
+                "tongueOut",
+                0.028
+              ],
+              [
+                "viseme_sil",
+                0.036
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyebrows": {
+            "before": 49,
+            "after": 39,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.019
+              ],
+              [
+                "mouthFrownLeft",
+                0.027
+              ],
+              [
+                "mouthFrownRight",
+                0.022
+              ],
+              [
+                "mouthShrugLower",
+                0.011
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.039
+              ],
+              [
+                "viseme_sil",
+                0.021
+              ],
+              [
+                "viseme_FF",
+                0.02
+              ],
+              [
+                "viseme_DD",
+                0.02
+              ],
+              [
+                "viseme_kk",
+                0.05
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyelashes": {
+            "before": 51,
+            "after": 42,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.023
+              ],
+              [
+                "mouthShrugLower",
+                0.012
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.017
+              ],
+              [
+                "mouthLowerDownRight",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.048
+              ],
+              [
+                "viseme_sil",
+                0.024
+              ],
+              [
+                "viseme_FF",
+                0.03
+              ],
+              [
+                "viseme_DD",
+                0.03
+              ],
+              [
+                "viseme_RR",
+                0.016
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_facial_hair": {
+            "before": 57,
+            "after": 50,
+            "dropped": [
+              [
+                "eyeBlinkLeft",
+                0.089
+              ],
+              [
+                "eyeLookDownLeft",
+                0.033
+              ],
+              [
+                "browDownLeft",
+                0.574
+              ],
+              [
+                "browDownRight",
+                0.572
+              ],
+              [
+                "browInnerUp",
+                0.117
+              ],
+              [
+                "browOuterUpLeft",
+                0.049
+              ],
+              [
+                "browOuterUpRight",
+                0.047
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyebrow",
+            "image_idx": 6,
+            "propagated_max_dim": 1024
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": false,
+          "reach_before_mm": 7.994
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": true,
+          "verts": 68200,
+          "flipped_aligned": 42,
+          "tangents_reorthonormalized": true,
+          "mat_rough_updated": 2
+        },
+        "hair_clamp_samplers_updated": 3
+      }
+    },
+    "lod2": {
+      "skin_albedo_max_dim": 1024,
+      "skin_albedo_mime": "image/jpeg",
+      "fiber_atlas_max_dim": 512,
+      "beard_taper": {
+        "cards_tapered": 7750,
+        "median_root_width_mm_before": 1.553,
+        "median_root_width_mm_after": 1.46,
+        "median_tip_width_mm_before": 1.118,
+        "median_tip_width_mm_after": 0.87
+      },
+      "brow_pinned_before_mm": 0.7734,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "rex_thorbo_ni_v2_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "rex_thorbo_ni_v2_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": [
+          {
+            "label": "oral:rex_thorbo_ni_v2_mouth",
+            "name": "mouth_albedo_calibrated",
+            "from_size": [
+              1024,
+              1024
+            ],
+            "to_max_dim": 512,
+            "saved_kb": -192.0
+          },
+          {
+            "label": "oral:rex_thorbo_ni_v2_mouth",
+            "name": "mouth_roughness_calibrated",
+            "from_size": [
+              1024,
+              1024
+            ],
+            "to_max_dim": 512,
+            "saved_kb": -89.0
+          },
+          {
+            "label": "oral:rex_thorbo_ni_v2_mouth",
+            "name": "Mouth_Height.1008",
+            "from_size": [
+              1024,
+              1024
+            ],
+            "to_max_dim": 512,
+            "saved_kb": -66.2
+          }
+        ]
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 2,
+        "oral_normal_repairs": [
+          {
+            "material": "rex_thorbo_ni_v2_mouth",
+            "image_idx": 9,
+            "converted_from_grayscale_height": true,
+            "rg_diff_before": 0.0,
+            "min_b_before": 0.0392,
+            "min_b_after": 0.8392
+          }
+        ],
+        "iris_sclera_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_iris",
+            "image_idx": 5,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 1024
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 1024
+        },
+        "facial_hair_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_facial_hair",
+            "image_idx": 8,
+            "propagated_max_dim": 512
+          }
+        ],
+        "facial_hair_color0_sanitize": {
+          "applied": true,
+          "glare_repaired_verts": 1691,
+          "shadow_lifted_verts": 17478,
+          "min_lum_floor": 0.055
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyelash",
+            "image_idx": 7,
+            "propagated_max_dim": 256
+          }
+        ],
+        "secondary_morph_pruning": {
+          "rex_thorbo_ni_v2_eye_tearline_left": {
+            "before": 27,
+            "after": 21,
+            "dropped": [
+              [
+                "eyeLookUpRight",
+                0.019
+              ],
+              [
+                "eyeSquintRight",
+                0.044
+              ],
+              [
+                "jawRight",
+                0.019
+              ],
+              [
+                "mouthRight",
+                0.016
+              ],
+              [
+                "tongueOut",
+                0.028
+              ],
+              [
+                "viseme_sil",
+                0.036
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eye_tearline_right": {
+            "before": 25,
+            "after": 21,
+            "dropped": [
+              [
+                "eyeLookUpLeft",
+                0.019
+              ],
+              [
+                "eyeSquintLeft",
+                0.044
+              ],
+              [
+                "tongueOut",
+                0.028
+              ],
+              [
+                "viseme_sil",
+                0.036
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyebrows": {
+            "before": 49,
+            "after": 39,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.019
+              ],
+              [
+                "mouthFrownLeft",
+                0.027
+              ],
+              [
+                "mouthFrownRight",
+                0.022
+              ],
+              [
+                "mouthShrugLower",
+                0.011
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.039
+              ],
+              [
+                "viseme_sil",
+                0.021
+              ],
+              [
+                "viseme_FF",
+                0.02
+              ],
+              [
+                "viseme_DD",
+                0.02
+              ],
+              [
+                "viseme_kk",
+                0.05
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyelashes": {
+            "before": 51,
+            "after": 42,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.023
+              ],
+              [
+                "mouthShrugLower",
+                0.012
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.016
+              ],
+              [
+                "mouthLowerDownRight",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.047
+              ],
+              [
+                "viseme_sil",
+                0.024
+              ],
+              [
+                "viseme_FF",
+                0.029
+              ],
+              [
+                "viseme_DD",
+                0.029
+              ],
+              [
+                "viseme_RR",
+                0.016
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_facial_hair": {
+            "before": 57,
+            "after": 50,
+            "dropped": [
+              [
+                "eyeBlinkLeft",
+                0.089
+              ],
+              [
+                "eyeLookDownLeft",
+                0.033
+              ],
+              [
+                "browDownLeft",
+                0.573
+              ],
+              [
+                "browDownRight",
+                0.572
+              ],
+              [
+                "browInnerUp",
+                0.115
+              ],
+              [
+                "browOuterUpLeft",
+                0.049
+              ],
+              [
+                "browOuterUpRight",
+                0.045
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyebrow",
+            "image_idx": 6,
+            "propagated_max_dim": 512
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": false,
+          "reach_before_mm": 7.979
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": true,
+          "verts": 31000,
+          "flipped_aligned": 24,
+          "tangents_reorthonormalized": true,
+          "mat_rough_updated": 2
+        },
+        "hair_clamp_samplers_updated": 3
+      }
+    },
+    "lod3": {
+      "skin_albedo_max_dim": 512,
+      "skin_albedo_mime": "image/jpeg",
+      "fiber_atlas_max_dim": 512,
+      "beard_taper": {
+        "cards_tapered": 3100,
+        "median_root_width_mm_before": 1.542,
+        "median_root_width_mm_after": 1.449,
+        "median_tip_width_mm_before": 1.11,
+        "median_tip_width_mm_after": 0.863
+      },
+      "brow_pinned_before_mm": 0.9435,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "rex_thorbo_ni_v2_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "rex_thorbo_ni_v2_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": []
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 3,
+        "oral_normal_repairs": [
+          {
+            "material": "rex_thorbo_ni_v2_mouth",
+            "image_idx": 9,
+            "converted_from_grayscale_height": true,
+            "rg_diff_before": 0.0,
+            "min_b_before": 0.0353,
+            "min_b_after": 0.8431
+          }
+        ],
+        "iris_sclera_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_iris",
+            "image_idx": 5,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 512
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 512
+        },
+        "facial_hair_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_facial_hair",
+            "image_idx": 8,
+            "propagated_max_dim": 512
+          }
+        ],
+        "facial_hair_color0_sanitize": {
+          "applied": true,
+          "glare_repaired_verts": 688,
+          "shadow_lifted_verts": 6914,
+          "min_lum_floor": 0.055
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyelash",
+            "image_idx": 7,
+            "propagated_max_dim": 256
+          }
+        ],
+        "secondary_morph_pruning": {
+          "rex_thorbo_ni_v2_eye_tearline_left": {
+            "before": 27,
+            "after": 21,
+            "dropped": [
+              [
+                "eyeLookUpRight",
+                0.019
+              ],
+              [
+                "eyeSquintRight",
+                0.044
+              ],
+              [
+                "jawRight",
+                0.017
+              ],
+              [
+                "mouthRight",
+                0.014
+              ],
+              [
+                "tongueOut",
+                0.023
+              ],
+              [
+                "viseme_sil",
+                0.026
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eye_tearline_right": {
+            "before": 25,
+            "after": 20,
+            "dropped": [
+              [
+                "eyeLookUpLeft",
+                0.019
+              ],
+              [
+                "eyeSquintLeft",
+                0.044
+              ],
+              [
+                "mouthPucker",
+                0.039
+              ],
+              [
+                "tongueOut",
+                0.024
+              ],
+              [
+                "viseme_sil",
+                0.029
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyebrows": {
+            "before": 49,
+            "after": 39,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.019
+              ],
+              [
+                "mouthFrownLeft",
+                0.026
+              ],
+              [
+                "mouthFrownRight",
+                0.021
+              ],
+              [
+                "mouthShrugLower",
+                0.01
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.038
+              ],
+              [
+                "viseme_sil",
+                0.021
+              ],
+              [
+                "viseme_FF",
+                0.02
+              ],
+              [
+                "viseme_DD",
+                0.02
+              ],
+              [
+                "viseme_kk",
+                0.049
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyelashes": {
+            "before": 51,
+            "after": 42,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.023
+              ],
+              [
+                "mouthShrugLower",
+                0.012
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.016
+              ],
+              [
+                "mouthLowerDownRight",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.047
+              ],
+              [
+                "viseme_sil",
+                0.024
+              ],
+              [
+                "viseme_FF",
+                0.029
+              ],
+              [
+                "viseme_DD",
+                0.029
+              ],
+              [
+                "viseme_RR",
+                0.016
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_facial_hair": {
+            "before": 57,
+            "after": 50,
+            "dropped": [
+              [
+                "eyeBlinkLeft",
+                0.084
+              ],
+              [
+                "eyeLookDownLeft",
+                0.03
+              ],
+              [
+                "browDownLeft",
+                0.573
+              ],
+              [
+                "browDownRight",
+                0.572
+              ],
+              [
+                "browInnerUp",
+                0.115
+              ],
+              [
+                "browOuterUpLeft",
+                0.049
+              ],
+              [
+                "browOuterUpRight",
+                0.041
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyebrow",
+            "image_idx": 6,
+            "propagated_max_dim": 512
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": false,
+          "reach_before_mm": 7.968
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": true,
+          "verts": 12400,
+          "flipped_aligned": 21,
+          "tangents_reorthonormalized": true,
+          "mat_rough_updated": 2
+        },
+        "hair_clamp_samplers_updated": 3
+      }
+    },
+    "lod4": {
+      "skin_albedo_max_dim": 512,
+      "skin_albedo_mime": "image/jpeg",
+      "fiber_atlas_max_dim": 512,
+      "beard_taper": {
+        "cards_tapered": 1550,
+        "median_root_width_mm_before": 1.55,
+        "median_root_width_mm_after": 1.457,
+        "median_tip_width_mm_before": 1.116,
+        "median_tip_width_mm_after": 0.868
+      },
+      "brow_pinned_before_mm": 1.0225,
+      "texture_vram_cleanup": {
+        "stripped_extension_textures": [
+          "rex_thorbo_ni_v2_skin.KHR_materials_clearcoat.clearcoatTexture",
+          "rex_thorbo_ni_v2_skin.KHR_materials_specular.specularTexture"
+        ],
+        "resized_images": []
+      },
+      "aaa_fidelity_upgrades": {
+        "lod_idx": 4,
+        "oral_normal_repairs": [
+          {
+            "material": "rex_thorbo_ni_v2_mouth",
+            "image_idx": 9,
+            "converted_from_grayscale_height": true,
+            "rg_diff_before": 0.0,
+            "min_b_before": 0.0353,
+            "min_b_after": 0.8431
+          }
+        ],
+        "iris_sclera_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_iris",
+            "image_idx": 5,
+            "propagated_max_dim": 512
+          }
+        ],
+        "skin_normal_deworm": {
+          "propagated_max_dim": 512
+        },
+        "skin_roughness_deworm": {
+          "propagated_max_dim": 512
+        },
+        "facial_hair_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_facial_hair",
+            "image_idx": 8,
+            "propagated_max_dim": 512
+          }
+        ],
+        "facial_hair_color0_sanitize": {
+          "applied": true,
+          "glare_repaired_verts": 260,
+          "shadow_lifted_verts": 3481,
+          "min_lum_floor": 0.055
+        },
+        "eyelash_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyelash",
+            "image_idx": 7,
+            "propagated_max_dim": 256
+          }
+        ],
+        "secondary_morph_pruning": {
+          "rex_thorbo_ni_v2_eye_tearline_left": {
+            "before": 27,
+            "after": 21,
+            "dropped": [
+              [
+                "eyeLookUpRight",
+                0.019
+              ],
+              [
+                "eyeSquintRight",
+                0.043
+              ],
+              [
+                "jawRight",
+                0.017
+              ],
+              [
+                "mouthRight",
+                0.014
+              ],
+              [
+                "tongueOut",
+                0.023
+              ],
+              [
+                "viseme_sil",
+                0.026
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eye_tearline_right": {
+            "before": 25,
+            "after": 20,
+            "dropped": [
+              [
+                "eyeLookUpLeft",
+                0.018
+              ],
+              [
+                "eyeSquintLeft",
+                0.042
+              ],
+              [
+                "mouthPucker",
+                0.039
+              ],
+              [
+                "tongueOut",
+                0.024
+              ],
+              [
+                "viseme_sil",
+                0.029
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyebrows": {
+            "before": 49,
+            "after": 39,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.019
+              ],
+              [
+                "mouthFrownLeft",
+                0.026
+              ],
+              [
+                "mouthFrownRight",
+                0.021
+              ],
+              [
+                "mouthShrugLower",
+                0.01
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.038
+              ],
+              [
+                "viseme_sil",
+                0.021
+              ],
+              [
+                "viseme_FF",
+                0.02
+              ],
+              [
+                "viseme_DD",
+                0.02
+              ],
+              [
+                "viseme_kk",
+                0.049
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_eyelashes": {
+            "before": 51,
+            "after": 42,
+            "dropped": [
+              [
+                "mouthFunnel",
+                0.023
+              ],
+              [
+                "mouthShrugLower",
+                0.012
+              ],
+              [
+                "mouthLowerDownLeft",
+                0.016
+              ],
+              [
+                "mouthLowerDownRight",
+                0.013
+              ],
+              [
+                "tongueOut",
+                0.047
+              ],
+              [
+                "viseme_sil",
+                0.024
+              ],
+              [
+                "viseme_FF",
+                0.029
+              ],
+              [
+                "viseme_DD",
+                0.029
+              ],
+              [
+                "viseme_RR",
+                0.016
+              ]
+            ]
+          },
+          "rex_thorbo_ni_v2_facial_hair": {
+            "before": 57,
+            "after": 50,
+            "dropped": [
+              [
+                "eyeBlinkLeft",
+                0.084
+              ],
+              [
+                "eyeLookDownLeft",
+                0.03
+              ],
+              [
+                "browDownLeft",
+                0.573
+              ],
+              [
+                "browDownRight",
+                0.571
+              ],
+              [
+                "browInnerUp",
+                0.115
+              ],
+              [
+                "browOuterUpLeft",
+                0.049
+              ],
+              [
+                "browOuterUpRight",
+                0.041
+              ]
+            ]
+          }
+        },
+        "eyebrow_atlas_upgrades": [
+          {
+            "material": "rex_thorbo_ni_v2_eyebrow",
+            "image_idx": 6,
+            "propagated_max_dim": 512
+          }
+        ],
+        "eyelash_tip_lift": {
+          "extended": false,
+          "reach_before_mm": 7.96
+        },
+        "eyelash_blink_rotation": {
+          "applied": true,
+          "updated_targets": [
+            "eyeBlinkLeft",
+            "eyeBlinkRight",
+            "eyeSquintLeft",
+            "eyeSquintRight"
+          ],
+          "blink_pitch_deg": -48.0
+        },
+        "conform_facial_hair_normals": {
+          "applied": true,
+          "verts": 6200,
+          "flipped_aligned": 21,
+          "tangents_reorthonormalized": true,
+          "mat_rough_updated": 2
+        },
+        "hair_clamp_samplers_updated": 3
+      }
+    }
+  },
+  "bc7_pack_stats": {
+    "lod0": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod0.glb.bc7pack",
+      "image_count": 14,
+      "bc7_mib": 62.834,
+      "rgba8_mips_mib": 251.333,
+      "saved_mib": 188.5
+    },
+    "lod1": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod1.glb.bc7pack",
+      "image_count": 14,
+      "bc7_mib": 26.834,
+      "rgba8_mips_mib": 107.333,
+      "saved_mib": 80.5
+    },
+    "lod2": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod2.glb.bc7pack",
+      "image_count": 10,
+      "bc7_mib": 5.625,
+      "rgba8_mips_mib": 22.5,
+      "saved_mib": 16.875
+    },
+    "lod3": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod3.glb.bc7pack",
+      "image_count": 10,
+      "bc7_mib": 2.625,
+      "rgba8_mips_mib": 10.5,
+      "saved_mib": 7.875
+    },
+    "lod4": {
+      "pack_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod4.glb.bc7pack",
+      "image_count": 10,
+      "bc7_mib": 2.625,
+      "rgba8_mips_mib": 10.5,
+      "saved_mib": 7.875
+    }
+  },
+  "lod_continuity": {
+    "rows": [
+      {
+        "lod": 0,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_a05_gums_lower",
+          "rex_thorbo_a05_gums_upper",
+          "rex_thorbo_a05_oral_cavity_mouth",
+          "rex_thorbo_a05_teeth_lower",
+          "rex_thorbo_a05_teeth_upper",
+          "rex_thorbo_a05_tongue"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 1,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 2,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 3,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": true,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": true
+      },
+      {
+        "lod": 4,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": true,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": true
+      }
+    ],
+    "facial_controls_retained": true,
+    "facial_fiber_continuity": true,
+    "oral_present": true
+  },
+  "monotonic_triangle_decline": true,
+  "lod0_morph_texture_mib": 146.752,
+  "passed_static_build_checks": true,
+  "elapsed_s": 99.22
+}

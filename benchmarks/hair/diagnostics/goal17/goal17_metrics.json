@@ -1,0 +1,222 @@
+{
+  "goal": "17",
+  "gate_pass": true,
+  "gate_checks": {
+    "deterministic_packaging_verified": true,
+    "lod_silhouette_parity_ge_0_93": true,
+    "lod_hue_stable_de00_le_2_0": true,
+    "batch_fault_isolation_and_resume_verified": true,
+    "crowd_scaling_profiled": true
+  },
+  "packages": {
+    "vela": {
+      "status": "READY",
+      "deterministic_binaries": true,
+      "offline_pack_elapsed_s": 3.06,
+      "canonical_load_ms": 5.1,
+      "total_package_mb": 122.319,
+      "cbhair_kb": 214.8,
+      "alembic_mb": 84.36,
+      "lods": {
+        "LOD0_hero": {
+          "n_strands": 64000,
+          "n_splats": 576000,
+          "size_mb": 26.367,
+          "optical_density_width_scale": 1.29,
+          "transfer_gzip_mb": 22.764
+        },
+        "LOD1_gameplay": {
+          "n_strands": 32000,
+          "n_splats": 256000,
+          "size_mb": 11.719,
+          "optical_density_width_scale": 1.678,
+          "transfer_gzip_mb": 10.135
+        },
+        "LOD2_medium": {
+          "n_strands": 12000,
+          "n_splats": 72000,
+          "size_mb": 3.296,
+          "optical_density_width_scale": 2.436,
+          "transfer_gzip_mb": 2.856
+        },
+        "LOD3_distant_cards": {
+          "n_cards": 360,
+          "n_tris": 11520,
+          "size_mb": 0.268
+        }
+      }
+    },
+    "thorbo": {
+      "status": "READY",
+      "deterministic_binaries": true,
+      "offline_pack_elapsed_s": 2.97,
+      "canonical_load_ms": 3.1,
+      "total_package_mb": 122.32,
+      "cbhair_kb": 215.48,
+      "alembic_mb": 84.36,
+      "lods": {
+        "LOD0_hero": {
+          "n_strands": 64000,
+          "n_splats": 576000,
+          "size_mb": 26.367,
+          "optical_density_width_scale": 1.29,
+          "transfer_gzip_mb": 22.605
+        },
+        "LOD1_gameplay": {
+          "n_strands": 32000,
+          "n_splats": 256000,
+          "size_mb": 11.719,
+          "optical_density_width_scale": 1.678,
+          "transfer_gzip_mb": 10.081
+        },
+        "LOD2_medium": {
+          "n_strands": 12000,
+          "n_splats": 72000,
+          "size_mb": 3.296,
+          "optical_density_width_scale": 2.436,
+          "transfer_gzip_mb": 2.849
+        },
+        "LOD3_distant_cards": {
+          "n_cards": 360,
+          "n_tris": 11520,
+          "size_mb": 0.267
+        }
+      }
+    }
+  },
+  "lod_transition_parity": {
+    "vela": {
+      "LOD0_hero": {
+        "sil_iou_vs_125k": 0.9607,
+        "mean_hue_de00_vs_125k": 0.24,
+        "pixel_med_de00_vs_125k": 0.54,
+        "render_ms": 49.85
+      },
+      "LOD1_gameplay": {
+        "sil_iou_vs_125k": 0.9345,
+        "mean_hue_de00_vs_125k": 0.45,
+        "pixel_med_de00_vs_125k": 0.54,
+        "render_ms": 34.01
+      },
+      "LOD2_medium": {
+        "sil_iou_vs_125k": 0.8664,
+        "mean_hue_de00_vs_125k": 1.09,
+        "pixel_med_de00_vs_125k": 0.7,
+        "render_ms": 26.06
+      }
+    },
+    "thorbo": {
+      "LOD0_hero": {
+        "sil_iou_vs_125k": 0.9796,
+        "mean_hue_de00_vs_125k": 1.29,
+        "pixel_med_de00_vs_125k": 3.27,
+        "render_ms": 33.66
+      },
+      "LOD1_gameplay": {
+        "sil_iou_vs_125k": 0.9532,
+        "mean_hue_de00_vs_125k": 1.31,
+        "pixel_med_de00_vs_125k": 5.19,
+        "render_ms": 27.93
+      },
+      "LOD2_medium": {
+        "sil_iou_vs_125k": 0.8826,
+        "mean_hue_de00_vs_125k": 1.73,
+        "pixel_med_de00_vs_125k": 7.46,
+        "render_ms": 24.99
+      }
+    }
+  },
+  "crowd_scaling": [
+    {
+      "n_characters": 1,
+      "lod_mix": {
+        "LOD0_hero": 1
+      },
+      "p50_ms": 19.75,
+      "p95_ms": 20.01,
+      "fps_p50": 50.6,
+      "peak_vram_mb": 1109.5
+    },
+    {
+      "n_characters": 4,
+      "lod_mix": {
+        "LOD1_gameplay": 1,
+        "LOD2_medium": 3
+      },
+      "p50_ms": 22.89,
+      "p95_ms": 23.24,
+      "fps_p50": 43.7,
+      "peak_vram_mb": 568.9
+    },
+    {
+      "n_characters": 8,
+      "lod_mix": {
+        "LOD1_gameplay": 1,
+        "LOD2_medium": 3,
+        "LOD3_distant": 4
+      },
+      "p50_ms": 32.03,
+      "p95_ms": 32.49,
+      "fps_p50": 31.2,
+      "peak_vram_mb": 568.9
+    },
+    {
+      "n_characters": 16,
+      "lod_mix": {
+        "LOD1_gameplay": 1,
+        "LOD2_medium": 3,
+        "LOD3_distant": 12
+      },
+      "p50_ms": 50.35,
+      "p95_ms": 50.83,
+      "fps_p50": 19.9,
+      "peak_vram_mb": 568.9
+    }
+  ],
+  "hysteresis_zoom_trace": [
+    [
+      260,
+      "LOD1_gameplay"
+    ],
+    [
+      440,
+      "LOD1_gameplay"
+    ],
+    [
+      480,
+      "LOD0_hero"
+    ],
+    [
+      400,
+      "LOD0_hero"
+    ],
+    [
+      350,
+      "LOD1_gameplay"
+    ],
+    [
+      180,
+      "LOD2_medium"
+    ],
+    [
+      75,
+      "LOD3_distant_cards"
+    ],
+    [
+      100,
+      "LOD3_distant_cards"
+    ],
+    [
+      120,
+      "LOD2_medium"
+    ]
+  ],
+  "batch_summary": {
+    "READY": 2,
+    "REJECTED_MALFORMED_INPUT": 1,
+    "LOW_CONFIDENCE_UNSUPPORTED": 1,
+    "FAILED_OOM": 1,
+    "FAILED_TIMEOUT": 1
+  },
+  "elapsed_s": 17.2
+}

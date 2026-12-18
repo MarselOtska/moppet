@@ -1,0 +1,878 @@
+{
+  "schema": "moppet.v4.runtime_cb08/2",
+  "label": "forma_workflow",
+  "url": "http://127.0.0.1:8793/p/nfgames.moppet/web/studio.html?dl-debug=1&asset=C%3A%5CUsers%5CPublic%5CDocuments%5CGithub%5Cmodel-workflow%5Cmoppet%5Cquality%5Caaa2027%5Cgolden-assets%5Crex_thorbo_ni_v2%5Cruntime%5Chero_lod0.glb",
+  "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+  "pageErrors": [],
+  "consoleErrors": [],
+  "worst_max_abs_weight_delta": 0.95,
+  "worst_image_max_abs_diff": 0.713726,
+  "pair_1_gaze_down_15_and_neutral": {
+    "orderA_desc": "setGaze(0, -15) -> applyMorphAndRigExpression(\"neutral\")",
+    "orderB_desc": "applyMorphAndRigExpression(\"neutral\") -> setGaze(0, -15)",
+    "orderA_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "neutral",
+      "gazeH": 0,
+      "gazeV": -15,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderB_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "neutral",
+      "gazeH": 0,
+      "gazeV": -15,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderA_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          0.008307139198566764,
+          -0.6087151269664343,
+          -0.7933197764588301,
+          -0.006370555367855055
+        ],
+        "worldQuat": [
+          -0.00830782908722922,
+          0.6087280014490786,
+          0.7933098771580186,
+          0.00637487475783448
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          -0.008308304462841266,
+          -0.6087151404509769,
+          -0.7933196832436663,
+          0.006379349236324023
+        ],
+        "worldQuat": [
+          0.008307821643273362,
+          0.608728002651232,
+          0.7933098772359751,
+          -0.006374760027192781
+        ]
+      }
+    },
+    "orderB_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          0.008307139198566764,
+          -0.6087151269664343,
+          -0.7933197764588301,
+          -0.006370555367855055
+        ],
+        "worldQuat": [
+          -0.00830782908722922,
+          0.6087280014490786,
+          0.7933098771580186,
+          0.00637487475783448
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          -0.008308304462841266,
+          -0.6087151404509769,
+          -0.7933196832436663,
+          0.006379349236324023
+        ],
+        "worldQuat": [
+          0.008307821643273362,
+          0.608728002651232,
+          0.7933098772359751,
+          -0.006374760027192781
+        ]
+      }
+    },
+    "channel_and_quat_diff": {
+      "totalMorphChannels": 426,
+      "totalQuatComponents": 48,
+      "maxAbsMorphDelta": 0.681818,
+      "maxAbsQuatDelta": 0,
+      "maxAbsCombinedDelta": 0.681818,
+      "differingMorphCount": 13,
+      "topMorphDiffs": [
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookDownRight",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookDownRight",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookDownRight",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "eyeLookDownRight",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "eyeLookDownRight",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_facial_hair",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "eyeLookDownRight",
+          "orderA": 0,
+          "orderB": 0.681818,
+          "absDelta": 0.681818
+        }
+      ],
+      "boneDiffs": []
+    },
+    "image_diff": {
+      "max_abs_diff": 0.678431,
+      "mean_abs_diff": 0.012669,
+      "changed_px_frac_gt_002": 0.076157
+    },
+    "pngs": [
+      "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\cb08\\orderA_gaze_then_neutral.png",
+      "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\cb08\\orderB_neutral_then_gaze.png",
+      "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\cb08\\diff_orderA_vs_orderB.png"
+    ]
+  },
+  "pair_2_gaze_right_25_and_smile": {
+    "orderA_desc": "setGaze(25, 0) -> applyMorphAndRigExpression(\"smile\")",
+    "orderB_desc": "applyMorphAndRigExpression(\"smile\") -> setGaze(25, 0)",
+    "orderA_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "smile",
+      "gazeH": 25,
+      "gazeV": 0,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderB_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "smile",
+      "gazeH": 25,
+      "gazeV": 0,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderA_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          -0.14580600991081305,
+          -0.6918990821404486,
+          -0.691920659287136,
+          0.14581507094452598
+        ],
+        "worldQuat": [
+          0.14580838342600752,
+          0.6919103104851485,
+          0.6919103824203556,
+          -0.1458083020035502
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          -0.16026407490546432,
+          -0.6886938078537876,
+          -0.6887151879141711,
+          0.16027358269753597
+        ],
+        "worldQuat": [
+          0.16026668357519921,
+          0.6887049845509804,
+          0.6887050546911457,
+          -0.16026659902177273
+        ]
+      }
+    },
+    "orderB_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          -0.14580600991081305,
+          -0.6918990821404486,
+          -0.691920659287136,
+          0.14581507094452598
+        ],
+        "worldQuat": [
+          0.14580838342600752,
+          0.6919103104851485,
+          0.6919103824203556,
+          -0.1458083020035502
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          -0.16026407490546432,
+          -0.6886938078537876,
+          -0.6887151879141711,
+          0.16027358269753597
+        ],
+        "worldQuat": [
+          0.16026668357519921,
+          0.6887049845509804,
+          0.6887050546911457,
+          -0.16026659902177273
+        ]
+      }
+    },
+    "channel_and_quat_diff": {
+      "totalMorphChannels": 426,
+      "totalQuatComponents": 48,
+      "maxAbsMorphDelta": 0.580357,
+      "maxAbsQuatDelta": 0,
+      "maxAbsCombinedDelta": 0.580357,
+      "differingMorphCount": 12,
+      "topMorphDiffs": [
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookInRight",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookInRight",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookInRight",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "eyeLookInRight",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "eyeLookInRight",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "eyeLookInRight",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0,
+          "orderB": 0.580357,
+          "absDelta": 0.580357
+        }
+      ],
+      "boneDiffs": []
+    },
+    "image_diff": {
+      "max_abs_diff": 0.713726,
+      "mean_abs_diff": 0.010162,
+      "changed_px_frac_gt_002": 0.064996
+    },
+    "pngs": [
+      "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\cb08\\orderC_gaze25_then_smile.png",
+      "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\cb08\\orderD_smile_then_gaze25.png",
+      "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\cb08\\diff_orderC_vs_orderD.png"
+    ]
+  },
+  "pair_3_viseme_O_and_smile": {
+    "orderA_desc": "applyMorphAndRigExpression(\"viseme_O\") -> applyMorphAndRigExpression(\"smile\")",
+    "orderB_desc": "applyMorphAndRigExpression(\"smile\") -> applyMorphAndRigExpression(\"viseme_O\")",
+    "orderA_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "smile",
+      "gazeH": 0,
+      "gazeV": 0,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderB_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "viseme_O",
+      "gazeH": 0,
+      "gazeV": 0,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderA_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          1.1240413044788511e-8,
+          -0.7070952653884888,
+          -0.7071182727813721,
+          0.0000044365851863403805
+        ],
+        "worldQuat": [
+          -1.1170233562730734e-8,
+          0.7071067382383758,
+          0.7071068241347112,
+          5.63918853083792e-8
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          1.1238483921260922e-8,
+          -0.7070952653884888,
+          -0.7071182727813721,
+          0.0000044365851863403805
+        ],
+        "worldQuat": [
+          -1.1168304439205061e-8,
+          0.7071067382383758,
+          0.7071068241347112,
+          5.639188533991183e-8
+        ]
+      }
+    },
+    "orderB_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          1.1240413044788511e-8,
+          -0.7070952653884888,
+          -0.7071182727813721,
+          0.0000044365851863403805
+        ],
+        "worldQuat": [
+          -1.1170233562730734e-8,
+          0.7071067382383758,
+          0.7071068241347112,
+          5.63918853083792e-8
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          1.1238483921260922e-8,
+          -0.7070952653884888,
+          -0.7071182727813721,
+          0.0000044365851863403805
+        ],
+        "worldQuat": [
+          -1.1168304439205061e-8,
+          0.7071067382383758,
+          0.7071068241347112,
+          5.639188533991183e-8
+        ]
+      }
+    },
+    "channel_and_quat_diff": {
+      "totalMorphChannels": 426,
+      "totalQuatComponents": 48,
+      "maxAbsMorphDelta": 0.95,
+      "maxAbsQuatDelta": 0,
+      "maxAbsCombinedDelta": 0.95,
+      "differingMorphCount": 98,
+      "topMorphDiffs": [
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "viseme_O",
+          "orderA": 0,
+          "orderB": 0.95,
+          "absDelta": 0.95
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "viseme_O",
+          "orderA": 0,
+          "orderB": 0.95,
+          "absDelta": 0.95
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "viseme_O",
+          "orderA": 0,
+          "orderB": 0.95,
+          "absDelta": 0.95
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "viseme_O",
+          "orderA": 0,
+          "orderB": 0.95,
+          "absDelta": 0.95
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "viseme_O",
+          "orderA": 0,
+          "orderB": 0.95,
+          "absDelta": 0.95
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_facial_hair",
+          "channel": "viseme_O",
+          "orderA": 0,
+          "orderB": 0.95,
+          "absDelta": 0.95
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "viseme_O",
+          "orderA": 0,
+          "orderB": 0.95,
+          "absDelta": 0.95
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "mouthSmileLeft",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "mouthSmileRight",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "mouthSmileLeft",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "mouthSmileRight",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "mouthSmileLeft",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "mouthSmileRight",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "mouthSmileLeft",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "mouthSmileRight",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "mouthSmileLeft",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "mouthSmileRight",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_facial_hair",
+          "channel": "mouthSmileLeft",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_facial_hair",
+          "channel": "mouthSmileRight",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "mouthSmileLeft",
+          "orderA": 0.9,
+          "orderB": 0,
+          "absDelta": 0.9
+        }
+      ],
+      "boneDiffs": []
+    },
+    "image_diff": null,
+    "pngs": []
+  },
+  "pair_4_blink_and_gaze_15_down12": {
+    "orderA_desc": "applyMorphAndRigExpression(\"blink\") -> setGaze(15, -12)",
+    "orderB_desc": "setGaze(15, -12) -> applyMorphAndRigExpression(\"blink\")",
+    "orderA_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "blink",
+      "gazeH": 15,
+      "gazeV": -12,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderB_ui": {
+      "asset": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v2\\runtime\\hero_lod0.glb",
+      "activeLight": "neutral_diffuse",
+      "activeExpr": "blink",
+      "gazeH": 15,
+      "gazeV": -12,
+      "neckYaw": 0,
+      "pupilScale": 0.36,
+      "skinSSS": 0.36,
+      "roadmapMeta": "NOT_CERTIFIED · Active: R09.1 · Visual Pass: 0/12 (G14/G15 BLOCKED)"
+    },
+    "orderA_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          -0.09336309771525536,
+          -0.6247499396799508,
+          -0.7715269736625632,
+          0.07561044783497568
+        ],
+        "worldQuat": [
+          0.0933638599839322,
+          0.6247623988479536,
+          0.7715173975122103,
+          -0.07560449533566097
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          -0.1094998494107287,
+          -0.6230296219951847,
+          -0.7694023813910403,
+          0.088678152107328
+        ],
+        "worldQuat": [
+          0.10950082521502645,
+          0.6230420370072689,
+          0.7693929258579494,
+          -0.0886719497349186
+        ]
+      }
+    },
+    "orderB_eye_bones": {
+      "eye_l": {
+        "localQuat": [
+          -0.09336309771525536,
+          -0.6247499396799508,
+          -0.7715269736625632,
+          0.07561044783497568
+        ],
+        "worldQuat": [
+          0.0933638599839322,
+          0.6247623988479536,
+          0.7715173975122103,
+          -0.07560449533566097
+        ]
+      },
+      "eye_r": {
+        "localQuat": [
+          -0.1094998494107287,
+          -0.6230296219951847,
+          -0.7694023813910403,
+          0.088678152107328
+        ],
+        "worldQuat": [
+          0.10950082521502645,
+          0.6230420370072689,
+          0.7693929258579494,
+          -0.0886719497349186
+        ]
+      }
+    },
+    "channel_and_quat_diff": {
+      "totalMorphChannels": 426,
+      "totalQuatComponents": 48,
+      "maxAbsMorphDelta": 0.545455,
+      "maxAbsQuatDelta": 0,
+      "maxAbsCombinedDelta": 0.545455,
+      "differingMorphCount": 25,
+      "topMorphDiffs": [
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookDownRight",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookDownRight",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookDownRight",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "eyeLookDownRight",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyelashes",
+          "channel": "eyeLookDownRight",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_facial_hair",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "eyeLookDownLeft",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_mouth",
+          "channel": "eyeLookDownRight",
+          "orderA": 0.545455,
+          "orderB": 0,
+          "absDelta": 0.545455
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookInRight",
+          "orderA": 0.348214,
+          "orderB": 0,
+          "absDelta": 0.348214
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_body",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0.348214,
+          "orderB": 0,
+          "absDelta": 0.348214
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookInRight",
+          "orderA": 0.348214,
+          "orderB": 0,
+          "absDelta": 0.348214
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0.348214,
+          "orderB": 0,
+          "absDelta": 0.348214
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookInRight",
+          "orderA": 0.348214,
+          "orderB": 0,
+          "absDelta": 0.348214
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+          "channel": "eyeLookOutLeft",
+          "orderA": 0.348214,
+          "orderB": 0,
+          "absDelta": 0.348214
+        },
+        {
+          "mesh": "rex_thorbo_ni_v2_eyebrows",
+          "channel": "eyeLookInRight",
+          "orderA": 0.348214,
+          "orderB": 0,
+          "absDelta": 0.348214
+        }
+      ],
+      "boneDiffs": []
+    },
+    "image_diff": null,
+    "pngs": []
+  },
+  "n_channels": 474
+}

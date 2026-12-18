@@ -1,0 +1,292 @@
+{
+  "goal": "21",
+  "characters": {
+    "vela": {
+      "hairstyle_def_meta": {
+        "schema_version": "1.0.0",
+        "archetype": "draped",
+        "has_part": true,
+        "part_type": "left_side",
+        "part_x_norm": 0.3343,
+        "part_confidence": 0.643,
+        "part_hypotheses": [
+          {
+            "name": "left_side_part",
+            "part_x_m": 0.026,
+            "raw_score": 1.1021,
+            "confidence": 0.643
+          },
+          {
+            "name": "center_part",
+            "part_x_m": 0.012,
+            "raw_score": 0.9383,
+            "confidence": 0.3339
+          },
+          {
+            "name": "right_side_part",
+            "part_x_m": -0.014,
+            "raw_score": 0.2274,
+            "confidence": 0.0194
+          },
+          {
+            "name": "swept_no_part",
+            "part_x_m": -0.0,
+            "raw_score": -0.1932,
+            "confidence": 0.0036
+          }
+        ],
+        "whorl_uv": [
+          0.5306,
+          0.58
+        ],
+        "whorl_spin": 1.0,
+        "hairline_feather_m": 0.018,
+        "ear_drape_left": 0.546,
+        "ear_drape_right": 0.202,
+        "hem_bevel_inward_m": 0.016,
+        "hem_stagger_m": 0.018,
+        "crown_arch_z_band_m": [
+          1.6017,
+          1.7828
+        ],
+        "multiview_consistency": {
+          "contradiction_score": 0.21,
+          "front_width_over_head": 1.333,
+          "back_width_over_head": 1.096,
+          "front_vs_back_width_ratio": 1.2162,
+          "contradiction_detected": true,
+          "view_weights": {
+            "03-01-front-head": 0.9496,
+            "03-02-45-degree-head": 0.8491,
+            "03-03-profile-head": 0.9091,
+            "03-05-back-head": 1.0137
+          },
+          "per_view": [
+            {
+              "name": "03-01-front-head",
+              "yaw_deg": 1.2,
+              "hair_width_over_head": 1.3502,
+              "volume_proj_iou": 0.4155,
+              "unexplained_mask_frac": 0.221,
+              "consistency_weight": 0.9496
+            },
+            {
+              "name": "03-02-45-degree-head",
+              "yaw_deg": -28.4,
+              "hair_width_over_head": 1.3158,
+              "volume_proj_iou": 0.3283,
+              "unexplained_mask_frac": 0.3962,
+              "consistency_weight": 0.8491
+            },
+            {
+              "name": "03-03-profile-head",
+              "yaw_deg": -68.9,
+              "hair_width_over_head": 1.259,
+              "volume_proj_iou": 0.5676,
+              "unexplained_mask_frac": 0.1896,
+              "consistency_weight": 0.9091
+            },
+            {
+              "name": "03-05-back-head",
+              "yaw_deg": 176.8,
+              "hair_width_over_head": 1.096,
+              "volume_proj_iou": 0.7348,
+              "unexplained_mask_frac": 0.1057,
+              "consistency_weight": 1.0137
+            }
+          ],
+          "plausible_hypotheses": [
+            {
+              "name": "coherent_consensus",
+              "description": "Confidence-weighted 3D multi-view consensus balancing all calibrated views",
+              "front_weight_scale": 1.0,
+              "back_weight_scale": 1.0
+            },
+            {
+              "name": "front_identity_prior",
+              "description": "Prioritizes frontal silhouette proportions when front/back references disagree",
+              "front_weight_scale": 1.35,
+              "back_weight_scale": 0.72
+            }
+          ]
+        },
+        "anatomical_zones": [
+          "hairline_front",
+          "crown",
+          "left_temple",
+          "right_temple",
+          "side_panels",
+          "occiput_nape"
+        ]
+      },
+      "flow_stats": {
+        "part_side_mean_cos": -0.6786,
+        "part_sides_diverge": true,
+        "mean_rooted_alignment_cos": 0.2927
+      },
+      "guides_baseline_v42": {
+        "crown_peak_p98_mm": 21.56,
+        "crown_peak_max_mm": 36.76,
+        "cross_part_bridging_guides": 8,
+        "sharp_guide_kinks": 784
+      },
+      "guides_v5_semantic": {
+        "crown_peak_p98_mm": 20.92,
+        "crown_peak_max_mm": 41.56,
+        "cross_part_bridging_guides": 1,
+        "sharp_guide_kinks": 752
+      },
+      "sculpt_best_train_iou": 0.8858,
+      "sculpt_per_view_iou": {
+        "03-01-front-head": 0.9088,
+        "03-02-45-degree-head": 0.8588,
+        "03-03-profile-head": 0.9673,
+        "03-05-back-head": 0.8084
+      }
+    },
+    "thorbo": {
+      "hairstyle_def_meta": {
+        "schema_version": "1.0.0",
+        "archetype": "spiky_short",
+        "has_part": false,
+        "part_type": "none",
+        "part_x_norm": -0.0053,
+        "part_confidence": 0.7491,
+        "part_hypotheses": [
+          {
+            "name": "swept_no_part",
+            "part_x_m": -0.0004,
+            "raw_score": 0.95,
+            "confidence": 0.7491
+          },
+          {
+            "name": "left_side_part",
+            "part_x_m": 0.0296,
+            "raw_score": 0.538,
+            "confidence": 0.1442
+          },
+          {
+            "name": "center_part",
+            "part_x_m": 0.0116,
+            "raw_score": 0.3552,
+            "confidence": 0.0694
+          },
+          {
+            "name": "right_side_part",
+            "part_x_m": -0.0224,
+            "raw_score": 0.2004,
+            "confidence": 0.0374
+          }
+        ],
+        "whorl_uv": [
+          0.5,
+          0.58
+        ],
+        "whorl_spin": -1.0,
+        "hairline_feather_m": 0.012,
+        "ear_drape_left": 0.0,
+        "ear_drape_right": 0.0,
+        "hem_bevel_inward_m": 0.004,
+        "hem_stagger_m": 0.012,
+        "crown_arch_z_band_m": [
+          1.6021,
+          1.7824
+        ],
+        "multiview_consistency": {
+          "contradiction_score": 0.0427,
+          "front_width_over_head": 0.954,
+          "back_width_over_head": 0.9477,
+          "front_vs_back_width_ratio": 1.0066,
+          "contradiction_detected": false,
+          "view_weights": {
+            "03-01-head-front": 0.8483,
+            "03-02-head-45-degree": 0.85,
+            "03-03-head-profile": 0.9151,
+            "03-05-head-back": 1.0259
+          },
+          "per_view": [
+            {
+              "name": "03-01-head-front",
+              "yaw_deg": -0.7,
+              "hair_width_over_head": 0.9467,
+              "volume_proj_iou": 0.3698,
+              "unexplained_mask_frac": 0.109,
+              "consistency_weight": 0.8483
+            },
+            {
+              "name": "03-02-head-45-degree",
+              "yaw_deg": -23.4,
+              "hair_width_over_head": 0.9613,
+              "volume_proj_iou": 0.3682,
+              "unexplained_mask_frac": 0.102,
+              "consistency_weight": 0.85
+            },
+            {
+              "name": "03-03-head-profile",
+              "yaw_deg": 53.8,
+              "hair_width_over_head": 1.0095,
+              "volume_proj_iou": 0.4773,
+              "unexplained_mask_frac": 0.0563,
+              "consistency_weight": 0.9151
+            },
+            {
+              "name": "03-05-head-back",
+              "yaw_deg": 179.3,
+              "hair_width_over_head": 0.9477,
+              "volume_proj_iou": 0.7421,
+              "unexplained_mask_frac": 0.08,
+              "consistency_weight": 1.0259
+            }
+          ],
+          "plausible_hypotheses": [
+            {
+              "name": "coherent_consensus",
+              "description": "Confidence-weighted 3D multi-view consensus balancing all calibrated views",
+              "front_weight_scale": 1.0,
+              "back_weight_scale": 1.0
+            },
+            {
+              "name": "front_identity_prior",
+              "description": "Prioritizes frontal silhouette proportions when front/back references disagree",
+              "front_weight_scale": 1.05,
+              "back_weight_scale": 0.95
+            }
+          ]
+        },
+        "anatomical_zones": [
+          "hairline_front",
+          "crown",
+          "left_temple",
+          "right_temple",
+          "side_panels",
+          "occiput_nape"
+        ]
+      },
+      "flow_stats": {
+        "part_side_mean_cos": 0.0,
+        "part_sides_diverge": true,
+        "mean_rooted_alignment_cos": 0.9981
+      },
+      "guides_baseline_v42": {
+        "crown_peak_p98_mm": 0.0,
+        "crown_peak_max_mm": 19.47,
+        "cross_part_bridging_guides": 0,
+        "sharp_guide_kinks": 1498
+      },
+      "guides_v5_semantic": {
+        "crown_peak_p98_mm": 3.14,
+        "crown_peak_max_mm": 18.0,
+        "cross_part_bridging_guides": 0,
+        "sharp_guide_kinks": 2678
+      },
+      "sculpt_best_train_iou": 0.937,
+      "sculpt_per_view_iou": {
+        "03-01-head-front": 0.9124,
+        "03-02-head-45-degree": 0.9234,
+        "03-03-head-profile": 0.9443,
+        "03-05-head-back": 0.9678
+      }
+    }
+  },
+  "elapsed_s": 102.0
+}

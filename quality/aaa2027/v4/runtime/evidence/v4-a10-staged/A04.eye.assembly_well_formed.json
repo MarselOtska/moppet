@@ -1,0 +1,52 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A04.eye.assembly_well_formed",
+ "role": "implementation",
+ "subject": {
+  "asset": "a09_staged_d00",
+  "path": "quality/aaa2027/v4/runtime/candidates/a09_staged_d00/hero_lod0.glb",
+  "sha256": "b4590b0c08bdd220b98210bf535b6cdf4a65187a378b22e1e0cdb8c763b48d87"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a10_optics_and_parity.mjs",
+  "version": "1",
+  "source_sha256": "8b036865ec5237965bedb142a7bff2d311a430a9fb71936b4a92c15a68b45bc6"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": true,
+  "unit": "bool",
+  "denominator": "both eyes: parts present, pupil axis, pupil rim circularity, iris enclosed by the corneal shell, corneal protrusion, outward winding, left/right pupil ratio (geom_metrics.EYE_TOLERANCES)",
+  "frame": "project frame, rest pose",
+  "sample_domain": "runtime LOD0 eye meshes and iris baseColor texture",
+  "n": 2
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/a10/a10_optics_and_parity_report.json",
+   "sha256": "03cc86184c3fe0c1f571d7fc985dd6796eea9e229fdbc566de1952fa0c080cc2"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a10/captures/cycles_front_neutral_diffuse.png",
+   "sha256": "4d7f0f9708da9bc3c97ab90b48084b05dff2df0eb99f1d10455d9e9488a2ffb4"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a10/captures/webgpu_front_neutral_diffuse.png",
+   "sha256": "11220ec167a38981ed6431e63bb153b0c1240e2288ee454f6d6a051820c20cd5"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a10/captures/webgpu_front_backlight.png",
+   "sha256": "406f3f3ceb3778273e5a653111cddf4466a61011b19310252569c7e0c4eb7de0"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a10/captures/webgpu_closeup_eye_left.png",
+   "sha256": "36fb7aea19a7d6bc23a91a2e5b5e8fa12018d4b9f22d0a10dbda757c35434fb6"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a10/captures/webgpu_closeup_eye_oblique.png",
+   "sha256": "13ecf7879a051cb7b58aa81cfcf443269dbaf31b630dd9bcc6a43d5b10611cd8"
+  }
+ ],
+ "notes": "left pupil_axis=0.338 deg, right=0.365 deg, cornea_protrusion=1.144 mm; Snell IOR 1.376 enabled",
+ "created_at": "2026-12-12T23:05:00+00:00"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "pair_id": "Pair_01",
+    "character": "vela",
+    "view": "03-01-front-head",
+    "Model_A": "candidate_goal10_12",
+    "Model_B": "baseline_goal00"
+  },
+  {
+    "pair_id": "Pair_02",
+    "character": "vela",
+    "view": "03-04-3-quartes-back-head",
+    "Model_A": "candidate_goal10_12",
+    "Model_B": "baseline_goal00"
+  },
+  {
+    "pair_id": "Pair_03",
+    "character": "thorbo",
+    "view": "03-01-head-front",
+    "Model_A": "baseline_goal00",
+    "Model_B": "candidate_goal10_12"
+  },
+  {
+    "pair_id": "Pair_04",
+    "character": "thorbo",
+    "view": "03-04-head-3quarter-back",
+    "Model_A": "baseline_goal00",
+    "Model_B": "candidate_goal10_12"
+  }
+]

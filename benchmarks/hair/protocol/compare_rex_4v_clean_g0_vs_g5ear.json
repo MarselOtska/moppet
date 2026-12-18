@@ -1,0 +1,153 @@
+{
+ "case": "rex_4v",
+ "baseline": [
+  "clean-g0-r1"
+ ],
+ "candidate": [
+  "clean-g5ear-r1"
+ ],
+ "noise": 0.004737957489407196,
+ "fit_views": [
+  "03-01-head-front",
+  "03-02-head-45-degree",
+  "03-03-head-profile",
+  "03-05-head-back"
+ ],
+ "views": [
+  {
+   "view": "03-01-head-front",
+   "seen": true,
+   "hair_iou": {
+    "baseline": 0.8374695190495132,
+    "candidate": 0.8327454792587877,
+    "delta": -0.004724039790725443
+   },
+   "skin_false_hair": {
+    "baseline": 0.008524849028017839,
+    "candidate": 0.009421078462753132,
+    "delta": 0.000896229434735293
+   },
+   "hair_outside_target": {
+    "baseline": 0.12416350153734852,
+    "candidate": 0.1289167251588287,
+    "delta": 0.004753223621480188
+   }
+  },
+  {
+   "view": "03-02-head-45-degree",
+   "seen": true,
+   "hair_iou": {
+    "baseline": 0.8380190646923965,
+    "candidate": 0.8345039583726881,
+    "delta": -0.0035151063197084165
+   },
+   "skin_false_hair": {
+    "baseline": 0.010820015442055275,
+    "candidate": 0.011169048198250606,
+    "delta": 0.00034903275619533117
+   },
+   "hair_outside_target": {
+    "baseline": 0.1416212016879425,
+    "candidate": 0.14496859219115654,
+    "delta": 0.0033473905032140316
+   }
+  },
+  {
+   "view": "03-03-head-profile",
+   "seen": true,
+   "hair_iou": {
+    "baseline": 0.8616069486536259,
+    "candidate": 0.8614172312523626,
+    "delta": -0.00018971740126327852
+   },
+   "skin_false_hair": {
+    "baseline": 0.01825192518036482,
+    "candidate": 0.019577730883539018,
+    "delta": 0.0013258057031741988
+   },
+   "hair_outside_target": {
+    "baseline": 0.12527786365175403,
+    "candidate": 0.12324834637979254,
+    "delta": -0.0020295172719614896
+   }
+  },
+  {
+   "view": "03-04-head-3quarter-back",
+   "seen": false,
+   "hair_iou": {
+    "baseline": 0.7613022655480453,
+    "candidate": 0.7611022778481604,
+    "delta": -0.00019998769988482934
+   },
+   "skin_false_hair": {
+    "baseline": 0.13187392852433075,
+    "candidate": 0.13313615041163504,
+    "delta": 0.0012622218873042934
+   },
+   "hair_outside_target": {
+    "baseline": 0.21840864114657343,
+    "candidate": 0.2176307095285542,
+    "delta": -0.0007779316180192286
+   }
+  },
+  {
+   "view": "03-05-head-back",
+   "seen": true,
+   "hair_iou": {
+    "baseline": 0.9087411227768568,
+    "candidate": 0.9105024424284718,
+    "delta": 0.0017613196516149676
+   },
+   "skin_false_hair": {
+    "baseline": 0.05790052212146194,
+    "candidate": 0.05737840065952185,
+    "delta": -0.0005221214619400907
+   },
+   "hair_outside_target": {
+    "baseline": 0.08666049573177002,
+    "candidate": 0.0841118601026107,
+    "delta": -0.0025486356291593293
+   }
+  }
+ ],
+ "hair_iou": {
+  "improved_views": [],
+  "regressed_views": [],
+  "within_noise_views": [
+   "03-01-head-front",
+   "03-02-head-45-degree",
+   "03-03-head-profile",
+   "03-04-head-3quarter-back",
+   "03-05-head-back"
+  ],
+  "seen_mean_delta": -0.0016668859650205425,
+  "unseen_mean_delta": -0.00019998769988482934
+ },
+ "skin_false_hair": {
+  "improved_views": [],
+  "regressed_views": [],
+  "within_noise_views": [
+   "03-01-head-front",
+   "03-02-head-45-degree",
+   "03-03-head-profile",
+   "03-04-head-3quarter-back",
+   "03-05-head-back"
+  ],
+  "seen_mean_delta": 0.0005122366080411831,
+  "unseen_mean_delta": 0.0012622218873042934
+ },
+ "hair_outside_target": {
+  "improved_views": [],
+  "regressed_views": [
+   "03-01-head-front"
+  ],
+  "within_noise_views": [
+   "03-02-head-45-degree",
+   "03-03-head-profile",
+   "03-04-head-3quarter-back",
+   "03-05-head-back"
+  ],
+  "seen_mean_delta": 0.0008806153058933501,
+  "unseen_mean_delta": -0.0007779316180192286
+ }
+}

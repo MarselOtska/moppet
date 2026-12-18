@@ -1,0 +1,164 @@
+{
+  "goal": "34",
+  "subgates_completed": [
+    "goal34_causal_audit",
+    "goal51_calibration",
+    "goal59_rubric_design"
+  ],
+  "review_status": "SELF_CHECKED",
+  "control_origin": "ORIGINAL_CLEANROOM_CONTROL (independent third-party artist groom = BLOCKED_DATA)",
+  "s1_cbhair_v3_roundtrip": {
+    "bob_ctrl": {
+      "cbhair_kb": 218.26,
+      "max_coord_err_mm": 0.0,
+      "max_diam_err_um": 0.0,
+      "lossless_pass": true
+    },
+    "spiky_ctrl": {
+      "cbhair_kb": 220.15,
+      "max_coord_err_mm": 0.0,
+      "max_diam_err_um": 0.0,
+      "lossless_pass": true
+    }
+  },
+  "goal51a_cycles_1k_oidn_calibration": {
+    "raw_hf_energy": 0.3142,
+    "oidn_hf_energy": 0.0712,
+    "hf_retention_pct": 22.66,
+    "mae_u8_hair": 6.46
+  },
+  "s3_bishop_vs_cycles_same_geometry": {
+    "bob_ctrl": {
+      "studio_matched": {
+        "sil_iou": 0.9063,
+        "de00_med": 11.11,
+        "de00_p90": 24.6,
+        "ref_rms_contrast": 0.0165,
+        "cand_rms_contrast": 0.0208,
+        "ref_hf_energy": 0.0604,
+        "cand_hf_energy": 0.1388,
+        "linear_lum_p50_ref": 0.3637,
+        "linear_lum_p50_cand": 0.3187,
+        "linear_lum_ratio": 0.876,
+        "linear_dr_p95_p10_ref": 3.87,
+        "linear_dr_p95_p10_cand": 3.72
+      },
+      "backlight": {
+        "sil_iou": 0.9066,
+        "de00_med": 16.91,
+        "de00_p90": 27.88,
+        "ref_rms_contrast": 0.0256,
+        "cand_rms_contrast": 0.0224,
+        "ref_hf_energy": 0.127,
+        "cand_hf_energy": 0.1386,
+        "linear_lum_p50_ref": 0.2045,
+        "linear_lum_p50_cand": 0.3996,
+        "linear_lum_ratio": 1.954,
+        "linear_dr_p95_p10_ref": 28.26,
+        "linear_dr_p95_p10_cand": 2.85
+      },
+      "grazing_rim": {
+        "sil_iou": 0.9066,
+        "de00_med": 13.83,
+        "de00_p90": 36.71,
+        "ref_rms_contrast": 0.0178,
+        "cand_rms_contrast": 0.0215,
+        "ref_hf_energy": 0.0669,
+        "cand_hf_energy": 0.1435,
+        "linear_lum_p50_ref": 0.662,
+        "linear_lum_p50_cand": 0.3168,
+        "linear_lum_ratio": 0.479,
+        "linear_dr_p95_p10_ref": 7.62,
+        "linear_dr_p95_p10_cand": 5.24
+      }
+    },
+    "spiky_ctrl": {
+      "studio_matched": {
+        "sil_iou": 0.8379,
+        "de00_med": 10.66,
+        "de00_p90": 24.2,
+        "ref_rms_contrast": 0.0267,
+        "cand_rms_contrast": 0.0622,
+        "ref_hf_energy": 0.0853,
+        "cand_hf_energy": 0.4565,
+        "linear_lum_p50_ref": 0.0631,
+        "linear_lum_p50_cand": 0.055,
+        "linear_lum_ratio": 0.872,
+        "linear_dr_p95_p10_ref": 14.82,
+        "linear_dr_p95_p10_cand": 7.53
+      },
+      "backlight": {
+        "sil_iou": 0.838,
+        "de00_med": 25.67,
+        "de00_p90": 46.67,
+        "ref_rms_contrast": 0.0336,
+        "cand_rms_contrast": 0.0843,
+        "ref_hf_energy": 0.0825,
+        "cand_hf_energy": 0.637,
+        "linear_lum_p50_ref": 0.6174,
+        "linear_lum_p50_cand": 0.1206,
+        "linear_lum_ratio": 0.195,
+        "linear_dr_p95_p10_ref": 62.07,
+        "linear_dr_p95_p10_cand": 7.35
+      },
+      "grazing_rim": {
+        "sil_iou": 0.838,
+        "de00_med": 10.87,
+        "de00_p90": 19.16,
+        "ref_rms_contrast": 0.0246,
+        "cand_rms_contrast": 0.0588,
+        "ref_hf_energy": 0.0827,
+        "cand_hf_energy": 0.415,
+        "linear_lum_p50_ref": 0.0613,
+        "linear_lum_p50_cand": 0.043,
+        "linear_lum_ratio": 0.701,
+        "linear_dr_p95_p10_ref": 7.33,
+        "linear_dr_p95_p10_cand": 8.15
+      }
+    }
+  },
+  "s5_v5_retarget_fringe_diagnosis": {
+    "src_front_hairline_z_rel_mm": 50.46,
+    "dst_front_hairline_z_rel_mm": 37.92,
+    "hairline_drop_mm": -12.54,
+    "src_front_tip_dz_mm": 9.95,
+    "dst_front_tip_dz_mm": -4.51
+  },
+  "s6_negative_control_rejection": {
+    "control_a_mean_diam_um": 56.0,
+    "negative_helmet_mean_diam_um": 220.0,
+    "control_a_melanin_std": 0.0582,
+    "negative_helmet_melanin_std": 0.0,
+    "control_a_rms_contrast": 0.0165,
+    "negative_helmet_rms_contrast": 0.0243,
+    "negative_correctly_flagged_by_physical_gates": true
+  },
+  "ranked_first_failing_stages": [
+    {
+      "rank": 1,
+      "stage": "Reconstruction & Hierarchical Grooming (Goals 36-42)",
+      "cause": "V5 visual-hull tracing + uniform radial expansion produces peaked crowns, bloated side shells, missing ear tucks, un-tapered fuzzy spiky helmets, and uniform root-to-tip melanin (NO shadow roots, NO ribbon S-wave valleys, NO open sky gaps between needle spikes)."
+    },
+    {
+      "rank": 2,
+      "stage": "Facial Hair Stubble Density & Regional Salt-and-Pepper (Goal 45)",
+      "cause": "V5 spawns 42K overly dense/long beard fibers creating an opaque dark patch instead of ~18-22K crisp short explicit bristles (2.5-6mm) with ~55% visible bare skin and regional chin/temple silver concentration."
+    },
+    {
+      "rank": 3,
+      "stage": "Real-Time Bishop / Analytical Shading & Relighting (Goals 43-44, 52)",
+      "cause": "Same-geometry S3 pass-through proves V5 Bishop crevice darkening & dual-scattering diverge sharply from 32-bounce Cycles across Studio/Backlight/Grazing Rim (V6-04/05)."
+    },
+    {
+      "rank": 4,
+      "stage": "Anatomical Hairline & Frame Transport in Retargeting (Goals 46-47)",
+      "cause": "V5 bbox spherical UV shifts anterior hairline and rotates root frames downward across differing forehead proportions, turning upward spikes into blunt bangs (V6-06)."
+    },
+    {
+      "rank": 5,
+      "stage": "Serialization (.cbhair v3 Stage S1)",
+      "cause": "NO LOSS \u2014 verified lossless (0.0000mm coordinate err, 0.0000um diameter err)."
+    }
+  ],
+  "elapsed_s": 154.8
+}

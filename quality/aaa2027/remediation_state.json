@@ -1,0 +1,75 @@
+{
+  "schema_version": "aaa2027.remediation.v1",
+  "disposition_at_r00": "FAIL \u2014 candidate not ready for G14/G15 certification",
+  "disposition_current": "REOPENED_V4 - see quality/aaa2027/v4/goal_ledger.json (Plan V4)",
+  "locked_reference_sheet": "quality/aaa2027/reference-sheets/rexthrobo/refsheet_manifest.json",
+  "locked_reference_sheet_sha256": "d223b8a4fd738a1c70e445a3dc9057085e2d7b4daedac0f2d93bf2b9016ec9f2",
+  "active_goal": "R09",
+  "pipeline_fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+  "goals": {
+    "R00": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R00/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R01": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R01/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R02": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R02/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R03": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R03/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R04": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R04/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R05": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R05/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R06": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R06/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R07": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R07/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R08": {
+      "status": "REOPENED_V4",
+      "report": "quality/aaa2027/reports/R08/report.json",
+      "previous_status": "PASSED",
+      "reopened_at": "2026-12-12T15:03:06+00:00"
+    },
+    "R09": {
+      "status": "BLOCKED",
+      "report": "quality/aaa2027/reports/R09/report.json"
+    },
+    "R10": {
+      "status": "BLOCKED",
+      "report": "quality/aaa2027/reports/R10/report.json"
+    }
+  },
+  "updated_at": "2026-12-12T15:03:06+00:00",
+  "superseded_disposition": "BLOCKED_EXTERNAL_HUMAN_PANEL \u2014 R00-R08 + automated R09/R10 PASSED; external 3-human-reviewer blinded A/B panel required for final G14/G15 certification"
+}

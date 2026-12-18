@@ -1,0 +1,53 @@
+{
+  "schema": "moppet.v4.evidence/1",
+  "criterion_id": "A08.skin.neck_band_de_max",
+  "role": "implementation",
+  "subject": {
+    "asset": "rex_thorbo_ni_v1",
+    "path": "quality/aaa2027/golden-assets/rex_thorbo_ni_v1/runtime/hero_lod0.glb",
+    "sha256": "7b740cb2edf09269728ab814e3ca80c6c5944f02a821093708add4f9869736a7"
+  },
+  "evaluator": {
+    "name": "tools/v4/a00_controls.py",
+    "version": "3",
+    "source_sha256": "19813522d8c12a5521b06e23c9917b2c4eb66d3e4f9dc04d71f3ebcf85a7498b",
+    "deps": [
+      {
+        "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+        "sha256": "1530c3efbff43d72823cd68790199ceb52b59daba841770fbfd123a6a3263cec"
+      },
+      {
+        "path": "src/moppet/aaa2027/v4/glb_scene.py",
+        "sha256": "a420354bedd403d6a7db52242b8b486850e126be0b8d828fd7bbfdc75d985b84"
+      },
+      {
+        "path": "src/moppet/core/mesh_io.py",
+        "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+      }
+    ]
+  },
+  "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "measured": {
+    "value": 4.086,
+    "unit": "DeltaE76",
+    "denominator": "skin vertices whose dominant joint is a neck joint; Delta E to the 20 mm neighbourhood median",
+    "frame": "surface (bind pose)",
+    "sample_domain": "runtime LOD0 skin baseColor texture, bilinear",
+    "n": 148,
+    "source": {
+      "artifact": "quality/aaa2027/v4/A00/controls-r3/rex_thorbo_ni_v1/report.json",
+      "pointer": "/criteria/A08.skin.neck_band_de_max"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "quality/aaa2027/v4/A00/controls-r3/rex_thorbo_ni_v1/report.json",
+      "sha256": "4b25af2784195404574d82e3cbb2d7d56ca4984515d4f372e181fdea0687b871"
+    }
+  ],
+  "notes": "neck = dominant joint name contains 'neck'; worst at [-0.005186264524718945, -0.0040789043271385805, 1.481529892276416]",
+  "created_at": "2026-12-13T02:12:38+00:00",
+  "extra": {
+    "coverage": "full"
+  }
+}

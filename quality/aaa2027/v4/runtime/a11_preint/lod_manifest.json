@@ -1,0 +1,226 @@
+{
+  "schema_version": "aaa2027.lods.v1",
+  "candidate_id": "a11_preint_d00",
+  "lods": [
+    {
+      "lod": 0,
+      "name": "lod0",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod0.glb",
+      "sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b",
+      "file_size_mib": 188.348,
+      "total_triangles": 299474,
+      "head_neck_triangles": 46862,
+      "meshes": 19,
+      "morph_texture_mib": 146.752,
+      "morph_texture_bytes_per_mesh": {
+        "rex_thorbo_a05_gums_lower": 442320,
+        "rex_thorbo_a05_gums_upper": 0,
+        "rex_thorbo_a05_oral_cavity_mouth": 951808,
+        "rex_thorbo_a05_teeth_lower": 627456,
+        "rex_thorbo_a05_teeth_upper": 0,
+        "rex_thorbo_a05_tongue": 520752,
+        "rex_thorbo_ni_v2_body_hd_mesh": 48300032,
+        "rex_thorbo_ni_v2_eye_cornea_left": 0,
+        "rex_thorbo_ni_v2_eye_cornea_right": 0,
+        "rex_thorbo_ni_v2_eye_iris_left": 0,
+        "rex_thorbo_ni_v2_eye_iris_right": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_left": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_right": 0,
+        "rex_thorbo_ni_v2_eye_tearline_left": 112560,
+        "rex_thorbo_ni_v2_eye_tearline_right": 112560,
+        "rex_thorbo_ni_v2_eyebrows": 539136,
+        "rex_thorbo_ni_v2_eyelashes": 693504,
+        "rex_thorbo_ni_v2_facial_hair": 101580800,
+        "hero_torso_limbs_mesh": 0
+      }
+    },
+    {
+      "lod": 1,
+      "name": "lod1",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod1.glb",
+      "sha256": "d4ad4850fc87b23a14d76403cba67d0bc5896e96b389aa67f73f9723403e3afe",
+      "file_size_mib": 74.431,
+      "total_triangles": 157162,
+      "head_neck_triangles": 21737,
+      "meshes": 14,
+      "morph_texture_mib": 81.178,
+      "morph_texture_bytes_per_mesh": {
+        "hero_torso_limbs_mesh": 0,
+        "rex_thorbo_ni_v2_body_hd_mesh": 21954560,
+        "rex_thorbo_ni_v2_eye_cornea_left": 0,
+        "rex_thorbo_ni_v2_eye_cornea_right": 0,
+        "rex_thorbo_ni_v2_eye_iris_left": 0,
+        "rex_thorbo_ni_v2_eye_iris_right": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_left": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_right": 0,
+        "rex_thorbo_ni_v2_eye_tearline_left": 87360,
+        "rex_thorbo_ni_v2_eye_tearline_right": 87696,
+        "rex_thorbo_ni_v2_eyebrows": 447408,
+        "rex_thorbo_ni_v2_eyelashes": 547008,
+        "rex_thorbo_ni_v2_facial_hair": 55705600,
+        "rex_thorbo_ni_v2_mouth": 6291456
+      }
+    },
+    {
+      "lod": 2,
+      "name": "lod2",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod2.glb",
+      "sha256": "e7b104b88944de55ae6dcd51fbde2f5c8544faffc0efb52e579295a5da830ca0",
+      "file_size_mib": 31.866,
+      "total_triangles": 79868,
+      "head_neck_triangles": 10625,
+      "meshes": 14,
+      "morph_texture_mib": 44.456,
+      "morph_texture_bytes_per_mesh": {
+        "hero_torso_limbs_mesh": 0,
+        "rex_thorbo_ni_v2_body_hd_mesh": 13172736,
+        "rex_thorbo_ni_v2_eye_cornea_left": 0,
+        "rex_thorbo_ni_v2_eye_cornea_right": 0,
+        "rex_thorbo_ni_v2_eye_iris_left": 0,
+        "rex_thorbo_ni_v2_eye_iris_right": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_left": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_right": 0,
+        "rex_thorbo_ni_v2_eye_tearline_left": 66192,
+        "rex_thorbo_ni_v2_eye_tearline_right": 66192,
+        "rex_thorbo_ni_v2_eyebrows": 376272,
+        "rex_thorbo_ni_v2_eyelashes": 428736,
+        "rex_thorbo_ni_v2_facial_hair": 26214400,
+        "rex_thorbo_ni_v2_mouth": 6291456
+      }
+    },
+    {
+      "lod": 3,
+      "name": "lod3",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod3.glb",
+      "sha256": "2f095ea059b65df2e16d2038a56db4b876d648bd7f89d25299d5240a501626e9",
+      "file_size_mib": 13.74,
+      "total_triangles": 36913,
+      "head_neck_triangles": 4997,
+      "meshes": 14,
+      "morph_texture_mib": 23.471,
+      "morph_texture_bytes_per_mesh": {
+        "hero_torso_limbs_mesh": 0,
+        "rex_thorbo_ni_v2_body_hd_mesh": 8781824,
+        "rex_thorbo_ni_v2_eye_cornea_left": 0,
+        "rex_thorbo_ni_v2_eye_cornea_right": 0,
+        "rex_thorbo_ni_v2_eye_iris_left": 0,
+        "rex_thorbo_ni_v2_eye_iris_right": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_left": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_right": 0,
+        "rex_thorbo_ni_v2_eye_tearline_left": 44352,
+        "rex_thorbo_ni_v2_eye_tearline_right": 42560,
+        "rex_thorbo_ni_v2_eyebrows": 285792,
+        "rex_thorbo_ni_v2_eyelashes": 309120,
+        "rex_thorbo_ni_v2_facial_hair": 13107200,
+        "rex_thorbo_ni_v2_mouth": 2039808
+      }
+    },
+    {
+      "lod": 4,
+      "name": "lod4",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod4.glb",
+      "sha256": "0b8046115f69d9534702681a4f916bd46a781ac452e431e45d9f8aee8f59b197",
+      "file_size_mib": 7.676,
+      "total_triangles": 18580,
+      "head_neck_triangles": 2420,
+      "meshes": 14,
+      "morph_texture_mib": 10.444,
+      "morph_texture_bytes_per_mesh": {
+        "hero_torso_limbs_mesh": 0,
+        "rex_thorbo_ni_v2_body_hd_mesh": 2627472,
+        "rex_thorbo_ni_v2_eye_cornea_left": 0,
+        "rex_thorbo_ni_v2_eye_cornea_right": 0,
+        "rex_thorbo_ni_v2_eye_iris_left": 0,
+        "rex_thorbo_ni_v2_eye_iris_right": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_left": 0,
+        "rex_thorbo_ni_v2_eye_occlusion_right": 0,
+        "rex_thorbo_ni_v2_eye_tearline_left": 33264,
+        "rex_thorbo_ni_v2_eye_tearline_right": 31040,
+        "rex_thorbo_ni_v2_eyebrows": 229008,
+        "rex_thorbo_ni_v2_eyelashes": 243936,
+        "rex_thorbo_ni_v2_facial_hair": 6553600,
+        "rex_thorbo_ni_v2_mouth": 1233408
+      }
+    }
+  ],
+  "monotonic_triangle_decline": true,
+  "lod0_morph_texture_mib": 146.752,
+  "hero_budget_mib": 256.0,
+  "lod_continuity": {
+    "rows": [
+      {
+        "lod": 0,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_a05_gums_lower",
+          "rex_thorbo_a05_gums_upper",
+          "rex_thorbo_a05_oral_cavity_mouth",
+          "rex_thorbo_a05_teeth_lower",
+          "rex_thorbo_a05_teeth_upper",
+          "rex_thorbo_a05_tongue"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 1,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 2,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": false,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": false
+      },
+      {
+        "lod": 3,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": true,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": true
+      },
+      {
+        "lod": 4,
+        "skin_controls": 67,
+        "arkit_missing": 0,
+        "fibers": [
+          "rex_thorbo_ni_v2_facial_hair"
+        ],
+        "fiber_fallback": true,
+        "oral": [
+          "rex_thorbo_ni_v2_mouth"
+        ],
+        "oral_fallback": true
+      }
+    ],
+    "facial_controls_retained": true,
+    "facial_fiber_continuity": true,
+    "oral_present": true
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "goal": "23",
+  "review_status": "SELF_CHECKED",
+  "lighting_envs": [
+    "studio_matched",
+    "directional_key",
+    "backlight",
+    "grazing_rim",
+    "hdr_env"
+  ],
+  "characters": {
+    "vela": {
+      "material": {
+        "schema_version": "1.0.0",
+        "bsdf_model": "CHIANG",
+        "melanin": 0.065,
+        "melanin_redness": 0.14,
+        "dye_tint_lin": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "silver_fraction": 0.0,
+        "roughness": 0.24,
+        "radial_roughness": 0.34,
+        "cuticle_tilt_deg": 2.2,
+        "ior": 1.55,
+        "aspect_ratio": 0.85,
+        "mean_diameter_um": 63.53,
+        "lock_variation_strength": 1.0,
+        "root_warmth_delta": 0.02
+      },
+      "envs": {
+        "studio_matched": {
+          "cycles_rms": 0.02953,
+          "cycles_dr_p90_p10": 2.55,
+          "cycles_mean_lum": 0.3633,
+          "bishop_old_rms": 0.01225,
+          "bishop_old_dr": 1.46,
+          "bishop_old_de_med": 7.63,
+          "bishop_v5_rms": 0.02221,
+          "bishop_v5_dr": 2.81,
+          "bishop_v5_mean_lum": 0.2289,
+          "bishop_v5_de_med": 11.69,
+          "bishop_v5_de_p90": 24.62,
+          "contrast_gain_vs_old": 1.81,
+          "cycles_vs_v5_rms_ratio": 1.33
+        },
+        "directional_key": {
+          "cycles_rms": 0.01989,
+          "cycles_dr_p90_p10": 6.8,
+          "cycles_mean_lum": 0.2485,
+          "bishop_old_rms": 0.01153,
+          "bishop_old_dr": 1.86,
+          "bishop_old_de_med": 9.59,
+          "bishop_v5_rms": 0.02256,
+          "bishop_v5_dr": 3.66,
+          "bishop_v5_mean_lum": 0.1602,
+          "bishop_v5_de_med": 13.74,
+          "bishop_v5_de_p90": 28.05,
+          "contrast_gain_vs_old": 1.96,
+          "cycles_vs_v5_rms_ratio": 0.88
+        },
+        "backlight": {
+          "cycles_rms": 0.04438,
+          "cycles_dr_p90_p10": 8.69,
+          "cycles_mean_lum": 0.3124,
+          "bishop_old_rms": 0.01487,
+          "bishop_old_dr": 1.88,
+          "bishop_old_de_med": 11.45,
+          "bishop_v5_rms": 0.03034,
+          "bishop_v5_dr": 2.65,
+          "bishop_v5_mean_lum": 0.3166,
+          "bishop_v5_de_med": 9.42,
+          "bishop_v5_de_p90": 25.43,
+          "contrast_gain_vs_old": 2.04,
+          "cycles_vs_v5_rms_ratio": 1.46
+        },
+        "grazing_rim": {
+          "cycles_rms": 0.0413,
+          "cycles_dr_p90_p10": 2.17,
+          "cycles_mean_lum": 0.4804,
+          "bishop_old_rms": 0.0143,
+          "bishop_old_dr": 1.52,
+          "bishop_old_de_med": 13.97,
+          "bishop_v5_rms": 0.02192,
+          "bishop_v5_dr": 2.88,
+          "bishop_v5_mean_lum": 0.1917,
+          "bishop_v5_de_med": 20.78,
+          "bishop_v5_de_p90": 37.09,
+          "contrast_gain_vs_old": 1.53,
+          "cycles_vs_v5_rms_ratio": 1.88
+        },
+        "hdr_env": {
+          "cycles_rms": 0.0262,
+          "cycles_dr_p90_p10": 8.09,
+          "cycles_mean_lum": 0.26,
+          "bishop_old_rms": 0.01146,
+          "bishop_old_dr": 1.71,
+          "bishop_old_de_med": 14.93,
+          "bishop_v5_rms": 0.02175,
+          "bishop_v5_dr": 3.39,
+          "bishop_v5_mean_lum": 0.1737,
+          "bishop_v5_de_med": 14.31,
+          "bishop_v5_de_p90": 24.78,
+          "contrast_gain_vs_old": 1.9,
+          "cycles_vs_v5_rms_ratio": 1.2
+        }
+      },
+      "mean_contrast_gain": 1.85,
+      "mean_de_med_old": 11.51,
+      "mean_de_med_v5": 13.99,
+      "sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\diagnostics\\goal23\\goal23_vela_washout_solved_5lights.png"
+    },
+    "thorbo": {
+      "material": {
+        "schema_version": "1.0.0",
+        "bsdf_model": "HUANG",
+        "melanin": 0.72,
+        "melanin_redness": 0.22,
+        "dye_tint_lin": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "silver_fraction": 0.0,
+        "roughness": 0.28,
+        "radial_roughness": 0.38,
+        "cuticle_tilt_deg": 2.2,
+        "ior": 1.55,
+        "aspect_ratio": 0.85,
+        "mean_diameter_um": 75.63,
+        "lock_variation_strength": 1.0,
+        "root_warmth_delta": 0.02
+      },
+      "envs": {
+        "studio_matched": {
+          "cycles_rms": 0.01126,
+          "cycles_dr_p90_p10": 6.98,
+          "cycles_mean_lum": 0.037,
+          "bishop_old_rms": 0.0384,
+          "bishop_old_dr": 18.11,
+          "bishop_old_de_med": 6.61,
+          "bishop_v5_rms": 0.02326,
+          "bishop_v5_dr": 7.2,
+          "bishop_v5_mean_lum": 0.0394,
+          "bishop_v5_de_med": 5.85,
+          "bishop_v5_de_p90": 12.76,
+          "contrast_gain_vs_old": 0.61,
+          "cycles_vs_v5_rms_ratio": 0.48
+        },
+        "directional_key": {
+          "cycles_rms": 0.01138,
+          "cycles_dr_p90_p10": 10.3,
+          "cycles_mean_lum": 0.0247,
+          "bishop_old_rms": 0.02901,
+          "bishop_old_dr": 19.21,
+          "bishop_old_de_med": 7.38,
+          "bishop_v5_rms": 0.01807,
+          "bishop_v5_dr": 9.37,
+          "bishop_v5_mean_lum": 0.0277,
+          "bishop_v5_de_med": 6.19,
+          "bishop_v5_de_p90": 13.2,
+          "contrast_gain_vs_old": 0.62,
+          "cycles_vs_v5_rms_ratio": 0.63
+        },
+        "backlight": {
+          "cycles_rms": 0.07419,
+          "cycles_dr_p90_p10": 57.57,
+          "cycles_mean_lum": 0.1954,
+          "bishop_old_rms": 0.04181,
+          "bishop_old_dr": 17.99,
+          "bishop_old_de_med": 19.71,
+          "bishop_v5_rms": 0.03963,
+          "bishop_v5_dr": 7.21,
+          "bishop_v5_mean_lum": 0.0712,
+          "bishop_v5_de_med": 19.03,
+          "bishop_v5_de_p90": 46.29,
+          "contrast_gain_vs_old": 0.95,
+          "cycles_vs_v5_rms_ratio": 1.87
+        },
+        "grazing_rim": {
+          "cycles_rms": 0.02613,
+          "cycles_dr_p90_p10": 8.58,
+          "cycles_mean_lum": 0.052,
+          "bishop_old_rms": 0.0361,
+          "bishop_old_dr": 19.12,
+          "bishop_old_de_med": 8.41,
+          "bishop_v5_rms": 0.0196,
+          "bishop_v5_dr": 7.78,
+          "bishop_v5_mean_lum": 0.0318,
+          "bishop_v5_de_med": 8.6,
+          "bishop_v5_de_p90": 18.75,
+          "contrast_gain_vs_old": 0.54,
+          "cycles_vs_v5_rms_ratio": 1.33
+        },
+        "hdr_env": {
+          "cycles_rms": 0.03448,
+          "cycles_dr_p90_p10": 72.6,
+          "cycles_mean_lum": 0.107,
+          "bishop_old_rms": 0.03166,
+          "bishop_old_dr": 18.09,
+          "bishop_old_de_med": 14.23,
+          "bishop_v5_rms": 0.01835,
+          "bishop_v5_dr": 8.27,
+          "bishop_v5_mean_lum": 0.0288,
+          "bishop_v5_de_med": 13.34,
+          "bishop_v5_de_p90": 41.71,
+          "contrast_gain_vs_old": 0.58,
+          "cycles_vs_v5_rms_ratio": 1.88
+        }
+      },
+      "mean_contrast_gain": 0.66,
+      "mean_de_med_old": 11.27,
+      "mean_de_med_v5": 10.6,
+      "sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\diagnostics\\goal23\\goal23_thorbo_silver_parity_5lights.png"
+    }
+  },
+  "synthetic_oracle": {
+    "studio_matched": {
+      "rms": 0.03153,
+      "dr": 1.47,
+      "mean_lum": 0.5049
+    },
+    "directional_key": {
+      "rms": 0.0292,
+      "dr": 2.38,
+      "mean_lum": 0.4068
+    },
+    "backlight": {
+      "rms": 0.02769,
+      "dr": 1.6,
+      "mean_lum": 0.5158
+    },
+    "grazing_rim": {
+      "rms": 0.03038,
+      "dr": 1.4,
+      "mean_lum": 0.496
+    },
+    "hdr_env": {
+      "rms": 0.02833,
+      "dr": 2.4,
+      "mean_lum": 0.4053
+    }
+  },
+  "elapsed_s": 6.5
+}

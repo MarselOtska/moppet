@@ -1,0 +1,227 @@
+{
+  "subjects": {
+    "rex": {
+      "label": "Rex Thorbo (vitruvian_cc0_v1)",
+      "adapter_id": "vitruvian_cc0_v1",
+      "bake_seconds": 141.98,
+      "body_harmonize_delta_e_before": 8.963343620300293,
+      "body_harmonize_delta_e_after": 0.7053154706954956,
+      "collar_before_a02": {
+        "collar_pair_count": 6493,
+        "collar_adj_tri_de_median": 0.7452,
+        "collar_adj_tri_de_p95": 2.4138,
+        "collar_adj_tri_de_p99": 5.4156,
+        "collar_adj_tri_de_max": 9.1303,
+        "straddle_005_pair_count": 120,
+        "straddle_005_de_p95": 2.9517,
+        "straddle_005_de_max": 3.7226
+      },
+      "collar_before_codex": {
+        "collar_pair_count": 6493,
+        "collar_adj_tri_de_median": 1.4781,
+        "collar_adj_tri_de_p95": 8.5447,
+        "collar_adj_tri_de_p99": 13.3933,
+        "collar_adj_tri_de_max": 27.0699,
+        "straddle_005_pair_count": 120,
+        "straddle_005_de_p95": 7.604,
+        "straddle_005_de_max": 14.7856
+      },
+      "collar_after_a08_2": {
+        "collar_pair_count": 6493,
+        "collar_adj_tri_de_median": 0.6154,
+        "collar_adj_tri_de_p95": 1.6693,
+        "collar_adj_tri_de_p99": 2.7677,
+        "collar_adj_tri_de_max": 6.8578,
+        "straddle_005_pair_count": 120,
+        "straddle_005_de_p95": 1.082,
+        "straddle_005_de_max": 1.8593
+      },
+      "beard_decomp": {
+        "detected": true,
+        "core_beard_coverage": 0.763,
+        "core_tex_ratio": 2.1391,
+        "clean_cheek_rgb": [
+          0.6696,
+          0.4399,
+          0.3544
+        ],
+        "clean_cheek_lum": 0.4826,
+        "clean_cheek_sat": 0.4704,
+        "used_pre_delight_obs": true,
+        "post_holefill_coverage": 0.8373,
+        "beard_density_uv": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\a08_2_collar_verify\\rex\\03_skin\\beard_obs\\beard_density_uv.png",
+        "beard_color_uv": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\a08_2_collar_verify\\rex\\03_skin\\beard_obs\\beard_color_uv.png",
+        "beard_silver_uv": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\a08_2_collar_verify\\rex\\03_skin\\beard_obs\\beard_silver_uv.png",
+        "beard_flow_uv": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\out\\a08_2_collar_verify\\rex\\03_skin\\beard_obs\\beard_flow_uv.png",
+        "silver_mean_in_beard": 0.0874,
+        "removed_area_pct_head": 21.99,
+        "neck_cleaned_area_pct": 45.42,
+        "spawn_max_below_jaw_hw": 0.0
+      },
+      "brow_suppression": {
+        "applied": true,
+        "effective_suppression": 0.92,
+        "fore_ref_texels_work": 8694,
+        "suppressed_texels_gt30_work": 1090,
+        "max_weight": 0.92
+      },
+      "brow_eyeshadow_before": {
+        "fore_med_rgb": [
+          0.6615,
+          0.4267,
+          0.3415
+        ],
+        "brow_p90_tan_shift": 0.0051,
+        "brow_p90_rgb_diff": 0.0776,
+        "eyeshadow_med_rgb": [
+          0.4769,
+          0.3254,
+          0.2433
+        ]
+      },
+      "brow_eyeshadow_after": {
+        "fore_med_rgb": [
+          0.6619,
+          0.427,
+          0.3418
+        ],
+        "brow_p90_tan_shift": 0.0048,
+        "brow_p90_rgb_diff": 0.0752,
+        "eyeshadow_med_rgb": [
+          0.5078,
+          0.3467,
+          0.2607
+        ]
+      },
+      "nape_band_before": {
+        "above_median_rgb": [
+          0.6039,
+          0.3922,
+          0.302
+        ],
+        "band_median_rgb": [
+          0.5804,
+          0.4078,
+          0.3294
+        ],
+        "nape_band_step_de": 5.6704
+      },
+      "nape_band_after": {
+        "above_median_rgb": [
+          0.6078,
+          0.3961,
+          0.3059
+        ],
+        "band_median_rgb": [
+          0.6,
+          0.3804,
+          0.2902
+        ],
+        "nape_band_step_de": 2.112
+      },
+      "paired_cycles_sheet": "quality\\aaa2027\\v4\\runtime\\a08_2_collar\\rex_a08_2_paired_cycles.png"
+    },
+    "vela": {
+      "label": "Vela Marr (mpfb2_hd_v1)",
+      "adapter_id": "mpfb2_hd_v1",
+      "bake_seconds": 108.67,
+      "body_harmonize_delta_e_before": 0.08397549390792847,
+      "body_harmonize_delta_e_after": 0.006764328107237816,
+      "collar_before_a02": {
+        "collar_pair_count": 5485,
+        "collar_adj_tri_de_median": 0.3479,
+        "collar_adj_tri_de_p95": 1.7836,
+        "collar_adj_tri_de_p99": 3.4049,
+        "collar_adj_tri_de_max": 6.1475,
+        "straddle_005_pair_count": 94,
+        "straddle_005_de_p95": 2.901,
+        "straddle_005_de_max": 3.6179
+      },
+      "collar_before_codex": {
+        "collar_pair_count": 5485,
+        "collar_adj_tri_de_median": 0.3415,
+        "collar_adj_tri_de_p95": 1.6059,
+        "collar_adj_tri_de_p99": 2.9477,
+        "collar_adj_tri_de_max": 9.6236,
+        "straddle_005_pair_count": 94,
+        "straddle_005_de_p95": 2.7076,
+        "straddle_005_de_max": 3.9177
+      },
+      "collar_after_a08_2": {
+        "collar_pair_count": 5485,
+        "collar_adj_tri_de_median": 0.2536,
+        "collar_adj_tri_de_p95": 0.5732,
+        "collar_adj_tri_de_p99": 0.7451,
+        "collar_adj_tri_de_max": 2.3085,
+        "straddle_005_pair_count": 94,
+        "straddle_005_de_p95": 0.5393,
+        "straddle_005_de_max": 0.7555
+      },
+      "beard_decomp": {
+        "detected": false,
+        "core_beard_coverage": 0.0796,
+        "core_tex_ratio": 0.6913,
+        "clean_cheek_rgb": [
+          0.5761,
+          0.5883,
+          0.7068
+        ],
+        "clean_cheek_lum": 0.594,
+        "clean_cheek_sat": 0.1859,
+        "used_pre_delight_obs": true
+      },
+      "brow_suppression": {
+        "applied": true,
+        "effective_suppression": 0.92,
+        "fore_ref_texels_work": 1658,
+        "suppressed_texels_gt30_work": 1103,
+        "max_weight": 0.92
+      },
+      "brow_eyeshadow_before": {
+        "fore_med_rgb": [
+          0.5525,
+          0.5773,
+          0.6985
+        ],
+        "brow_p90_tan_shift": 0.2013,
+        "brow_p90_rgb_diff": 0.3104,
+        "eyeshadow_med_rgb": [
+          0.5081,
+          0.52,
+          0.6225
+        ]
+      },
+      "brow_eyeshadow_after": {
+        "fore_med_rgb": [
+          0.5523,
+          0.5771,
+          0.6983
+        ],
+        "brow_p90_tan_shift": 0.0055,
+        "brow_p90_rgb_diff": 0.0353,
+        "eyeshadow_med_rgb": [
+          0.5359,
+          0.5384,
+          0.6449
+        ]
+      },
+      "paired_cycles_sheet": "quality\\aaa2027\\v4\\runtime\\a08_2_collar\\vela_a08_2_paired_cycles.png"
+    }
+  },
+  "uv_diagnostic_sheet": "quality\\aaa2027\\v4\\runtime\\a08_2_collar\\uv_collar_confidence_diagnostic.png",
+  "artifact_sha256": {
+    "rex_a08_2_brow_macro.png": "eaa103594f75613424c030edb766db309a914f5be8da044ca92b0f8886855e4b",
+    "rex_a08_2_lower_macro.png": "f8830da8e9a8980f0cfad9e7554add5c6121b73ed79cc97ade5ffea40fbec97a",
+    "rex_a08_2_paired_cycles.png": "179528d9fe69f92f3ac88e84c42ac406834b0a7b56e14d15d0cdf7d43fc30a63",
+    "rex_a08_2_yaw+000.png": "40abbfe4d948285421acec23b56b795cafafd1a84931e7afb447e8e0c01a7a36",
+    "rex_a08_2_yaw+045.png": "e16caeff8e647637520f08ced1a1efea3b011355d55f376586285aec1ec1ded3",
+    "rex_a08_2_yaw+180.png": "70b44378de7811343c454bb03e84eb4dc670c4c17b3a3ee96c12788dec017cb6",
+    "uv_collar_confidence_diagnostic.png": "7157bd427fa0a5e91faefbe78023f767015bc985ba10a5e144fb16fd09a57e31",
+    "vela_a08_2_brow_macro.png": "5f342c69deaed844ca23267abd2a05002ea62aaeae8c56c824b1c6659a9c5b79",
+    "vela_a08_2_lower_macro.png": "aeae608bdafb4e50347858d2ddba44f281d1eebcb3badb5dcc6d3b4e304634b8",
+    "vela_a08_2_paired_cycles.png": "89622927c2b3ab01f5c4df291e5ea6f4f755c5b83597250de65e30cc14c95aa5",
+    "vela_a08_2_yaw+000.png": "fddc7f9623619b4f3a8a0ac237757283fc3664321545db06801fc26f8a4450f9",
+    "vela_a08_2_yaw+045.png": "c91903667fdcc9e9b7dfab5dd7cb7ebdc30a986c01aa17ca55b66bc2c27da995",
+    "vela_a08_2_yaw+180.png": "25e5438c8054b299f1efed63aa81f2aff45d7e1788b91ce65c14306d8c33ecac"
+  }
+}

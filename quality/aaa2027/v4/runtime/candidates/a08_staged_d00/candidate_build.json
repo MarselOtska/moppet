@@ -1,0 +1,7 @@
+{
+  "candidate": "a08_staged_d00",
+  "base_candidate": "a06_staged_d00",
+  "source_blend": "quality/aaa2027/v4/A02/candidates/d00_ni_v2_deterministic/03_skin/skin_baked.blend",
+  "worktree_branch": "v4-a08-skin-continuity",
+  "purpose": "Staged Plan V4 A08 (CB-03 + CB-04) 3D surface-aware UV-seam equalization & posterior nape-band Lab continuity stacked on A05 oral + A06 dynamic wrinkles; GLB/PNGs gitignored under /quality/aaa2027/v4/*/candidates/*/*"
+}

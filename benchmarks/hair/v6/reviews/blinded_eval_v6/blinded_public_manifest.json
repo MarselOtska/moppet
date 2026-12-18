@@ -1,0 +1,92 @@
+{
+  "goal": "59",
+  "review_status": "VISUAL_SIGNOFF_PENDING",
+  "release_status": "NOT_APPROVED_PENDING_HUMAN_SIGNOFF",
+  "external_third_party_artist_controls": "BLOCKED_DATA (0 licensed external commercial artist groom files on disk)",
+  "n_blinded_items": 8,
+  "blinded_items": [
+    {
+      "blind_id": "BLIND_ITEM_01",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_01.png",
+      "sha256": "34b339c94fedca74cfa067675489d05925a0ca990ffc41a8fbddd17f2d948683",
+      "group": "rex_static"
+    },
+    {
+      "blind_id": "BLIND_ITEM_02",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_02.png",
+      "sha256": "78cca0ac5a235fcee4b241fac4cce5d2ceb84d6f9993cb8ce369492a2f59e0a6",
+      "group": "rex_static"
+    },
+    {
+      "blind_id": "BLIND_ITEM_03",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_03.png",
+      "sha256": "c5d904657654384acccf7d4908494dafcbe8943fc04154ef15d8ad432b4670ac",
+      "group": "vela_static"
+    },
+    {
+      "blind_id": "BLIND_ITEM_04",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_04.png",
+      "sha256": "f75cda4b3f052172e2cafc2aa975d7a22f7b55bf656ed9e4e78e2917416b5aaa",
+      "group": "rex_static"
+    },
+    {
+      "blind_id": "BLIND_ITEM_05",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_05.png",
+      "sha256": "b4010e74f4e5a23d51ea8a64355b1cfbd962a5669ef405411f4b0a5ca6b7c61d",
+      "group": "vela_static"
+    },
+    {
+      "blind_id": "BLIND_ITEM_06",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_06.png",
+      "sha256": "ea1424896dbf9fba17df777c09540d84c7e2e3246acec64118daa76f51bca335",
+      "group": "vela_static"
+    },
+    {
+      "blind_id": "BLIND_ITEM_07",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_07.png",
+      "sha256": "646563df1d1a5593d63503b6f90a8faa2d81e19c78170434294203da9b5845f4",
+      "group": "vela_static"
+    },
+    {
+      "blind_id": "BLIND_ITEM_08",
+      "file": "benchmarks/hair/v6/reviews/blinded_eval_v6/blinded_items/BLIND_ITEM_08.png",
+      "sha256": "6f6649a615b3f6201c452b9c8a5426920f10c99092d4e24cf86478559d4f54af",
+      "group": "retarget_swaps"
+    }
+  ],
+  "supporting_packets": {
+    "m1_5view_and_clay": {
+      "path": "benchmarks/hair/v6/diagnostics/m1_static/m1_hero_ref_vs_v5_vs_v6_5view.png",
+      "sha256": "ae5179471e5a77862702f12331d09655aa0cd05001ff8fcec0914085d7ab4aad"
+    },
+    "m1_1k_macros_and_stubble": {
+      "path": "benchmarks/hair/v6/diagnostics/m1_static/m1_hero_1k_macro_crops_and_stubble.png",
+      "sha256": "a646a13aff04dfd8d62e98cb8ab4dc282c47594e644f1a6fdce987f4ad9177ff"
+    },
+    "m1_8lights_relighting": {
+      "path": "benchmarks/hair/v6/diagnostics/m1_static/m1_hero_8lights_relighting_grid.png",
+      "sha256": "8457cc3f12b2ab5273c22fff94af9821031dfdcfe68c789f7291c4a8d398c7e3"
+    },
+    "m2_12heads_4topos": {
+      "path": "benchmarks/hair/v6/diagnostics/m2_retarget/m2_12heads_4topos_retarget_matrix.png",
+      "sha256": "24d8a4f2da738b58eafd342f59b7a9255f6ba3a10dce22694a7c08677bc6720c"
+    },
+    "g34_cycles_calibration": {
+      "path": "benchmarks/hair/v6/diagnostics/goal34/goal34_cycles_calibration_and_2k_macros.png",
+      "sha256": "150b621e060f771c119057f11d3d81c1e1e0e9e76c549c5dc08841d835b7c0be"
+    },
+    "m3_1080p_motion_mp4": {
+      "path": "benchmarks/hair/v6/diagnostics/m3_motion/goal54_v6_fullhead_1080p_24fps_motion.mp4",
+      "sha256": "54d6e5d2d1b9295c79ec5cfe2664b888994ef87f1e33aad0f95c1a185745bbbc"
+    },
+    "m3_1080p_motion_filmstrip": {
+      "path": "benchmarks/hair/v6/diagnostics/m3_motion/goal54_v6_fullhead_1080p_motion_filmstrip.png",
+      "sha256": "ba4182a9757111c686dcffc935f5dea88537bda8dd73ae58c0d1aaa6b9945f3d"
+    },
+    "m3_ue59_and_webgpu": {
+      "path": "benchmarks/hair/v6/diagnostics/m3_engines/goal56_57_v6_ue59_and_webgpu_proof.png",
+      "sha256": "faa96a8961fbf227799e8dcefb5dd4697e7fa5cb6f9775fd02545ecbbc77dd08"
+    }
+  },
+  "elapsed_s": 0.07
+}

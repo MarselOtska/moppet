@@ -1,0 +1,288 @@
+{
+ "name": "vela_4v",
+ "character": "vela_marr",
+ "units": {
+  "length": "metre",
+  "up_axis": "+Z",
+  "camera": "opencv world-to-camera, x right, y down, z forward"
+ },
+ "head_center": [
+  -1.931897155690759e-06,
+  -0.09825948512586734,
+  1.5617368946534709
+ ],
+ "source_step0_report": "out/hair_v2_vela/00_base/step0_report.json",
+ "views": {
+  "03-01-front-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9996090292615317,
+     0.02240108417655805,
+     -0.016732604296185723
+    ],
+    [
+     -0.014327813553081058,
+     -0.1035120206567339,
+     -0.994524999855885
+    ],
+    [
+     -0.02401046391901079,
+     0.9943759113168796,
+     -0.10315059192810881
+    ]
+   ],
+   "t": [
+    0.03030917777126665,
+    1.5470775905004779,
+    1.0466670022760216
+   ],
+   "image": "out/_external/comfy_input_characters/vela_marr/03-01-front-head.png",
+   "hair_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-01-front-head/hair.png",
+   "skin_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-01-front-head/skin.png",
+   "foreground_mask": "out/vela_marr_bald_v2_test/00_ingest/03-01-front-head/masks/head_silhouette.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-01-front-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-01-front-head.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/vela_4v_confidence/03-01-front-head.png",
+   "hair_unexplained_by_other_views": 0.0,
+   "ear_mask": "benchmarks/hair/manifests/cases/vela_4v_labels/ear_03-01-front-head.png"
+  },
+  "03-02-45-degree-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1536.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1536.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9029102101531779,
+     -0.42978359738519856,
+     -0.006261934188581425
+    ],
+    [
+     -0.040221531859880505,
+     -0.06997690911166232,
+     -0.9967374080298296
+    ],
+    [
+     0.4279431980718811,
+     0.9002162471372176,
+     -0.08046942036696363
+    ]
+   ],
+   "t": [
+    -6.47502173563637e-05,
+    1.5517099410066582,
+    0.8347049954921361
+   ],
+   "image": "out/_external/comfy_input_characters/vela_marr/03-02-45-degree-head.png",
+   "hair_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-02-45-degree-head/hair.png",
+   "skin_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-02-45-degree-head/skin.png",
+   "foreground_mask": "out/vela_marr_bald_v2_test/00_ingest/03-02-45-degree-head/masks/head_silhouette.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-02-45-degree-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-02-45-degree-head.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/vela_4v_confidence/03-02-45-degree-head.png",
+   "hair_unexplained_by_other_views": 0.17249,
+   "ear_mask": "benchmarks/hair/manifests/cases/vela_4v_labels/ear_03-02-45-degree-head.png"
+  },
+  "03-03-profile-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.4203433719306278,
+     -0.9063113912497435,
+     -0.04371626430682639
+    ],
+    [
+     0.005792804961524867,
+     0.050858813224233024,
+     -0.9986890529729964
+    ],
+    [
+     0.9073466223470872,
+     0.4195390842440987,
+     0.026628250166982132
+    ]
+   ],
+   "t": [
+    0.03485847594316288,
+    1.5658125556487423,
+    0.865151203555065
+   ],
+   "image": "out/_external/comfy_input_characters/vela_marr/03-03-profile-head.png",
+   "hair_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-03-profile-head/hair.png",
+   "skin_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-03-profile-head/skin.png",
+   "foreground_mask": "out/vela_marr_bald_v2_test/00_ingest/03-03-profile-head/masks/head_silhouette.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-03-profile-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-03-profile-head.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/vela_4v_confidence/03-03-profile-head.png",
+   "hair_unexplained_by_other_views": 0.0,
+   "ear_mask": "benchmarks/hair/manifests/cases/vela_4v_labels/ear_03-03-profile-head.png"
+  },
+  "03-04-3-quartes-back-head": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.6903700077083879,
+     -0.723011315430479,
+     0.025374991944996237
+    ],
+    [
+     -0.07955613582531776,
+     0.04100906921686997,
+     -0.995986484594299
+    ],
+    [
+     0.7190688935764528,
+     -0.6896179333525587,
+     -0.08583141784499318
+    ]
+   ],
+   "t": [
+    -0.06226382353123987,
+    1.5623543350623905,
+    0.9654342159970087
+   ],
+   "image": "out/_external/comfy_input_characters/vela_marr/03-04-3-quartes-back-head.png",
+   "hair_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-04-3-quartes-back-head/hair.png",
+   "skin_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-04-3-quartes-back-head/skin.png",
+   "foreground_mask": "out/vela_marr_bald_v2_test/00_ingest/03-04-3-quartes-back-head/masks/head_silhouette.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-04-3-quartes-back-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-04-3-quartes-back-head.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/vela_4v_confidence/03-04-3-quartes-back-head.png",
+   "hair_unexplained_by_other_views": 0.0,
+   "ear_mask": "benchmarks/hair/manifests/cases/vela_4v_labels/ear_03-04-3-quartes-back-head.png"
+  },
+  "03-05-back-head": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     2073.6,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     2073.6,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.9978201562937873,
+     0.06599193658199443,
+     0.0
+    ],
+    [
+     -0.006812478425361496,
+     -0.10300695265543944,
+     -0.9946573067355128
+    ],
+    [
+     -0.06563936190690733,
+     -0.9924891092655869,
+     0.10323198224220999
+    ]
+   ],
+   "t": [
+    -0.002461373283399292,
+    1.5277688436482264,
+    0.6051904246106491
+   ],
+   "image": "out/_external/comfy_input_characters/vela_marr/03-05-back-head.png",
+   "hair_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-05-back-head/hair.png",
+   "skin_mask": "out/hair_v2_vela/00_base/refined_masks_v2/03-05-back-head/skin.png",
+   "foreground_mask": "out/vela_marr_bald_v2_test/00_ingest/03-05-back-head/masks/head_silhouette.png",
+   "bare_image": "out/hair_v2_vela/00_base/studio_bald/bare_03-05-back-head.png",
+   "bare_depth": "out/hair_v2_vela/00_base/studio_bald/bare_depth_03-05-back-head.npy",
+   "confidence_mask": "benchmarks/hair/manifests/cases/vela_4v_confidence/03-05-back-head.png",
+   "hair_unexplained_by_other_views": 0.0,
+   "ear_mask": "benchmarks/hair/manifests/cases/vela_4v_labels/ear_03-05-back-head.png"
+  }
+ },
+ "head_blend": "out/hair_v2_vela/00_base/skin_baked_ear_aligned.blend",
+ "studio_config": "out/hair_v2_vela/00_base/studio_bald/_render_studio_bald_in.json",
+ "head_mesh": "out/hair_v2_vela/00_base/face_fitted_ear_aligned.npz",
+ "scalp": "out/hair_v2_vela/00_base/canonical_scalp.npz",
+ "ear_vertex_count": 2532,
+ "ear_label_source": "base-topology label (assets/scalp/canonical_scalp_female_v2.npz)"
+}

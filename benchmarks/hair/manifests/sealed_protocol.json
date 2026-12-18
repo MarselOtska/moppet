@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-11T16:32:07.649046+00:00",
+  "status": "EXPOSED_AND_RETIRED_ON_EB2C893",
+  "exposed_commit": "eb2c893807b4924344b86db01821cf4495e1b3a0",
+  "next_certification_seed_range": [
+    1100000,
+    1199999
+  ],
+  "rules": [
+    "Zero overlap between dev_identities / synthetic_train_families / synthetic_val_families and sealed_identities / synthetic_sealed_families.",
+    "Sealed identities & images MUST NOT be inspected, tuned on, or used for checkpoint selection prior to Goal 18.",
+    "Execute `hairbench certify --release <frozen_commit> --manifest <sealed_manifest>` ONCE on the frozen release candidate.",
+    "If certification fails, retire the exposed sealed set immediately and generate a fresh seed-disjoint sealed set for the next attempt.",
+    "Honesty constraint: only 2 multi-view real/reference human packs (Vela Marr, Rex Thorbo) exist locally; broad style certification relies on 12 unseen clean-room synthetic ground-truth grooms spanning all supported families, so real-world generalization scope must be documented accurately."
+  ],
+  "reserved_sealed_identities": [
+    "synth_sealed_01_straight_long",
+    "synth_sealed_02_wavy_layered",
+    "synth_sealed_03_curly_bob",
+    "synth_sealed_04_coily_afro",
+    "synth_sealed_05_spiky_short",
+    "synth_sealed_06_cropped_buzz",
+    "synth_sealed_07_bangs_swept",
+    "synth_sealed_08_asym_undercut",
+    "synth_sealed_09_pompadour",
+    "synth_sealed_10_twin_part_long",
+    "synth_sealed_11_beard_short_saltpepper",
+    "synth_sealed_12_beard_full_wavy"
+  ],
+  "reserved_sealed_families": [
+    "sealed_coily_afro_volume",
+    "sealed_asymmetric_undercut",
+    "sealed_curtain_bangs_long",
+    "sealed_pompadour_swept",
+    "sealed_dense_curls_shoulder",
+    "sealed_buzz_receding_hairline"
+  ],
+  "sealed_seed_range": [
+    900000,
+    999999
+  ],
+  "dev_manifest_sha256": "18b75fb6aa6288a00d67d561676fa417ed6fe5adf843bbb2a7f55b46556b9c2a",
+  "protocol_sha256": "f8ea89371e4698a93caa5c98a4cb82bbe24d629e3c150ebe572f0071b7f869f9",
+  "sealed_v2_status": "EXPOSED_ON_45154C0",
+  "sealed_v2_exposed_commit": "45154c0203c499fdf85e5062b29031433288a690",
+  "retired_bands": [
+    {
+      "band": [
+        1200000,
+        1299999
+      ],
+      "goal": "60-62",
+      "commit": "2d3beb7f3e8e396e69f5291685d3e013c229fdac"
+    }
+  ],
+  "next_unused_band": [
+    1300000,
+    1399999
+  ]
+}

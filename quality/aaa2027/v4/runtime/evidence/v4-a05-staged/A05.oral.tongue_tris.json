@@ -1,0 +1,60 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A05.oral.tongue_tris",
+ "role": "implementation",
+ "subject": {
+  "asset": "d00_ni_v2_a05_staged",
+  "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a05_staged_d00\\hero_lod0.glb",
+  "sha256": "939eb47290dd71e3ec169af0b162fa5baf3969813581c36e8784ac4aa2fc76d1"
+ },
+ "evaluator": {
+  "name": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\tools\\v4\\runtime\\a05_oral_phonemes.mjs",
+  "version": "1",
+  "source_sha256": "cbb0df7133e49c1c99ac455b1e6c2ce29d9d721cbcca8a516824efa934c250a9"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 3328,
+  "unit": "triangles",
+  "denominator": "triangles of the labelled tongue part only",
+  "frame": "asset local metres, Z up, front -Y, rest = bind pose",
+  "sample_domain": "LOD0",
+  "n": 1
+ },
+ "artifacts": [
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\a05_phonemes_report.json",
+   "sha256": "53ddc774bf504f53cd7b670a295ece440629d32c87c4da5ada0478a36cc7ddc5"
+  },
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_neutral.png",
+   "sha256": "3f34d510146c1a9b3b1404ab78b249b9e9388c0f0f946e29c839fad7dd93a841"
+  },
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_aa.png",
+   "sha256": "5c097a05f55a35106890f275cba2fd1b06092e73303ca45c8e9b95036d27768f"
+  },
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_O.png",
+   "sha256": "62f9e0e8fdae891bf476becc999c695969e2c53ee6f923f2723d8e8beba49109"
+  },
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_jaw_open.png",
+   "sha256": "613d50a69ab7d01d1940bf064a5bd906bffb4353774b3e98286e5effddf320ed"
+  },
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_FF.png",
+   "sha256": "877ab939c8bb198b83adc8c6f3418b6cc9a91638bd802da3b4265c333ad6dcc9"
+  },
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_viseme_MM.png",
+   "sha256": "13ae246861204b4b73da1422a94a6cd8e3bb9fcb128dfc2626c32e46e74ad866"
+  },
+  {
+   "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a05\\after_a05_tongue_out.png",
+   "sha256": "fb58fce584d30583344a1288cdc276c85f4ecf870e404592a2acd685e702f431"
+  }
+ ],
+ "notes": "Level-1 Catmull-Clark subdivided labelled tongue mesh with anatomical dorsal median sulcus.",
+ "created_at": "2026-12-12T21:57:47+00:00"
+}

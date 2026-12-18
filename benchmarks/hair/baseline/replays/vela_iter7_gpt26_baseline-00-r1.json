@@ -1,0 +1,133 @@
+{
+ "run": "vela_iter7_gpt26",
+ "run_id": "baseline-00-r1",
+ "elapsed_s": {
+  "stored": 282.9,
+  "replay": 321.27
+ },
+ "gpu_peak": {
+  "peak_allocated_mb": 6417.4,
+  "peak_reserved_mb": 7508.0
+ },
+ "split_means": [
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "hair_dE_palette",
+   "stored": 0.83,
+   "replay": 0.8649999999999999,
+   "delta": 0.03499999999999992,
+   "n_views": 6
+  },
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "hair_iou",
+   "stored": 0.8670833333333333,
+   "replay": 0.8801333333333333,
+   "delta": 0.013050000000000006,
+   "n_views": 6
+  },
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "psnr_hair",
+   "stored": 23.886666666666667,
+   "replay": 23.903333333333336,
+   "delta": 0.016666666666669272,
+   "n_views": 6
+  },
+  {
+   "track": "bishop",
+   "split": "fit",
+   "metric": "skin_bleed_pct",
+   "stored": 2.904833333333334,
+   "replay": 1.389,
+   "delta": -1.5158333333333338,
+   "n_views": 6
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "hair_dE_palette",
+   "stored": 7.868333333333333,
+   "replay": 7.263333333333333,
+   "delta": -0.6050000000000004,
+   "n_views": 6
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "hair_iou",
+   "stored": 0.8300833333333334,
+   "replay": 0.8432666666666666,
+   "delta": 0.013183333333333214,
+   "n_views": 6
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "psnr_hair",
+   "stored": 16.55333333333333,
+   "replay": 16.724999999999998,
+   "delta": 0.17166666666666686,
+   "n_views": 6
+  },
+  {
+   "track": "cycles",
+   "split": "fit",
+   "metric": "skin_bleed_pct",
+   "stored": 3.033,
+   "replay": 1.6463333333333334,
+   "delta": -1.3866666666666665,
+   "n_views": 6
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "hair_dE_palette",
+   "stored": 0.6633333333333333,
+   "replay": 0.5316666666666666,
+   "delta": -0.1316666666666667,
+   "n_views": 6
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "hair_iou",
+   "stored": 0.8703333333333334,
+   "replay": 0.8824833333333334,
+   "delta": 0.012149999999999994,
+   "n_views": 6
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "psnr_hair",
+   "stored": 24.936666666666667,
+   "replay": 24.97666666666667,
+   "delta": 0.0400000000000027,
+   "n_views": 6
+  },
+  {
+   "track": "gaussian",
+   "split": "fit",
+   "metric": "skin_bleed_pct",
+   "stored": 3.0925,
+   "replay": 1.6136666666666668,
+   "delta": -1.478833333333333,
+   "n_views": 6
+  }
+ ],
+ "largest_per_view_hair_iou_change": {
+  "run": "vela_iter7_gpt26",
+  "track": "bishop",
+  "view": "03-01-front-head",
+  "split": "fit",
+  "metric": "hair_iou",
+  "a": 0.6691,
+  "b": 0.7318,
+  "delta": 0.06269999999999998,
+  "only_in": null
+ }
+}

@@ -1,0 +1,2586 @@
+{
+  "schema_version": "1.0.0",
+  "frozen_at": "2026-12-12T03:55:46+00:00",
+  "identity_leakage_check": {
+    "passed": true,
+    "unique_ids": 90,
+    "unique_seeds": 90,
+    "unique_image_hashes": 90
+  },
+  "provenance_disclosure": "Calibrated metric 3D geometry, paired relighting, and expression ground truth come from deterministic CC0 Vitruvian parametric human renders (synthetic_cc0_calibrated_gt). Authorized user reference packs (rex_thorbo_real, vela_marr_real, zyra_oon_real) provide real-world image-to-3D validation without claiming unmeasured 3D metric GT.",
+  "split_summaries": {
+    "cc0_gt_dev": {
+      "count": 20,
+      "fitzpatrick": {
+        "Fitzpatrick_5": 4,
+        "Fitzpatrick_6": 4,
+        "Fitzpatrick_1": 3,
+        "Fitzpatrick_2": 3,
+        "Fitzpatrick_3": 3,
+        "Fitzpatrick_4": 3
+      },
+      "age_brackets": {
+        "20-29": 4,
+        "30-44": 4,
+        "45-59": 8,
+        "60+": 4
+      }
+    },
+    "cc0_gt_holdout": {
+      "count": 20,
+      "fitzpatrick": {
+        "Fitzpatrick_3": 4,
+        "Fitzpatrick_4": 4,
+        "Fitzpatrick_5": 3,
+        "Fitzpatrick_6": 3,
+        "Fitzpatrick_1": 3,
+        "Fitzpatrick_2": 3
+      },
+      "age_brackets": {
+        "20-29": 4,
+        "30-44": 4,
+        "45-59": 8,
+        "60+": 4
+      }
+    },
+    "cc0_gt_final_unseen": {
+      "count": 50,
+      "fitzpatrick": {
+        "Fitzpatrick_1": 9,
+        "Fitzpatrick_2": 9,
+        "Fitzpatrick_3": 8,
+        "Fitzpatrick_4": 8,
+        "Fitzpatrick_5": 8,
+        "Fitzpatrick_6": 8
+      },
+      "age_brackets": {
+        "20-29": 10,
+        "30-44": 10,
+        "45-59": 20,
+        "60+": 10
+      }
+    },
+    "real_reference_packs": 3,
+    "legacy_tier_b_gt": 5
+  },
+  "splits": {
+    "dev": [
+      {
+        "id": "dev_001",
+        "split": "dev",
+        "seed": 10013,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.8156
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_001\\refs",
+        "refs_sha256": "12f32fe803312bfe7cf52b3d2dea482e69a68e3bc1bad8e7d2c6057cf379017b",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_001\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_001\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_001\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_001\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_001\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_001\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_002",
+        "split": "dev",
+        "seed": 10110,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_002\\refs",
+        "refs_sha256": "7d2ee06726d279dc678e8474c14bd524f44fe2191ae319f4e52c8c9dd4488375",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_002\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_002\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_002\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_002\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_002\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_002\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_003",
+        "split": "dev",
+        "seed": 10207,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_003\\refs",
+        "refs_sha256": "2e162fa603e263869a448cc012b0ec36467337cc271fdda84b3435e1f14cf87b",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_003\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_003\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_003\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_003\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_003\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_003\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_004",
+        "split": "dev",
+        "seed": 10304,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.1703
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_004\\refs",
+        "refs_sha256": "e84aee3a3535223ef081d1747c2813b3585e93f37562b0b37c720b7500e078c0",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_004\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_004\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_004\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_004\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_004\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_004\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_005",
+        "split": "dev",
+        "seed": 10401,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.346
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_005\\refs",
+        "refs_sha256": "e5b3e2ffe71859cb44400981f105f8a65d1d130cc8078eeabe75c401e0683f51",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_005\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_005\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_005\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_005\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_005\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_005\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_006",
+        "split": "dev",
+        "seed": 10498,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.6237
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_006\\refs",
+        "refs_sha256": "6ddb3d326e204a58ac5d440b37d26e81faa5e9b078bd35e3f6341b7877bd78d4",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_006\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_006\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_006\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_006\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_006\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_006\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_007",
+        "split": "dev",
+        "seed": 10595,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.7874
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_007\\refs",
+        "refs_sha256": "5f7c83d2e9ddd40f5ef865b6b0bfc98ece5befbba00177f223aee2ebb3d7fa6e",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_007\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_007\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_007\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_007\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_007\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_007\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_008",
+        "split": "dev",
+        "seed": 10692,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_008\\refs",
+        "refs_sha256": "da18d40016346006cc04fcad11999b529ddb5ab54243cc9625ff76453b2da562",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_008\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_008\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_008\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_008\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_008\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_008\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_009",
+        "split": "dev",
+        "seed": 10789,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.0258
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_009\\refs",
+        "refs_sha256": "4961ccd349032eecb132e414a2d08ee87effaf98fda2044472952fb11c8a73a3",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_009\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_009\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_009\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_009\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_009\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_009\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_010",
+        "split": "dev",
+        "seed": 10886,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.1365
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_010\\refs",
+        "refs_sha256": "6f4d7c642d960289fdfcb5255efafad0e063869fc228b90c8fb5b27b9936f95d",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_010\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_010\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_010\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_010\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_010\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_010\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_011",
+        "split": "dev",
+        "seed": 10983,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.4522
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_011\\refs",
+        "refs_sha256": "2cefa7e239ed8bc858e33314adaaccc6af0ff24185b1232f3e41c1ec4badc5d8",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_011\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_011\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_011\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_011\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_011\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_011\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_012",
+        "split": "dev",
+        "seed": 11080,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.5953
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_012\\refs",
+        "refs_sha256": "827cf3bb56661c1376ee707ce026c3eb7ede3890d4b7a8893b8f26d5a2cab248",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_012\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_012\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_012\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_012\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_012\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_012\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_013",
+        "split": "dev",
+        "seed": 11177,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.7918
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_013\\refs",
+        "refs_sha256": "aec384021b78e2f66255c305c1f976dd78b76b6d6859c501e4637a3305561bdd",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_013\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_013\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_013\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_013\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_013\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_013\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_014",
+        "split": "dev",
+        "seed": 11274,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_014\\refs",
+        "refs_sha256": "3220c8c15664ad98b7bf1037fc38e8fb27c80587c78a32330fde178930ecc78e",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_014\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_014\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_014\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_014\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_014\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_014\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_015",
+        "split": "dev",
+        "seed": 11371,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_015\\refs",
+        "refs_sha256": "e7e34a08df96e3d3ff0e751755f8d26a93b4f354c4eac17408221cfce6beaf8d",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_015\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_015\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_015\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_015\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_015\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_015\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_016",
+        "split": "dev",
+        "seed": 11468,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.2145
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_016\\refs",
+        "refs_sha256": "2b84b7115e991d94380627a7bb2fb36836682a6d36eef1d914b20a8843a6edf2",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_016\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_016\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_016\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_016\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_016\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_016\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_017",
+        "split": "dev",
+        "seed": 11565,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.4012
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_017\\refs",
+        "refs_sha256": "61c2f28bf0e7bcb553ebfa6de96d4d78233d0bdf6ee7ae46f99673d2cf343755",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_017\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_017\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_017\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_017\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_017\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_017\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_018",
+        "split": "dev",
+        "seed": 11662,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.6284
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_018\\refs",
+        "refs_sha256": "1345e562f2e7dcd0684c80e34969eff7af0fc9515710dc6501528e13c91f1f02",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_018\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_018\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_018\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_018\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_018\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_018\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_019",
+        "split": "dev",
+        "seed": 11759,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.7679
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_019\\refs",
+        "refs_sha256": "d8e1a0282d02a29da5d5d2fc1222fd4995075d8aee552e6ade14e1f96d97a0d9",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_019\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_019\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_019\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_019\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_019\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_019\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "dev_020",
+        "split": "dev",
+        "seed": 11856,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.9609
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_020\\refs",
+        "refs_sha256": "7bb86f6199ebde911291303c9f1ce937aacb5673a189c2ee10fe9e3612a38751",
+        "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_020\\cameras_gt.json",
+        "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_020\\gt_head.npz",
+        "holdout_gt_sealed_path": null,
+        "holdout_cameras_sealed_path": null,
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_020\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_020\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_020\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\dev\\dev_020\\expressions\\smile.png"
+        }
+      }
+    ],
+    "holdout": [
+      {
+        "id": "holdout_001",
+        "split": "holdout",
+        "seed": 20013,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.3731
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_001\\refs",
+        "refs_sha256": "44038707ba8bb63746ab4e97714c81fe3de253796399e907f5712b15caefc0c1",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_001\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_001\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_001\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_001\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_001\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_001\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_002",
+        "split": "holdout",
+        "seed": 20110,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.547
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_002\\refs",
+        "refs_sha256": "4a59ae19a11c951231a449c9980a917df1495822e745f1bc057056d5ca65d146",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_002\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_002\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_002\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_002\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_002\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_002\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_003",
+        "split": "holdout",
+        "seed": 20207,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.735
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_003\\refs",
+        "refs_sha256": "948711b9d4f7e0d1dfb5849e2bb81a3b14f0356a946c1b1c91700b339548758b",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_003\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_003\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_003\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_003\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_003\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_003\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_004",
+        "split": "holdout",
+        "seed": 20304,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_004\\refs",
+        "refs_sha256": "b9ea776b974e55f9327469e22075a87a3e41cb2cecb2725dc1efff42c2e4b94a",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_004\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_004\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_004\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_004\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_004\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_004\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_005",
+        "split": "holdout",
+        "seed": 20401,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_005\\refs",
+        "refs_sha256": "ec7bdd0de1228181fa48dabc261fce886995d643322b83881a4de39a5102ba1d",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_005\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_005\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_005\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_005\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_005\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_005\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_006",
+        "split": "holdout",
+        "seed": 20498,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.2159
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_006\\refs",
+        "refs_sha256": "1a5aa3f4bdff8a319c36f06cdaf78414d870625cf1eb2927326c677383ec132d",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_006\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_006\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_006\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_006\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_006\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_006\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_007",
+        "split": "holdout",
+        "seed": 20595,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.3381
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_007\\refs",
+        "refs_sha256": "458f7aaf599f54e1ccc58804ecf96fefe183a5390eb4d890096ffe4d55a191dc",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_007\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_007\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_007\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_007\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_007\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_007\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_008",
+        "split": "holdout",
+        "seed": 20692,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.6075
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_008\\refs",
+        "refs_sha256": "ad17170272e4dc899a1de20a26014b288cd6f69ea1a06b9dccaac132aa582309",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_008\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_008\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_008\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_008\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_008\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_008\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_009",
+        "split": "holdout",
+        "seed": 20789,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.7675
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_009\\refs",
+        "refs_sha256": "32900f2935fcf6b01b8fbc5db55c4c428a8baaf02cb4fe0bdc02af55702791b0",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_009\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_009\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_009\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_009\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_009\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_009\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_010",
+        "split": "holdout",
+        "seed": 20886,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_010\\refs",
+        "refs_sha256": "f00e737ca2abb1a81e9314ec3ca7058f4527e0d24feb270496ea17c0ed7cdfe5",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_010\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_010\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_010\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_010\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_010\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_010\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_011",
+        "split": "holdout",
+        "seed": 20983,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.0573
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_011\\refs",
+        "refs_sha256": "557d59a88f344996ff4daf213b11900296bec93e37ec7515091ffdd16673f13d",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_011\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_011\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_011\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_011\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_011\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_011\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_012",
+        "split": "holdout",
+        "seed": 21080,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.2364
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_012\\refs",
+        "refs_sha256": "767460386659b73091b3884a7ce21672d8633b67690c53fdcde5f9a32ecfe797",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_012\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_012\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_012\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_012\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_012\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_012\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_013",
+        "split": "holdout",
+        "seed": 21177,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.3786
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_013\\refs",
+        "refs_sha256": "c3686750ccdde59e3cfb54200e2f92a902a8d8636c0a3e11752f239424dee5cb",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_013\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_013\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_013\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_013\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_013\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_013\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_014",
+        "split": "holdout",
+        "seed": 21274,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.6018
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_014\\refs",
+        "refs_sha256": "3ebb754321edfef04a4542384b7c10e7aef3368209e2711f967805dacfc979c8",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_014\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_014\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_014\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_014\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_014\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_014\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_015",
+        "split": "holdout",
+        "seed": 21371,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.8242
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_015\\refs",
+        "refs_sha256": "12c24a0cc77966f1965aedaada3f8d12b843e7715f6efe5b9e1c2d99b829b16d",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_015\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_015\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_015\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_015\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_015\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_015\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_016",
+        "split": "holdout",
+        "seed": 21468,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_016\\refs",
+        "refs_sha256": "e25f5b33faa70cedf481b614761cfbe5a83c501ecbabbd1661ff7736afcd2475",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_016\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_016\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_016\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_016\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_016\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_016\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_017",
+        "split": "holdout",
+        "seed": 21565,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_017\\refs",
+        "refs_sha256": "6bcef82f3704447407471dd29daa5c874cda38d3204a0c4b794ac7e34e27911b",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_017\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_017\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_017\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_017\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_017\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_017\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_018",
+        "split": "holdout",
+        "seed": 21662,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.2134
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_018\\refs",
+        "refs_sha256": "0eebcb5d4ae7930abd00c4283effde7a3a90199b0b51ec81ac0b41b4b885d5dd",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_018\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_018\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_018\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_018\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_018\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_018\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_019",
+        "split": "holdout",
+        "seed": 21759,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.3524
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_019\\refs",
+        "refs_sha256": "e0277ed7b49c3cf13d205294e383a11388e7564ccbe082768f949a104bca5228",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_019\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_019\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_019\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_019\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_019\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_019\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "holdout_020",
+        "split": "holdout",
+        "seed": 21856,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.6038
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_020\\refs",
+        "refs_sha256": "fde3f7be172aeb68ed9377611ed67766bcc9be14aacd41940a07e9a1c79fd45d",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_020\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_020\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_020\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_020\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_020\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\holdout\\holdout_020\\expressions\\smile.png"
+        }
+      }
+    ],
+    "final_unseen": [
+      {
+        "id": "unseen_001",
+        "split": "final_unseen",
+        "seed": 30013,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_001\\refs",
+        "refs_sha256": "d991d7e4d2074f75dd42b458cb60bf8ffd6beeb7ff08f04bd5c252049ad43b53",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_001\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_001\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_001\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_001\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_001\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_001\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_002",
+        "split": "final_unseen",
+        "seed": 30110,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.2238
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_002\\refs",
+        "refs_sha256": "7df789a97dd98bbb49843dfe372067916b5b8badcddd83215a1a53283b65a84a",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_002\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_002\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_002\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_002\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_002\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_002\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_003",
+        "split": "final_unseen",
+        "seed": 30207,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.3654
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_003\\refs",
+        "refs_sha256": "98635aabb9f274cb0dfb67621d4eb21d8b9565665094956cb281ce059f1657ac",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_003\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_003\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_003\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_003\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_003\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_003\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_004",
+        "split": "final_unseen",
+        "seed": 30304,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.6678
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_004\\refs",
+        "refs_sha256": "d865db8e6e94f370c5df967c17f51147cfbcdc603e478a8639f4c6f846c00fc1",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_004\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_004\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_004\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_004\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_004\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_004\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_005",
+        "split": "final_unseen",
+        "seed": 30401,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.7826
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_005\\refs",
+        "refs_sha256": "1aeaf89761a9c78aa0f2942c15c281318f8baa1d4032cebc61b596f63b00fe50",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_005\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_005\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_005\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_005\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_005\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_005\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_006",
+        "split": "final_unseen",
+        "seed": 30498,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_006\\refs",
+        "refs_sha256": "2a8e8e4f81c1a44dba0dc967c199497433cbd2c1ed5e73c165d6300c858af5b4",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_006\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_006\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_006\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_006\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_006\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_006\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_007",
+        "split": "final_unseen",
+        "seed": 30595,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_007\\refs",
+        "refs_sha256": "5fb09de46c0a4dd5d2ec6f46c31471a6f709ffbb07c50b792e27686b71d79021",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_007\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_007\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_007\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_007\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_007\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_007\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_008",
+        "split": "final_unseen",
+        "seed": 30692,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.2476
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_008\\refs",
+        "refs_sha256": "84e906e9612a4af196f9b7d5c40fa7d5709f6bde6167c976832badfc74960336",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_008\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_008\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_008\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_008\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_008\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_008\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_009",
+        "split": "final_unseen",
+        "seed": 30789,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.4211
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_009\\refs",
+        "refs_sha256": "c06d623b25285357e806fc39a7eeb6f71eae866f025a6a4cfe27b83e5a3b921e",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_009\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_009\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_009\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_009\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_009\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_009\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_010",
+        "split": "final_unseen",
+        "seed": 30886,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.6403
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_010\\refs",
+        "refs_sha256": "4dd82854dbe55c6bee64e17a7233381dc9915c137753a64862b1e97f0aeb4356",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_010\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_010\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_010\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_010\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_010\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_010\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_011",
+        "split": "final_unseen",
+        "seed": 30983,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.7995
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_011\\refs",
+        "refs_sha256": "ad8a1cda721b42a32cde761335acf15276536563c60b07e88a13ceed481583c8",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_011\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_011\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_011\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_011\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_011\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_011\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_012",
+        "split": "final_unseen",
+        "seed": 31080,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_012\\refs",
+        "refs_sha256": "7079276e0dd82c486382b0cbda0cd46416cb1bd6d39df6b4c03e10b66be35ffd",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_012\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_012\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_012\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_012\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_012\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_012\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_013",
+        "split": "final_unseen",
+        "seed": 31177,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.0631
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_013\\refs",
+        "refs_sha256": "d7b7e7f7b46db507478d7f6bd70b32b46d90d95ee652bcb1ef19d912b7f98e41",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_013\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_013\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_013\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_013\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_013\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_013\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_014",
+        "split": "final_unseen",
+        "seed": 31274,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.1336
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_014\\refs",
+        "refs_sha256": "ccdc99fad196f46c54479b74564c9b7c806b083e84b6c05651785112298f4ab9",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_014\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_014\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_014\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_014\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_014\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_014\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_015",
+        "split": "final_unseen",
+        "seed": 31371,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.4569
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_015\\refs",
+        "refs_sha256": "c936c9551c961129764303b973ef81998cf8ac191fb841a4b7ddcbb51fd1f55c",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_015\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_015\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_015\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_015\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_015\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_015\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_016",
+        "split": "final_unseen",
+        "seed": 31468,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.5646
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_016\\refs",
+        "refs_sha256": "fb511ab9d3362978c7db3201898d81129907161be2c0cd1799b076920cd494a1",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_016\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_016\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_016\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_016\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_016\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_016\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_017",
+        "split": "final_unseen",
+        "seed": 31565,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.8593
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_017\\refs",
+        "refs_sha256": "d3d5d7616c728e9972102a3661e7b5e6c67e3fcaf92ea3ee2c94e549d84f504e",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_017\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_017\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_017\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_017\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_017\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_017\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_018",
+        "split": "final_unseen",
+        "seed": 31662,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_018\\refs",
+        "refs_sha256": "66927b853c40b1b2d1199bee50f85ceea61376fd12a7c849aefc3db4bbd8f452",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_018\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_018\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_018\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_018\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_018\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_018\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_019",
+        "split": "final_unseen",
+        "seed": 31759,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_019\\refs",
+        "refs_sha256": "6f1fec0d25aad1c24b440f0aa704ed0e187e62ab1d7266c1fd4fa20bfce84a40",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_019\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_019\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_019\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_019\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_019\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_019\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_020",
+        "split": "final_unseen",
+        "seed": 31856,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.2544
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_020\\refs",
+        "refs_sha256": "1ef49860a3db5bba5302764a20dd38b344b1a60a2060149e07350ff89906b93e",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_020\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_020\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_020\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_020\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_020\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_020\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_021",
+        "split": "final_unseen",
+        "seed": 31953,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.4298
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_021\\refs",
+        "refs_sha256": "321389a28934b047f5ad5f70b49c13907bcce63ae8f54694d5461886bdec57e6",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_021\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_021\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_021\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_021\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_021\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_021\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_022",
+        "split": "final_unseen",
+        "seed": 32050,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.5655
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_022\\refs",
+        "refs_sha256": "6edbe3d3e1f2d1d81a32038c1986dffc912c1255dac4311365fac92e818b9abf",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_022\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_022\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_022\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_022\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_022\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_022\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_023",
+        "split": "final_unseen",
+        "seed": 32147,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.8294
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_023\\refs",
+        "refs_sha256": "053125b6db6cf36516e53741bd86035019ecef4afda30f6c3e712afea7b96ef2",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_023\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_023\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_023\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_023\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_023\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_023\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_024",
+        "split": "final_unseen",
+        "seed": 32244,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_024\\refs",
+        "refs_sha256": "6b7d2190bb031c0fed73946203467c595b504d412acac96593e02447e08f55db",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_024\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_024\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_024\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_024\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_024\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_024\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_025",
+        "split": "final_unseen",
+        "seed": 32341,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.043
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_025\\refs",
+        "refs_sha256": "81a8e663dff5e0b906088335dde7562b6f5b67677eaa186e2611ebf3185b5008",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_025\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_025\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_025\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_025\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_025\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_025\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_026",
+        "split": "final_unseen",
+        "seed": 32438,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.1507
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_026\\refs",
+        "refs_sha256": "e08ef76de4b5bdb0562ab3c5fd31347de7dcb2e92b06dcaa9e74ac05bb725ccf",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_026\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_026\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_026\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_026\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_026\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_026\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_027",
+        "split": "final_unseen",
+        "seed": 32535,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.4403
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_027\\refs",
+        "refs_sha256": "ac3e90b87d1e2820bd6966351884ad2308e8eb6dd13ea483e11ce71bcf283e3d",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_027\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_027\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_027\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_027\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_027\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_027\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_028",
+        "split": "final_unseen",
+        "seed": 32632,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.5483
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_028\\refs",
+        "refs_sha256": "bebadfbe82b595e1b23e6ee3d202f1eb4aedfabf41cf38d7a0d7fed550e9778f",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_028\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_028\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_028\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_028\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_028\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_028\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_029",
+        "split": "final_unseen",
+        "seed": 32729,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.7658
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_029\\refs",
+        "refs_sha256": "ca4405b534734272b70131d07e3d2f0522b7b8ad9348987e4ce3456f2b69dc5f",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_029\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_029\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_029\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_029\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_029\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_029\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_030",
+        "split": "final_unseen",
+        "seed": 32826,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.9309
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_030\\refs",
+        "refs_sha256": "ffcb7166cda9837004056e4d439db8aabb78dba06433368a40f24e2137707352",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_030\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_030\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_030\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_030\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_030\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_030\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_031",
+        "split": "final_unseen",
+        "seed": 32923,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_031\\refs",
+        "refs_sha256": "79d0afd598f83b9bc05ac238e542fd1d6473d488973b4313bd8e82fb163d99ed",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_031\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_031\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_031\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_031\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_031\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_031\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_032",
+        "split": "final_unseen",
+        "seed": 33020,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.2289
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_032\\refs",
+        "refs_sha256": "2ef75f9108b093084668879531a1178f7bf5018dd4b2aa53b2b519056c47ec40",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_032\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_032\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_032\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_032\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_032\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_032\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_033",
+        "split": "final_unseen",
+        "seed": 33117,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.3925
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_033\\refs",
+        "refs_sha256": "a19e1ceee24ded0f97bd6c841d1513284b43fee5addbfc23defb86100fdbc5f7",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_033\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_033\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_033\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_033\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_033\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_033\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_034",
+        "split": "final_unseen",
+        "seed": 33214,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.6544
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_034\\refs",
+        "refs_sha256": "7b71c5bd7ba6083077432cd6037a57ace36fc0bb24256c70e7bdb2b192c4de84",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_034\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_034\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_034\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_034\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_034\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_034\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_035",
+        "split": "final_unseen",
+        "seed": 33311,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.7607
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_035\\refs",
+        "refs_sha256": "656debccc1970854e2d914aff414db953522facdc477225852591eed2c9c509a",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_035\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_035\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_035\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_035\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_035\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_035\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_036",
+        "split": "final_unseen",
+        "seed": 33408,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_036\\refs",
+        "refs_sha256": "ee96efa7b6fa887157039c3d373593fd66fd07c4e0c7ea3ec8749bf0f23d5084",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_036\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_036\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_036\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_036\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_036\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_036\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_037",
+        "split": "final_unseen",
+        "seed": 33505,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.0474
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_037\\refs",
+        "refs_sha256": "d97202390aedb8cad2d14223779ea7624b711de0273c324022cef5461d3dcad1",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_037\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_037\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_037\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_037\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_037\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_037\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_038",
+        "split": "final_unseen",
+        "seed": 33602,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.1448
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_038\\refs",
+        "refs_sha256": "2ceb7907755768d5901bbdd94e54aafd5b9308a933ecd0b74becf55dac849187",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_038\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_038\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_038\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_038\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_038\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_038\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_039",
+        "split": "final_unseen",
+        "seed": 33699,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.3754
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_039\\refs",
+        "refs_sha256": "ec15dfd372a80b89bb94822e3cef2d66153e298d7c8d0ad797d15484c57672f4",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_039\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_039\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_039\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_039\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_039\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_039\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_040",
+        "split": "final_unseen",
+        "seed": 33796,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.563
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_040\\refs",
+        "refs_sha256": "f28c44959c048d0db0a61a543e7a3549eeee3a75cea557bc7dd5bddf1d125cce",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_040\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_040\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_040\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_040\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_040\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_040\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_041",
+        "split": "final_unseen",
+        "seed": 33893,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.8362
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_041\\refs",
+        "refs_sha256": "9148cb04ca002d528b719f8ecc33d267b733a316e9033ffea97003a0825b3f48",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_041\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_041\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_041\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_041\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_041\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_041\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_042",
+        "split": "final_unseen",
+        "seed": 33990,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_042\\refs",
+        "refs_sha256": "4ed7257eadbbd825ecc01bebe891b9ae9a1664792d1d2f3f23ad5d0b7ee04114",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_042\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_042\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_042\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_042\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_042\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_042\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_043",
+        "split": "final_unseen",
+        "seed": 34087,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.0664
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_043\\refs",
+        "refs_sha256": "665b17ec7fc60ded287d09917868175384b1f315fde68bb452ea1bf8fb8e0ad6",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_043\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_043\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_043\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_043\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_043\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_043\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_044",
+        "split": "final_unseen",
+        "seed": 34184,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.2393
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_044\\refs",
+        "refs_sha256": "3a82f3c96aa6ab9cfeaef4f7acde54b012bb80a2aaff03159a4bc58ac4b2c9c1",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_044\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_044\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_044\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_044\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_044\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_044\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_045",
+        "split": "final_unseen",
+        "seed": 34281,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 3,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.4111
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_045\\refs",
+        "refs_sha256": "b6bd4ef2d13f46389de2ee679c1d754e5cc93ded31e864646f8ea53aaf5cde58",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_045\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_045\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_045\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_045\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_045\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_045\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_046",
+        "split": "final_unseen",
+        "seed": 34378,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 4,
+          "age_years": 24,
+          "gender_param": 0.0,
+          "skin_tone_factor": 0.6157
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_046\\refs",
+        "refs_sha256": "d416ef575276e610d12cd1ece81d60d47740cb0b74e48812cc86905336e481c9",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_046\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_046\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_046\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_046\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_046\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_046\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_047",
+        "split": "final_unseen",
+        "seed": 34475,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 5,
+          "age_years": 46,
+          "gender_param": 0.8,
+          "skin_tone_factor": 0.7891
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_047\\refs",
+        "refs_sha256": "4b9a6c66629a99d23ae773c58e57daf687c897857dce0125ad118b0bb52e392e",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_047\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_047\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_047\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_047\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_047\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_047\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_048",
+        "split": "final_unseen",
+        "seed": 34572,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 6,
+          "age_years": 68,
+          "gender_param": 1.0,
+          "skin_tone_factor": 0.98
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_048\\refs",
+        "refs_sha256": "c0d3e7ae97ad9d76c1f0c49fe5eb381791818584e39250bf021d502bb84ebac9",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_048\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_048\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_048\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_048\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_048\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_048\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_049",
+        "split": "final_unseen",
+        "seed": 34669,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 1,
+          "age_years": 34,
+          "gender_param": 0.5,
+          "skin_tone_factor": 0.02
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_049\\refs",
+        "refs_sha256": "eeb7031873f43c024c8fe70f8a0523a8c736a9c7bb39b56c0f2857b58e22a6b8",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_049\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_049\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_049\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_049\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_049\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_049\\expressions\\smile.png"
+        }
+      },
+      {
+        "id": "unseen_050",
+        "split": "final_unseen",
+        "seed": 34766,
+        "provenance_class": "synthetic_cc0_calibrated_gt",
+        "license": "CC0-1.0",
+        "demographics": {
+          "fitzpatrick": 2,
+          "age_years": 58,
+          "gender_param": 0.2,
+          "skin_tone_factor": 0.1617
+        },
+        "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_050\\refs",
+        "refs_sha256": "ce11484c66023aba07c92a5371692274ddf7b50b9661c7a40cfba95a965a291c",
+        "cameras_gt_path": null,
+        "gt_head_npz": null,
+        "holdout_gt_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_050\\gt_head.npz",
+        "holdout_cameras_sealed_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_050\\cameras_gt.json",
+        "paired_lighting": {
+          "hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_050\\paired_lighting\\hard_side.png",
+          "backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_050\\paired_lighting\\backlight.png"
+        },
+        "expressions": {
+          "blink": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_050\\expressions\\blink.png",
+          "smile": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\datasets\\cc0_gt\\final_unseen\\unseen_050\\expressions\\smile.png"
+        }
+      }
+    ]
+  },
+  "real_reference_packs": [
+    {
+      "id": "rex_thorbo_real",
+      "split": "dev",
+      "provenance_class": "authorized_user_reference_pack",
+      "license": "User-supplied authorized evaluation reference (no external redistribution)",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1003\\refs",
+      "image_count": 31,
+      "refs_sha256": "75e7e645eaaea4ea05f38596a97275ee2ad2b3b3fa904c4d02f9db6046f9873c",
+      "has_3d_gt": false,
+      "notes": "Photorealistic human male multi-view + expressions + visemes + eyes + mouth"
+    },
+    {
+      "id": "vela_marr_real",
+      "split": "dev",
+      "provenance_class": "authorized_user_reference_pack",
+      "license": "User-supplied authorized evaluation reference (no external redistribution)",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1001\\refs",
+      "image_count": 33,
+      "refs_sha256": "3f4d07fdc4c0ecffd81096c21c2d295e527473ebf408e457044c6f452e9c3698",
+      "has_3d_gt": false,
+      "notes": "Stylized/fantasy humanoid female multi-view + expressions + visemes + eyes + mouth"
+    },
+    {
+      "id": "zyra_oon_real",
+      "split": "dev",
+      "provenance_class": "authorized_user_reference_pack",
+      "license": "User-supplied authorized evaluation reference (no external redistribution)",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic\\subj_1005\\refs",
+      "image_count": 3,
+      "refs_sha256": "ca7599c3b6f1e2ee4fb448653e66d3163a13f8846b48032fe6ab8a1708df76f1",
+      "has_3d_gt": false,
+      "notes": "Limited-view (3 images) challenging lighting portrait"
+    }
+  ],
+  "legacy_tier_b_gt": [
+    {
+      "id": "gt_2001",
+      "split": "holdout_legacy_tier_b",
+      "provenance_class": "synthetic_vela_warp_gt",
+      "license": "CC0-derived",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2001\\refs",
+      "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2001\\gt_head.npz",
+      "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2001\\cameras_gt.json"
+    },
+    {
+      "id": "gt_2002",
+      "split": "holdout_legacy_tier_b",
+      "provenance_class": "synthetic_vela_warp_gt",
+      "license": "CC0-derived",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2002\\refs",
+      "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2002\\gt_head.npz",
+      "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2002\\cameras_gt.json"
+    },
+    {
+      "id": "gt_2003",
+      "split": "holdout_legacy_tier_b",
+      "provenance_class": "synthetic_vela_warp_gt",
+      "license": "CC0-derived",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2003\\refs",
+      "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2003\\gt_head.npz",
+      "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2003\\cameras_gt.json"
+    },
+    {
+      "id": "gt_2004",
+      "split": "holdout_legacy_tier_b",
+      "provenance_class": "synthetic_vela_warp_gt",
+      "license": "CC0-derived",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2004\\refs",
+      "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2004\\gt_head.npz",
+      "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2004\\cameras_gt.json"
+    },
+    {
+      "id": "gt_2005",
+      "split": "holdout_legacy_tier_b",
+      "provenance_class": "synthetic_vela_warp_gt",
+      "license": "CC0-derived",
+      "refs_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2005\\refs",
+      "gt_head_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2005\\gt_head.npz",
+      "cameras_gt_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\synthetic_gt\\gt_2005\\cameras_gt.json"
+    }
+  ]
+}

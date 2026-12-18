@@ -1,0 +1,6 @@
+{
+  "candidate": "a07_staged_d00",
+  "source_blend": "quality/aaa2027/v4/A02/candidates/d00_ni_v2_deterministic/03_skin/skin_baked.blend",
+  "worktree_branch": "v4-a07-lod-resources",
+  "purpose": "Staged Plan V4 A07 (CB-15 + CB-16) LOD0..4 verification; GLBs gitignored under /quality/aaa2027/v4/*/candidates/*/*"
+}

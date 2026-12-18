@@ -1,0 +1,48 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A09.brow.max_root_gap_mm",
+ "role": "implementation",
+ "subject": {
+  "asset": "a09_staged_d00",
+  "path": "quality/aaa2027/v4/runtime/candidates/a09_staged_d00/hero_lod0.glb",
+  "sha256": "b4590b0c08bdd220b98210bf535b6cdf4a65187a378b22e1e0cdb8c763b48d87"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a09_facial_fibers.mjs",
+  "version": "1",
+  "source_sha256": "bc6bb3bfbe2970939577ff551fc38a01b05c1ec0d525c920c3afd5897768129a"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 0.281,
+  "unit": "mm",
+  "denominator": "every brow card root, distance to deformed skin",
+  "frame": "asset local metres, Z up, front -Y, rest = bind pose",
+  "sample_domain": "rest, blink, brow controls",
+  "n": 216
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/a09/a09_facial_fibers_report.json",
+   "sha256": "eee4b6781e1fc3a7fb0357a757ce79438ef3efeb382c859c3a59e0da62024696"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a09/captures/after_a09_closeup_eyes_browOuterUp.png",
+   "sha256": "478fb8be3f2fbbf38f488421f6ecaefe37d99045f884aaab8f14da5c419de8a5"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a09/captures/after_a09_closeup_eyes_browDown.png",
+   "sha256": "e15a65e870223136b59b23bce0d4f029b49f45c8cd48e0d30c128e2594476eb2"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a09/captures/after_a09_closeup_beard_neutral.png",
+   "sha256": "64c22de1edeae0c9520a4f3fc7ca5e3f97ee56850fd69f97ab2d1055e533b624"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a09/captures/ablation_no_facial_hair_bare_skin.png",
+   "sha256": "63f7a7af7610ceb0e7ac3113692261a16dbf3f563f0d94e6e0fafd0545f25853"
+  }
+ ],
+ "notes": "worst_pose=browDown; all 7 poses <= 0.281 mm; ni_v2 negative control=0.8008 mm (>0.8 FAIL); shimmer_mad=0.005641",
+ "created_at": "2026-12-12T22:48:22+00:00"
+}

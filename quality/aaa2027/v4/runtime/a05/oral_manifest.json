@@ -1,0 +1,158 @@
+{
+  "schema_version": "moppet.v4.a05_oral_manifest/1",
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\A02\\candidates\\d00_ni_v2_deterministic\\03_skin\\skin_baked.blend",
+  "out_glb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a05_staged_d00\\hero_lod0.glb",
+  "parts_labelled": true,
+  "parts": {
+    "maxillary_teeth": {
+      "mesh_name": "rex_thorbo_a05_teeth_upper",
+      "verts": 2000,
+      "tris": 3456,
+      "morph_targets": 0
+    },
+    "mandibular_teeth": {
+      "mesh_name": "rex_thorbo_a05_teeth_lower",
+      "verts": 2000,
+      "tris": 3456,
+      "morph_targets": 19
+    },
+    "maxillary_gums": {
+      "mesh_name": "rex_thorbo_a05_gums_upper",
+      "verts": 2161,
+      "tris": 3688,
+      "morph_targets": 0
+    },
+    "mandibular_gums": {
+      "mesh_name": "rex_thorbo_a05_gums_lower",
+      "verts": 1445,
+      "tris": 2474,
+      "morph_targets": 19
+    },
+    "tongue": {
+      "mesh_name": "rex_thorbo_a05_tongue",
+      "verts": 1713,
+      "tris": 3328,
+      "morph_targets": 19
+    },
+    "oral_cavity": {
+      "mesh_name": "rex_thorbo_a05_oral_cavity_mouth",
+      "verts": 1301,
+      "tris": 2166,
+      "morph_targets": 44
+    }
+  },
+  "teeth_gums_tris": 13074,
+  "tongue_tris": 3328,
+  "classification_counts": {
+    "total_components": 41,
+    "upper_teeth_components": 16,
+    "lower_teeth_components": 16,
+    "polys_per_part": {
+      "maxillary_teeth": 1728,
+      "mandibular_teeth": 1728,
+      "maxillary_gums": 1844,
+      "mandibular_gums": 1237,
+      "tongue": 416,
+      "oral_cavity": 1083
+    },
+    "discarded_polys": 738
+  },
+  "mandibular_rigid_diagnostics": {
+    "jawForward": {
+      "raw_nonrigid_rms_mm": 0.0001,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 7.06
+    },
+    "jawLeft": {
+      "raw_nonrigid_rms_mm": 2.7196,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 8.776
+    },
+    "jawRight": {
+      "raw_nonrigid_rms_mm": 2.774,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 6.905
+    },
+    "jawOpen": {
+      "raw_nonrigid_rms_mm": 0.3453,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 24.736
+    },
+    "mouthClose": {
+      "raw_nonrigid_rms_mm": 0.0,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 4.348
+    },
+    "mouthPucker": {
+      "raw_nonrigid_rms_mm": 0.9554,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 4.927
+    },
+    "mouthLeft": {
+      "raw_nonrigid_rms_mm": 2.3226,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 7.403
+    },
+    "mouthRight": {
+      "raw_nonrigid_rms_mm": 2.3765,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 5.795
+    },
+    "mouthFrownLeft": {
+      "raw_nonrigid_rms_mm": 0.0926,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 1.002
+    },
+    "mouthFrownRight": {
+      "raw_nonrigid_rms_mm": 0.0889,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 1.002
+    },
+    "tongueOut": {
+      "raw_nonrigid_rms_mm": 0.1072,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 3.098
+    },
+    "viseme_DD": {
+      "raw_nonrigid_rms_mm": 0.0,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 2.633
+    },
+    "viseme_kk": {
+      "raw_nonrigid_rms_mm": 0.0,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 2.633
+    },
+    "viseme_CH": {
+      "raw_nonrigid_rms_mm": 0.0001,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 9.033
+    },
+    "viseme_SS": {
+      "raw_nonrigid_rms_mm": 0.0001,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 9.033
+    },
+    "viseme_nn": {
+      "raw_nonrigid_rms_mm": 0.0,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 4.128
+    },
+    "viseme_aa": {
+      "raw_nonrigid_rms_mm": 0.0021,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 21.451
+    },
+    "viseme_E": {
+      "raw_nonrigid_rms_mm": 0.0001,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 6.194
+    },
+    "viseme_I": {
+      "raw_nonrigid_rms_mm": 0.0008,
+      "post_nonrigid_rms_mm": 0.0,
+      "max_disp_mm": 10.205
+    }
+  },
+  "elapsed_s": 8.62
+}

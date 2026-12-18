@@ -1,0 +1,309 @@
+{
+  "goal": "A09",
+  "candidate": "a09_staged_d00",
+  "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a09_staged_d00\\hero_lod0.glb",
+  "page_errors": [],
+  "hair_material_telemetry": {
+    "rex_thorbo_ni_v2_eyebrows": {
+      "shader": "eyebrow",
+      "alphaToCoverage": true,
+      "alphaTest": 0.14,
+      "depthWrite": true,
+      "transparent": false
+    },
+    "rex_thorbo_ni_v2_eyelashes": {
+      "shader": "eyelash",
+      "alphaToCoverage": true,
+      "alphaTest": 0.18,
+      "depthWrite": true,
+      "transparent": false
+    },
+    "rex_thorbo_ni_v2_facial_hair": {
+      "shader": "facial_hair",
+      "alphaToCoverage": false,
+      "alphaTest": 0.015,
+      "depthWrite": false,
+      "transparent": true
+    }
+  },
+  "brow_and_beard_geometry": {
+    "candidate": {
+      "n_roots": 216,
+      "worst_pose": "browDown",
+      "worst_max_root_gap_mm": 0.281,
+      "per_pose": {
+        "rest": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.2801,
+          "p95_root_gap_mm": 0.28,
+          "median_root_gap_mm": 0.28,
+          "worst_root_vertex": 721,
+          "worst_root_pos_m": [
+            -0.02746,
+            -0.0538,
+            1.64074
+          ],
+          "all_verts_max_mm": 1.03,
+          "all_verts_p95_mm": 0.8395
+        },
+        "blink": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.2802,
+          "p95_root_gap_mm": 0.28,
+          "median_root_gap_mm": 0.28,
+          "worst_root_vertex": 630,
+          "worst_root_pos_m": [
+            -0.02552,
+            -0.06129,
+            1.63698
+          ],
+          "all_verts_max_mm": 1.03,
+          "all_verts_p95_mm": 0.7781
+        },
+        "browInnerUp": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.2801,
+          "p95_root_gap_mm": 0.28,
+          "median_root_gap_mm": 0.28,
+          "worst_root_vertex": 721,
+          "worst_root_pos_m": [
+            -0.02743,
+            -0.05369,
+            1.64072
+          ],
+          "all_verts_max_mm": 1.03,
+          "all_verts_p95_mm": 0.8395
+        },
+        "browOuterUp": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.2801,
+          "p95_root_gap_mm": 0.28,
+          "median_root_gap_mm": 0.28,
+          "worst_root_vertex": 721,
+          "worst_root_pos_m": [
+            -0.02757,
+            -0.0536,
+            1.64085
+          ],
+          "all_verts_max_mm": 1.03,
+          "all_verts_p95_mm": 0.8394
+        },
+        "browDown": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.281,
+          "p95_root_gap_mm": 0.2801,
+          "median_root_gap_mm": 0.28,
+          "worst_root_vertex": 199,
+          "worst_root_pos_m": [
+            0.02687,
+            -0.06055,
+            1.63888
+          ],
+          "all_verts_max_mm": 1.03,
+          "all_verts_p95_mm": 0.8395
+        },
+        "squint": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.2804,
+          "p95_root_gap_mm": 0.28,
+          "median_root_gap_mm": 0.2394,
+          "worst_root_vertex": 293,
+          "worst_root_pos_m": [
+            0.03226,
+            -0.05715,
+            1.64191
+          ],
+          "all_verts_max_mm": 1.03,
+          "all_verts_p95_mm": 0.7831
+        },
+        "combo_blink_browDown": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.2804,
+          "p95_root_gap_mm": 0.28,
+          "median_root_gap_mm": 0.2196,
+          "worst_root_vertex": 445,
+          "worst_root_pos_m": [
+            -0.04117,
+            -0.06139,
+            1.64041
+          ],
+          "all_verts_max_mm": 1.0299,
+          "all_verts_p95_mm": 0.7599
+        }
+      },
+      "beard_present": true,
+      "beard_tris": 62000
+    },
+    "baseline_ni_v2_negative_control": {
+      "n_roots": 216,
+      "worst_pose": "browOuterUp",
+      "worst_max_root_gap_mm": 0.8008,
+      "per_pose": {
+        "rest": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.76,
+          "p95_root_gap_mm": 0.68,
+          "median_root_gap_mm": 0.2601,
+          "worst_root_vertex": 861,
+          "worst_root_pos_m": [
+            -0.04863,
+            -0.05964,
+            1.64973
+          ],
+          "all_verts_max_mm": 0.7601,
+          "all_verts_p95_mm": 0.6813
+        },
+        "blink": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.7599,
+          "p95_root_gap_mm": 0.6778,
+          "median_root_gap_mm": 0.2169,
+          "worst_root_vertex": 861,
+          "worst_root_pos_m": [
+            -0.04863,
+            -0.05968,
+            1.64973
+          ],
+          "all_verts_max_mm": 0.7599,
+          "all_verts_p95_mm": 0.6774
+        },
+        "browInnerUp": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.7605,
+          "p95_root_gap_mm": 0.68,
+          "median_root_gap_mm": 0.2614,
+          "worst_root_vertex": 861,
+          "worst_root_pos_m": [
+            -0.04859,
+            -0.05959,
+            1.64971
+          ],
+          "all_verts_max_mm": 0.7616,
+          "all_verts_p95_mm": 0.6814
+        },
+        "browOuterUp": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.8008,
+          "p95_root_gap_mm": 0.6867,
+          "median_root_gap_mm": 0.2737,
+          "worst_root_vertex": 428,
+          "worst_root_pos_m": [
+            0.04981,
+            -0.05321,
+            1.65359
+          ],
+          "all_verts_max_mm": 0.8131,
+          "all_verts_p95_mm": 0.6937
+        },
+        "browDown": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.7764,
+          "p95_root_gap_mm": 0.6986,
+          "median_root_gap_mm": 0.2837,
+          "worst_root_vertex": 861,
+          "worst_root_pos_m": [
+            -0.04419,
+            -0.06016,
+            1.64767
+          ],
+          "all_verts_max_mm": 0.8191,
+          "all_verts_p95_mm": 0.7087
+        },
+        "squint": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.7911,
+          "p95_root_gap_mm": 0.6798,
+          "median_root_gap_mm": 0.199,
+          "worst_root_vertex": 426,
+          "worst_root_pos_m": [
+            0.04635,
+            -0.06307,
+            1.64956
+          ],
+          "all_verts_max_mm": 0.7911,
+          "all_verts_p95_mm": 0.6779
+        },
+        "combo_blink_browDown": {
+          "n_roots": 216,
+          "n_verts": 864,
+          "max_root_gap_mm": 0.7762,
+          "p95_root_gap_mm": 0.6548,
+          "median_root_gap_mm": 0.24,
+          "worst_root_vertex": 861,
+          "worst_root_pos_m": [
+            -0.04419,
+            -0.0602,
+            1.64767
+          ],
+          "all_verts_max_mm": 0.8088,
+          "all_verts_p95_mm": 0.6755
+        }
+      },
+      "beard_present": true,
+      "beard_tris": 62000
+    }
+  },
+  "temporal_shimmer_16f": {
+    "frames": 16,
+    "roi": [
+      266,
+      327,
+      757,
+      819
+    ],
+    "median_flow_px_per_frame": 1.017,
+    "uncompensated_mad": 0.024398,
+    "shimmer_mad": 0.005641,
+    "shimmer_p95": 0.022805,
+    "shimmer_max": 0.14861
+  },
+  "gates": {
+    "A09_brow_max_root_gap_mm": {
+      "value": 0.281,
+      "threshold_max": 0.8,
+      "pass": true
+    },
+    "negative_control_ni_v2_caught": true,
+    "temporal_shimmer_mad_pass": true
+  },
+  "captures": {
+    "before_ni_v2": {
+      "front_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_front_neutral.png",
+      "45_left_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_45_left_neutral.png",
+      "profile_left_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_profile_left_neutral.png",
+      "closeup_beard_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_closeup_beard_neutral.png",
+      "closeup_beard_raking": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_closeup_beard_raking.png",
+      "closeup_eyes_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_closeup_eyes_neutral.png",
+      "closeup_eyes_browOuterUp": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_closeup_eyes_browOuterUp.png",
+      "closeup_eyes_browDown": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\before_ni_v2_closeup_eyes_browDown.png"
+    },
+    "after_a09": {
+      "front_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_front_neutral.png",
+      "45_left_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_45_left_neutral.png",
+      "profile_left_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_profile_left_neutral.png",
+      "closeup_beard_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_closeup_beard_neutral.png",
+      "closeup_beard_raking": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_closeup_beard_raking.png",
+      "closeup_eyes_neutral": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_closeup_eyes_neutral.png",
+      "closeup_eyes_browOuterUp": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_closeup_eyes_browOuterUp.png",
+      "closeup_eyes_browDown": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\after_a09_closeup_eyes_browDown.png"
+    },
+    "ablations": {
+      "full": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\ablation_full.png",
+      "no_facial_hair_bare_skin": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\ablation_no_facial_hair_bare_skin.png",
+      "fibers_only": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a09\\captures\\ablation_fibers_only.png"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "seed": 2031,
+  "rows": [
+    {
+      "character": "vela",
+      "Candidate_A": "v42_baseline",
+      "Candidate_B": "v5_final"
+    },
+    {
+      "character": "thorbo",
+      "Candidate_A": "v5_final",
+      "Candidate_B": "v42_baseline"
+    }
+  ]
+}

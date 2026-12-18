@@ -1,0 +1,68 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A07.lod.silhouette_iou_min",
+ "role": "implementation",
+ "subject": {
+  "asset": "d00_ni_v2_a07_staged",
+  "path": "quality/aaa2027/v4/runtime/candidates/a07_staged_d00/hero_lod0.glb",
+  "sha256": "731cfe16dd639c7e31f01362bd2c1f9852f64e99dd71ea971f57238f8586d6ea"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a07_lod_continuity.mjs",
+  "version": "2",
+  "source_sha256": "b919cd715ab8c6c58897b1a63ffbbb32d63f0bf8ea4c8d361c7e11c134424027"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 0.997261,
+  "unit": "IoU",
+  "denominator": "every adjacent LOD pair at its switch distance, mid-sentence",
+  "frame": "runtime camera",
+  "sample_domain": "approach and recede sweep",
+  "n": 4
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/a07_lod_continuity_report.json",
+   "sha256": "fa2c316f799e458484f10b1d6be39aaa9c58729c1c6de32a822ebe4e4edbfe70"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod0_to_lod1_lod0_lit.png",
+   "sha256": "3279b1f4b6cfabbfcb09c663d432ad623e5be0447add1c6d4c863d947399ebe3"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod0_to_lod1_lod1_lit.png",
+   "sha256": "6a538248eb21df3cd814fe80b8a63751c76a0acf30ab5395b69e6e25abdf8819"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod1_to_lod2_lod1_lit.png",
+   "sha256": "60beac875d4124740f40de3fe04fc424110f40c99d210e91f56680eee5607f78"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod1_to_lod2_lod2_lit.png",
+   "sha256": "55053e3a161090be81577561fad1d8270f53697b0845efcb39f061a68c70b4bf"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod2_to_lod3_lod2_lit.png",
+   "sha256": "d92610661f607a3c820080132846edbf18c1e8333d7e7fff399e403077f23fd7"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod2_to_lod3_lod3_lit.png",
+   "sha256": "63f52c74f80ed683e1829aef45ebb09513f4137417316e5d31048b06ce648986"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod3_to_lod4_lod3_lit.png",
+   "sha256": "6a11bb55e4fbf7815b22e62fba2b6c78c6b3dca4dcb2814cf5228cc1cedc3cd2"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/lod3_to_lod4_lod4_lit.png",
+   "sha256": "05a09a405f36bac67080e113d2f0df1ab056900d10047ebf2115a32679094fb1"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/recede_lod0_lod0_lit.png",
+   "sha256": "bc3b35f518b57a8dd841983f20d1423e60474f35fa1a6c78db1a5fa3ee5780d3"
+  }
+ ],
+ "notes": "Staged v4-a07-lod-resources LOD0..4 mid-sentence (viseme_aa+smile+gaze) WebGPU approach/recede sweep across 4 adjacent switch boundaries; min IoU=0.997261, valid masks=true, active speech morphs on all 5 LODs=true.",
+ "created_at": "2026-12-12T21:30:21+00:00"
+}

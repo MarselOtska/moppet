@@ -1,0 +1,210 @@
+profile_version: 1.0.0
+target: AAA2027_HEAD_NO_SCALP_HAIR
+scope:
+  included:
+  - head_and_neck_geometry
+  - production_topology_and_uvs
+  - delighted_pbr_skin_materials
+  - multilayer_skin_shader
+  - 4layer_optical_eyes_lids_tearfilm_lashes
+  - lips_teeth_gums_tongue_oral_cavity
+  - tertiary_pores_eyebrows_facial_vellus
+  - anatomical_facial_and_neck_rig
+  - dynamic_wrinkle_maps_and_strain_shading
+  - webgpu_directed_lighting_runtime_and_workbench
+  - progressive_lods_and_resource_budgets
+  - headless_dag_and_license_audit
+  excluded:
+  - scalp_hair
+  - full_body_certification
+canonical_render_profile:
+  units: metres
+  axes:
+    up: +Z
+    front: -Y
+    left: +X
+  camera:
+    sensor_fit: HORIZONTAL
+    sensor_width_mm: 36.0
+    focal_length_mm: 85.0
+    portrait_distance_m: 0.85
+    closeup_distance_m: 0.38
+    resolution_px:
+    - 1024
+    - 1024
+    contact_sheet_tile_px: 512
+  color_management:
+    working_space: Linear Rec.709
+    reference_view_transform: AgX
+    runtime_tone_mapping: ACESFilmic / directed-lighting displayOf
+    exposure_ev: 0.0
+    white_balance_k: 5600
+  lighting_rigs:
+  - neutral_diffuse
+  - hard_side
+  - backlight
+  - daylight
+  - low_light
+  diagnostic_passes:
+  - clay
+  - normal
+  - albedo
+  - wireframe
+  camera_angles:
+  - front
+  - 45_left
+  - 45_right
+  - profile_left
+  - profile_right
+  - back
+  - closeup_eyes_lips
+  offline_reference_renderer: Blender 5.3 Cycles OptiX (64 spp, OpenImageDenoise)
+  runtime_renderer: Three.js r187 WebGPU + directed-lighting + Directed Workbench
+reference_platform:
+  label: PROVISIONAL_DESKTOP_WEBGPU_1440P60
+  is_shipping_certified: false
+  hardware:
+    gpu: NVIDIA GeForce RTX 4090 (24 GiB)
+    cpu: AMD Ryzen 9 7950X3D 16-Core
+    os: Windows 11
+    browser: Google Chrome WebGPU
+  budgets:
+    resolution:
+    - 2560
+    - 1440
+    target_fps: 60
+    whole_scene_p95_frame_ms_max: 16.67
+    hero_head_incremental_p95_ms_max: 2.0
+    hero_head_resident_gpu_mib_max: 256.0
+    max_samplers_per_stage: 16
+    cold_asset_gen_max_s: 600.0
+    cold_asset_gen_vram_mib_max: 20480.0
+    gameplay_scene_character_count: 3
+    gameplay_camera_distance_m: 1.6
+    closeup_camera_distance_m: 0.45
+stage_thresholds:
+  G01_input_consistency:
+    calibrated_mv_landmark_reproj_median_iod_pct_max: 2.0
+    calibrated_mv_landmark_reproj_p95_iod_pct_max: 5.0
+    identity_cosine_min: 0.8
+    min_resolution_px: 256
+  G02_master_geometry:
+    calibrated_surface_median_mm_max: 1.5
+    calibrated_surface_p95_mm_max: 4.0
+    max_unexpected_disconnected_skin_components: 0
+    max_degenerate_faces: 0
+    max_non_finite_vertices: 0
+    max_skin_self_intersections: 0
+  G03_topology_uv_bake:
+    max_unintended_uv_overlaps: 0
+    max_flipped_uv_tris: 0
+    min_face_texel_share_pct: 40.0
+    min_uv_padding_px: 8
+    roundtrip_max_vertex_drift_mm: 0.05
+  G04_relightable_materials:
+    relighting_shadow_shift_correlation_min: 0.65
+    calibrated_relight_lab_de_improvement_vs_baseline: true
+    max_metallic_on_skin: 0.01
+    min_valid_uv_coverage_pct: 95.0
+  G05_skin_shader:
+    energy_conservation_max_reflectance: 1.0
+    backlit_ear_transmission_ratio_min: 1.15
+    offline_vs_runtime_neutral_lab_de_max: 6.5
+  G06_eyes_lids_lashes:
+    gaze_range_horizontal_deg: 25.0
+    gaze_range_vertical_deg: 15.0
+    max_unintended_eye_lid_penetration_mm: 0.25
+    cornea_ior_reference: 1.376
+  G07_lips_oral_cavity:
+    max_closed_mouth_teeth_bleed_px: 0
+    min_teeth_gums_tris: 6000
+    min_tongue_tris: 2000
+    max_open_pose_penetration_mm: 0.3
+  G08_tertiary_brows_vellus:
+    min_regional_pore_anisotropy_ratio: 1.15
+    max_floating_brow_root_gap_mm: 0.8
+    temporal_shimmer_mad_max: 0.015
+  G09_facial_neck_rig:
+    min_arkit_controls: 52
+    blink_closure_residual_gap_mm_max: 0.5
+    max_new_interpenetration_tris: 0
+    required_test_clips:
+    - neutral
+    - blink
+    - squint
+    - gaze_sweep
+    - smile
+    - frown
+    - surprise
+    - asymmetric
+    - speech_visemes
+    - jaw_open
+    - neck_turn_tilt
+  G10_dynamic_wrinkles:
+    neutral_vs_g08_max_lab_de: 0.5
+    min_expression_normal_delta_deg: 2.5
+    asymmetry_isolation_ratio_min: 3.0
+  G11_runtime_integration:
+    max_webgpu_console_errors: 0
+    max_samplers_per_material: 16
+    rig_check_must_pass: true
+  G12_lods_performance:
+    lod_head_neck_targets:
+      LOD0:
+      - 40000
+      - 60000
+      LOD1:
+      - 20000
+      - 30000
+      LOD2:
+      - 10000
+      - 15000
+      LOD3:
+      - 4000
+      - 6000
+      LOD4:
+      - 1500
+      - 3000
+    lod_transition_silhouette_iou_min: 0.96
+    repeated_load_unload_cycles: 10
+    max_memory_growth_pct: 5.0
+  G14_blind_benchmark:
+    min_unseen_identities: 50
+    weighted_visual_mean_min: 9.0
+    per_dimension_mean_min: 8.5
+    lower_tail_p10_min: 8.5
+    blind_ab_comparable_or_better_min: 0.8
+    automatic_acceptance_rate_min: 0.95
+    per_asset_weighted_min: 8.5
+    per_asset_dim_min: 8.0
+    critical_failures_certified_max: 0
+    human_reviewers_required_for_shipping_cert: 3
+visual_rubric_weights:
+  identity_and_proportions: 0.12
+  anatomical_geometry_face_neck: 0.14
+  base_textures_and_relightability: 0.1
+  skin_shader_and_lighting_response: 0.14
+  eyes_and_eyelid_integration: 0.14
+  mouth_and_lips: 0.08
+  tertiary_detail: 0.08
+  facial_animation_and_dynamic_materials: 0.15
+  temporal_stability_and_lod_continuity: 0.05
+critical_failures:
+- broken_anatomy
+- gross_likeness_failure
+- implausible_gaze
+- missing_eye_or_mouth_parts
+- visible_mesh_holes
+- texture_corruption
+- facial_motion_breakdown
+- unlicensed_dependency
+- unsupported_export
+- renderer_crash
+- security_or_provenance_failure
+regression_tolerances:
+  max_new_critical_failures: 0
+  max_visual_dimension_drop: 0.2
+  max_identity_cosine_drop: 0.02
+  max_p95_frame_time_increase_pct: 5.0
+  numerical_reproducibility_vertex_mm: 0.05
+  numerical_reproducibility_image_mae: 0.005

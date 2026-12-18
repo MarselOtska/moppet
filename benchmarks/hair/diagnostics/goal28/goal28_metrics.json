@@ -1,0 +1,166 @@
+{
+  "goal": "28",
+  "review_status": "SELF_CHECKED",
+  "ablation_3way": {
+    "A0_lagrangian_only": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00014,
+      "max_stretch_pct": 0.0203,
+      "mean_volume_ratio": 1.0034,
+      "min_volume_ratio": 0.9588,
+      "total_guide_head_pen": 2229,
+      "mean_contact_impulse_mm": 0.0
+    },
+    "A1_contact_friction_vol": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00014,
+      "max_stretch_pct": 0.0261,
+      "mean_volume_ratio": 1.1591,
+      "min_volume_ratio": 1.0132,
+      "total_guide_head_pen": 2224,
+      "mean_contact_impulse_mm": 0.4199
+    },
+    "A2_hybrid_eulerian_full": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00014,
+      "max_stretch_pct": 0.0248,
+      "mean_volume_ratio": 1.3704,
+      "min_volume_ratio": 1.0191,
+      "total_guide_head_pen": 2223,
+      "mean_contact_impulse_mm": 0.3322
+    }
+  },
+  "regimes_11": {
+    "rest_static": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.0,
+      "max_stretch_pct": 0.0195,
+      "mean_volume_ratio": 1.3368,
+      "min_volume_ratio": 1.0194,
+      "total_guide_head_pen": 2299,
+      "mean_contact_impulse_mm": 0.3194,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "wind_4p5ms": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.0,
+      "max_stretch_pct": 0.026,
+      "mean_volume_ratio": 1.3997,
+      "min_volume_ratio": 1.0191,
+      "total_guide_head_pen": 2298,
+      "mean_contact_impulse_mm": 0.3147,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "wind_8p5ms": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.0,
+      "max_stretch_pct": 0.0271,
+      "mean_volume_ratio": 1.3977,
+      "min_volume_ratio": 1.0191,
+      "total_guide_head_pen": 2281,
+      "mean_contact_impulse_mm": 0.3112,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "walk_cycle": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00019,
+      "max_stretch_pct": 0.0247,
+      "mean_volume_ratio": 1.3336,
+      "min_volume_ratio": 1.02,
+      "total_guide_head_pen": 2227,
+      "mean_contact_impulse_mm": 0.3049,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "run_cycle": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00017,
+      "max_stretch_pct": 0.0196,
+      "mean_volume_ratio": 1.2404,
+      "min_volume_ratio": 1.0224,
+      "total_guide_head_pen": 2217,
+      "mean_contact_impulse_mm": 0.3036,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "abrupt_stop": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 6e-05,
+      "max_stretch_pct": 0.0276,
+      "mean_volume_ratio": 1.3349,
+      "min_volume_ratio": 1.0194,
+      "total_guide_head_pen": 2300,
+      "mean_contact_impulse_mm": 0.309,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "head_whip": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00014,
+      "max_stretch_pct": 0.0248,
+      "mean_volume_ratio": 1.3694,
+      "min_volume_ratio": 1.0194,
+      "total_guide_head_pen": 2230,
+      "mean_contact_impulse_mm": 0.3246,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "head_turn_fast": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00013,
+      "max_stretch_pct": 0.0232,
+      "mean_volume_ratio": 1.3742,
+      "min_volume_ratio": 1.0194,
+      "total_guide_head_pen": 2374,
+      "mean_contact_impulse_mm": 0.3106,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "jump_land": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.0,
+      "max_stretch_pct": 0.0253,
+      "mean_volume_ratio": 1.3496,
+      "min_volume_ratio": 1.0194,
+      "total_guide_head_pen": 2247,
+      "mean_contact_impulse_mm": 0.3154,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "shoulder_contact": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00014,
+      "max_stretch_pct": 0.0256,
+      "mean_volume_ratio": 1.3681,
+      "min_volume_ratio": 1.0192,
+      "total_guide_head_pen": 2044,
+      "mean_contact_impulse_mm": 0.3256,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    },
+    "facial_expressions": {
+      "n_frames": 48,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00018,
+      "max_stretch_pct": 0.0259,
+      "mean_volume_ratio": 1.3541,
+      "min_volume_ratio": 1.0223,
+      "total_guide_head_pen": 2203,
+      "mean_contact_impulse_mm": 0.3158,
+      "child_125k_pen_gt_1mm_pct": 0.0
+    }
+  },
+  "motion_student_v5": {
+    "train_rmse_mm": 36.89,
+    "ood_safe_in_envelope": true,
+    "ood_triggers_fallback_on_extreme_whip_or_gale": true
+  },
+  "mp4_clip": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\diagnostics\\goal28\\goal28_contact_wind_8p5ms_24fps.mp4",
+  "elapsed_s": 73.1
+}

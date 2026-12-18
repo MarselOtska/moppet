@@ -1,0 +1,50 @@
+{
+  "tag": "ni_v1",
+  "proj": "quality\\aaa2027\\golden-assets\\rex_thorbo_ni_v1",
+  "glb_sha256": "d3743a1990fe5ed947d5795f307c28b8881418c07d99f3e6e365c961c9a2d53f",
+  "hard_gates_passed": true,
+  "hard_gate_errors": [],
+  "gates": {
+    "iris_shader": {
+      "passed": true,
+      "iris_radius_uv": 0.1675,
+      "max_pupil_ratio_of_true_iris": 0.4,
+      "errors": []
+    },
+    "iris_tex": {
+      "passed": true,
+      "pupil_lum": 0.0081,
+      "iris_annulus_lum": 0.2978,
+      "iris_annulus_rgb": [
+        0.2863,
+        0.302,
+        0.2863
+      ],
+      "sclera_lum": 0.7757,
+      "errors": []
+    },
+    "skin_continuity": {
+      "passed": true,
+      "torso_lum_std": 0.03511,
+      "head_torso_rgb_delta": 0.0442,
+      "head_lum_med": 0.4371,
+      "torso_lum_med": 0.455,
+      "errors": []
+    },
+    "pbr_colorspace": {
+      "passed": true,
+      "errors": []
+    },
+    "runtime_bindings": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "sheets": {
+    "R04.1": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R04.1\\compare_r041_eyes_ni_v1.png",
+    "R02.1": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R02.1\\compare_r021_skin_ni_v1.png",
+    "R06.1": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R06.1\\compare_r061_groom_ni_v1.png",
+    "R03.1": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R03.1\\compare_r031_optics_ni_v1.png",
+    "R05.1": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\next-iteration\\R05.1\\compare_r051_oral_mechanics_ni_v1.png"
+  }
+}

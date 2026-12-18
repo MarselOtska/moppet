@@ -1,0 +1,1099 @@
+{
+ "name": "synth_rex_g0",
+ "character": "synthetic:rex_thorbo",
+ "units": {
+  "length": "metre",
+  "up_axis": "+Z",
+  "camera": "opencv world-to-camera, x right, y down, z forward"
+ },
+ "head_center": [
+  6.443243023568357e-07,
+  -0.09893426299095154,
+  1.5621236562728882
+ ],
+ "synthetic": {
+  "source_case": "rex_4v",
+  "ground_truth_strands": "benchmarks/hair/data/synth/synth_rex_g0/ground_truth_strands.npz",
+  "n_strands": 125000,
+  "n_points": 16,
+  "coverage": {
+   "root_sigma_m": 0.0004,
+   "tip_sigma_m": 0.00017,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "coverage-v0 (legacy Track 2 width, fixed opacity 0.90)",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": false,
+   "supersample": 1,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": null,
+   "max_splat_length_m": null,
+   "max_segment_px": null
+  },
+  "colour_seed": 2026,
+  "limits": "references and scores come from the same coverage renderer; occluder of orbit views is the head mesh without clothing",
+  "built_with": "synth-case --source-case benchmarks/hair/manifests/cases/rex_4v.json --groom benchmarks/hair/runs/clean-g0-r1/rex_4v/groom --name synth_rex_g0"
+ },
+ "views": {
+  "03-01-head-front": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9996929182368522,
+     0.014994381031773031,
+     -0.019729109573450268
+    ],
+    [
+     -0.018918301061498385,
+     -0.05241699153063024,
+     -0.9984460710943907
+    ],
+    [
+     -0.016005221399084453,
+     0.9985127077490564,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.051702157881015745,
+    1.5231588225638315,
+    0.8675267892737221
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/03-01-head-front/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-01-head-front/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-01-head-front/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-01-head-front/foreground.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-01-head-front.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-01-head-front_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/03-01-head-front/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-02-head-45-degree": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9316781878665285,
+     -0.3610724899940365,
+     -0.04003012894368979
+    ],
+    [
+     -0.04855181978635251,
+     -0.014556627669823526,
+     -0.9987145865492882
+    ],
+    [
+     0.3600256588761079,
+     0.9324241317986083,
+     -0.031092818952868966
+    ]
+   ],
+   "t": [
+    0.05395326999544502,
+    1.526396512243658,
+    0.8442705892623242
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/03-02-head-45-degree/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-02-head-45-degree/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-02-head-45-degree/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-02-head-45-degree/foreground.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-02-head-45-degree.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-02-head-45-degree_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/03-02-head-45-degree/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-03-head-profile": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1804.8000000000002,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1804.8000000000002,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.6107359066763383,
+     0.7871074874544697,
+     0.08639129290236996
+    ],
+    [
+     0.0988707856557314,
+     0.03244582447614661,
+     -0.9945711820769196
+    ],
+    [
+     -0.7856374609449638,
+     0.6159619076429768,
+     -0.05800610565083144
+    ]
+   ],
+   "t": [
+    -0.0873560383358887,
+    1.5216933811150983,
+    1.1551653914588746
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/03-03-head-profile/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-03-head-profile/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-03-head-profile/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-03-head-profile/foreground.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-03-head-profile.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-03-head-profile_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/03-03-head-profile/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-04-head-3quarter-back": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     492.33670609669275
+    ],
+    [
+     0.0,
+     1344.0,
+     313.17710037995664
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.5460587185618001,
+     -0.8377469044303565,
+     0.0
+    ],
+    [
+     -0.025332786763555652,
+     0.016512372656408317,
+     -0.9995426911663394
+    ],
+    [
+     0.8373637953705886,
+     -0.5458090010861043,
+     -0.030239188744936286
+    ]
+   ],
+   "t": [
+    -0.08288152072386554,
+    1.5630429390671283,
+    0.8232354297077878
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/03-04-head-3quarter-back/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-04-head-3quarter-back/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-04-head-3quarter-back/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-04-head-3quarter-back/foreground.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-04-head-3quarter-back.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-04-head-3quarter-back_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/03-04-head-3quarter-back/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "03-05-head-back": {
+   "split": "fit",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1536.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1536.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ]
+   ],
+   "t": [
+    0.012,
+    1.52171,
+    0.8508
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/03-05-head-back/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-05-head-back/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-05-head-back/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/03-05-head-back/foreground.png",
+   "bare_image": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-05-head-back.png",
+   "bare_depth": "out/hair_v3_engine/thorbo/00_base/bare_renders/bare_03-05-head-back_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/03-05-head-back/gt_hair_depth.npy",
+   "orbit": null
+  },
+  "orbit_y000": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9994119450866503,
+     0.02804507538870429,
+     -0.019729109573450268
+    ],
+    [
+     -0.01823233332036392,
+     -0.05265952086632388,
+     -0.9984460710943907
+    ],
+    [
+     -0.029040420792654877,
+     0.9982186376784256,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.052993318889776736,
+    1.5231348276607652,
+    0.8674977040669123
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y030": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.8514935955963053,
+     0.5239937202809928,
+     -0.019729109573450268
+    ],
+    [
+     0.010540096607461307,
+     -0.054720649481535176,
+     -0.9984460710943907
+    ],
+    [
+     -0.5242590609822417,
+     0.8499624883642833,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.10205972786094379,
+    1.522930892881514,
+    0.852830410282046
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y030/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y030/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y030/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y030/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y030/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y030/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y030/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 30.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y060": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.47541822480565754,
+     0.8795386709850096,
+     -0.019729109573450268
+    ],
+    [
+     0.03648831616117125,
+     -0.04211942425886258,
+     -0.9984460710943907
+    ],
+    [
+     -0.8790029091569381,
+     0.4739595766961839,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.1372355478335008,
+    1.5241775690926336,
+    0.8156310679037932
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y060/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y060/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y060/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y060/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y060/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y060/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y060/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 60.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y090": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.028045075388704366,
+     0.9994119450866503,
+     -0.019729109573450268
+    ],
+    [
+     0.05265952086632388,
+     -0.018232333320363916,
+     -0.9984460710943907
+    ],
+    [
+     -0.9982186376784256,
+     -0.02904042079265495,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.1490954462526986,
+    1.5265408104101317,
+    0.7658672106813755
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y090/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y090/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y090/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y090/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y090/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y090/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y090/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y120": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.5239937202809928,
+     0.8514935955963054,
+     -0.019729109573450268
+    ],
+    [
+     0.054720649481535176,
+     0.010540096607461304,
+     -0.9984460710943907
+    ],
+    [
+     -0.8499624883642835,
+     -0.5242590609822417,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.13446157291479796,
+    1.5293873882314646,
+    0.7168730239697976
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y120/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y120/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y120/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y120/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y120/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y120/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y120/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 120.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y150": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.8795386709850096,
+     0.4754182248056574,
+     -0.019729109573450268
+    ],
+    [
+     0.04211942425886257,
+     0.03648831616117126,
+     -0.9984460710943907
+    ],
+    [
+     -0.4739595766961837,
+     -0.8790029091569381,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.09725506236282869,
+    1.531954564328214,
+    0.6817764605322463
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y150/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y150/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y150/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y150/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y150/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y150/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y150/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 150.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y180": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.9994119450866504,
+     -0.028045075388704266,
+     -0.019729109573450268
+    ],
+    [
+     0.01823233332036392,
+     0.05265952086632389,
+     -0.9984460710943907
+    ],
+    [
+     0.02904042079265485,
+     -0.9982186376784257,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.047445369052371046,
+    1.5335544659384273,
+    0.6699816161989212
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 180.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y210": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.8514935955963056,
+     -0.5239937202809926,
+     -0.019729109573450268
+    ],
+    [
+     -0.010540096607461292,
+     0.054720649481535176,
+     -0.9984460710943907
+    ],
+    [
+     0.5242590609822415,
+     -0.8499624883642835,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    -0.0016210399187959884,
+    1.5337584007176785,
+    0.6846489099837874
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y210/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y210/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y210/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y210/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y210/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y210/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y210/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 210.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y240": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.47541822480565754,
+     -0.8795386709850097,
+     -0.019729109573450268
+    ],
+    [
+     -0.03648831616117126,
+     0.04211942425886258,
+     -0.9984460710943907
+    ],
+    [
+     0.8790029091569382,
+     -0.4739595766961839,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    -0.03679685989135302,
+    1.532511724506559,
+    0.7218482523620401
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y240/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y240/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y240/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y240/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y240/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y240/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y240/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 240.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y270": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.0280450753887047,
+     -0.9994119450866503,
+     -0.019729109573450268
+    ],
+    [
+     -0.05265952086632389,
+     0.0182323333203639,
+     -0.9984460710943907
+    ],
+    [
+     0.9982186376784256,
+     0.029040420792655283,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    -0.048656758310550816,
+    1.5301484831890608,
+    0.7716121095844578
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y270/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y270/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y270/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y270/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y270/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y270/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y270/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 270.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y300": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.5239937202809926,
+     -0.8514935955963056,
+     -0.019729109573450268
+    ],
+    [
+     -0.054720649481535176,
+     -0.010540096607461292,
+     -0.9984460710943907
+    ],
+    [
+     0.8499624883642835,
+     0.5242590609822415,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    -0.034022884972650186,
+    1.527301905367728,
+    0.8206062962960358
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y300/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y300/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y300/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y300/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y300/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y300/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y300/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 300.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y330": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.8795386709850096,
+     -0.4754182248056575,
+     -0.019729109573450268
+    ],
+    [
+     -0.04211942425886258,
+     -0.03648831616117125,
+     -0.9984460710943907
+    ],
+    [
+     0.4739595766961838,
+     0.8790029091569381,
+     -0.052117227013862184
+    ]
+   ],
+   "t": [
+    0.0031836255793190812,
+    1.5247347292709785,
+    0.8557028597335871
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y330/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y330/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y330/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y330/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y330/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y330/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y330/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 330.0,
+    "pitch_deg": 0.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y000_p+40": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     0.9994119450866503,
+     0.02804507538870429,
+     -0.019729109573450268
+    ],
+    [
+     0.004700045040444132,
+     -0.681982105394824,
+     -0.7313537567401028
+    ],
+    [
+     -0.033965770928055056,
+     0.7308309528664516,
+     -0.6817128755844193
+    ]
+   ],
+   "t": [
+    0.05299331888977674,
+    1.0436420241394808,
+    1.8245501602292444
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000_p+40/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000_p+40/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000_p+40/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000_p+40/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000_p+40/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000_p+40/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y000_p+40/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 0.0,
+    "pitch_deg": 40.0,
+    "base_view": "03-01-head-front"
+   }
+  },
+  "orbit_y180_p+40": {
+   "split": "dev_validation",
+   "width": 768,
+   "height": 768,
+   "K": [
+    [
+     1344.0,
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     1344.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "R": [
+    [
+     -0.9994119450866504,
+     -0.02804507538870427,
+     -0.019729109573450268
+    ],
+    [
+     -0.004700045040444115,
+     0.681982105394824,
+     -0.7313537567401028
+    ],
+    [
+     0.03396577092805504,
+     -0.7308309528664517,
+     -0.6817128755844193
+    ]
+   ],
+   "t": [
+    0.047445369052371046,
+    1.178584824136696,
+    1.679941673073667
+   ],
+   "image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180_p+40/image.png",
+   "hair_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180_p+40/hair.png",
+   "skin_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180_p+40/skin.png",
+   "foreground_mask": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180_p+40/foreground.png",
+   "bare_image": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180_p+40/bare.png",
+   "bare_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180_p+40/bare_depth.npy",
+   "gt_hair_depth": "benchmarks/hair/data/synth/synth_rex_g0/orbit_y180_p+40/gt_hair_depth.npy",
+   "orbit": {
+    "yaw_deg": 180.0,
+    "pitch_deg": 40.0,
+    "base_view": "03-01-head-front"
+   }
+  }
+ },
+ "head_mesh": "out/rexThorbo_bald/02_face/face_fitted.npz",
+ "scalp": "out/hair_v3_engine/thorbo/00_base/canonical_scalp.npz",
+ "head_blend": "out/rexThorbo_bald/03_skin/skin_baked.blend",
+ "studio_config": "out/hair_v3_engine/thorbo/00_base/studio_render_cfg_5view.json"
+}

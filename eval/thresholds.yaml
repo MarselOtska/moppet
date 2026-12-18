@@ -1,0 +1,17 @@
+# Transcribed from moppet_brief.md ("What 1:1 geometry means here"). Do not edit.
+image_long_edge_px: 2048
+tier_a:            # every input image of every subject
+  silhouette_iou_min: 0.995
+  landmark_err_px_max: 1.5
+  contour_chamfer_px_max: 1.5
+tier_b:            # synthetic ground truth, never used for tuning
+  min_test_meshes: 5
+  multi_view:      # 3 or more views
+    min_views: 3
+    mean_mm_max: 0.5
+    p95_mm_max: 1.5
+  single_view:     # 1 view; depth labelled prior-based
+    mean_mm_target: 1.5
+tier_c:            # leave-one-out, subjects with >= 4 images
+  min_images: 4
+  heldout_iou_min: 0.97

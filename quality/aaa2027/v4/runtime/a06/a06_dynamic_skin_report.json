@@ -1,0 +1,265 @@
+{
+  "schema": "moppet.v4.a06_dynamic_skin_report/1",
+  "generated_at": "2026-12-12T22:18:50.353Z",
+  "staged_branch": "v4-a06-dynamic-skin",
+  "runtime_branch": "v4-a00-runtime",
+  "a06_glb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a06_staged_d00\\hero_lod0.glb",
+  "neutral_lab_de_max": 0,
+  "neutral_lab_de_by_light": {
+    "neutral": {
+      "skin_rgb": [
+        207,
+        27,
+        218
+      ],
+      "skin_pixels": 330566,
+      "mean_lab_de": 0,
+      "p95_lab_de": 0,
+      "p99_lab_de": 0,
+      "max_lab_de": 0
+    },
+    "raking": {
+      "skin_rgb": [
+        207,
+        27,
+        218
+      ],
+      "skin_pixels": 330566,
+      "mean_lab_de": 0,
+      "p95_lab_de": 0,
+      "p99_lab_de": 0,
+      "max_lab_de": 0
+    },
+    "backlight": {
+      "skin_rgb": [
+        207,
+        27,
+        218
+      ],
+      "skin_pixels": 330566,
+      "mean_lab_de": 0,
+      "p95_lab_de": 0,
+      "p99_lab_de": 0,
+      "max_lab_de": 0
+    },
+    "daylight": {
+      "skin_rgb": [
+        207,
+        27,
+        218
+      ],
+      "skin_pixels": 330566,
+      "mean_lab_de": 0,
+      "p95_lab_de": 0,
+      "p99_lab_de": 0,
+      "max_lab_de": 0
+    },
+    "dim": {
+      "skin_rgb": [
+        207,
+        27,
+        218
+      ],
+      "skin_pixels": 330566,
+      "mean_lab_de": 0,
+      "p95_lab_de": 0,
+      "p99_lab_de": 0,
+      "max_lab_de": 0
+    }
+  },
+  "neutral_leaked_negative_control": {
+    "skin_rgb": [
+      207,
+      27,
+      218
+    ],
+    "skin_pixels": 330566,
+    "mean_lab_de": 0.728141,
+    "p95_lab_de": 2.791278,
+    "p99_lab_de": 5.050594,
+    "max_lab_de": 12.608011
+  },
+  "min_expression_normal_delta_deg": 2.8705,
+  "expression_normal_deltas": {
+    "brow_raise": {
+      "skin_pixels": 627445,
+      "region_pixels": 199734,
+      "mean_region_deg": 2.028,
+      "p90_region_deg": 5.56,
+      "core_pixels": 112958,
+      "mean_core_deg": 3.5242,
+      "p90_core_deg": 6.9142,
+      "active_pixels": 113123,
+      "mean_active_deg": 3.5199,
+      "p90_active_deg": 6.9109,
+      "max_active_deg": 21.0035,
+      "char_left_energy": 169469.17,
+      "char_right_energy": 207343.87,
+      "char_left_active_px": 52325,
+      "char_right_active_px": 55110,
+      "asymmetry_ratio": 1.2235
+    },
+    "frown": {
+      "skin_pixels": 629256,
+      "region_pixels": 336134,
+      "mean_region_deg": 0.8329,
+      "p90_region_deg": 2.0781,
+      "core_pixels": 90456,
+      "mean_core_deg": 2.8705,
+      "p90_core_deg": 7.1748,
+      "active_pixels": 108122,
+      "mean_active_deg": 2.5437,
+      "p90_active_deg": 6.3335,
+      "max_active_deg": 32.0804,
+      "char_left_energy": 96763.51,
+      "char_right_energy": 174122.02,
+      "char_left_active_px": 45211,
+      "char_right_active_px": 54046,
+      "asymmetry_ratio": 1.7995
+    },
+    "squint": {
+      "skin_pixels": 633300,
+      "region_pixels": 331273,
+      "mean_region_deg": 0.8519,
+      "p90_region_deg": 2.6084,
+      "core_pixels": 88626,
+      "mean_core_deg": 2.9745,
+      "p90_core_deg": 6.801,
+      "active_pixels": 128902,
+      "mean_active_deg": 2.7303,
+      "p90_active_deg": 5.8599,
+      "max_active_deg": 32.5882,
+      "char_left_energy": 128168.09,
+      "char_right_energy": 221241.55,
+      "char_left_active_px": 54299,
+      "char_right_active_px": 65767,
+      "asymmetry_ratio": 1.7262
+    },
+    "smile": {
+      "skin_pixels": 618390,
+      "region_pixels": 217412,
+      "mean_region_deg": 1.4335,
+      "p90_region_deg": 5.0136,
+      "core_pixels": 80926,
+      "mean_core_deg": 3.7251,
+      "p90_core_deg": 7.9762,
+      "active_pixels": 122830,
+      "mean_active_deg": 3.1218,
+      "p90_active_deg": 7.1129,
+      "max_active_deg": 29.0759,
+      "char_left_energy": 144768.08,
+      "char_right_energy": 245686.36,
+      "char_left_active_px": 52113,
+      "char_right_active_px": 62739,
+      "asymmetry_ratio": 1.6971
+    }
+  },
+  "min_asymmetry_ratio": 87.773,
+  "asymmetry_cases": {
+    "mouthSmileLeft": {
+      "skin_pixels": 626273,
+      "region_pixels": 0,
+      "mean_region_deg": 0,
+      "p90_region_deg": 0,
+      "core_pixels": 0,
+      "mean_core_deg": 0,
+      "p90_core_deg": 0,
+      "active_pixels": 35556,
+      "mean_active_deg": 2.5195,
+      "p90_active_deg": 5.4446,
+      "max_active_deg": 18.0544,
+      "char_left_energy": 95022.68,
+      "char_right_energy": 29,
+      "char_left_active_px": 35538,
+      "char_right_active_px": 4,
+      "asymmetry_ratio": 3276.8711
+    },
+    "browOuterUpLeft": {
+      "skin_pixels": 629525,
+      "region_pixels": 0,
+      "mean_region_deg": 0,
+      "p90_region_deg": 0,
+      "core_pixels": 0,
+      "mean_core_deg": 0,
+      "p90_core_deg": 0,
+      "active_pixels": 62172,
+      "mean_active_deg": 2.8926,
+      "p90_active_deg": 5.7298,
+      "max_active_deg": 16.0643,
+      "char_left_energy": 170324.05,
+      "char_right_energy": 603.75,
+      "char_left_active_px": 55540,
+      "char_right_active_px": 397,
+      "asymmetry_ratio": 282.1115
+    },
+    "eyeSquintRight": {
+      "skin_pixels": 632749,
+      "region_pixels": 0,
+      "mean_region_deg": 0,
+      "p90_region_deg": 0,
+      "core_pixels": 0,
+      "mean_core_deg": 0,
+      "p90_core_deg": 0,
+      "active_pixels": 47624,
+      "mean_active_deg": 2.8573,
+      "p90_active_deg": 6.9154,
+      "max_active_deg": 25.1313,
+      "char_left_energy": 812.12,
+      "char_right_energy": 136674.99,
+      "char_left_active_px": 539,
+      "char_right_active_px": 40059,
+      "asymmetry_ratio": 168.2941
+    },
+    "browDownLeft": {
+      "skin_pixels": 630195,
+      "region_pixels": 0,
+      "mean_region_deg": 0,
+      "p90_region_deg": 0,
+      "core_pixels": 0,
+      "mean_core_deg": 0,
+      "p90_core_deg": 0,
+      "active_pixels": 45117,
+      "mean_active_deg": 2.1423,
+      "p90_active_deg": 5.339,
+      "max_active_deg": 21.0559,
+      "char_left_energy": 89736.12,
+      "char_right_energy": 1022.37,
+      "char_left_active_px": 37035,
+      "char_right_active_px": 554,
+      "asymmetry_ratio": 87.773
+    }
+  },
+  "neck_3dof_telemetry": {
+    "activeExpr": "neutral",
+    "activeMorphs": {},
+    "wrinkleWeights": [
+      0,
+      0,
+      0
+    ],
+    "wrinkleWeightsLR": {
+      "left": [
+        0,
+        0,
+        0
+      ],
+      "right": [
+        0,
+        0,
+        0
+      ]
+    },
+    "gazeH": 0,
+    "gazeV": 0,
+    "neckYaw": 22,
+    "neckPitch": -14,
+    "neckTilt": 12
+  },
+  "timed_speech_pngs": {
+    "0.35": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a06\\timed_speech_t0p35.png",
+    "0.8": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a06\\timed_speech_t0p8.png",
+    "1.25": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a06\\timed_speech_t1p25.png",
+    "2.65": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a06\\timed_speech_t2p65.png"
+  },
+  "page_errors": []
+}

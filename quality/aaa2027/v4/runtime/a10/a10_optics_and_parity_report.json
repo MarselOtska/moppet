@@ -1,0 +1,399 @@
+{
+  "goal": "A10",
+  "candidate": "a09_staged_d00",
+  "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a09_staged_d00\\hero_lod0.glb",
+  "canonical_scene_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\A00\\canonical_scene.json",
+  "page_errors": [],
+  "eye_assembly": {
+    "left": {
+      "pupil_axis_deg": 0.338,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.0788,
+      "pupil_radius_mm": 1.554,
+      "iris_outside_shell_mm": 0,
+      "sclera_radius_mm": 11.996,
+      "cornea_protrusion_mm": 1.144,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        0.032653305422996375,
+        -0.041395993473148665,
+        1.6347744205634251
+      ]
+    },
+    "right": {
+      "pupil_axis_deg": 0.365,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.083,
+      "pupil_radius_mm": 1.554,
+      "iris_outside_shell_mm": 0,
+      "sclera_radius_mm": 11.995,
+      "cornea_protrusion_mm": 1.144,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        -0.0326898750203704,
+        -0.04141291247347137,
+        1.6347946668851234
+      ]
+    },
+    "well_formed": true,
+    "failures": [],
+    "tolerances": {
+      "pupil_axis_deg_max": 12,
+      "pupil_rim_cv_max": 0.15,
+      "iris_outside_shell_mm_max": 0.05,
+      "cornea_protrusion_mm_min": 0,
+      "lr_pupil_radius_ratio_max": 1.1
+    }
+  },
+  "camera_preset_angle_max_err_deg": 0,
+  "aov_radiance_vs_parameter_labelled": true,
+  "renderer_exposure_telemetry": {
+    "toneMappingExposure": 1,
+    "toneMapping": 6
+  },
+  "sampler_telemetry": {
+    "materials": [
+      {
+        "mesh": "rex_thorbo_a05_gums_lower",
+        "material": "rex_thorbo_a05_gums_mat",
+        "shader": "tongue",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.38,
+        "textureSlotsBound": 3,
+        "activeMaps": [
+          "map",
+          "roughnessMap",
+          "normalMap"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_a05_oral_cavity_mouth",
+        "material": "rex_thorbo_a05_oral_cavity_mouth_mat",
+        "shader": "mouth",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.38,
+        "textureSlotsBound": 0,
+        "activeMaps": []
+      },
+      {
+        "mesh": "rex_thorbo_a05_teeth_lower",
+        "material": "rex_thorbo_a05_teeth_mat",
+        "shader": "teeth",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.56,
+        "textureSlotsBound": 3,
+        "activeMaps": [
+          "map",
+          "roughnessMap",
+          "normalMap"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_a05_tongue",
+        "material": "rex_thorbo_a05_tongue_mat",
+        "shader": "tongue",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.38,
+        "textureSlotsBound": 3,
+        "activeMaps": [
+          "map",
+          "roughnessMap",
+          "normalMap"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_body",
+        "material": "rex_thorbo_ni_v2_skin",
+        "shader": "skin",
+        "energyConservingSss": true,
+        "snellRefraction": false,
+        "corneaIorRef": 1.376,
+        "textureSlotsBound": 7,
+        "activeMaps": [
+          "map",
+          "normalMap",
+          "roughnessMap",
+          "pbr_packed",
+          "micro_normal",
+          "wrinkle_mask",
+          "wrinkle_normal"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_cornea_left",
+        "material": "rex_thorbo_ni_v2_cornea",
+        "shader": "cornea",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.376,
+        "textureSlotsBound": 0,
+        "activeMaps": []
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_cornea_right",
+        "material": "rex_thorbo_ni_v2_cornea.001",
+        "shader": "cornea",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.376,
+        "textureSlotsBound": 0,
+        "activeMaps": []
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_iris_left",
+        "material": "rex_thorbo_ni_v2_iris",
+        "shader": "iris",
+        "energyConservingSss": false,
+        "snellRefraction": true,
+        "corneaIorRef": 1.376,
+        "textureSlotsBound": 1,
+        "activeMaps": [
+          "map"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_iris_right",
+        "material": "rex_thorbo_ni_v2_iris.001",
+        "shader": "iris",
+        "energyConservingSss": false,
+        "snellRefraction": true,
+        "corneaIorRef": 1.376,
+        "textureSlotsBound": 1,
+        "activeMaps": [
+          "map"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_occlusion_left",
+        "material": "rex_thorbo_ni_v2_eye_occlusion",
+        "shader": "eye_occlusion",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": null,
+        "textureSlotsBound": 0,
+        "activeMaps": []
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_occlusion_right",
+        "material": "rex_thorbo_ni_v2_eye_occlusion.001",
+        "shader": "eye_occlusion",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": null,
+        "textureSlotsBound": 0,
+        "activeMaps": []
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_tearline_left",
+        "material": "rex_thorbo_ni_v2_tearline",
+        "shader": "tearline",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.336,
+        "textureSlotsBound": 0,
+        "activeMaps": []
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eye_tearline_right",
+        "material": "rex_thorbo_ni_v2_tearline.001",
+        "shader": "tearline",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.336,
+        "textureSlotsBound": 0,
+        "activeMaps": []
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eyebrows",
+        "material": "rex_thorbo_ni_v2_eyebrow",
+        "shader": "eyebrow",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.5,
+        "textureSlotsBound": 1,
+        "activeMaps": [
+          "map"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_eyelashes",
+        "material": "rex_thorbo_ni_v2_eyelash",
+        "shader": "eyelash",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.5,
+        "textureSlotsBound": 1,
+        "activeMaps": [
+          "map"
+        ]
+      },
+      {
+        "mesh": "rex_thorbo_ni_v2_facial_hair",
+        "material": "rex_thorbo_ni_v2_facial_hair",
+        "shader": "facial_hair",
+        "energyConservingSss": false,
+        "snellRefraction": false,
+        "corneaIorRef": 1.5,
+        "textureSlotsBound": 1,
+        "activeMaps": [
+          "map"
+        ]
+      }
+    ],
+    "maxTexturesPerMaterial": 7,
+    "fallbackCount": 0
+  },
+  "cycles_64_agx": {
+    "backend": "CYCLES_OPTIX",
+    "samples": 64,
+    "view_transform": "AgX",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "focal_length_mm": 85,
+    "sensor_width_mm": 36,
+    "portrait_distance_m": 0.85,
+    "head_center_zup": [
+      -0.00002,
+      -0.01197,
+      1.61982
+    ],
+    "renders": {
+      "cycles_front_neutral_diffuse": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_front_neutral_diffuse.png",
+      "cycles_front_hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_front_hard_side.png",
+      "cycles_front_backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_front_backlight.png",
+      "cycles_closeup_eye_left": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_closeup_eye_left.png"
+    },
+    "elapsed_s": 11.85
+  },
+  "parity_and_optics": {
+    "skin_pixels": 325218,
+    "neutral_cycles_vs_webgpu_mean_lab_de": 5.0819,
+    "neutral_cycles_vs_webgpu_p95_lab_de": 7.8338,
+    "neutral_cycles_mean_L": 43.135,
+    "neutral_webgpu_mean_L": 46.949,
+    "linear_rgb_parity": {
+      "cycles_mean_lin_rgb": [
+        0.23361,
+        0.11181,
+        0.07849
+      ],
+      "webgpu_mean_lin_rgb": [
+        0.26036,
+        0.13996,
+        0.10505
+      ],
+      "linear_rgb_mae": 0.02863
+    },
+    "regions": {
+      "forehead": {
+        "pixels": 41041,
+        "mean_lab_de": 5.5374,
+        "p95_lab_de": 6.4421,
+        "cyc_mean_L": 47.152,
+        "wgpu_mean_L": 51.217
+      },
+      "left_cheek": {
+        "pixels": 14860,
+        "mean_lab_de": 5.7313,
+        "p95_lab_de": 9.3573,
+        "cyc_mean_L": 44.691,
+        "wgpu_mean_L": 49.138
+      },
+      "right_cheek": {
+        "pixels": 17188,
+        "mean_lab_de": 5.0273,
+        "p95_lab_de": 9.3196,
+        "cyc_mean_L": 44.147,
+        "wgpu_mean_L": 47.957
+      },
+      "nose": {
+        "pixels": 11583,
+        "mean_lab_de": 7.2531,
+        "p95_lab_de": 14.7499,
+        "cyc_mean_L": 42.61,
+        "wgpu_mean_L": 48.011
+      },
+      "neck": {
+        "pixels": 25713,
+        "mean_lab_de": 5.4464,
+        "p95_lab_de": 8.2858,
+        "cyc_mean_L": 37.599,
+        "wgpu_mean_L": 41.834
+      },
+      "ears": {
+        "pixels": 4716,
+        "mean_lab_de": 3.2599,
+        "p95_lab_de": 7.4857,
+        "cyc_mean_L": 39.016,
+        "wgpu_mean_L": 40.31
+      }
+    },
+    "backlit_ear": {
+      "ear_pixels": 11111,
+      "sss_on_vs_off_luma_ratio": 1.3399,
+      "sss_on_vs_off_red_ratio": 1.8148,
+      "backlit_ear_rb_ratio": 4.1135,
+      "ear_on_lin_rgb": [
+        0.16383,
+        0.05237,
+        0.03983
+      ],
+      "ear_off_lin_rgb": [
+        0.09028,
+        0.04777,
+        0.03794
+      ]
+    },
+    "zero_light_emission_check": {
+      "skin_mean_srgb": 0,
+      "skin_max_srgb": 0
+    },
+    "dielectric_energy_conservation": {
+      "max_directional_hemispherical_reflectance": 1,
+      "conserved_le_1": true
+    }
+  },
+  "gates": {
+    "A04_eye_assembly_well_formed": true,
+    "A00_camera_preset_angle_max_err_deg": {
+      "value": 0,
+      "threshold_max": 0.05,
+      "pass": true
+    },
+    "A00_aov_radiance_vs_parameter_labelled": true,
+    "G05_dielectric_energy_conserved": true,
+    "G05_backlit_ear_transmission_ratio_ge_1_15": true,
+    "G05_neutral_cycles_vs_webgpu_lab_de_le_6_5": true,
+    "G05_zero_light_emission_zero": true,
+    "G11_sampler_cap_le_16": true
+  },
+  "captures": {
+    "cycles": {
+      "cycles_front_neutral_diffuse": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_front_neutral_diffuse.png",
+      "cycles_front_hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_front_hard_side.png",
+      "cycles_front_backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_front_backlight.png",
+      "cycles_closeup_eye_left": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\cycles_closeup_eye_left.png"
+    },
+    "webgpu": {
+      "webgpu_front_neutral_diffuse": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_neutral_diffuse.png",
+      "webgpu_front_hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_hard_side.png",
+      "webgpu_front_backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_backlight.png",
+      "webgpu_front_daylight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_daylight.png",
+      "webgpu_front_low_light": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_low_light.png",
+      "webgpu_closeup_eye_left": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_closeup_eye_left.png",
+      "webgpu_closeup_eye_oblique": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_closeup_eye_oblique.png",
+      "webgpu_profile_left_backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_profile_left_backlight.png",
+      "webgpu_front_backlight_sss_off": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_backlight_sss_off.png",
+      "webgpu_front_zero_light": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_zero_light.png",
+      "webgpu_front_meshid": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a10\\captures\\webgpu_front_meshid.png"
+    }
+  }
+}

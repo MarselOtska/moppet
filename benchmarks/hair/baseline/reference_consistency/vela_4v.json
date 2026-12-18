@@ -1,0 +1,111 @@
+{
+ "case": "vela_4v",
+ "grid_res": 144,
+ "half_extent_m": [
+  0.24,
+  0.26,
+  0.32
+ ],
+ "views": {
+  "03-01-front-head": {
+   "split": "fit",
+   "unexplained": {
+    "num": 0,
+    "den": 150885,
+    "value": 0.0
+   },
+   "blame": 0.0006327367209429113,
+   "footprint_radius_px": 12.0,
+   "skin_outside_head": {
+    "num": 4356,
+    "den": 170291,
+    "value": 0.025579742910664685
+   },
+   "head_outside_reference": {
+    "num": 2911,
+    "den": 239548,
+    "value": 0.01215205303321255
+   }
+  },
+  "03-02-45-degree-head": {
+   "split": "fit",
+   "unexplained": {
+    "num": 25625,
+    "den": 148561,
+    "value": 0.1724880688740652
+   },
+   "blame": 0.0,
+   "footprint_radius_px": 11.0,
+   "skin_outside_head": {
+    "num": 4982,
+    "den": 156952,
+    "value": 0.03174218869463275
+   },
+   "head_outside_reference": {
+    "num": 11287,
+    "den": 238253,
+    "value": 0.0473740099809866
+   }
+  },
+  "03-03-profile-head": {
+   "split": "fit",
+   "unexplained": {
+    "num": 0,
+    "den": 185273,
+    "value": 0.0
+   },
+   "blame": 0.006312221915576767,
+   "footprint_radius_px": 11.0,
+   "skin_outside_head": {
+    "num": 1920,
+    "den": 122955,
+    "value": 0.015615469074051482
+   },
+   "head_outside_reference": {
+    "num": 2407,
+    "den": 226940,
+    "value": 0.010606327663699656
+   }
+  },
+  "03-04-3-quartes-back-head": {
+   "split": "dev_validation",
+   "unexplained": {
+    "num": 0,
+    "den": 254405,
+    "value": 0.0
+   },
+   "blame": 0.009634089700527058,
+   "footprint_radius_px": 10.0,
+   "skin_outside_head": {
+    "num": 3590,
+    "den": 33786,
+    "value": 0.10625702953886225
+   },
+   "head_outside_reference": {
+    "num": 161,
+    "den": 223676,
+    "value": 0.0007197911264507592
+   }
+  },
+  "03-05-back-head": {
+   "split": "fit",
+   "unexplained": {
+    "num": 0,
+    "den": 235482,
+    "value": 0.0
+   },
+   "blame": 0.0431220172185163,
+   "footprint_radius_px": 11.0,
+   "skin_outside_head": {
+    "num": 346,
+    "den": 27309,
+    "value": 0.012669815811637189
+   },
+   "head_outside_reference": {
+    "num": 7810,
+    "den": 265271,
+    "value": 0.029441589921250344
+   }
+  }
+ }
+}

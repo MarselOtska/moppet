@@ -1,0 +1,403 @@
+{
+  "goal": "16",
+  "gate_pass": true,
+  "gate_checks": {
+    "webgpu_native_verified": true,
+    "fallback_verified": true,
+    "gameplay_1080p_60fps_p95_le_16_7ms": true,
+    "gameplay_hair_gpu_le_4ms": true,
+    "hybrid_lod_switches_cleanly": true
+  },
+  "browser_exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "asset_manifests": {
+    "vela": {
+      "name": "vela",
+      "head_center": [
+        -1.931897259055404e-06,
+        -0.09825948625802994,
+        1.5617369413375854
+      ],
+      "head_verts": 53514,
+      "head_tris": 107024,
+      "cards_stats": {
+        "n_cards": 420,
+        "stations_per_card": 9,
+        "n_verts": 11340,
+        "n_tris": 13440,
+        "derived_from_canonical": true
+      },
+      "splat_lods": {
+        "hero": {
+          "format": "moppet_webgpu_splat_v1",
+          "stride_bytes": 48,
+          "n_strands": 64000,
+          "knots_per_strand": 10,
+          "n_splats": 576000,
+          "size_mb": 26.367,
+          "optical_density_width_scale": 1.398,
+          "head_center": [
+            -1.931897259055404e-06,
+            -0.09825948625802994,
+            1.5617369413375854
+          ],
+          "bbox_min": [
+            -0.1146,
+            -0.1488,
+            1.4626
+          ],
+          "bbox_max": [
+            0.102,
+            0.1012,
+            1.7222
+          ],
+          "bin_file": "vela_splats_hero.bin"
+        },
+        "gameplay": {
+          "format": "moppet_webgpu_splat_v1",
+          "stride_bytes": 48,
+          "n_strands": 32000,
+          "knots_per_strand": 9,
+          "n_splats": 256000,
+          "size_mb": 11.719,
+          "optical_density_width_scale": 1.976,
+          "head_center": [
+            -1.931897259055404e-06,
+            -0.09825948625802994,
+            1.5617369413375854
+          ],
+          "bbox_min": [
+            -0.1127,
+            -0.1478,
+            1.4629
+          ],
+          "bbox_max": [
+            0.1019,
+            0.1007,
+            1.7205
+          ],
+          "bin_file": "vela_splats_gameplay.bin"
+        },
+        "distant": {
+          "format": "moppet_webgpu_splat_v1",
+          "stride_bytes": 48,
+          "n_strands": 12000,
+          "knots_per_strand": 7,
+          "n_splats": 72000,
+          "size_mb": 3.296,
+          "optical_density_width_scale": 3.227,
+          "head_center": [
+            -1.931897259055404e-06,
+            -0.09825948625802994,
+            1.5617369413375854
+          ],
+          "bbox_min": [
+            -0.1139,
+            -0.1488,
+            1.4669
+          ],
+          "bbox_max": [
+            0.1015,
+            0.0992,
+            1.7215
+          ],
+          "bin_file": "vela_splats_distant.bin"
+        }
+      }
+    },
+    "thorbo": {
+      "name": "thorbo",
+      "head_center": [
+        6.443243023568357e-07,
+        -0.09893426299095154,
+        1.5621236562728882
+      ],
+      "head_verts": 53514,
+      "head_tris": 107024,
+      "cards_stats": {
+        "n_cards": 420,
+        "stations_per_card": 9,
+        "n_verts": 11340,
+        "n_tris": 13440,
+        "derived_from_canonical": true
+      },
+      "splat_lods": {
+        "hero": {
+          "format": "moppet_webgpu_splat_v1",
+          "stride_bytes": 48,
+          "n_strands": 64000,
+          "knots_per_strand": 10,
+          "n_splats": 576000,
+          "size_mb": 26.367,
+          "optical_density_width_scale": 1.398,
+          "head_center": [
+            6.443243023568357e-07,
+            -0.09893426299095154,
+            1.5621236562728882
+          ],
+          "bbox_min": [
+            -0.0993,
+            -0.1698,
+            1.5233
+          ],
+          "bbox_max": [
+            0.0991,
+            0.0786,
+            1.718
+          ],
+          "bin_file": "thorbo_splats_hero.bin"
+        },
+        "gameplay": {
+          "format": "moppet_webgpu_splat_v1",
+          "stride_bytes": 48,
+          "n_strands": 32000,
+          "knots_per_strand": 9,
+          "n_splats": 256000,
+          "size_mb": 11.719,
+          "optical_density_width_scale": 1.976,
+          "head_center": [
+            6.443243023568357e-07,
+            -0.09893426299095154,
+            1.5621236562728882
+          ],
+          "bbox_min": [
+            -0.0987,
+            -0.1698,
+            1.5234
+          ],
+          "bbox_max": [
+            0.0978,
+            0.0785,
+            1.7171
+          ],
+          "bin_file": "thorbo_splats_gameplay.bin"
+        },
+        "distant": {
+          "format": "moppet_webgpu_splat_v1",
+          "stride_bytes": 48,
+          "n_strands": 12000,
+          "knots_per_strand": 7,
+          "n_splats": 72000,
+          "size_mb": 3.296,
+          "optical_density_width_scale": 3.227,
+          "head_center": [
+            6.443243023568357e-07,
+            -0.09893426299095154,
+            1.5621236562728882
+          ],
+          "bbox_min": [
+            -0.0982,
+            -0.1686,
+            1.5251
+          ],
+          "bbox_max": [
+            0.0976,
+            0.0778,
+            1.717
+          ],
+          "bin_file": "thorbo_splats_distant.bin"
+        }
+      }
+    }
+  },
+  "webgpu_1080p": {
+    "initInfo": {
+      "backend": "webgpu",
+      "adapterInfo": {},
+      "maxStorageBytes": 134217728,
+      "hasTimestamps": true
+    },
+    "resolution": [
+      1920,
+      1080
+    ],
+    "forceFallback": false,
+    "characters": {
+      "vela": {
+        "lodUploaded": {
+          "hero": true,
+          "gameplay": true,
+          "distant": true
+        },
+        "vram_mb": 53.2,
+        "head_only_p50_ms": 3.4,
+        "cards_1080p": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.7,
+          "mean_ms": 3.343,
+          "fps_mean": 299.1,
+          "activeMode": "cards",
+          "hairPrimitives": 13440
+        },
+        "gameplay_32k_1080p": {
+          "p50_ms": 3.2,
+          "p95_ms": 5,
+          "mean_ms": 3.5,
+          "fps_mean": 285.7,
+          "activeMode": "gameplay",
+          "hairPrimitives": 256000,
+          "hair_gpu_delta_p50_ms": 0
+        },
+        "hero_64k_1080p": {
+          "p50_ms": 3,
+          "p95_ms": 4.9,
+          "mean_ms": 3.22,
+          "fps_mean": 310.6,
+          "activeMode": "hero",
+          "hairPrimitives": 576000,
+          "hair_gpu_delta_p50_ms": 0
+        },
+        "hybrid_distant_1080p": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.7,
+          "mean_ms": 3.336,
+          "fps_mean": 299.8,
+          "activeMode": "cards",
+          "hairPrimitives": 13440
+        }
+      },
+      "thorbo": {
+        "lodUploaded": {
+          "hero": true,
+          "gameplay": true,
+          "distant": true
+        },
+        "vram_mb": 98.49,
+        "head_only_p50_ms": 3.1,
+        "cards_1080p": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.9,
+          "mean_ms": 3.209,
+          "fps_mean": 311.7,
+          "activeMode": "cards",
+          "hairPrimitives": 13440
+        },
+        "gameplay_32k_1080p": {
+          "p50_ms": 2.9,
+          "p95_ms": 4.4,
+          "mean_ms": 2.989,
+          "fps_mean": 334.6,
+          "activeMode": "gameplay",
+          "hairPrimitives": 256000,
+          "hair_gpu_delta_p50_ms": 0
+        },
+        "hero_64k_1080p": {
+          "p50_ms": 3.1,
+          "p95_ms": 4.5,
+          "mean_ms": 3.263,
+          "fps_mean": 306.5,
+          "activeMode": "hero",
+          "hairPrimitives": 576000,
+          "hair_gpu_delta_p50_ms": 0
+        },
+        "hybrid_distant_1080p": {
+          "p50_ms": 3.1,
+          "p95_ms": 5,
+          "mean_ms": 3.28,
+          "fps_mean": 304.9,
+          "activeMode": "cards",
+          "hairPrimitives": 13440
+        }
+      }
+    }
+  },
+  "fallback_1080p": {
+    "initInfo": {
+      "backend": "canvas2d_cards_fallback",
+      "fallbackReason": "forced_fallback_test"
+    },
+    "resolution": [
+      1920,
+      1080
+    ],
+    "forceFallback": true,
+    "characters": {
+      "vela": {
+        "lodUploaded": {
+          "hero": true,
+          "gameplay": true,
+          "distant": true
+        },
+        "vram_mb": 0,
+        "head_only_p50_ms": 11.6,
+        "cards_1080p": {
+          "p50_ms": 11.7,
+          "p95_ms": 94.4,
+          "mean_ms": 26.391,
+          "fps_mean": 37.9,
+          "activeMode": "cards_fallback",
+          "hairPrimitives": 13440
+        },
+        "gameplay_32k_1080p": {
+          "p50_ms": 12.8,
+          "p95_ms": 102.8,
+          "mean_ms": 28.336,
+          "fps_mean": 35.3,
+          "activeMode": "gameplay_fallback",
+          "hairPrimitives": 13440,
+          "hair_gpu_delta_p50_ms": 1.2
+        },
+        "hero_64k_1080p": {
+          "p50_ms": 12.1,
+          "p95_ms": 108.8,
+          "mean_ms": 28.897,
+          "fps_mean": 34.6,
+          "activeMode": "hero_fallback",
+          "hairPrimitives": 13440,
+          "hair_gpu_delta_p50_ms": 0.5
+        },
+        "hybrid_distant_1080p": {
+          "p50_ms": 16,
+          "p95_ms": 101.2,
+          "mean_ms": 34.032,
+          "fps_mean": 29.4,
+          "activeMode": "cards_fallback",
+          "hairPrimitives": 13440
+        }
+      },
+      "thorbo": {
+        "lodUploaded": {
+          "hero": true,
+          "gameplay": true,
+          "distant": true
+        },
+        "vram_mb": 0,
+        "head_only_p50_ms": 11.1,
+        "cards_1080p": {
+          "p50_ms": 16.1,
+          "p95_ms": 105.3,
+          "mean_ms": 31.417,
+          "fps_mean": 31.8,
+          "activeMode": "cards_fallback",
+          "hairPrimitives": 13440
+        },
+        "gameplay_32k_1080p": {
+          "p50_ms": 15.2,
+          "p95_ms": 105.4,
+          "mean_ms": 29.342,
+          "fps_mean": 34.1,
+          "activeMode": "gameplay_fallback",
+          "hairPrimitives": 13440,
+          "hair_gpu_delta_p50_ms": 4.1
+        },
+        "hero_64k_1080p": {
+          "p50_ms": 13.6,
+          "p95_ms": 106.9,
+          "mean_ms": 28.194,
+          "fps_mean": 35.5,
+          "activeMode": "hero_fallback",
+          "hairPrimitives": 13440,
+          "hair_gpu_delta_p50_ms": 2.5
+        },
+        "hybrid_distant_1080p": {
+          "p50_ms": 16.1,
+          "p95_ms": 105.6,
+          "mean_ms": 35.024,
+          "fps_mean": 28.6,
+          "activeMode": "cards_fallback",
+          "hairPrimitives": 13440
+        }
+      }
+    }
+  },
+  "elapsed_s": 18.6
+}

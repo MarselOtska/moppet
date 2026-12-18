@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "review_status": "VISUAL_SIGNOFF_PENDING",
+  "instructions": "Independent qualified human reviewer scores each BLIND_ITEM independently (0-10 per category) WITHOUT opening custodian_key_SEALED.json. Flag any critical defect override.",
+  "reviewer_id": null,
+  "principal_approver": null,
+  "rubric_categories": [
+    {
+      "id": 1,
+      "name": "Silhouette, hairstyle identity, proportions",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 2,
+      "name": "Hairline, anatomy, part and root transition",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 3,
+      "name": "Signed flow, layering, macro/meso lock structure",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 4,
+      "name": "Individual fibers, edges, taper, natural variation",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 5,
+      "name": "Pigment, physical light response, depth and scattering",
+      "weight": 15,
+      "static_checkpoint": true
+    },
+    {
+      "id": 6,
+      "name": "Rear/novel views and temporal rendering consistency",
+      "weight": 10,
+      "static_checkpoint": true
+    },
+    {
+      "id": 7,
+      "name": "Natural animation, contact and style retention",
+      "weight": 10,
+      "static_checkpoint": false
+    },
+    {
+      "id": 8,
+      "name": "Style-preserving retarget and rig behavior",
+      "weight": 5,
+      "static_checkpoint": false
+    }
+  ],
+  "anchors": {
+    "0": "absent or broken",
+    "5": "obvious synthetic wig, solid clump, or opaque shell",
+    "7": "plausible older game asset with noticeable defects",
+    "9": "modern high-end hero quality with only minor deficiencies",
+    "10": "indistinguishable from target quality under tested conditions"
+  },
+  "critical_defect_overrides": [
+    "wig-like opaque mass or flat helmet",
+    "major style mismatch vs reference",
+    "anatomically wrong hairline or unintended blunt fringe",
+    "visibly floating or penetrating fibers",
+    "obvious temporal ghosting or shimmer collapse",
+    "collapsed hairstyle in cross-character retarget",
+    "unphysical relighting or blown-out white/frosted beard"
+  ],
+  "items": [
+    {
+      "blind_id": "BLIND_ITEM_01",
+      "group": "rex_static",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    },
+    {
+      "blind_id": "BLIND_ITEM_02",
+      "group": "rex_static",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    },
+    {
+      "blind_id": "BLIND_ITEM_03",
+      "group": "vela_static",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    },
+    {
+      "blind_id": "BLIND_ITEM_04",
+      "group": "rex_static",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    },
+    {
+      "blind_id": "BLIND_ITEM_05",
+      "group": "vela_static",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    },
+    {
+      "blind_id": "BLIND_ITEM_06",
+      "group": "vela_static",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    },
+    {
+      "blind_id": "BLIND_ITEM_07",
+      "group": "vela_static",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    },
+    {
+      "blind_id": "BLIND_ITEM_08",
+      "group": "retarget_swaps",
+      "category_scores_0_to_10": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "weighted_score_0_to_100": null,
+      "critical_defects_flagged": [],
+      "notes": ""
+    }
+  ]
+}

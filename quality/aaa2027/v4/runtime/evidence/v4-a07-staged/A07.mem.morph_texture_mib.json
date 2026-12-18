@@ -1,0 +1,36 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A07.mem.morph_texture_mib",
+ "role": "implementation",
+ "subject": {
+  "asset": "d00_ni_v2_a07_staged",
+  "path": "quality/aaa2027/v4/runtime/candidates/a07_staged_d00/hero_lod0.glb",
+  "sha256": "731cfe16dd639c7e31f01362bd2c1f9852f64e99dd71ea971f57238f8586d6ea"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a07_lod_continuity.mjs",
+  "version": "2",
+  "source_sha256": "b919cd715ab8c6c58897b1a63ffbbb32d63f0bf8ea4c8d361c7e11c134424027"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 183.952,
+  "unit": "MiB (2^20 bytes)",
+  "denominator": "logical bytes requested by three.js r187 MorphNode float RGBA DataArrayTextures, all meshes of one hero LOD0",
+  "frame": "n/a",
+  "sample_domain": "static computation from the GLB (allocation request, not driver residency)",
+  "n": 14
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/candidates/a07_staged_d00/lod_manifest.json",
+   "sha256": "e0d95e2e48ff092fb54121849393928f975536528ce1589851340840bdef1da8"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a07/a07_lod_continuity_report.json",
+   "sha256": "fa2c316f799e458484f10b1d6be39aaa9c58729c1c6de32a822ebe4e4edbfe70"
+  }
+ ],
+ "notes": "Staged v4-a07-lod-resources LOD0 Three.js r187 MorphNode DataArrayTexture request=183.952 MiB (down from 317.775 MiB NI v2 baseline via exact static-torso split + zero-delta secondary pruning).",
+ "created_at": "2026-12-12T21:30:21+00:00"
+}

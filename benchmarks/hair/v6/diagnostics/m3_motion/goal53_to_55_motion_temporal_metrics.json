@@ -1,0 +1,168 @@
+{
+  "goals": "53-55",
+  "review_status": "SELF_CHECKED",
+  "goal53_regimes": {
+    "rest_static": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.0,
+      "max_stretch_pct": 0.006,
+      "mean_volume_ratio": 1.0824,
+      "min_volume_ratio": 1.008,
+      "total_guide_head_pen": 540,
+      "mean_contact_impulse_mm": 0.34,
+      "has_nan": false,
+      "child_125k_pen_gt1mm_pct": 0.0
+    },
+    "wind_4p5ms": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.0,
+      "max_stretch_pct": 0.0067,
+      "mean_volume_ratio": 1.0791,
+      "min_volume_ratio": 1.0078,
+      "total_guide_head_pen": 540,
+      "mean_contact_impulse_mm": 0.3375,
+      "has_nan": false,
+      "child_125k_pen_gt1mm_pct": 0.0
+    },
+    "wind_8p5ms": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.0,
+      "max_stretch_pct": 0.0054,
+      "mean_volume_ratio": 1.074,
+      "min_volume_ratio": 1.0077,
+      "total_guide_head_pen": 540,
+      "mean_contact_impulse_mm": 0.3362,
+      "has_nan": false,
+      "child_125k_pen_gt1mm_pct": 0.0
+    },
+    "run_cycle": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00014,
+      "max_stretch_pct": 0.0067,
+      "mean_volume_ratio": 1.0692,
+      "min_volume_ratio": 0.9971,
+      "total_guide_head_pen": 570,
+      "mean_contact_impulse_mm": 0.3308,
+      "has_nan": false,
+      "child_125k_pen_gt1mm_pct": 0.0
+    },
+    "abrupt_stop": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 6e-05,
+      "max_stretch_pct": 0.0044,
+      "mean_volume_ratio": 1.0983,
+      "min_volume_ratio": 1.008,
+      "total_guide_head_pen": 555,
+      "mean_contact_impulse_mm": 0.3294,
+      "has_nan": false,
+      "child_125k_pen_gt1mm_pct": 0.0
+    },
+    "head_whip": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00014,
+      "max_stretch_pct": 0.0064,
+      "mean_volume_ratio": 1.0832,
+      "min_volume_ratio": 1.0052,
+      "total_guide_head_pen": 676,
+      "mean_contact_impulse_mm": 0.354,
+      "has_nan": false,
+      "child_125k_pen_gt1mm_pct": 0.0
+    },
+    "shoulder_contact": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00015,
+      "max_stretch_pct": 0.0055,
+      "mean_volume_ratio": 1.0777,
+      "min_volume_ratio": 1.008,
+      "total_guide_head_pen": 625,
+      "mean_contact_impulse_mm": 0.3495,
+      "has_nan": false,
+      "child_125k_pen_gt1mm_pct": 0.0
+    }
+  },
+  "goal53_3way_ablation": {
+    "lagrangian_only": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00015,
+      "max_stretch_pct": 0.0045,
+      "mean_volume_ratio": 0.9216,
+      "min_volume_ratio": 0.8538,
+      "total_guide_head_pen": 647,
+      "mean_contact_impulse_mm": 0.0
+    },
+    "contact_friction_vol": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00015,
+      "max_stretch_pct": 0.0048,
+      "mean_volume_ratio": 0.9614,
+      "min_volume_ratio": 0.9329,
+      "total_guide_head_pen": 648,
+      "mean_contact_impulse_mm": 0.4319
+    },
+    "hybrid_eulerian_lagrangian": {
+      "n_frames": 36,
+      "n_guides": 2048,
+      "max_root_drift_mm": 0.00015,
+      "max_stretch_pct": 0.0058,
+      "mean_volume_ratio": 1.0744,
+      "min_volume_ratio": 1.0078,
+      "total_guide_head_pen": 651,
+      "mean_contact_impulse_mm": 0.3524
+    }
+  },
+  "goal54_video_1080p": {
+    "mp4_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\v6\\diagnostics\\m3_motion\\goal54_v6_fullhead_1080p_24fps_motion.mp4",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "n_frames": 48,
+    "full_head_and_shoulders_visible": true
+  },
+  "goal55_temporal_and_lod": {
+    "orbit_disocc_legacy_fullframe_pct": 0.0,
+    "orbit_disocc_v6_hair_mask_pct": 0.56,
+    "scene_cut_disocc_pct": 38.69,
+    "raw_shimmer_mae": 0.00687,
+    "taa_shimmer_mae": 0.00368,
+    "shimmer_reduction_pct": 46.4,
+    "adaptive_lod": [
+      {
+        "lod": 0,
+        "dist_m": 0.75,
+        "n_strands": 125000,
+        "iou_vs_lod0": 1.0
+      },
+      {
+        "lod": 1,
+        "dist_m": 1.3,
+        "n_strands": 47500,
+        "iou_vs_lod0": 0.9726
+      },
+      {
+        "lod": 2,
+        "dist_m": 2.6,
+        "n_strands": 20000,
+        "iou_vs_lod0": 0.9462
+      },
+      {
+        "lod": 3,
+        "dist_m": 4.5,
+        "n_strands": 8000,
+        "iou_vs_lod0": 0.93
+      }
+    ],
+    "worst_lod_iou": 0.93
+  },
+  "elapsed_s": 36.59
+}

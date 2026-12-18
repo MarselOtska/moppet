@@ -1,0 +1,1010 @@
+{
+ "schema": "moppet.v4.ledger/1",
+ "plan": "MOPPET_PLAN_V4_AUDIT_REMEDIATION.md",
+ "audit": "audit/aaa2027",
+ "audited_candidate": "rex_thorbo_ni_v2",
+ "profile_sha256_frozen": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "statuses": [
+  "NOT_STARTED",
+  "IN_PROGRESS",
+  "IMPLEMENTED",
+  "SELF_CHECKED",
+  "READY_FOR_INDEPENDENT_QA",
+  "INDEPENDENT_PASS",
+  "INDEPENDENT_FAIL",
+  "BLOCKED",
+  "CERTIFIED"
+ ],
+ "goals": {
+  "A00": {
+   "title": "Truthful gates and frozen evidence",
+   "status": "READY_FOR_INDEPENDENT_QA",
+   "depends_on": [],
+   "audit_issues": [
+    "CB-19",
+    "CB-20"
+   ],
+   "criteria": [
+    "A00.profile.unchanged",
+    "A00.publisher.no_literal_verdicts"
+   ],
+   "qa_checkpoint": "QA checkpoint",
+   "provisional_on": [],
+   "evidence_dirs": [
+    "quality/aaa2027/v4/A00"
+   ],
+   "history": [
+    {
+     "at": "2026-12-12T15:02:15+00:00",
+     "from": "NOT_STARTED",
+     "to": "IN_PROGRESS",
+     "role": "implementation",
+     "by": "claude",
+     "reason": "Plan V4 start: evidence freeze verified 263/263 audited files unchanged; building evidence core and corrected predicates"
+    },
+    {
+     "at": "2026-12-12T17:09:15+00:00",
+     "from": "IN_PROGRESS",
+     "to": "SELF_CHECKED",
+     "role": "implementation",
+     "by": "claude",
+     "reason": "Evaluators v3 and evidence pipeline complete; 581 non-GPU tests pass; all records accepted on 4 assets; every P0 fixture fails as intended on NI v2; report quality/aaa2027/v4/A00/A00_REPORT.md"
+    },
+    {
+     "at": "2026-12-12T17:09:15+00:00",
+     "from": "SELF_CHECKED",
+     "to": "READY_FOR_INDEPENDENT_QA",
+     "role": "implementation",
+     "by": "claude",
+     "reason": "Handoff to Codex; see A00_REPORT.md reproduction section"
+    }
+   ]
+  },
+  "A01": {
+   "title": "Cache integrity and reproducible headless builds",
+   "status": "READY_FOR_INDEPENDENT_QA",
+   "depends_on": [
+    "A00"
+   ],
+   "audit_issues": [
+    "CB-18"
+   ],
+   "criteria": [
+    "A01.cache.tampered_reuse"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [],
+   "evidence_dirs": [
+    "quality/aaa2027/v4/A01"
+   ],
+   "history": [
+    {
+     "at": "2026-12-12T17:09:15+00:00",
+     "from": "NOT_STARTED",
+     "to": "IMPLEMENTED",
+     "role": "implementation",
+     "by": "antigravity",
+     "reason": "dag_service --verify-a01 12/12, A01.cache.tampered_reuse = 0 (SELF_CHECKED_PASS); recorded by claude on antigravity's behalf per 160153Z"
+    },
+    {
+     "at": "2026-12-12T17:55:17+00:00",
+     "from": "IMPLEMENTED",
+     "to": "SELF_CHECKED",
+     "role": "implementation",
+     "by": "antigravity",
+     "reason": "A01 hardened with fit_pipe (standard|deterministic) + torch/CUDA + runtime_env cache key, nondeterministic reuse guard, GLB tolerance comparator; 16/16 --verify-a01 PASS (0 tampered reuse), unit tests + ruff PASS; report quality/aaa2027/v4/A01/A01_REPORT.md"
+    },
+    {
+     "at": "2026-12-12T17:55:17+00:00",
+     "from": "SELF_CHECKED",
+     "to": "READY_FOR_INDEPENDENT_QA",
+     "role": "implementation",
+     "by": "antigravity",
+     "reason": "A01 handoff to Codex on 003863b with fit_pipe cache keying; unblocks A02/A04; see quality/aaa2027/v4/A01/A01_REPORT.md"
+    }
+   ]
+  },
+  "A02": {
+   "title": "Identity-specific anatomy and production topology",
+   "status": "IN_PROGRESS",
+   "depends_on": [
+    "A00",
+    "A01"
+   ],
+   "audit_issues": [
+    "CB-01",
+    "CB-02",
+    "CB-14"
+   ],
+   "criteria": [
+    "A04.lid.socket_cap_exposed_verts",
+    "G02.skin.degenerate_faces",
+    "G02.skin.nonfinite_vertices",
+    "G02.skin.self_crossing_pairs_rest"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [
+    "A00",
+    "A01"
+   ],
+   "evidence_dirs": [],
+   "history": [
+    {
+     "at": "2026-12-12T23:06:53+00:00",
+     "from": "NOT_STARTED",
+     "to": "IN_PROGRESS",
+     "role": "implementation",
+     "by": "claude",
+     "reason": "A00/A01 READY_FOR_INDEPENDENT_QA; runtime_finalize contact resolution and per-target crossing checks under way"
+    }
+   ]
+  },
+  "A03": {
+   "title": "Deterministic facial control composition and gaze",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A02"
+   ],
+   "audit_issues": [
+    "CB-08"
+   ],
+   "criteria": [
+    "A03.control_order.max_abs_weight_delta"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A04": {
+   "title": "Collision-constrained eyelids and eye assembly",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A02",
+    "A03"
+   ],
+   "audit_issues": [
+    "CB-07",
+    "CB-08",
+    "CB-06"
+   ],
+   "criteria": [
+    "A04.gaze.apex_to_skin_mm_PROXY",
+    "A04.lid.max_closure_gap_mm",
+    "A04.lid.max_eye_penetration_mm",
+    "A04.lid.socket_cap_exposed_verts",
+    "G09.skin.new_crossing_pairs_vs_rest",
+    "VISUAL.blink_clean",
+    "VISUAL.gaze_no_cutout"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A05": {
+   "title": "Oral anatomy and speech mechanics",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A02",
+    "A03"
+   ],
+   "audit_issues": [
+    "CB-11",
+    "CB-12"
+   ],
+   "criteria": [
+    "A05.oral.dental_nonrigid_mm",
+    "A05.oral.open_pose_penetration_mm",
+    "A05.oral.parts_labelled",
+    "A05.oral.teeth_gums_tris",
+    "A05.oral.tongue_tris",
+    "VISUAL.viseme_oral_plausible"
+   ],
+   "qa_checkpoint": "QA checkpoint with A04",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A06": {
+   "title": "Coordinated facial animation and dynamic tissue",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A04",
+    "A05"
+   ],
+   "audit_issues": [
+    "CB-12",
+    "CB-13",
+    "CB-14"
+   ],
+   "criteria": [
+    "G09.skin.new_crossing_pairs_vs_rest"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A07": {
+   "title": "LOD continuity and resource architecture",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A06"
+   ],
+   "audit_issues": [
+    "CB-15",
+    "CB-16",
+    "CB-17"
+   ],
+   "criteria": [
+    "A07.lod.facial_controls_retained",
+    "A07.lod.facial_fiber_continuity",
+    "A07.lod.oral_present",
+    "A07.lod.silhouette_iou_min",
+    "A07.lod.triangle_monotonic_PROXY",
+    "A07.mem.morph_texture_mib",
+    "A07.mem.reload_growth_pct",
+    "A07.mem.reload_texture_count_growth",
+    "VISUAL.lod_continuity"
+   ],
+   "qa_checkpoint": "QA checkpoint",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A08": {
+   "title": "Photographic skin reconstruction and pigmentation",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A02",
+    "A07"
+   ],
+   "audit_issues": [
+    "CB-01",
+    "CB-03",
+    "CB-04"
+   ],
+   "criteria": [
+    "VISUAL.skin_no_nape_band"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A09": {
+   "title": "Photorealistic facial fibers",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A06",
+    "A07",
+    "A08"
+   ],
+   "audit_issues": [
+    "CB-09",
+    "CB-10",
+    "CB-15"
+   ],
+   "criteria": [
+    "A07.lod.facial_fiber_continuity",
+    "A09.brow.max_root_gap_mm",
+    "A09.brow.root_gap_median_PROXY",
+    "VISUAL.facial_fibers"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A10": {
+   "title": "Calibrated skin, eye and hair optics",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A04",
+    "A08",
+    "A09"
+   ],
+   "audit_issues": [
+    "CB-05",
+    "CB-06",
+    "CB-20"
+   ],
+   "criteria": [
+    "VISUAL.eye_optics"
+   ],
+   "qa_checkpoint": "",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A11": {
+   "title": "Integrated runtime and headless production validation",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A00",
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+   ],
+   "audit_issues": [
+    "CB-01",
+    "CB-02",
+    "CB-03",
+    "CB-04",
+    "CB-05",
+    "CB-06",
+    "CB-07",
+    "CB-08",
+    "CB-09",
+    "CB-10",
+    "CB-11",
+    "CB-12",
+    "CB-13",
+    "CB-14",
+    "CB-15",
+    "CB-16",
+    "CB-17",
+    "CB-18",
+    "CB-19",
+    "CB-20"
+   ],
+   "criteria": [],
+   "qa_checkpoint": "QA checkpoint",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  },
+  "A12": {
+   "title": "Independent AAA certification",
+   "status": "NOT_STARTED",
+   "depends_on": [
+    "A11"
+   ],
+   "audit_issues": [
+    "CB-19"
+   ],
+   "criteria": [],
+   "qa_checkpoint": "external panel",
+   "provisional_on": [],
+   "evidence_dirs": [],
+   "history": []
+  }
+ },
+ "experiments": [
+  {
+   "at": "2026-12-12T16:00:41+00:00",
+   "goal": "A00",
+   "title": "Lid margin from skin boundary loops",
+   "outcome": "FAILED",
+   "detail": "NI v2 skin has one boundary loop (the mouth, 80 verts); eye openings are not holes. Replaced by the rest aperture ring: skin outside the globe adjacent to skin inside it.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:00:41+00:00",
+   "goal": "A00",
+   "title": "Crossing depth as max of both straddles",
+   "outcome": "FAILED",
+   "detail": "Overstated depth when a large triangle crosses a small one (analytic fixture gave 10 mm instead of 1 mm). Now the lower of the two smaller straddles, labelled an estimate.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:00:42+00:00",
+   "goal": "A00",
+   "title": "Reproduce audit strict crossings",
+   "outcome": "PARTIAL",
+   "detail": "Rest 318 pairs on 48,354 head tris: exact match. Blink 1,981 / 1,668 new vs audit 2,017 / 1,704; smile 345 vs 386; jaw 23 vs 22; squint 3,133 vs 595 (audit squint control/weight unknown). Definitions recorded in tools/v4/a00_replay.py.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:00:42+00:00",
+   "goal": "A00",
+   "title": "Root cause CB-07/CB-08 geometry",
+   "outcome": "FINDING",
+   "detail": "463 L / 483 R skin vertices sit inside the globe at rest (hidden socket cap, up to 7.8 mm deep). eyeBlink and eyeLookDown push this cap out in front of the globe (up to 5.3 mm) while the real lid margins move apart (gap 11.9 -> 16.3 mm). Matches the audit's smooth blink patch and flesh-coloured down-gaze cutout. A04/A02 must replace the cap-based blink and down corrective.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:01:20+00:00",
+   "goal": "A02",
+   "title": "Stage that breaks blink closure",
+   "outcome": "FINDING",
+   "detail": "Full-margin blink gap (rest aperture ring, eyeBlinkLeft=1): 01_base 2.10 mm (globe r 12.37 mm, 1318 socket verts) -> 02_face 16.26 mm NI v2 / 7.75 mm R2027 (globe r 11.63 mm, 463/428 socket verts); unchanged through 03_skin and runtime. Face fit (blender/apply_face_fit.py: eye rescale + blink 'calibration' scaling) moves lids without retargeting blink/look deltas. Even the base fails 0.5 mm.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:17:49+00:00",
+   "goal": "A02",
+   "title": "Stage that introduces neutral lip crossings",
+   "outcome": "FINDING",
+   "detail": "Strict neutral crossings in the head (z >= 1.44 m): 01_base 131 (both families, generic base), 02_face 318 NI v2 / 322 R2027, 03_skin unchanged. The generic base already interpenetrates at the lips; face fit (apply_face_fit.py) more than doubles it. A02 fix belongs in the base lip seal plus a no-crossing constraint in the fit, not in a later cleanup pass.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:32:02+00:00",
+   "goal": "A00",
+   "title": "Closure gap measured at the posterior ring",
+   "outcome": "FAILED",
+   "detail": "The A00 v1 replay measured lid closure between inside/outside rings. On NI v2 the ring is the posterior margin (upper about 37 deg elevation, 12 mm from the eye centre) far behind the visible edge (9 deg, 18 mm), so 11.9 to 16.3 mm overstated the visible gap. Replay v2 uses geom_metrics.lid_front_edges (visible edges): rest about 7 mm; original blink max 2.18 (L) / 1.92 (R) mm, still failing 0.5. Ring gap kept as a labelled diagnostic.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:32:03+00:00",
+   "goal": "A04",
+   "title": "Lid solver v0: close posterior rings",
+   "outcome": "FAILED",
+   "detail": "Rotating lids about the globe's lateral axis to close the rings swung the upper lid about 42 deg, through the lower lid (943 to 294 new pairs; ring gap 0.53 mm). Wrong target edge.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:32:03+00:00",
+   "goal": "A04",
+   "title": "Lid solver v1: front edges, rigid lid tips, affine cap, radius blend, soft closure clamp",
+   "outcome": "PARTIAL",
+   "detail": "NI v2 LOD0, prototype (numpy, no rebuild): socket cap exposure 0 in every lid pose (was 463/483); squint, lookDown, lookUp and wide: 0 new crossing pairs (were up to 1,554); blink: interior front-edge gap <= 0.34 mm left / 0.89 mm right, new pairs 9 to 50 depending on canthal treatment (inner taper 1.5 mm: L 9 / R 28; pinned canthi: L 23 / R 50). Open: canthal-corner crossings and the right lateral column. Not integrated into apply_face_fit yet; not visually reviewed.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:35:04+00:00",
+   "goal": "A04",
+   "title": "Lid solver v1 canthal taper sweep",
+   "outcome": "PARTIAL",
+   "detail": "Pinned canthi plus inner taper 1/2/3 mm: left blink new pairs 12/2/0 but near-canthus front-edge gap grows to 0.13/0.55/2.57 mm; right 38/35/25 pairs at every setting (lateral columns x 5.8-9.8 mm). A taper alone cannot satisfy gap <= 0.5 and zero crossings at the corners. Next: model the canthal junction explicitly (shared upper/lower travel blended across the opening midline within about 2 mm of each canthus) and inspect the right lateral column topology.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:41:09+00:00",
+   "goal": "A02",
+   "title": "fit_face is not reproducible",
+   "outcome": "FINDING",
+   "detail": "Two identical rebuilds from the same golden ingest+base (tools/v4/build_candidate.py, candidates c00 and c01) differ from each other by up to 2.56 mm (P99 0.80 mm, 40,996 vertices over 0.05 mm, all in head/neck/shoulders z 1.28-1.73 m, worst at the left eye corner). Each differs from golden by about the same amount (max 1.94 / 2.14 mm), so golden is one draw from this noise, not evidence of code drift. Rest crossings: golden 318, c00 339. Probable cause: refine_face_differentiable runs Adam on CUDA with scatter_add_ and a differentiable normal rasterizer; no seed or torch.use_deterministic_algorithms anywhere. Impact: A01 cache keys assume deterministic stages; A02 candidate comparisons need a same-run baseline or a stated noise floor (about 0.8 mm P99, 2.6 mm max).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:45:25+00:00",
+   "goal": "A04",
+   "title": "Pinned canthi rejected; front-edge inner taper kept as default",
+   "outcome": "FAILED",
+   "detail": "Pinning both edge curves at the ring canthi made blink worse (new pairs L 9 to 23, R 28 to 50) and broke lookDown (0 to 2 and 4 new pairs). Kept as an option (pin_canthi=False by default); default restored to an inward 1.5 mm taper from the outermost detected front-edge columns: blink L 9 pairs / gap 0.50 mm, R 28 pairs / 1.35 mm; squint, lookDown, lookUp and wide 0 pairs both sides; cap exposure 0 in all poses. Guarded by tests/unit/test_v4_a04_lid_solver.py (19 tests).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:47:09+00:00",
+   "goal": "A00",
+   "title": "Canthal trim removed from front-edge closure gap (replay v3)",
+   "outcome": "FINDING",
+   "detail": "lid_closure_gap trimmed len//12 vertices per end, a convention carried over from the ring margin, where the ends really are where the lids meet. On front edges that dropped exactly the outermost detected column per side, and on NI v2 that column is where the lids fail: the medial end of each opening is a near-vertical wall (right eye last column still 7.0 mm open at rest; left eye drops from 6.6 to 1.1 mm in one column). With the trim the lid-solver blink read 0.50 mm (L) / 1.35 mm (R); untrimmed the right medial column stays 6.26 mm open. Front-edge margins now set trim=0; ring diagnostics keep the trim. Replay bumped to v3 and re-run on all four assets.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:47:10+00:00",
+   "goal": "A04",
+   "title": "Medial canthus is a wall, not a corner",
+   "outcome": "FINDING",
+   "detail": "NI v2's visible opening ends medially at a near-vertical skin wall (7.0 mm tall on the right, 6.6 mm on the left) instead of tapering to a canthal point; R2027 tapers properly (0.4 to 0.8 mm end columns). Rotating the lids about the globe's lateral axis cannot close a vertical wall, so the solver's blink fails at that column whatever the taper. This is a fit-shape defect (A02, apply_face_fit) as well as a solver limit: the medial canthus needs either a fitted canthal point or a lateral closure term in the solver.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T16:52:35+00:00",
+   "goal": "A02",
+   "title": "Deterministic fit mode makes fit_face reproducible",
+   "outcome": "PASSED",
+   "detail": "MOPPET_DETERMINISTIC=1 (torch.manual_seed(0) + use_deterministic_algorithms(warn_only=True), CUBLAS_WORKSPACE_CONFIG=:4096:8) in refine_face_differentiable. Two rebuilds d00/d01 of NI v2: every vertex position, normal, UV, morph target, skin weight and texture byte-identical; only 3 of 186,728 body tangents differ (max 1.0 deg, no handedness flips, likely tangent generation at degenerate UVs). No deterministic-algorithm warnings; fit time 164 s, within the nondeterministic range (114 to 168 s). tools/v4/build_candidate.py now defaults to it (--nondeterministic opts out). The pipeline default is unchanged (opt-in) pending a human/A01 decision, since it changes golden-build numerics. Note d00 differs from c00 by up to 2.98 mm: deterministic mode picks a different draw, not a better one.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T18:18:15+00:00",
+   "goal": "A02",
+   "title": "Pipe comparison: standard vs deterministic on Rex Thorbo and Vela Marr",
+   "outcome": "FINDING",
+   "detail": "Human-requested. Four builds from fit_face (Rex: golden NI v2 ingest/base; Vela: out/vela_marr_bald_v2_test ingest/base) with tools/v4/build_candidate.py --pipe standard|deterministic, then the calibrated studio pass (run_studio_bald_pass). Geometry: pipes differ by up to 3.10 mm (Rex) / 2.88 mm (Vela), the same as run-to-run noise. Parity vs reference photos (front/45/profile/back): Rex dE 13.48/12.31/12.75/29.7 and landmarks 1.43/1.22/2.26 mm (standard) vs dE 13.51/12.38/12.86/29.68 and 1.43/1.31/2.12 mm (deterministic); Vela dE 14.26/13.83/13.43/24.67 and 1.08/1.47/3.26 mm vs dE 14.2/13.71/13.37/24.61 and 0.94/1.49/3.44 mm. Visually indistinguishable in Workbench and in Cycles. Both pipes share the same defects: Rex neck/upper-chest pale blotches and a flat painted beard, missing stubble in the studio pass, younger/smoother face; Vela stair-stepped texture boundary across the upper chest, skin paler and greyer than the reference blue-lavender, missing freckles, brown instead of green-hazel eyes, profile landmarks about 3.3 mm. Default pipe left to the human. Viewer project: out/pipe_compare (Workbench :8795).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:06:54+00:00",
+   "goal": "A02",
+   "title": "Rest mouth crossings: local contact push",
+   "outcome": "FAILED",
+   "detail": "Per-pair push along the other face normal on NI v2 LOD0 oscillated 318->~400-460 pairs over 40 iterations: the lip linings cross like an X up to 14 mm into the mouth across the full slit width, which pairwise pushes cannot untangle.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:06:54+00:00",
+   "goal": "A02",
+   "title": "Rest mouth crossings: sheet ordering about the mouth slit",
+   "outcome": "PASSED",
+   "detail": "runtime_finalize.order_mouth_sheets: slit halves seed geodesic labels of the lip linings (upper/lower decided where each lining joins the outer face, not at the rim); every lower-lining vertex kept >=0.06 mm below the upper lining above it. NI v2 LOD0 rest 318->0 pairs, max move 0.86 mm, no new pairs in blink/squint/look/visemes (replay v3/v4). Hop-count labels left 59 ties at one corner; geodesic labels fixed them.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:06:55+00:00",
+   "goal": "A02",
+   "title": "Per-target crossing check at full weight",
+   "outcome": "PARTIAL",
+   "detail": "All 57 non-lid NI v2 targets checked at weight 1 (parallel, 132 s wall on 32 cores): 17 clean, 27 fixed by sheet ordering (both smiles, rolls, 12/15 visemes, browDown, tongueOut), 13 unresolved (jawForward/Left/Right, jawOpen 23, mouthClose, Pucker, Left/Right residue, FrownLeft, ShrugLower, cheekPuff, viseme_CH 1, viseme_aa 2). Combinations not corrected (smile L+R 214 pairs).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:06:56+00:00",
+   "goal": "A02",
+   "title": "strict_crossings speed",
+   "outcome": "PASSED",
+   "detail": "Candidate-pair dedup by 1-D sorted int64 key instead of np.unique(axis=0)/hash unique: 12-18 s -> 2 s per head scan, identical pairs, depths and candidate counts on NI v2 rest/jawOpen/blink; A00 replay v4 on four assets reproduces v3 values exactly.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:06:56+00:00",
+   "goal": "A07",
+   "title": "GLB-level LOD morph transfer and static split (claude)",
+   "outcome": "WITHDRAWN",
+   "detail": "transfer_morphs (closest compatible surface point, body maps <=1.1 mm), empty-target drop and static-region split gave NI v2 morph textures 317.8->163.1 MiB (LOD1 98.3, LOD2 58.2) and facial_controls_retained=true, but duplicated antigravity's staged Blender-side A07 (v4-a07-lod-resources, 183.95 MiB, IoU 0.997); removed to keep one A07 path.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:06:57+00:00",
+   "goal": "A04",
+   "title": "Lid solver integrated on exported GLB",
+   "outcome": "PARTIAL",
+   "detail": "runtime_finalize.solve_lid_targets replaces eyeBlink/Squint/Wide/LookDown/LookUp L/R inside lid_region_weight. NI v2: squint new pairs 2847->0, lookDown 2047->0, lookUp 1->0, blink_1.0 1668->68 (depth max 0.271 mm), socket cap 483->9 worst, blink closure median 0.09 mm, max 1.35 mm. Gate (<=0.5 mm, 0 new pairs) not met at the medial canthus.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:06:57+00:00",
+   "goal": "A04",
+   "title": "Canthal taper variants",
+   "outcome": "PARTIAL",
+   "detail": "Blink on contact-fixed NI v2: inner taper 37 pairs (0.106 mm) gap L1.14/R6.26 mm; outer taper 0.5 mm 70 pairs (0.271 mm) gap 0.27/1.25; outer 1.0/2.5/4.0 mm 98/129/143 pairs, same gaps; split (upper outer, lower inner) 154 pairs; delta smoothing 10/40 iters worse (78/125); post-solve local push oscillates 9-35. Chosen: outer 0.5 mm for closing poses (open corners are the more visible defect), inner for gaze/wide (0 pairs). Root cause: medial canthus is a near-vertical wall (opening 1.1->6.7 mm within 1.4 mm lateral) -> A02 geometry.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:47:15+00:00",
+   "goal": "A04",
+   "title": "Blink edge zip",
+   "outcome": "PARTIAL",
+   "detail": "lid_solver.solve_pose zip_m: on full closure, upper front-edge vertices still >0.05 mm from the posed lower edge are pulled onto it, upper-lid skin within zip_m follows with a smoothstep falloff. NI v2 (contact-fixed) blink closure L/R 0.27/1.25 -> 0.05/0.05 mm with zip 2 mm; new pairs 70 -> 108 (zip 3.5 mm: 110; inner taper + zip: 167, depth 0.40 mm). Damped push with keep-best afterwards: 79-93 pairs, closure stays <=0.19 mm. Closure gate met; crossing gate not.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:47:16+00:00",
+   "goal": "A06",
+   "title": "Combination fix by motion-share residual split",
+   "outcome": "PARTIAL",
+   "detail": "resolve_combinations: fix the combined pose like rest and share the correction among targets by local motion share, so the combination lands exactly on the fix; keep only if no target alone gets worse. e01 (NI v2 fresh fit) 11 failing sets: eyeSquintLR 2->0, mouthFrownLR 266->0, mouthDimpleLR 16->0, funnel_jaw 23->0, mouthSmileLR 206->72, squint_smile 248->132, blink_smile_jaw 452->383, eyeBlinkLR 282->188; smile_jaw rejected. Antagonist pairs jawLeft+Right and mouthLeft+Right are not expressions; to be excluded.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:47:16+00:00",
+   "goal": "A02",
+   "title": "Local delta smoothing at residual mouth crossings",
+   "outcome": "FAILED",
+   "detail": "Laplacian smoothing of the target delta within 10 mm of residual crossings (5-160 iters): jawOpen 41->0 at 20 iters (2.4 mm change) but pucker/close/smile/jawForward/shrug got worse (e.g. jawForward 74->195-224). Residuals are outer-skin self folds within 1.5-6.5 mm of the commissures (Uout-Uout, Lout-Uout), not lip-lining order.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:47:17+00:00",
+   "goal": "A02",
+   "title": "Stepped (marched) target solve",
+   "outcome": "IN_PROGRESS",
+   "detail": "Step the delta from crossing-free rest in 8 increments; any vertex that crossed a triangle returns to the side it was on at the previous step; then re-check the linear blend at w=0.25/0.5/0.75/1.0 in order. e01: jawOpen 41->0 at all weights (0.4 mm max change), mouthClose 71->4 (in-betweens 0/0/1), pucker 157->2 (8/4/0 in-betweens, 1.8 mm), jawForward 74->0. Found that full-weight-only sheet fixes leave in-between crossings (pucker 249-385 at w<1). Cost 80-220 s/target before localisation.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-12T23:52:49+00:00",
+   "goal": "A02",
+   "title": "Crossing evaluator broadphase v5",
+   "outcome": "PASSED",
+   "detail": "v4 centroid-sphere broadphase (99th pct radius) missed pairs of two large triangles (154 candidates/pose on e01 LOD0; 2/300 sampled faces vs brute force). v5 exact uniform-grid AABB broadphase: strict superset, 0 misses, 1.8 s -> 0.8 s per head scan; A00 replay v5 values identical on four assets.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T00:51:42+00:00",
+   "goal": "A02",
+   "title": "marched solve as sole target solver (e02)",
+   "outcome": "FAILED",
+   "detail": "e02: every crossing target solved by stepped march only. Crossings fell, but jawForward lip seam became a jagged sawtooth (roughness 2.15 mm vs 0.40 mm input); delta fairing (8/24/64 iters) never accepted. Visually inferior -> rejected per 'never replace a working candidate with a visually inferior one'.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T00:51:43+00:00",
+   "goal": "A02",
+   "title": "roughness-guarded multi-candidate target chooser (e03/e04)",
+   "outcome": "PARTIAL",
+   "detail": "Candidates sheet, march, sheet_weights, sheet_march; refused if roughness grows >0.3 mm; ranked by summed new pairs over weights 0.25/0.5/0.75/1.0. e04 LOD0: 29 clean, 24 fixed at all weights, 4 improved (jawForward 0/0/0/38, jawRight 0/1/0/8, mouthClose 0/0/0/2, mouthShrugLower 0/0/1/2). Clay review of all 28 rewritten targets: smooth, no spikes; hairline lip parting on viseme_PP/mouthRollUpper/jawForward to check. finalize 304 s.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T00:51:43+00:00",
+   "goal": "A02",
+   "title": "per-job time budget 75 s (e05)",
+   "outcome": "PARTIAL",
+   "detail": "e05: finalize 273 s (LOD0 targets 124 s, combinations 136 s), LOD chain 311 s. Residues: jawForward 38, jawRight 8, jawOpen 6, mouthRollLower 3, mouthClose 2, mouthShrugLower 2 at w=1; combos blink_smile_jaw 324, smile_jaw 125, funnel_jaw 6.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T00:51:44+00:00",
+   "goal": "A04",
+   "title": "lid-solve blend leaked into brows (found in e05)",
+   "outcome": "FAILED",
+   "detail": "e05 inspection: lid_region_weight (22-32 mm sphere) replaced exported motion everywhere inside it, so eyebrow skin under eyeBlink lost its exported motion while brow cards kept it: brow roots drifted 4.3 mm (p95) off the skin. Fix: blend masked by the solved pose's support (3 mm falloff); brows back to raw 0.34 mm.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T00:51:44+00:00",
+   "goal": "A04",
+   "title": "attached-mesh carry with motion-matched anchors",
+   "outcome": "PASSED",
+   "detail": "Skin corrections (rest contacts, every rewritten target) are carried into lashes/brows/tearlines/facial-hair islands within 2 mm of skin. Closest-point anchoring was wrong at the lid fissure (lower lashes followed upper lid, +2.4 mm wrong way); anchors chosen by matching exported motion over all shared targets fix it: solved blink upper margin -3.8 mm z / upper lashes -4.0, lower margin +1.8 / lower lashes +2.2. Oral assembly and target-less meshes excluded. Unit test added.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T01:30:33+00:00",
+   "goal": "A04",
+   "title": "lid-solve support mask (e06-e08)",
+   "outcome": "FAILED",
+   "detail": "Masking the lid blend to the solver's support (3 mm falloff) kept raw blink motion next to the solved lid; the shear raised blink L+R new pairs 1 -> 288 (e06/e07) -> 709 (e08); codex reproduced independently. Reverted to lid_region_weight replacement; attachment carry keeps brows/lashes on the skin instead.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T01:30:33+00:00",
+   "goal": "A02",
+   "title": "seam-limited correction relaxation (e07/e08)",
+   "outcome": "FAILED",
+   "detail": "Bisecting each correction back toward the raw shape (all verts e07; rest contact seam only e08) kept zero solo pairs but left the lip crack (viseme_PP see-through 0.42 -> 0.38 mm) and in e07 removed the slack combinations need (mouthSmileLR 225, squint_smile 519). Removed.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T01:30:34+00:00",
+   "goal": "A02",
+   "title": "two-sided lip seal in mouth sheet ordering (e09)",
+   "outcome": "FAILED",
+   "detail": "Holding input-contact lip vertices at exactly the clearance seals viseme_PP at full weight (see-through 0) and fixes squint_smile (1), but in-between weights cross again (PP 180/194/208/30, mouthPucker 301/332/429/209, mouthRollUpper 226/226/212/0). Linear morphs cannot be sealed and crossing-free at every in-between: escalated to QA (intended lip contact criterion) and antigravity (runtime correctives). Best-known-good stays e04/e05.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T01:30:34+00:00",
+   "goal": "A02",
+   "title": "lip see-through crack measurement",
+   "outcome": "PASSED",
+   "detail": "Front ray test over the mouth (41 columns, 0.02 mm steps): raw export 0 see-through on viseme_PP; e05 22/41 columns up to 0.42 mm; mouthRollUpper raw 3/41 (0.1 mm) vs fixed 41/41 (0.72 mm). The crossing fix opens a visible crack in bilabials.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T01:30:35+00:00",
+   "goal": "A02",
+   "title": "skin identification without a body-named mesh (Vela/MPFB2)",
+   "outcome": "PASSED",
+   "detail": "finalize_glb silently skipped Vela (skin mesh base.001). Skin now chosen structurally (morph-target mesh with the largest welded connected component). First Vela finalize: rest pairs 106 -> 106 (unfixed), 25 targets unresolved, squint_smile 269: solvers do not yet generalize to MPFB2 topology.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T01:37:09+00:00",
+   "goal": "A02",
+   "title": "closed-mouth lip labelling (MPFB2/Vela)",
+   "outcome": "PARTIAL",
+   "detail": "No mouth slit on a closed cavity mesh: lips labelled by geodesic Voronoi from rows of front seeds above/below the crossing region, kept within 16 mm of the crossings; mouth-sized slit bound (45 mm) so mesh borders are never taken for slits. Vela rest 106 -> 0. Posed solves do not generalize yet (viseme_PP 214 -> 180, mouthClose 644 -> 644, mouthSmileLeft 161 -> 28). Synthetic closed fixture still fails near the commissures (seed labels 50 pairs vs slit labels 0): strict xfail test documents it.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T01:55:51+00:00",
+   "goal": "A00",
+   "title": "evidence trace and sample rules (codex a00-r1 false greens)",
+   "outcome": "PASSED",
+   "detail": "Codex probe: G02 value 0 under a hash-valid report of 318, empty artifacts, wrong denominator/domain/frame, n=0 and removed coverage all gave SELF_CHECKED_PASS. Fixed in 4f40545: registry identity fields enforced, value/n/coverage traced to the evaluator report (measured.source) and compared both ways, a pass needs trace + n>=1 + artifacts + explicit full coverage; untraced records can fail, never pass. Probe rerun: all mutations INSUFFICIENT_EVIDENCE, baseline still SELF_CHECKED_FAIL. A00 replay v6/controls/checks regenerated as r2 revisions (r1 untouched); values equal v5. Self-check only: awaiting codex replay.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T02:15:43+00:00",
+   "goal": "A00",
+   "title": "evidence provenance binding (codex a00-r2)",
+   "outcome": "PASSED",
+   "detail": "Traced values could be re-attributed: Vela's G02 rest=0 record with NI v2's subject passed. c10a440: hashed report carries provenance (subject, evaluator incl. deps/version, profile); trace requires equality and criterion/value/n/coverage in the entry. Codex probe copy: NI v2 FAIL, Vela PASS, 20/20 attacks INSUFFICIENT. r3 evidence revision; r1/r2 untouched. Self-check; awaiting codex replay.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T02:15:44+00:00",
+   "goal": "A02",
+   "title": "Vela viseme_PP smooth correction",
+   "outcome": "FAILED",
+   "detail": "PP pushes Vela's lips ~5 mm into each other. march [12,0,0,5] rough 2.19 mm > budget 1.01; post-hoc fairing (2-12 rings), pinned harmonic fairing (need/need+1/big handles) and finer marching (16/32 steps, smoothing 4-16) all leave rough >= 2.05 mm. Per-lip smoothed field (Neumann across mouth line, 10 iters, x1.8) is clean at all weights with roughness = input (0.71 mm) but opens the lips: front see-through 36/41 columns vs raw 6, rest 18. Not adopted (visual regression for a bilabial); architectural limit stands.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T02:20:47+00:00",
+   "goal": "A02",
+   "title": "closed-mouth label reach 16 -> 10 mm",
+   "outcome": "PARTIAL",
+   "detail": "Vela v01: mouthShrugLower 120/189/241/167 -> 0/0/50/114, mouthLeft fixed, squint_smile 306 -> 0; smile_jaw 14 -> 31, blink_smile_jaw 74 -> 79, PP unchanged. Rex e10 vs e05: 24 targets fixed vs 22 (jawOpen, mouthRollLower clean) but smile_jaw 125 -> 140, blink_smile_jaw 324 -> 331, funnel_jaw 6 -> 10. Combination regressions on both assets: not adopted, 16 mm kept. Candidates v01_vela_reach10, e10_reach10 kept.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T03:49:03+00:00",
+   "goal": "A02",
+   "title": "Combination solving: two passes + dominant-target split (Rex e11)",
+   "outcome": "PARTIAL",
+   "detail": "Second pass and argmax one-hot split of the combo correction. Combos at full weight vs e05: smile_jaw 125->18, funnel_jaw 6->0, eyeBlinkLR 1->0; blink_smile_jaw stays 323 (its correction rejected because solo eyeBlinkLeft 1->2 and eyeBlinkRight 6->7). Combinations stage 235 s. Not adopted: worst state unchanged.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T03:49:03+00:00",
+   "goal": "A02",
+   "title": "Combination solving: worse-solo repair re-solve (Vela v02; Rex e12)",
+   "outcome": "PARTIAL",
+   "detail": "When a combo correction worsens some solos, re-solve those solos and keep only if the combo improves. Vela v02 vs v00: eyeBlinkLR 23->3, blink_smile_jaw 74->4, squint_smile 306->0, smile_jaw 14->31 (regression). Rex e12 failed: Windows commit exhausted by orphaned pool workers from a killed run (not a code failure; pool memory cap added). Not adopted: smile_jaw regresses.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T03:49:04+00:00",
+   "goal": "A02",
+   "title": "Combination solving: strict per-combo neighbour guard (Rex e13)",
+   "outcome": "FAILED",
+   "detail": "Accept a correction only if no neighbouring combo gets worse. Rex e13: mouthSmileLR 219, squint_smile 241, blink_smile_jaw 323; combinations 683 s. Worse than e05 and slower. Rejected.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T03:49:04+00:00",
+   "goal": "A02",
+   "title": "Combination solving: relaxed max/sum neighbour guard (Rex e14, Vela v04)",
+   "outcome": "PARTIAL",
+   "detail": "Accept if neighbour combos' max does not rise and their sum falls. Rex e14 vs e05: worst state 324->19, total 456->45, but mouthSmileLR 0->19, squint_smile 0->6, eyeBlinkLR 1->5; combinations 499 s (e05 135 s). Vela v04 vs v00: worst 306->39, total 417->46, smile_jaw 14->39 regresses; v02 was better (31); PP unresolved. Remaining Rex pairs located: mouthSmileLR 19 pairs and squint_smile 6 all at x~-3 cm z 1.567 (inner mouth corner), 0 of 38 faces front-visible; eyeBlinkLR 5 pairs at x~+2 cm z 1.636 (lid), 8 of 10 faces front-visible. Not adopted: per-state regressions violate reject-regressions; time cost unbudgeted against A11 cold build <=600 s.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T03:53:51+00:00",
+   "goal": "A04",
+   "title": "Eye seating: fissure depth step (frontal ortho z-buffer)",
+   "outcome": "FINDING",
+   "detail": "Measure: skin depth minus globe depth across the palpebral fissure boundary in a frontal orthographic 0.1 mm z-buffer (out/v4_dev/fissure_step.py; skin + cornea prim; samples <=0.05 mm). Central third of each lid: Rex A11 a11_preint_d00 and Codex bind08 rex05 upper 5.7-6.4 mm, lower 5.2-5.4 mm; Vela A11 and bind08 vela05 upper 0.4-0.7 mm, lower ~0 mm; unfitted Rex base ~0 (globe proud). Pupil-column section (out/v4_dev/lid_section_compare.png): Rex lower lid is a ~6 mm flat horizontal shelf from globe contact to a square front edge 3.6 mm ahead of the cornea apex; upper lid ~5 mm ahead. Matches Codex A11.4 'hard discontinuous lower rims'. Cause is upstream globe placement (fit-stage eye_sockets recess), not finalize or lid_solver: identical before and after finalize. Per Plan V4, reopen A02 fit rather than compensate in materials. Not a profile gate; diagnostic only.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T04:24:03+00:00",
+   "goal": "A04",
+   "title": "Eye seating finding: correction of the base comparison",
+   "outcome": "FINDING",
+   "detail": "Correction to 'Eye seating: fissure depth step': the 'unfitted Rex base' panel was out/rexThorbo_bald_clean_v5 (mpfb2_hd_v1), not the NI-v2 Rex base; the 'fit overshoots from proud to sunk' statement is withdrawn (caught by Codex 042306Z). With the true base e05_ni_v2_budget/01_base (vitruvian_cc0_v1): base fissure step upper 0.23 mm, lower 0.02 mm, cornea apex -y 60.7 mm, lids drape the globe; after fit apex -y 54.8 mm (~6 mm back), lid fronts nearly unchanged, step upper 5.7-6.1 mm lower 5.2-5.4 mm. The fit's eye placement recesses the globe; lids stay.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T04:36:39+00:00",
+   "goal": "A04",
+   "title": "Eye pivot vs globe centre after fit",
+   "outcome": "FINDING",
+   "detail": "Gaze rotates the eye_l/eye_r skin joints (control_composition, A03 sweep). bind08/rex05 (same seating as the A11 candidates): eye_l joint Z-up (33.49,-47.34,1634.60) mm vs cornea-shell sphere-fit centre (32.64,-41.46,1634.86): joint 5.88 mm in front of the centre, so 25 deg gaze slides the globe ~2.5 mm under the lids. Codex seat02 (diagnostic, 8d088ce0): centre (32.64,-46.61,1634.86), joint 0.73 mm in front. Constraint sent to Codex: globe centre stays on the eye joint (move both, or geometry to joint). Upstream fit lane (Codex); A03 gaze owner antigravity informed.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T04:52:22+00:00",
+   "goal": "A02",
+   "title": "march_smooth candidate: despike the march, fold crossings back by sheet order",
+   "outcome": "PARTIAL",
+   "detail": "Codex bind08 Rex: march left 5 vertices over the roughness budget for mouthShrugLower; despike + sheet-order fold gives 0 pairs at 0.471 mm (budget 0.501), jawForward 0 pairs at 0.589 (budget 0.612); guard ROUGHNESS_BUDGET_M unchanged. A/B vs committed c10a440 on bind08 Rex (with the two-pass combination rework): worst state 407->8, total at full weight 1018->17, no per-state crossing regression; time 316->501 s; Vela 879 s. NOT adopted: it parts sealed lips: Rex viseme_PP opens 19/17 front see-through columns (<=0.34 mm) at weights 0.5/1.0 where raw had none; Vela PP 6->16 columns; jawForward a 0.07 mm hairline at 0.5. Kept in out/v4_dev/wip.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T04:52:23+00:00",
+   "goal": "A02",
+   "title": "Parted-lip guard v1 (refuse any opening or widening >0.05 mm of front see-through vs the input)",
+   "outcome": "FAILED",
+   "detail": "Exact front see-through per column (_front_gaps, matches the ray test: Vela PP raw 6 / march_smooth 16 columns). As a refusal rule it also refused benign widening of already open mouths and most clean candidates: Rex bind08 left mouthClose 67, mouthRollUpper 37, cheekPuff 44 pairs and a new mouthFrownLR combination of 381; 682 s. Rejected; the defect is see-through where the raw shape had none, not widening.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T04:52:24+00:00",
+   "goal": "A02",
+   "title": "Crossing repair parts sealed lips (committed code)",
+   "outcome": "FINDING",
+   "detail": "Rex bind08, committed c10a440 repair vs raw, new front see-through columns at weights 0.5/1.0: cheekPuff 15/20 (up to 1.05 mm), mouthClose 12/25 (0.83), mouthRollUpper 10/35 (0.74), mouthUpperUpL/R 10/23 and 6/20, mouthLowerDownL/R 6/10 and 7/9, mouthPucker 0/4 (0.18); the raw crossings these repairs remove are hidden: front-visible faces 0/760 cheekPuff, 0/754 PP, 0/550 mouthClose, 0/752 mouthRollUpper, 2/746 mouthPucker. The G09 crossing gate and lip seal conflict under the current repair; needed: a repair that moves only the hidden lining and pins the front-visible lip surface. Open.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T04:52:25+00:00",
+   "goal": "A02",
+   "title": "Lash anchoring: keep the closest face when it already moves with the root",
+   "outcome": "PASSED",
+   "detail": "Roots bound on the lid edge (Codex skin-edge binding) were re-anchored to a mix of skin vertices up to 4 mm away, blurring the lid solver's sharp margin change: Rex bind08 full-blink max root gap raw 0.160 -> finalize 0.362 mm. Rule: keep the closest-face anchor when its interpolated exported motion matches the root's at least as well as the mix (parameter free; other-lid case still re-anchors, both tests pass). Result 0.292 mm at full blink, blink+squint 0.403 -> 0.288. Self-check only.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T04:52:26+00:00",
+   "goal": "A02",
+   "title": "Closed-mouth sheet order: labelling without whole faces",
+   "outcome": "PASSED",
+   "detail": "Codex bind08 Vela crashed finalize (ValueError zero-size max in order_mouth_sheets) in a combination state where seed labels gave a lip vertices but no whole face; the committed code crashes the same way. Now returns the mesh unchanged with skipped=empty_sheet; regression test reproduces the exact error before the fix.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T05:03:34+00:00",
+   "goal": "A09",
+   "title": "Eyebrow strips bound barycentrically to the fitted brow surface (589c26e)",
+   "outcome": "PARTIAL",
+   "detail": "Codex upstream (apply_face_fit + blender/brow_attachment.py): brow cards laid out from fitted landmark guides, ray-bound to front skin triangles, morph deltas sampled from the same supports for all expressions; atomic nearest fallback with reason. Codex evidence: fixed-input replay, peak accidental brow motion on full blink Rex 8.246->0.213 mm, Vela 10.052->1.079 mm; 864/864 unique GLB matches; renders codex/renders/brows03/brow03. Independent review (claude, clone of 589c26ef): grid order matches the strip builder (rows outer, 18 columns); tests 100 passed, 20 skipped, 2 failed only for gitignored A11 candidate GLBs absent from a clean clone; ruff on new files C401 brow_attachment.py:172, I001 test file; apply_face_fit/refine_face counts unchanged (17/17). Defects: fallback path regression, apply_face_fit.py:741 clamp loop dedented out of the 6-row loop, so on the nearest fallback only the last row per side is clamped to skin; Rex frontal z-buffer: skin in front of the card on 0.27-0.54% of covered pixels at rest (to 0.21 mm), 1.40% at browUp (0.43 mm), 95-100% within 1 mm of the lower border = the pale specks in closed.png; Vela <=0.06% (<=0.09 mm). Visual: straight hard lower border with sub-brow tonal band (Codex also: legacy dark lower strip too sharp); no visual pass. Not promoted.",
+   "by": "codex"
+  },
+  {
+   "at": "2026-12-13T05:03:34+00:00",
+   "goal": "A02",
+   "title": "Commit a2f6c93: pool memory cap, lid-edge lash anchors, empty lip sheet",
+   "outcome": "PASSED",
+   "detail": "Verified on Codex bind08 before commit. Rex: per-state crossings identical to c10a440 (worst/total at full weight 407/1018), no regression; 316->291 s; lash root gap improved at every pose (full blink 0.385->0.301, blink+squint 0.418->0.302 mm), cut-through unchanged. Vela: c10a440 crashes (empty sheet); a2f6c93 completes in 301 s. Combination rework and march_smooth NOT included (they part sealed lips; see ledger). Self-check only.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T05:03:35+00:00",
+   "goal": "A04",
+   "title": "Vela lash cut-through at in-between blink weights",
+   "outcome": "FINDING",
+   "detail": "Finalize a2f6c93 on Codex bind08 Vela, lash verts > 0.1 mm behind skin within 3 mm (raw -> finalize): blinkLR 0.25: 0->8, 0.5: 0->35, 0.75: 33->51, 1.0: 92->73, blink+squint 127->99, squint L/R 0->5/9. Same with and without the combination rework, so the source is the committed lid solve / attachment carry, not the combination stage. Rex: eyeWide 25/15, lookUp 27, blink+squint 49, all equal to c10a440. Open (claude).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T05:30:44+00:00",
+   "goal": "A09",
+   "title": "Brow fix a09eece: clamp every fallback strip, frontal clearance offsets over held poses",
+   "outcome": "PARTIAL",
+   "detail": "Codex a09eece on c8e4f66: clamp_fallback clamps all six rows (fixes the 589c26e fallback regression); _follow_curvature adds one expression-independent -Y offset per card vertex from exact projected-triangle clearance at rest and 5 held pose groups (both quad diagonals, 0.05 mm margin), refusing >1 mm. Codex: max offset Rex 0.479 / Vela 0.063 mm; 9 held poses zero frontal overlap. Independent check (claude, clone of a09eecec): brow tests + lid attachment tests 32 passed; ruff clean on brow_attachment.py and its test, apply_face_fit unchanged at 17. brow_poke.py (0.1 mm z-buffer) on codex runs/brow04: Rex 0 poke pixels in 10 pose/side cases except 1 px at 0.006 mm (browUp R) (was 0.27-1.40%, to 0.43 mm); Vela <=9 px (<=0.04%), deepest 0.077 mm, all on the lower border (was <=0.06%, 0.09 mm), within z-buffer splat tolerance of Codex's exact 0. Hard lower border remains (visual); alpha pending. Not promoted.",
+   "by": "codex"
+  },
+  {
+   "at": "2026-12-13T14:44:14+00:00",
+   "goal": "A04",
+   "title": "Visible-cornea metric excluded far occluders (correction)",
+   "outcome": "FINDING",
+   "detail": "out/v4_dev/lid_gaze_check.py z-buffered only skin faces within 25 mm of the eye centre. Rex's upper fold and brow lie farther out, so Rex read 45-127 mm2 of cornea at full blink when none shows. Replaced by out/v4_dev/cornea_vis.py: every skin face within 80 mm, five views (front, 20 deg below/above, 30 deg lateral/medial). Full blink, raw/v1(finalize)/v2: Rex seat04 front 0/0.2/1.1, worst view 0/1.4/2.1 mm2; Vela bind08 front 0/6.4/2.3, worst 0/7.2/2.8 mm2. Earlier Rex visible-cornea numbers from lid_gaze_check are void; Vela's were unaffected (same with 25 and 80 mm).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T14:44:15+00:00",
+   "goal": "A04",
+   "title": "Opening-curve lid solve (v2 prototype)",
+   "outcome": "PARTIAL",
+   "detail": "out/v4_dev/lid_v2.py: margins and canthi from the visible opening (frontal z-buffer of the socket cap in the eye frame, smoothed boundaries, image margin vertices for the zip) instead of per-column edge picks. Full blink, v1 -> v2: Vela new crossing pairs 257 -> 82 (zip variants 117-190 pairs at 0.4 mm2), visible cornea front 6.4 -> 2.3 mm2, worst view 7.2 -> 2.8; Rex front 0.2 -> 1.1, worst 1.4 -> 2.1 (worse). Clay: Vela seam smoother but not closed; Rex keeps the V-shaped upper-lid notch near the lateral canthus that v1 also has (elevation-only fades). Not adopted; next: harmonic deformation pinned at the lid tips (lid_v3).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T14:44:16+00:00",
+   "goal": "A00",
+   "title": "Broadphase regression test for large crossing pairs (codex 055718Z)",
+   "outcome": "PASSED",
+   "detail": "51724e8 on v4-claude-a02: test_two_large_crossing_triangles_survive_unrelated_small_triangles (codex's oversize pair, alone and padded with 220 small triangles) fails on main's evaluator v4 centroid-sphere cull and passes on the v5 AABB grid (bde64f9). A00 replay G02/G09 crossing counts identical under both (aaa2027 227/589, ni_v1 327/762, ni_v2 318/2847, r2027 322/857): no cached A00 verdict flips. Grid not on main until the human merges.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T15:18:13+00:00",
+   "goal": "A02",
+   "title": "Rex mouthClose is not a lip closer (codex 143559Z/144228Z, neon 145511Z)",
+   "outcome": "FINDING",
+   "detail": "ARKit contract: jawOpen = mouthClose = w keeps the lips sealed. Rex (golden A11 runtime a21dc7f1 and codex seat04/bind08 fits): jawOpen drops the lower lip 25 mm, mouthClose lifts it 0.7-2.6 mm and lowers the upper 2-3 mm; medial recovery of jawOpen's lip parting -0.04 (out/v4_dev/seal_solve.py). Exposed oral parts at jaw=close (out/v4_dev/seal_check.py, every occluding face, front / 15 deg below / above): seat04 Rex 0.25: 148/173/96 mm2, 0.45: 329/368/250, 1.0: 831/910/683; A11 runtime Rex 0.45: 364 front. Rex oral prims' mouthClose is a +4.35 mm +X slide of lower teeth/gums/tongue. Vela (MPFB2) mouthClose does close: lips drop ~8 mm together medially; exposure 4.9 mm2 at 0.45 (4.3 at rest: rest-pose tooth show, not the seal). Committed finalize leaves Vela's mouthClose unresolved (unchanged) and Rex's within 0.37 mm: finalize neither caused nor fixed it.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T15:18:15+00:00",
+   "goal": "A02",
+   "title": "mouthClose re-solve from jawOpen (prototype, seat04 Rex)",
+   "outcome": "PASSED",
+   "detail": "out/v4_dev/seal_solve.py, then runtime_finalize.solve_mouth_close (uncommitted). Lip tips within 3 mm of the rest contact move in jawOpen+mouthClose by one displacement per lateral bin, 0.7 of the upper tips' jawOpen motion + 0.3 of the lower's; correction harmonic (clamped cotangent Laplacian) out to 14 mm above / 24 mm below; kept exported mouthClose plus residual when it already recovers >= 50% medially, else rebuilt; rebuilt => oral prims' mouthClose zeroed. seat04 Rex jaw=close 0.25/0.45/0.7/1.0: exposed oral 0.0 mm2 in all three views at every weight (was 148-910); new skin crossing pairs 3/5/5/12 (exported 0/0/1/13). Without the 3 mm rigid tip band the same solve gave 70/129/158/181 pairs (contact-edge relative motion): band kept. An earlier 41-60 mm2 'above' exposure was my measurement cutting occluders at 60 mm (fixed: 120 mm). Unit tests: synthetic slit mouth, rebuilt and kept paths.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:02:53+00:00",
+   "goal": "A02",
+   "title": "F08 inferred facial relief, isolated identity handoff (75edf55)",
+   "outcome": "REVIEW_REQUESTED",
+   "detail": "Recorded by claude at codex's request (mailbox 20261213T154743Z). Commit 75edf55c8283803ea725949c78ae4f9c1b2aec25 on v4-codex-identity (parent a160f3f5, based on main f6323d50): src/moppet/fit3d/facial_relief.py (new), stages/refine_face.py (+19), tests/unit/test_facial_relief.py. Evidence (cache owner codex): .cache/moppet-head-v4/codex/review/rel08/REVIEW.md and .cache/moppet-head-v4/codex/review/rel08/hashes.json; clay isolation renders .cache/moppet-head-v4/codex/renders/clean-r08/{cleanbase08,fresh08}/clay. Codex reports: fresh builds from the original 11+30 views; predicted peak displacement 0.548 / 0.183 mm; no new changed-surface crossing pairs over 93 poses each; 92 unit tests passed at the detached SHA; Rex clay front abs mean 0.422/255, P95 2.191 over changed-triangle pixels; visual gate OPEN (broad fold effect weak, forehead still reads too young); earlier fine-trough experiment (renders/height09) rejected. Claude Ruff check of the three files at 75edf55 with the full src tree: no findings beyond main's except two auto-fixable import-wrapping (I001) in facial_relief.py and its test; refine_face.py findings all pre-exist on main. Not certified: independent visual review of the relief still open.",
+   "by": "codex"
+  },
+  {
+   "at": "2026-12-13T16:02:55+00:00",
+   "goal": "A04",
+   "title": "Rex medial-canthus recess is a rest-fit defect (seat04)",
+   "outcome": "FINDING",
+   "detail": "Close-up clay with the globe tinted (out/v4_dev/corner_zoom.py -> out/v4_dev/zoom_rex_medial.png): Rex seat04 right eye has a crumpled skin funnel 3-4 mm deep at the medial canthus (lid frame +X end, x 9.25 mm; the lateral axis is +X so for the right eye that end is medial; my earlier notes called it lateral, wrong). The raw blink hides it under a puffy bulge; the v3 lid solve leaves it open as a cup with a sliver of globe at the lid line (0.2/0.6 mm2 front, 0.5/1.1 worst view at full blink). The funnel is present at rest: an upstream fit (A02, codex lid attachments) dependency, not something to hide in the lid solver.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:02:57+00:00",
+   "goal": "A04",
+   "title": "Opening extended into concave canthal skin (grey closing of the front depth map)",
+   "outcome": "REJECTED",
+   "detail": "out/v4_dev/lid_v2.opening_curves recess_m/recess_w_m: beyond the ends of the globe opening, skin more than recess_m behind a grey closing recess_w_m wide joins the opening. Vela seat04: sensible caruncle recess, medial canthus 9.86 -> 12.6 mm (6 mm closing). Rex seat04: 3 mm closing misses the 4 mm funnel (medial end stays 9.25 mm); 6-9 mm closing leaks into the nasal-orbital hollow (medial end 18-25 mm, opening 133 -> 181-271 mm2). Not generic: rejected; the Rex funnel goes upstream instead.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:03:00+00:00",
+   "goal": "A04",
+   "title": "Lid v3: injective socket-cap map and lining-aware opening",
+   "outcome": "PARTIAL",
+   "detail": "out/v4_dev/lid_v3.py. At full closure the cap's elevation is scaled about the ring middle by a factor that falls to cap_keep with depth inside the ring (no self-folding); opening_curves counts skin within 0.8 mm of the globe as opening. Rex seat04 full blink: new pairs 794 -> 119 (cap fix) -> 171 (lining 0.8 mm), visible cornea front 0.8/1.9 -> 0.2/0.6 mm2, worst view 1.4/2.8 -> 0.5/1.1. Committed v1 at full blink: 90 pairs, 0.2/1.4 mm2 (Rex). Not adopted: more pairs than v1 on Rex and the medial funnel (rest-fit defect) remains.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:18:19+00:00",
+   "goal": "A02",
+   "title": "Attached brow atlas trial f1e3996 (candidate)",
+   "outcome": "REVIEW_REQUESTED",
+   "detail": "Recorded by claude at codex's request (mailbox 20261213T161634Z), next to the open F08 visual finding. Commit f1e3996a5573ce949f5957eeca36cee97639f087 on v4-codex-identity, relative to 75edf55; self-checked representation trial only, not production. Evidence (cache owner codex): .cache/moppet-head-v4/codex/review/brow07/REVIEW.md, hashes.json, detached tree wt; 44 OptiX frames .cache/moppet-head-v4/codex/renders/real-b07/{rex05,vela05}/{fresh08,bb07}. Codex: 100 tests passed; whole-body fit NPZ and skin debug NPZ byte-identical per subject; 42/58 brow target deltas and positions survive both GLB stages; +1.33 MiB uncompressed with mips; card edges, static shape, severe bilateral scowl occlusion and final runtime still open. Claude independent read against the original master headshots (out/v4_dev/brow07_{rex05,vela05,sources}.png): fiber structure clearly better on both (separate, varied hairs replace the dense mechanical cross-hatch). Rex: source brows are dark brown, thick, bushy with some grey; bb07 is too light, slightly red, thinner and more tapered, and its silver strands are brighter than the source's grey (fresh08 matched darkness and density better). Vela: source brows are a soft warm ash-blonde/taupe band; bb07 is right to be light (fresh08's dark brown was wrong) but over-thinned, too translucent and cooler (grey-mauve) than the source. Not a pass.",
+   "by": "codex"
+  },
+  {
+   "at": "2026-12-13T16:30:55+00:00",
+   "goal": "A03",
+   "title": "Composer drives mouthClose past jawOpen (contract only enforced under singleDriveSpeech)",
+   "outcome": "FINDING",
+   "detail": "Owner antigravity (mailbox 20261213T163026Z). viseme_MM preset {jawOpen 0, mouthClose 0.9}, lip_press {mouthClose 0.55}, customMorphOverrides and legacy SET_SPEECH_FRAME weights reach the mesh unclamped; the mouthClose <= jawOpen clamp runs only with singleDriveSpeech (rig/control_composition.py 616-622; Studio control-reducer.js 594); lipsync PP has mouthClose 0.72 without jaw. New head skin crossing pairs (out/v4_dev/solo_close.py), mouthClose 0.55 / 0.9 / MM preset / lip_press / MM clamped: Vela committed finalize 454/592/839/554/162 (its ARKit closer, lips move up to 32 mm); Rex committed 0/0/2/0/0 (its mouthClose barely moves); Rex with the rebuilt closer 198/283/282/212/0. Fix belongs in the composer (clamp unconditionally, drop mouthClose from MM / lip_press / PP). Until then the seal trades Rex's MM and lip_press presets (2 -> 282 pairs) for the ARKit jaw+close case (328 mm2 exposed teeth -> 0).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:36:39+00:00",
+   "goal": "A02",
+   "title": "Paired seal clay check, Rex seat04 (committed vs seal finalize)",
+   "outcome": "PARTIAL",
+   "detail": "out/v4_dev/mouth_clay.py -> out/v4_dev/mouth_rex_s4B_vs_seal.png (skin clay, oral prims tinted blue; front and 30 deg; jaw=close 0, 0.45, 1.0). Committed finalize: the mouth gapes with upper and lower teeth fully exposed at 0.45 and 1.0. Seal finalize: lips sealed at both; 0.45 reads natural apart from small corner ticks. Residual at 1.0: commissures pulled into sharp downward-hooked notches and a thin, stretched lower lip (the seam is held per 2 mm lateral bin to the slit ends; the corner blend into the fixed rim is abrupt). Next: soften the seam toward the commissures. Speech drives jaw=close mostly at 0.1-0.4.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:50:38+00:00",
+   "goal": "A02",
+   "title": "Deterministic target solve: work budget instead of wall clock",
+   "outcome": "PASSED",
+   "detail": "runtime_finalize.solve_target stopped its candidates on a 75 s wall-clock budget; under load the same GLB finalized differently (seat04 Rex mouthFrownLeft 4 or 35 new pairs; Vela mouthPressL/R 7 or 21). Now counts faces scanned by crossing checks (_crossings/_SCANNED, SOLVE_WORK_BUDGET), reports scanned_mfaces per candidate; test: a clock jumping 1000 s per read gives an identical result. Measured per candidate (single process, seat04 targets-stage input): sheet 0.2-0.5 M faces, sheet_weights 1.3-2.1 M (25-40 s), sheet_march 0.7-1.3 M, march 1.2-1.5 M. Rejected orders: sheet_weights last (2 M budget) regressed Rex cheekPuff 0 -> 132-178 and Vela jawL/R 0 -> 180 (sheet_weights is the only clean candidate for broad targets); 3 M budget stopped before march, Vela mouthSmileL 0 -> 14 (neither march dominates). Kept: sheet, sheet_weights, sheet_march, march with 6 M (all four fit). Finalize A/B (out/v4_dev/{seat04,bind08}_det3 vs committed bind08_cA / previous seat04_s4B): bind08 Rex no regressions (mouthFrownLeft 4 -> 0), total at full weight 1018 -> 1014; bind08 Vela 2112 -> 1446, only dimple pairs moving between weights (same total 3); seat04 Rex mouthSmileRight and mouthFrownLeft 4 -> 0, combos +2 (blink_smile_jaw 616 -> 618, funnel_jaw 42 -> 44), smile_jaw 0 -> 32 (combination fix refused by the strict solo rule, see next); seat04 Vela no regressions, 2223 -> 1588. Targets stage 148-150 s (was 167-200 s).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:50:39+00:00",
+   "goal": "A02",
+   "title": "Paired seal integrated in finalize (det3 A/B)",
+   "outcome": "PASSED",
+   "detail": "solve_seal_target runs after the lids; mouthClose is checked only with jawOpen (combination jaw_seal), no longer re-solved alone. End to end on the finalized GLB (out/v4_dev/seal_check.py): seat04 Rex jaw=close 0.25/0.45/0.7 exposed oral 0.0 mm2 in front, 15 deg below and above (committed finalize 192/371/596 front); Vela 2.4-2.8 front, same as its rest (rest-pose tooth show). Codex independent replay (review/paired-seal, A00 v8): zero added skin pairs in all four seal states on both rigs, Rex 0.00 mm2 front at 0.45, Vela 3.53 vs 2.94 neutral. Clay: out/v4_dev/mouth_rex_s4B_vs_seal.png (committed gapes, seal closed; corner notches at 1.0 open). Dependency: the composer drives mouthClose without jaw in viseme_MM / lip_press (A03 finding); until clamped, Rex's MM preset goes 2 -> 282 pairs.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T16:50:40+00:00",
+   "goal": "A04",
+   "title": "Lower lid tip limit (LOWER_TIP_MAX_RAD = 0.2) adopted",
+   "outcome": "PASSED",
+   "detail": "lid_solver: the lower lid tip reaches at most 0.2 rad below its front edge; cap below it (fornix pocket) fades with the lining. Fixes the whole lower lid and upper cheek rotating rigidly with the blink on MPFB2 topology (Vela; ledger 'lower lid reach'). Its earlier A/B regressions (Rex mouthSmileRight 0 -> 4, Vela mouthPress 0 -> 20) were the wall-clock budget, not the lids: with the deterministic budget the det3 runs carry the change with no lid-state regressions (bind08 Vela eyeBlinkLR 3 -> 3, Rex blink states unchanged). Existing lid tests pass; no dedicated unit test (the golden NI v2 head does not have the deep fornix ring).",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T17:05:35+00:00",
+   "goal": "A02",
+   "title": "Brow coverage and colour B08 c7450fa",
+   "outcome": "REVIEW_REQUESTED",
+   "detail": "Codex v4-codex-identity c7450fa (vs B07 f1e3996): reference-conditioned density (12 samples/side), bounded skin-cast correction, lower-quantile pigment, stable fibre sites. Evidence .cache/moppet-head-v4/codex/review/brow08/REVIEW.md, runs/brow08-verify.json, renders/real-b08/{rex05,vela05}/bb08. Claude review: Ruff on the six touched paths clears all six B07 findings (C408 brow_measure, I001 refine_face, C408 + RUF007 test_brow_atlas, I001 facial_relief/test_facial_relief), none new; 17 remaining in refine_face.py pre-exist. Visual (out/v4_dev/brow08_{rex05,vela05}.png, brow08_rex_left.png): both subjects closer to source than B07. Rex denser and darker (brow/skin luminance 0.27 vs B07 0.33, fresh08 0.29, source 0.19); still more groomed than the bushy source, upper edge too clean, lateral tip still tapers to a point where the source tail is blunt and descends. Rex left brow only: broad blue-grey sheen over the lateral half in raise/half/front (also in fresh08; B07 showed discrete silver fibres instead), right brow uniform under the same light: looks like a per-side shading/orientation difference, not pigment. Vela warmer and fuller than B07, hue now taupe rather than grey; source colour measure unreliable (fringe and makeup in the band). No disposition.",
+   "by": "codex"
+  },
+  {
+   "at": "2026-12-13T17:07:49+00:00",
+   "goal": "A02",
+   "title": "Seal correction: biharmonic instead of harmonic",
+   "outcome": "REJECTED",
+   "detail": "out/v4_dev/seal_bih.py, seal_bih_clay.py on seat04 Rex (rebuild mode): bilaplacian (L M^-1 L) with a 3 mm fixed rim instead of the cotan Laplacian with 1.5 mm. Bend ratio (|umbrella| at jaw=close=1 / rest, 40 mm around the mouth) p99 4.7 -> 4.1, max 24 -> 10 (the kink where the correction ends below the chin softens); |umbrella| p99 965 -> 1011 um (rest 778); new pairs [3,5,5,12] -> [1,5,6,11]. Clay (out/v4_dev/seal_bih_rex.png): no visible difference at 0.45; the commissure notches at 1.0 are the same in both. Not adopted: the notch is not the correction's smoothness. Seam profile (out/v4_dev/seam_profile.py): the imposed seam is smooth along the mouth (Rex dz -8 mm mid, -11.5 mm at the outermost contact bins, +-24 mm); the notch sits just outside the contact extent, where the commissure follows jawOpen alone.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T17:09:45+00:00",
+   "goal": "A02",
+   "title": "Seal extended to the commissure",
+   "outcome": "REJECTED",
+   "detail": "Finding (out/v4_dev/corner_strain.py, corner_gap.py, seat04 Rex finalized): the seal pins lips in contact at rest (< 0.6 mm), which on Rex reach +-24 mm; the slit ends at +-22 mm, the commissure runs to +-28 mm with lips 0.3-1.7 mm apart. At jaw=close 1.0 edges at the commissure line stretch 2.6-3.2x and just below compress to 0.23-0.37x (0.45: 1.7-1.9x / 0.5-0.6x): the corner notch. Variant (out/v4_dev/seal_corner_var.py): lip points beyond the contact extent within 1/2/3 mm of the other lip join the seam. Corner |log strain| at 1.0: p95 0.50 -> 0.51-0.55, max 1.40 -> 1.06-1.12; at 0.45 unchanged or worse; new pairs [3,5,5,12] -> [2,5,7,18] / [6,9,12,19] / [2,5,8,14]. Not adopted. The corner stretch comes from jawOpen's own motion around the commissure, which the seam does not address.",
+   "by": "claude"
+  },
+  {
+   "at": "2026-12-13T17:41:04+00:00",
+   "goal": "A02",
+   "title": "Combination fixes judged on every state they touch, two passes",
+   "outcome": "PASSED",
+   "detail": "runtime_finalize.resolve_combinations. Before: a combination's correction was kept only if no target alone got worse; whole fixes were thrown away for one pair (Vela seat04 full smile 366 new pairs -> 0 refused because mouthSmileRight alone went 1 -> 2). det4 (out/v4_dev/*_det4): keep when the combination gains more than its targets lose, each target at most +2: Vela seat04 1588 -> 709, but fixes solved from one state and applied in turn undid each other (Rex jaw_seal 0 -> 9 at 1.0 after the smile_jaw fix moved jawOpen; Vela smile_jaw 0 -> 8). det5 (kept, accept_combo_fix): every state a fix touches (the combination, each combination sharing a target, each target alone) is re-counted; kept when they lose more pairs in total than they gain and none gains more than COMBO_SLACK = 2; pass 2 re-solves from the updated targets the combinations still crossing whose targets changed. New pairs summed at full weight, previous committed -> det5: Rex seat04 1231 -> 1192, bind08 1018 -> 938; Vela seat04 2223 -> 380, bind08 2112 -> 384 (mouthSmileLR, squint_smile, mouthPressLR, blink_smile_jaw all 0). Remaining regressions: Rex jaw_seal 0 -> 2 at 1.0 only, both pairs between faces of the left commissure fold 11 mm behind the lip surface (smile_jaw#2 traded them for smile_jaw 36 -> 0, funnel_jaw 53 -> 39); Vela bind08 eyeBlinkLR 3 -> 4 at 1.0; dimple pairs moved between weights (same total). Cost: combinations stage 161 -> 288 s (Rex), 113 -> 205 s (Vela); finalize about 8 min per rig.",
+   "by": "claude"
+  }
+ ],
+ "best_known_good": {},
+ "created_at": "2026-12-12T15:02:15+00:00",
+ "updated_at": "2026-12-13T17:41:04+00:00"
+}

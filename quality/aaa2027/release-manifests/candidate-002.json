@@ -1,0 +1,68 @@
+{
+  "release_id": "candidate-002",
+  "target": "AAA2027_HEAD_NO_SCALP_HAIR",
+  "status": "BLOCKED",
+  "generated_at": "2026-12-11T22:46:18+00:00",
+  "pipeline_fingerprint": "15a40ede5f8577ca812cd1091feae61ced08801f5ac04753de0530b0d1030a08",
+  "evaluation_profile_hash": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "dataset_manifest_hash": "60c21824c30365d7d79afe271c786181d039506fb5ddb3f1e5ecc9a8a4f526a3",
+  "model_registry_hash": "81b857577428efda1844d0e85eed152af4094c97d9c2aca80a9cefb5f8073eca",
+  "webgpu_shader_sha256": "e05d3d6e06d906905e5cb0a71a75e05507093889050df91d81c2414eee9eec29",
+  "locked_reference_sheet": {
+    "schema_version": "moppet_refsheet_v1",
+    "source_sheet_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\eval\\models-reference\\rexthrobo\\Photorealistic Character Reference Sheet-4.png",
+    "source_sheet_sha256": "d223b8a4fd738a1c70e445a3dc9057085e2d7b4daedac0f2d93bf2b9016ec9f2"
+  },
+  "all_required_goals_passed": false,
+  "remediation_goals_passed": [
+    "R00",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08"
+  ],
+  "remediation_goals_blocked": [
+    "R09",
+    "R10"
+  ],
+  "holdout_sample_count": 6,
+  "automatic_acceptance_rate": 1.0,
+  "weighted_visual_score": null,
+  "visual_score_p10": null,
+  "reference_comparison_rate": null,
+  "critical_failures_certified_assets": 0,
+  "runtime_profiles_passed": true,
+  "license_review_passed": true,
+  "visual_defect_gates": {
+    "cycles_passed": true,
+    "webgpu_passed": true,
+    "unseen_clean_shaven_zero_beard_rate": 1.0
+  },
+  "scope_exclusions": [
+    "scalp hair",
+    "full-body certification"
+  ],
+  "known_limitations": [
+    "External 3-human-reviewer blinded A/B visual panel has not yet been executed (weighted_visual_score, visual_score_p10, reference_comparison_rate intentionally null).",
+    "Scalp hairstyles and full-body/hands/clothing certification are excluded until optional EXT01.",
+    "Single-image unobserved regions (back of head, unobserved dental arch) are explicitly marked as inferred."
+  ],
+  "evidence_paths": [
+    "quality/aaa2027/reference-sheets/rexthrobo/refsheet_manifest.json",
+    "quality/aaa2027/golden-assets/rex_thorbo_r2027/runtime/hero_lod0.glb",
+    "quality/aaa2027/golden-assets/rex_thorbo_r2027/r2027_validators.json",
+    "quality/aaa2027/renders/R2027_rex_cycles/contact_r00_aovs.png",
+    "quality/aaa2027/renders/R2027_rex_cycles/contact_r05_mouth_isolation.png",
+    "quality/aaa2027/renders/R2027_rex_cycles/visual_defect_audit.json",
+    "quality/aaa2027/renders/R2027_rex_webgpu/contact_webgpu_eyes_mouth.png",
+    "quality/aaa2027/renders/R2027_rex_webgpu/contact_webgpu_angles_lights.png",
+    "quality/aaa2027/renders/R2027_rex_webgpu/contact_webgpu_expressions.png",
+    "quality/aaa2027/renders/R2027_rex_webgpu/visual_defect_audit.json",
+    "quality/aaa2027/metrics/r08_shipping_benchmark.json",
+    "quality/aaa2027/metrics/r09_unseen_cohort_remediated.json"
+  ]
+}

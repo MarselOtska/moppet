@@ -1,0 +1,18 @@
+{
+  "size": 1024,
+  "iod_m": 0.06556,
+  "z_eye_m": 1.63601,
+  "z_brow_m": 1.65174,
+  "z_mouth_m": 1.55821,
+  "covered_uv_pixels": 233751,
+  "active_pixels_per_channel": {
+    "R_brow_crow": 38550,
+    "G_forehead": 27474,
+    "B_smile_naso": 51003
+  },
+  "p90_normal_deflection_deg": {
+    "R_brow_crow": 44.712,
+    "G_forehead": 64.537,
+    "B_smile_naso": 26.744
+  }
+}

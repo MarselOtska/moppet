@@ -1,0 +1,175 @@
+{
+  "_meta": {
+    "schema": "moppet.comfy_api.direct3d_v3_multiview_1536/1",
+    "model_repo": "Comfy-Org/Direct3D-v3",
+    "license": "MIT (wushuang98/Direct3D-V3) + DINOv3 License (facebook/dinov3-vith16plus-pretrain-lvd1689m)",
+    "notes": "Template ComfyUI API prompt for 4-view (front/left/right/back) 512 -> 1024 -> 1536 sparse-voxel SDF refinement of an aligned coarse head mesh. Generated & parameterized at runtime by moppet.stages.direct3d_v3_refiner.build_direct3d_v3_comfy_prompt()."
+  },
+  "1": {
+    "class_type": "CLIPVisionLoader",
+    "inputs": {
+      "clip_name": "dino_v3_vit_h_bf16.safetensors"
+    },
+    "_meta": { "title": "Load DINOv3 ViT-H" }
+  },
+  "2": {
+    "class_type": "Load3DAdvanced",
+    "inputs": {
+      "model_file": "3d/coarse_head.glb",
+      "viewport_state": {},
+      "width": 1024,
+      "height": 1024
+    },
+    "_meta": { "title": "Load Coarse Head Mesh" }
+  },
+  "3": {
+    "class_type": "Get3DComponents",
+    "inputs": { "model_3d": ["2", 0] },
+    "_meta": { "title": "Extract Coarse MESH" }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": { "image": "moppet/front.png" },
+    "_meta": { "title": "Front Reference Image" }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": { "image": "moppet/left.png" },
+    "_meta": { "title": "Left Reference Image" }
+  },
+  "6": {
+    "class_type": "LoadImage",
+    "inputs": { "image": "moppet/right.png" },
+    "_meta": { "title": "Right Reference Image" }
+  },
+  "7": {
+    "class_type": "LoadImage",
+    "inputs": { "image": "moppet/back.png" },
+    "_meta": { "title": "Back Reference Image" }
+  },
+  "8": {
+    "class_type": "Direct3DV3Conditioning",
+    "inputs": {
+      "clip_vision": ["1", 0],
+      "resolution": "512",
+      "mesh": ["3", 0],
+      "front_image": ["4", 0],
+      "front_mask": ["4", 1],
+      "left_image": ["5", 0],
+      "left_mask": ["5", 1],
+      "right_image": ["6", 0],
+      "right_mask": ["6", 1],
+      "back_image": ["7", 0],
+      "back_mask": ["7", 1]
+    },
+    "_meta": { "title": "Direct3D-V3 Conditioning (512)" }
+  },
+  "9": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "direct3d_v3_1.1_512_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "_meta": { "title": "Load Direct3D-V3 512" }
+  },
+  "10": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["9", 0],
+      "positive": ["8", 0],
+      "negative": ["8", 1],
+      "latent_image": ["8", 2],
+      "seed": 42,
+      "steps": 25,
+      "cfg": 4.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 0.65
+    },
+    "_meta": { "title": "Direct3D-V3 KSampler (512)" }
+  },
+  "11": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "direct3d_v3_1.1_1024_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "_meta": { "title": "Load Direct3D-V3 1024" }
+  },
+  "12": {
+    "class_type": "Direct3DV3UpsampleStage",
+    "inputs": {
+      "positive": ["8", 0],
+      "samples": ["10", 0],
+      "resolution": "1024"
+    },
+    "_meta": { "title": "Direct3D-V3 Upsample (1024)" }
+  },
+  "13": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["11", 0],
+      "positive": ["12", 0],
+      "negative": ["12", 1],
+      "latent_image": ["12", 2],
+      "seed": 43,
+      "steps": 20,
+      "cfg": 3.5,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 0.5
+    },
+    "_meta": { "title": "Direct3D-V3 KSampler (1024)" }
+  },
+  "14": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "direct3d_v3_1.1_1536_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "_meta": { "title": "Load Direct3D-V3 1536" }
+  },
+  "15": {
+    "class_type": "Direct3DV3UpsampleStage",
+    "inputs": {
+      "positive": ["12", 0],
+      "samples": ["13", 0],
+      "resolution": "1536"
+    },
+    "_meta": { "title": "Direct3D-V3 Upsample (1536)" }
+  },
+  "16": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["14", 0],
+      "positive": ["15", 0],
+      "negative": ["15", 1],
+      "latent_image": ["15", 2],
+      "seed": 44,
+      "steps": 15,
+      "cfg": 3.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 0.4
+    },
+    "_meta": { "title": "Direct3D-V3 KSampler (1536)" }
+  },
+  "17": {
+    "class_type": "Direct3DV3Decode",
+    "inputs": { "samples": ["16", 0] },
+    "_meta": { "title": "Direct3D-V3 Decode Surface Nets" }
+  },
+  "18": {
+    "class_type": "MeshSmoothNormals",
+    "inputs": { "mesh": ["17", 0], "crease_angle": 180.0 },
+    "_meta": { "title": "Smooth Refined Mesh Normals" }
+  },
+  "19": {
+    "class_type": "SaveGLB",
+    "inputs": {
+      "mesh": ["18", 0],
+      "filename_prefix": "moppet/direct3d_v3_1536"
+    },
+    "_meta": { "title": "Save Direct3D-V3 Refined GLB" }
+  }
+}

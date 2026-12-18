@@ -1,0 +1,138 @@
+{
+  "elapsed_s": 388.53,
+  "identities": {
+    "dev_001": {
+      "surface_before_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13252,
+        "gt_visible_verts": 14191,
+        "median_mm": 3.6165,
+        "p95_mm": 28.2306,
+        "mean_mm": 7.2595,
+        "coverage_le_2mm_pct": 12.81,
+        "coverage_le_4mm_pct": 25.29,
+        "passed_g02_gate": false
+      },
+      "surface_after_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13418,
+        "gt_visible_verts": 14191,
+        "median_mm": 2.5754,
+        "p95_mm": 21.9489,
+        "mean_mm": 6.0031,
+        "coverage_le_2mm_pct": 27.3,
+        "coverage_le_4mm_pct": 36.01,
+        "passed_g02_gate": false
+      },
+      "integrity": {
+        "vertex_count": 105129,
+        "triangle_count": 210176,
+        "non_finite_vertices": 0,
+        "degenerate_faces": 0,
+        "non_manifold_edges": 0,
+        "open_boundary_edges": 80,
+        "connected_components": 1,
+        "largest_component_verts": 105129,
+        "head_width_m": 0.184,
+        "head_depth_m": 0.2224,
+        "proportions_plausible": true,
+        "passed": true
+      },
+      "uv": {
+        "triangle_count": 210176,
+        "uv_flipped_triangles": 0,
+        "uv_zero_area_triangles": 0,
+        "uv_outside_unit_square": 0,
+        "total_uv_area_fraction": 0.7784,
+        "head_uv_area_pct": 46.48,
+        "border_padding_px_at_4k": 33.01,
+        "heavy_overlap_bins_1k": 5896,
+        "passed": true
+      },
+      "roundtrip": {
+        "mesh_primitives": 12,
+        "has_normals": true,
+        "has_uvs": true,
+        "max_normal_unit_err": 0.0,
+        "body_roundtrip_max_drift_mm": 0.0,
+        "passed": true
+      },
+      "mean_vertex_move_mm": 2.243391990661621,
+      "blend_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\renders\\G02_G03_val\\dev_001\\02_face\\face_fitted.blend",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\renders\\G02_G03_val\\dev_001\\02_face\\face_fitted.glb"
+    },
+    "dev_002": {
+      "surface_before_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13308,
+        "gt_visible_verts": 14186,
+        "median_mm": 3.212,
+        "p95_mm": 25.491,
+        "mean_mm": 6.5886,
+        "coverage_le_2mm_pct": 15.77,
+        "coverage_le_4mm_pct": 31.09,
+        "passed_g02_gate": false
+      },
+      "surface_after_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13391,
+        "gt_visible_verts": 14186,
+        "median_mm": 2.6207,
+        "p95_mm": 18.103,
+        "mean_mm": 5.4111,
+        "coverage_le_2mm_pct": 26.53,
+        "coverage_le_4mm_pct": 36.52,
+        "passed_g02_gate": false
+      },
+      "integrity": {
+        "vertex_count": 105129,
+        "triangle_count": 210176,
+        "non_finite_vertices": 0,
+        "degenerate_faces": 0,
+        "non_manifold_edges": 0,
+        "open_boundary_edges": 80,
+        "connected_components": 1,
+        "largest_component_verts": 105129,
+        "head_width_m": 0.1878,
+        "head_depth_m": 0.2275,
+        "proportions_plausible": true,
+        "passed": true
+      },
+      "uv": {
+        "triangle_count": 210176,
+        "uv_flipped_triangles": 0,
+        "uv_zero_area_triangles": 0,
+        "uv_outside_unit_square": 0,
+        "total_uv_area_fraction": 0.7784,
+        "head_uv_area_pct": 46.78,
+        "border_padding_px_at_4k": 33.01,
+        "heavy_overlap_bins_1k": 5896,
+        "passed": true
+      },
+      "roundtrip": {
+        "mesh_primitives": 12,
+        "has_normals": true,
+        "has_uvs": true,
+        "max_normal_unit_err": 0.0,
+        "body_roundtrip_max_drift_mm": 0.0,
+        "passed": true
+      },
+      "mean_vertex_move_mm": 2.172544002532959,
+      "blend_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\renders\\G02_G03_val\\dev_002\\02_face\\face_fitted.blend",
+      "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\renders\\G02_G03_val\\dev_002\\02_face\\face_fitted.glb"
+    }
+  },
+  "canonical_correspondence": {
+    "same_vertex_count": true,
+    "vertex_count_a": 105129,
+    "vertex_count_b": 105129,
+    "same_face_topology": false,
+    "uv_correspondence_max_diff": 0.00227368,
+    "same_morph_names": true,
+    "passed": false
+  }
+}

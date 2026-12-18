@@ -1,0 +1,280 @@
+{
+  "goal": "09",
+  "device": "cuda",
+  "seed": 2026,
+  "synthetic_relighting": {
+    "platinum_blonde": {
+      "gt_melanin": 0.06,
+      "gt_redness": 0.22,
+      "gt_gray_frac": 0.0,
+      "M0_legacy_rgb_bake": {
+        "relight_de00_med": 11.5,
+        "relight_de00_p90": 12.85,
+        "intrinsic_median_de00": 12.33,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 11.29,
+          "L2_cool_left_grazing": 11.93,
+          "L3_backlight_rim": 10.81,
+          "L4_warm_overhead": 11.96
+        }
+      },
+      "M1_no_wb_melanin": {
+        "relight_de00_med": 3.62,
+        "relight_de00_p90": 4.19,
+        "intrinsic_median_de00": 3.68,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 3.63,
+          "L2_cool_left_grazing": 4.03,
+          "L3_backlight_rim": 3.37,
+          "L4_warm_overhead": 3.48
+        }
+      },
+      "M2_intrinsic_melanin_v4": {
+        "relight_de00_med": 2.43,
+        "relight_de00_p90": 3.63,
+        "intrinsic_median_de00": 2.49,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 2.41,
+          "L2_cool_left_grazing": 2.73,
+          "L3_backlight_rim": 2.21,
+          "L4_warm_overhead": 2.39
+        }
+      },
+      "M2_recovered_params": {
+        "melanin": 0.0461,
+        "melanin_redness": 0.0,
+        "discrete_gray_pct": 0.0
+      }
+    },
+    "warm_auburn": {
+      "gt_melanin": 0.38,
+      "gt_redness": 0.72,
+      "gt_gray_frac": 0.0,
+      "M0_legacy_rgb_bake": {
+        "relight_de00_med": 15.42,
+        "relight_de00_p90": 16.95,
+        "intrinsic_median_de00": 15.91,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 17.38,
+          "L2_cool_left_grazing": 14.18,
+          "L3_backlight_rim": 15.54,
+          "L4_warm_overhead": 14.59
+        }
+      },
+      "M1_no_wb_melanin": {
+        "relight_de00_med": 3.73,
+        "relight_de00_p90": 5.14,
+        "intrinsic_median_de00": 3.81,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 3.99,
+          "L2_cool_left_grazing": 3.7,
+          "L3_backlight_rim": 3.63,
+          "L4_warm_overhead": 3.59
+        }
+      },
+      "M2_intrinsic_melanin_v4": {
+        "relight_de00_med": 2.43,
+        "relight_de00_p90": 4.47,
+        "intrinsic_median_de00": 2.49,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 2.66,
+          "L2_cool_left_grazing": 2.29,
+          "L3_backlight_rim": 2.43,
+          "L4_warm_overhead": 2.34
+        }
+      },
+      "M2_recovered_params": {
+        "melanin": 0.3751,
+        "melanin_redness": 0.9045,
+        "discrete_gray_pct": 0.0
+      }
+    },
+    "chestnut_brown": {
+      "gt_melanin": 0.64,
+      "gt_redness": 0.28,
+      "gt_gray_frac": 0.0,
+      "M0_legacy_rgb_bake": {
+        "relight_de00_med": 14.23,
+        "relight_de00_p90": 15.0,
+        "intrinsic_median_de00": 14.13,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 15.33,
+          "L2_cool_left_grazing": 14.02,
+          "L3_backlight_rim": 14.82,
+          "L4_warm_overhead": 12.76
+        }
+      },
+      "M1_no_wb_melanin": {
+        "relight_de00_med": 4.54,
+        "relight_de00_p90": 5.76,
+        "intrinsic_median_de00": 4.38,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 4.66,
+          "L2_cool_left_grazing": 4.69,
+          "L3_backlight_rim": 4.48,
+          "L4_warm_overhead": 4.33
+        }
+      },
+      "M2_intrinsic_melanin_v4": {
+        "relight_de00_med": 2.37,
+        "relight_de00_p90": 5.18,
+        "intrinsic_median_de00": 2.22,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 2.41,
+          "L2_cool_left_grazing": 2.45,
+          "L3_backlight_rim": 2.22,
+          "L4_warm_overhead": 2.38
+        }
+      },
+      "M2_recovered_params": {
+        "melanin": 0.7259,
+        "melanin_redness": 0.5939,
+        "discrete_gray_pct": 0.0
+      }
+    },
+    "espresso_salt": {
+      "gt_melanin": 0.86,
+      "gt_redness": 0.14,
+      "gt_gray_frac": 0.28,
+      "M0_legacy_rgb_bake": {
+        "relight_de00_med": 13.74,
+        "relight_de00_p90": 31.76,
+        "intrinsic_median_de00": 14.95,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 14.91,
+          "L2_cool_left_grazing": 12.7,
+          "L3_backlight_rim": 15.0,
+          "L4_warm_overhead": 12.35
+        }
+      },
+      "M1_no_wb_melanin": {
+        "relight_de00_med": 8.61,
+        "relight_de00_p90": 41.28,
+        "intrinsic_median_de00": 8.65,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 9.02,
+          "L2_cool_left_grazing": 8.86,
+          "L3_backlight_rim": 7.74,
+          "L4_warm_overhead": 8.81
+        }
+      },
+      "M2_intrinsic_melanin_v4": {
+        "relight_de00_med": 8.74,
+        "relight_de00_p90": 41.51,
+        "intrinsic_median_de00": 8.81,
+        "per_light_de00_med": {
+          "L1_neutral_diffuse": 9.16,
+          "L2_cool_left_grazing": 8.96,
+          "L3_backlight_rim": 7.88,
+          "L4_warm_overhead": 8.95
+        }
+      },
+      "M2_recovered_params": {
+        "melanin": 0.6395,
+        "melanin_redness": 0.0,
+        "discrete_gray_pct": 23.95
+      }
+    }
+  },
+  "real_dev": {
+    "vela_iter5_4v": {
+      "color_space": "Linear Rec.709 (exact IEC 61966-2-1 inverse)",
+      "beta_n_ref": 0.34,
+      "illumination": {
+        "wb_illuminant_rgb": [
+          1.0293,
+          0.9883,
+          1.0293
+        ],
+        "exposure_gain": 1.0,
+        "wb_source": "studio_backdrop_chroma"
+      },
+      "global_melanin": 0.0325,
+      "global_melanin_redness": 0.0,
+      "global_eumelanin": 0.033,
+      "global_pheomelanin": 0.0,
+      "global_tint_lin": [
+        0.4739,
+        0.4645,
+        1.0
+      ],
+      "root_to_tip_melanin_delta": 0.0158,
+      "global_gray_obs_frac": 0.0227,
+      "discrete_gray_fiber_count": 0,
+      "discrete_gray_fiber_pct": 0.0,
+      "intrinsic_median_lin": [
+        0.3629,
+        0.3099,
+        0.2879
+      ],
+      "obs_median_lin": [
+        0.4545,
+        0.391,
+        0.3655
+      ],
+      "matched_ref_front_de00_legacy": 8.39,
+      "matched_ref_front_de00_intrinsic_v4": 7.84
+    },
+    "thorbo_iter2_4v": {
+      "color_space": "Linear Rec.709 (exact IEC 61966-2-1 inverse)",
+      "beta_n_ref": 0.34,
+      "illumination": {
+        "wb_illuminant_rgb": [
+          0.9657,
+          1.0009,
+          1.0922
+        ],
+        "exposure_gain": 1.0,
+        "wb_source": "studio_backdrop_chroma"
+      },
+      "global_melanin": 0.6597,
+      "global_melanin_redness": 0.0,
+      "global_eumelanin": 1.0778,
+      "global_pheomelanin": 0.0,
+      "global_tint_lin": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "root_to_tip_melanin_delta": -0.0005,
+      "global_gray_obs_frac": 0.0705,
+      "discrete_gray_fiber_count": 12759,
+      "discrete_gray_fiber_pct": 10.21,
+      "intrinsic_median_lin": [
+        0.0222,
+        0.0073,
+        0.001
+      ],
+      "obs_median_lin": [
+        0.0369,
+        0.0194,
+        0.0119
+      ],
+      "matched_ref_front_de00_legacy": 9.04,
+      "matched_ref_front_de00_intrinsic_v4": 8.69
+    }
+  },
+  "rotating_light_stability": {
+    "angles_deg": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "M0_legacy_rgb_bake_curve": [
+      0.0,
+      6.18,
+      0.84,
+      4.05
+    ],
+    "M2_intrinsic_melanin_v4_curve": [
+      0.0,
+      1.81,
+      2.08,
+      0.8
+    ],
+    "M0_max_drift_de00": 6.18,
+    "M2_max_drift_de00": 2.08
+  },
+  "total_elapsed_sec": 79.2
+}

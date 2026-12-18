@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "overall_pass": true,
+  "elapsed_s": 82.42,
+  "checks": {
+    "ruff_critical_lint": {
+      "pass": true,
+      "exit_code": 0,
+      "elapsed_s": 0.1,
+      "tail": "All checks passed!"
+    },
+    "webgpu_js_syntax": {
+      "pass": true,
+      "exit_code": 0,
+      "elapsed_s": 0.04,
+      "tail": ""
+    },
+    "pytest_full_unit_suite": {
+      "pass": true,
+      "exit_code": 0,
+      "elapsed_s": 82.26,
+      "tail": "..............................................s......................... [ 28%]\n........................................................................ [ 56%]\n........................................sss......s......s...........s... [ 84%]\n....s...................................                                 [100%]\n248 passed, 8 skipped in 80.39s (0:01:20)"
+    }
+  }
+}

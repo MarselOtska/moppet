@@ -1,0 +1,695 @@
+{
+  "goal": "18",
+  "certification_status": "SEALED_CERTIFICATION_PARTIAL",
+  "engineering_gate_pass": false,
+  "visual_signoff": "PENDING_INDEPENDENT_PRINCIPAL_REVIEWER",
+  "scope_qualification": "Broad multi-style certification verified across 12 previously unseen clean-room synthetic grooms (6 unseen families, 1/2/4/6-view budgets, Hero/Gameplay LOD, relighting, scalp & beard domains); real-portrait validation covers the 2 locally supplied calibrated multi-view packs (Vela Marr, Rex Thorbo). Commercial release requires legal signoff on escalated legacy main-branch provenance items P1-P4, P6-P8.",
+  "frozen_commit": "eb2c893807b4924344b86db01821cf4495e1b3a0",
+  "source_tree_sha256": "fefc48f7442bc60eb2a799fbf8d0ab9c832484bc1a02c08f16ac529e7e8b00f3",
+  "protocol_sha256": "f8ea89371e4698a93caa5c98a4cb82bbe24d629e3c150ebe572f0071b7f869f9",
+  "spectral_vit_ckpt_sha256": "8f5fa3523b9da532d476b868c81656e26ba02818f96d48ea78cd61f62e056992",
+  "engineering_checks": {
+    "zero_nan_or_inf": true,
+    "root_drift_le_0_1mm": true,
+    "cross_backend_sil_iou_ge_0_93": true,
+    "hero_vs_gameplay_lod_iou_ge_0_93": false,
+    "relight_cross_backend_de00_le_3": true,
+    "sparse_4v_iou_gap_le_0_08": true
+  },
+  "budgets_summary": {
+    "1v": {
+      "mean_heldout_iou": 0.7826,
+      "worst_heldout_iou": 0.6679,
+      "mean_train_iou": 0.7258,
+      "mean_iou_gap": 0.0014,
+      "mean_skin_bleed_pct": 14.748,
+      "median_3d_err_mm": 14.62,
+      "median_tan_err_deg": 26.63,
+      "max_root_drift_mm": 1e-05
+    },
+    "2v": {
+      "mean_heldout_iou": 0.7711,
+      "worst_heldout_iou": 0.6521,
+      "mean_train_iou": 0.7367,
+      "mean_iou_gap": 0.0003,
+      "mean_skin_bleed_pct": 14.955,
+      "median_3d_err_mm": 15.0,
+      "median_tan_err_deg": 25.5,
+      "max_root_drift_mm": 1e-05
+    },
+    "4v": {
+      "mean_heldout_iou": 0.7873,
+      "worst_heldout_iou": 0.699,
+      "mean_train_iou": 0.7502,
+      "mean_iou_gap": 0.001,
+      "mean_skin_bleed_pct": 13.328,
+      "median_3d_err_mm": 14.73,
+      "median_tan_err_deg": 25.75,
+      "max_root_drift_mm": 1e-05
+    },
+    "6v": {
+      "mean_heldout_iou": 0.7601,
+      "worst_heldout_iou": 0.6451,
+      "mean_train_iou": 0.7601,
+      "mean_iou_gap": 0.0,
+      "mean_skin_bleed_pct": 13.382,
+      "median_3d_err_mm": 14.75,
+      "median_tan_err_deg": 25.21,
+      "max_root_drift_mm": 1e-05
+    }
+  },
+  "cross_backend_parity_mean_iou": 0.9964,
+  "hero_vs_gameplay_lod_mean_iou": 0.9003,
+  "relight_backlight_median_de00": 0.34,
+  "beard_identities_separate": [
+    {
+      "groom_id": "synth_sealed_11_beard_short_saltpepper",
+      "beard_present": true,
+      "beard_n_strands": 320,
+      "beard_cross_backend_sil_iou": 0.9721,
+      "scalp_4v_heldout_iou": 0.7667
+    },
+    {
+      "groom_id": "synth_sealed_12_beard_full_wavy",
+      "beard_present": true,
+      "beard_n_strands": 320,
+      "beard_cross_backend_sil_iou": 0.9841,
+      "scalp_4v_heldout_iou": 0.9267
+    }
+  ],
+  "per_identity": [
+    {
+      "groom_id": "synth_sealed_01_straight_long",
+      "family": "sealed_coily_afro_volume",
+      "seed": 900001,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.7132,
+          "train_iou": 0.7297,
+          "iou_gap": 0.0165,
+          "skin_bleed_pct": 0.0,
+          "err_3d_med_mm": 17.06,
+          "err_3d_p95_mm": 38.9,
+          "tan_med_deg": 64.26,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.7087,
+          "train_iou": 0.7024,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.0,
+          "err_3d_med_mm": 16.38,
+          "err_3d_p95_mm": 35.32,
+          "tan_med_deg": 64.89,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.7406,
+          "train_iou": 0.7474,
+          "iou_gap": 0.0069,
+          "skin_bleed_pct": 0.0,
+          "err_3d_med_mm": 15.32,
+          "err_3d_p95_mm": 33.07,
+          "tan_med_deg": 63.98,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.7351,
+          "train_iou": 0.7351,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.0,
+          "err_3d_med_mm": 15.37,
+          "err_3d_p95_mm": 32.75,
+          "tan_med_deg": 64.28,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9975,
+      "hero_vs_gameplay_lod_iou": 0.9162,
+      "relight_backlight_de00": 0.33
+    },
+    {
+      "groom_id": "synth_sealed_02_wavy_layered",
+      "family": "sealed_asymmetric_undercut",
+      "seed": 900002,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.6848,
+          "train_iou": 0.5546,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 32.051,
+          "err_3d_med_mm": 20.55,
+          "err_3d_p95_mm": 85.28,
+          "tan_med_deg": 13.61,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.6904,
+          "train_iou": 0.6225,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 31.221,
+          "err_3d_med_mm": 20.06,
+          "err_3d_p95_mm": 85.11,
+          "tan_med_deg": 13.24,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.7321,
+          "train_iou": 0.6474,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 26.661,
+          "err_3d_med_mm": 14.9,
+          "err_3d_p95_mm": 84.87,
+          "tan_med_deg": 12.92,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.6686,
+          "train_iou": 0.6686,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 30.581,
+          "err_3d_med_mm": 19.39,
+          "err_3d_p95_mm": 84.63,
+          "tan_med_deg": 12.9,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9941,
+      "hero_vs_gameplay_lod_iou": 0.9109,
+      "relight_backlight_de00": 0.19
+    },
+    {
+      "groom_id": "synth_sealed_03_curly_bob",
+      "family": "sealed_curtain_bangs_long",
+      "seed": 900003,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.8415,
+          "train_iou": 0.8188,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 27.559,
+          "err_3d_med_mm": 12.5,
+          "err_3d_p95_mm": 67.05,
+          "tan_med_deg": 16.26,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.8292,
+          "train_iou": 0.7964,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 26.49,
+          "err_3d_med_mm": 12.92,
+          "err_3d_p95_mm": 64.71,
+          "tan_med_deg": 16.28,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.8381,
+          "train_iou": 0.7909,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 26.085,
+          "err_3d_med_mm": 13.46,
+          "err_3d_p95_mm": 64.14,
+          "tan_med_deg": 16.21,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.8,
+          "train_iou": 0.8,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 25.831,
+          "err_3d_med_mm": 14.05,
+          "err_3d_p95_mm": 63.78,
+          "tan_med_deg": 16.21,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9977,
+      "hero_vs_gameplay_lod_iou": 0.9562,
+      "relight_backlight_de00": 0.56
+    },
+    {
+      "groom_id": "synth_sealed_04_coily_afro",
+      "family": "sealed_pompadour_swept",
+      "seed": 900004,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.7615,
+          "train_iou": 0.7089,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 7.034,
+          "err_3d_med_mm": 7.67,
+          "err_3d_p95_mm": 36.17,
+          "tan_med_deg": 18.21,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.7425,
+          "train_iou": 0.7123,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 7.163,
+          "err_3d_med_mm": 7.88,
+          "err_3d_p95_mm": 37.24,
+          "tan_med_deg": 17.02,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.7738,
+          "train_iou": 0.7337,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 6.432,
+          "err_3d_med_mm": 7.53,
+          "err_3d_p95_mm": 36.13,
+          "tan_med_deg": 17.54,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.7407,
+          "train_iou": 0.7407,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 5.643,
+          "err_3d_med_mm": 7.5,
+          "err_3d_p95_mm": 36.72,
+          "tan_med_deg": 17.24,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9946,
+      "hero_vs_gameplay_lod_iou": 0.8717,
+      "relight_backlight_de00": 0.54
+    },
+    {
+      "groom_id": "synth_sealed_05_spiky_short",
+      "family": "sealed_dense_curls_shoulder",
+      "seed": 900005,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.7611,
+          "train_iou": 0.735,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 3.272,
+          "err_3d_med_mm": 15.11,
+          "err_3d_p95_mm": 40.38,
+          "tan_med_deg": 58.99,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.7468,
+          "train_iou": 0.7035,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 2.21,
+          "err_3d_med_mm": 15.28,
+          "err_3d_p95_mm": 40.92,
+          "tan_med_deg": 58.99,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.7482,
+          "train_iou": 0.7267,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 2.492,
+          "err_3d_med_mm": 15.26,
+          "err_3d_p95_mm": 40.86,
+          "tan_med_deg": 59.1,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.7435,
+          "train_iou": 0.7435,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 2.902,
+          "err_3d_med_mm": 15.04,
+          "err_3d_p95_mm": 40.74,
+          "tan_med_deg": 59.03,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.998,
+      "hero_vs_gameplay_lod_iou": 0.9616,
+      "relight_backlight_de00": 0.4
+    },
+    {
+      "groom_id": "synth_sealed_06_cropped_buzz",
+      "family": "sealed_buzz_receding_hairline",
+      "seed": 900006,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.9071,
+          "train_iou": 0.8415,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.297,
+          "err_3d_med_mm": 2.26,
+          "err_3d_p95_mm": 4.73,
+          "tan_med_deg": 33.86,
+          "root_drift_mm": 0.0
+        },
+        "2v": {
+          "heldout_iou": 0.898,
+          "train_iou": 0.8737,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.221,
+          "err_3d_med_mm": 2.29,
+          "err_3d_p95_mm": 4.69,
+          "tan_med_deg": 33.57,
+          "root_drift_mm": 0.0
+        },
+        "4v": {
+          "heldout_iou": 0.9161,
+          "train_iou": 0.8748,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.217,
+          "err_3d_med_mm": 2.27,
+          "err_3d_p95_mm": 4.65,
+          "tan_med_deg": 33.96,
+          "root_drift_mm": 0.0
+        },
+        "6v": {
+          "heldout_iou": 0.8879,
+          "train_iou": 0.8879,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.209,
+          "err_3d_med_mm": 2.24,
+          "err_3d_p95_mm": 4.5,
+          "tan_med_deg": 33.19,
+          "root_drift_mm": 0.0
+        }
+      },
+      "cross_backend_sil_iou": 0.9972,
+      "hero_vs_gameplay_lod_iou": 0.798,
+      "relight_backlight_de00": 0.24
+    },
+    {
+      "groom_id": "synth_sealed_07_bangs_swept",
+      "family": "sealed_coily_afro_volume",
+      "seed": 900007,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.7463,
+          "train_iou": 0.7421,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.013,
+          "err_3d_med_mm": 15.18,
+          "err_3d_p95_mm": 27.37,
+          "tan_med_deg": 73.02,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.7587,
+          "train_iou": 0.7425,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.013,
+          "err_3d_med_mm": 14.73,
+          "err_3d_p95_mm": 25.72,
+          "tan_med_deg": 71.97,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.7407,
+          "train_iou": 0.7412,
+          "iou_gap": 0.0005,
+          "skin_bleed_pct": 0.013,
+          "err_3d_med_mm": 14.56,
+          "err_3d_p95_mm": 25.17,
+          "tan_med_deg": 72.08,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.7433,
+          "train_iou": 0.7433,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.041,
+          "err_3d_med_mm": 14.46,
+          "err_3d_p95_mm": 24.81,
+          "tan_med_deg": 72.01,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9975,
+      "hero_vs_gameplay_lod_iou": 0.9149,
+      "relight_backlight_de00": 0.35
+    },
+    {
+      "groom_id": "synth_sealed_08_asym_undercut",
+      "family": "sealed_asymmetric_undercut",
+      "seed": 900008,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.6679,
+          "train_iou": 0.5255,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 25.769,
+          "err_3d_med_mm": 14.12,
+          "err_3d_p95_mm": 86.49,
+          "tan_med_deg": 8.31,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.6521,
+          "train_iou": 0.5852,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 38.636,
+          "err_3d_med_mm": 18.89,
+          "err_3d_p95_mm": 85.17,
+          "tan_med_deg": 6.43,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.699,
+          "train_iou": 0.6141,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 28.778,
+          "err_3d_med_mm": 16.27,
+          "err_3d_p95_mm": 86.03,
+          "tan_med_deg": 7.16,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.6451,
+          "train_iou": 0.6451,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 26.859,
+          "err_3d_med_mm": 15.15,
+          "err_3d_p95_mm": 86.27,
+          "tan_med_deg": 7.2,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9958,
+      "hero_vs_gameplay_lod_iou": 0.9158,
+      "relight_backlight_de00": 0.24
+    },
+    {
+      "groom_id": "synth_sealed_09_pompadour",
+      "family": "sealed_curtain_bangs_long",
+      "seed": 900009,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.8221,
+          "train_iou": 0.7897,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 43.85,
+          "err_3d_med_mm": 17.86,
+          "err_3d_p95_mm": 101.54,
+          "tan_med_deg": 15.7,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.7918,
+          "train_iou": 0.7949,
+          "iou_gap": 0.003,
+          "skin_bleed_pct": 43.153,
+          "err_3d_med_mm": 16.86,
+          "err_3d_p95_mm": 96.71,
+          "tan_med_deg": 15.62,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.7767,
+          "train_iou": 0.7807,
+          "iou_gap": 0.0041,
+          "skin_bleed_pct": 42.441,
+          "err_3d_med_mm": 16.72,
+          "err_3d_p95_mm": 95.34,
+          "tan_med_deg": 15.52,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.7827,
+          "train_iou": 0.7827,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 42.627,
+          "err_3d_med_mm": 16.83,
+          "err_3d_p95_mm": 95.81,
+          "tan_med_deg": 15.53,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9958,
+      "hero_vs_gameplay_lod_iou": 0.9305,
+      "relight_backlight_de00": 0.3
+    },
+    {
+      "groom_id": "synth_sealed_10_twin_part_long",
+      "family": "sealed_pompadour_swept",
+      "seed": 900010,
+      "has_beard_domain": false,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.797,
+          "train_iou": 0.7381,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 5.483,
+          "err_3d_med_mm": 8.96,
+          "err_3d_p95_mm": 42.01,
+          "tan_med_deg": 19.41,
+          "root_drift_mm": 0.0
+        },
+        "2v": {
+          "heldout_iou": 0.7662,
+          "train_iou": 0.7308,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 6.372,
+          "err_3d_med_mm": 9.38,
+          "err_3d_p95_mm": 41.96,
+          "tan_med_deg": 17.43,
+          "root_drift_mm": 0.0
+        },
+        "4v": {
+          "heldout_iou": 0.7885,
+          "train_iou": 0.7337,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 2.97,
+          "err_3d_med_mm": 9.0,
+          "err_3d_p95_mm": 42.27,
+          "tan_med_deg": 17.07,
+          "root_drift_mm": 0.0
+        },
+        "6v": {
+          "heldout_iou": 0.7409,
+          "train_iou": 0.7409,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 2.315,
+          "err_3d_med_mm": 9.18,
+          "err_3d_p95_mm": 42.86,
+          "tan_med_deg": 16.59,
+          "root_drift_mm": 0.0
+        }
+      },
+      "cross_backend_sil_iou": 0.9942,
+      "hero_vs_gameplay_lod_iou": 0.8828,
+      "relight_backlight_de00": 0.35
+    },
+    {
+      "groom_id": "synth_sealed_11_beard_short_saltpepper",
+      "family": "sealed_dense_curls_shoulder",
+      "seed": 900011,
+      "has_beard_domain": true,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.7729,
+          "train_iou": 0.6798,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 30.843,
+          "err_3d_med_mm": 17.28,
+          "err_3d_p95_mm": 58.64,
+          "tan_med_deg": 56.75,
+          "root_drift_mm": 0.0
+        },
+        "2v": {
+          "heldout_iou": 0.7586,
+          "train_iou": 0.6968,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 23.308,
+          "err_3d_med_mm": 16.57,
+          "err_3d_p95_mm": 58.7,
+          "tan_med_deg": 56.63,
+          "root_drift_mm": 0.0
+        },
+        "4v": {
+          "heldout_iou": 0.7667,
+          "train_iou": 0.7198,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 23.252,
+          "err_3d_med_mm": 16.56,
+          "err_3d_p95_mm": 58.57,
+          "tan_med_deg": 56.39,
+          "root_drift_mm": 0.0
+        },
+        "6v": {
+          "heldout_iou": 0.7295,
+          "train_iou": 0.7295,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 23.046,
+          "err_3d_med_mm": 16.49,
+          "err_3d_p95_mm": 58.39,
+          "tan_med_deg": 56.43,
+          "root_drift_mm": 0.0
+        }
+      },
+      "cross_backend_sil_iou": 0.9983,
+      "hero_vs_gameplay_lod_iou": 0.9348,
+      "relight_backlight_de00": 0.32
+    },
+    {
+      "groom_id": "synth_sealed_12_beard_full_wavy",
+      "family": "sealed_buzz_receding_hairline",
+      "seed": 900012,
+      "has_beard_domain": true,
+      "budgets": {
+        "1v": {
+          "heldout_iou": 0.9157,
+          "train_iou": 0.8465,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.805,
+          "err_3d_med_mm": 3.45,
+          "err_3d_p95_mm": 5.66,
+          "tan_med_deg": 46.83,
+          "root_drift_mm": 1e-05
+        },
+        "2v": {
+          "heldout_iou": 0.9099,
+          "train_iou": 0.88,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.673,
+          "err_3d_med_mm": 3.51,
+          "err_3d_p95_mm": 5.55,
+          "tan_med_deg": 46.92,
+          "root_drift_mm": 1e-05
+        },
+        "4v": {
+          "heldout_iou": 0.9267,
+          "train_iou": 0.8917,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.594,
+          "err_3d_med_mm": 3.57,
+          "err_3d_p95_mm": 5.49,
+          "tan_med_deg": 47.62,
+          "root_drift_mm": 1e-05
+        },
+        "6v": {
+          "heldout_iou": 0.9041,
+          "train_iou": 0.9041,
+          "iou_gap": 0.0,
+          "skin_bleed_pct": 0.529,
+          "err_3d_med_mm": 3.55,
+          "err_3d_p95_mm": 5.54,
+          "tan_med_deg": 46.94,
+          "root_drift_mm": 1e-05
+        }
+      },
+      "cross_backend_sil_iou": 0.9966,
+      "hero_vs_gameplay_lod_iou": 0.8099,
+      "relight_backlight_de00": 0.35
+    }
+  ],
+  "elapsed_s": 20.4
+}

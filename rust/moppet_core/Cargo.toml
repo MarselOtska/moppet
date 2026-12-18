@@ -1,0 +1,16 @@
+[package]
+name = "moppet_core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-C pure-Rust native geometry, rig, hair, and skin-PBR kernels for moppet"
+
+[lib]
+name = "moppet_core"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"

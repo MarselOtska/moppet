@@ -1,0 +1,145 @@
+{
+  "asset": "rex_thorbo_r2027",
+  "subject": "quality/aaa2027/golden-assets/rex_thorbo_r2027/runtime/hero_lod0.glb",
+  "eyes": {
+    "left": {
+      "pupil_axis_deg": 0.168,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.0087,
+      "pupil_radius_mm": 2.304,
+      "iris_outside_shell_mm": 0.0,
+      "sclera_radius_mm": 11.996,
+      "cornea_protrusion_mm": 1.144,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        0.03306394758994235,
+        -0.04162644230298004,
+        1.6349751969166026
+      ]
+    },
+    "right": {
+      "pupil_axis_deg": 0.201,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.0161,
+      "pupil_radius_mm": 2.317,
+      "iris_outside_shell_mm": 0.0,
+      "sclera_radius_mm": 11.995,
+      "cornea_protrusion_mm": 1.145,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        -0.0330730978732281,
+        -0.041710303412748,
+        1.6349227293835316
+      ]
+    },
+    "well_formed": true,
+    "failures": [],
+    "tolerances": {
+      "pupil_axis_deg_max": 12.0,
+      "pupil_rim_cv_max": 0.15,
+      "iris_outside_shell_mm_max": 0.05,
+      "cornea_protrusion_mm_min": 0.0,
+      "lr_pupil_radius_ratio_max": 1.1
+    }
+  },
+  "skin": {
+    "albedo_shape": [
+      2048,
+      2048,
+      3
+    ],
+    "neck_vertices": 249,
+    "head_neck_vertices": 38523,
+    "head_neck": {
+      "seam_de": {
+        "n": 65,
+        "p50": 0.857,
+        "p99": 14.563,
+        "max": 15.321
+      },
+      "band_de": {
+        "n": 5533,
+        "p50": 3.24,
+        "p99": 25.345,
+        "max": 34.183
+      },
+      "band_worst_position": [
+        0.036929653060699924,
+        -0.060940025073322836,
+        1.5736404414317886
+      ],
+      "radius_m": 0.02,
+      "stride": 4
+    },
+    "neck_region": {
+      "seam_de": {
+        "n": 1,
+        "p50": 2.04,
+        "p99": 2.04,
+        "max": 2.04
+      },
+      "band_de": {
+        "n": 148,
+        "p50": 3.376,
+        "p99": 12.666,
+        "max": 14.045
+      },
+      "band_worst_position": [
+        0.026297995237391642,
+        0.0021363212617383567,
+        1.4793441325606906
+      ],
+      "radius_m": 0.02,
+      "stride": 1
+    }
+  },
+  "provenance": {
+    "subject": {
+      "asset": "rex_thorbo_r2027",
+      "path": "quality/aaa2027/golden-assets/rex_thorbo_r2027/runtime/hero_lod0.glb",
+      "sha256": "9677cec173bc105676e3dcbe0853a6dbec6c4c54942e62030047b684a05c753d"
+    },
+    "evaluator": {
+      "name": "tools/v4/a00_controls.py",
+      "version": "3",
+      "source_sha256": "19813522d8c12a5521b06e23c9917b2c4eb66d3e4f9dc04d71f3ebcf85a7498b",
+      "deps": [
+        {
+          "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+          "sha256": "1530c3efbff43d72823cd68790199ceb52b59daba841770fbfd123a6a3263cec"
+        },
+        {
+          "path": "src/moppet/aaa2027/v4/glb_scene.py",
+          "sha256": "a420354bedd403d6a7db52242b8b486850e126be0b8d828fd7bbfdc75d985b84"
+        },
+        {
+          "path": "src/moppet/core/mesh_io.py",
+          "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+        }
+      ]
+    },
+    "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916"
+  },
+  "criteria": {
+    "A04.eye.assembly_well_formed": {
+      "criterion": "A04.eye.assembly_well_formed",
+      "value": true,
+      "n": 2,
+      "coverage": "full"
+    },
+    "A08.skin.uv_seam_de_p99": {
+      "criterion": "A08.skin.uv_seam_de_p99",
+      "value": 14.563,
+      "n": 65,
+      "coverage": "full"
+    },
+    "A08.skin.neck_band_de_max": {
+      "criterion": "A08.skin.neck_band_de_max",
+      "value": 14.045,
+      "n": 148,
+      "coverage": "full"
+    }
+  }
+}

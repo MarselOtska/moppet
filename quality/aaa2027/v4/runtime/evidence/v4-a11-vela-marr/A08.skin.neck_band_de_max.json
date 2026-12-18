@@ -1,0 +1,47 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A08.skin.neck_band_de_max",
+ "role": "implementation",
+ "subject": {
+  "asset": "a11_preint_vela_marr",
+  "path": "quality/aaa2027/v4/runtime/candidates/a11_preint_vela_marr/hero_lod0.glb",
+  "sha256": "120b854161f04091a3c21888ef10fde6755688ddf6f5fc42cabb6f90e443eb92"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a11_vela_marr_verification.mjs",
+  "version": "2",
+  "source_sha256": "5077ada466bc33de0f829b0571b22b4be5b2ca21a9bd55ee5994c7a894ca89a2"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 0.783,
+  "unit": "DeltaE76",
+  "denominator": "skin vertices whose dominant joint is a neck joint; Delta E to the 20 mm neighbourhood median",
+  "frame": "surface (bind pose)",
+  "sample_domain": "runtime LOD0 skin baseColor texture, bilinear",
+  "n": 955,
+  "source": {
+   "artifact": "quality/aaa2027/v4/runtime/a11_vela_marr/verification_metrics.json",
+   "pointer": "/criterion_results/A08.skin.neck_band_de_max"
+  }
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/a11_vela_marr/verification_metrics.json",
+   "sha256": "2e096583b0e5b6040339f6bf4aca8c9d2bbe2d86681552777ac8894ef7de0d3d"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a11_vela_marr/captures/vela_front_neutral.png",
+   "sha256": "4b93fa383855d461a119412836e0628321cf22c66d8df3903d556056e3c25951"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a11_vela_marr/captures/vela_bust_lit.png",
+   "sha256": "1e945fb5f0c140024e200bddbef105568826b1583ee9578b0879f8197a89c739"
+  }
+ ],
+ "notes": "Posterior nape-band max Lab dE on Vela Marr (down from 6.973 baseline)",
+ "created_at": "2026-12-13T05:41:49+00:00",
+ "extra": {
+  "coverage": "full"
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "goal": "20",
+  "branches": {
+    "agy-crybaby": {
+      "commit": "8682ea09dd79149d7c67fc62c6aab869b74ff52c",
+      "source_tree_sha256": "7e80c79022e393b8804aaef7c46f11c243da206d3bf39ae1ea033f30f1a80caa"
+    },
+    "claude-moppet": {
+      "commit": "d2bc76f680645b63160a0c4d784ee99924aa7860",
+      "access": "READ_ONLY_SEPARATE_BASELINE"
+    }
+  },
+  "color_management": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  },
+  "characters": {
+    "vela": {
+      "groom_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\track1_v42\\grooms\\vela_canonical_v42_clean_125k.npz",
+      "groom_sha256": "bdc9a0c80a5059fbfea656626a9e6141d58a427941ced3e8ffa0cc8f605220e4",
+      "n_strands": 125000,
+      "mean_radius_um": 46.0,
+      "effective_cycles_diameter_um": 132.48
+    },
+    "thorbo": {
+      "groom_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\track1_v42\\grooms\\thorbo_canonical_v42_125k.npz",
+      "groom_sha256": "6c6022e3633ee52a4fe0b42441b24ca01b4f0cfd67f4cdb284eb81f350b62d52",
+      "n_strands": 125000,
+      "mean_radius_um": 46.0,
+      "effective_cycles_diameter_um": 136.16
+    }
+  }
+}

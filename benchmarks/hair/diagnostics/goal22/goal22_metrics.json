@@ -1,0 +1,138 @@
+{
+  "goal": "22",
+  "characters": {
+    "vela": {
+      "hierarchy_meta": {
+        "archetype": "draped",
+        "n_strands": 125000,
+        "n_eval": 20,
+        "n_primary_locks": 56,
+        "n_secondary_sublocks": 224,
+        "n_micro_clumps": 672,
+        "baby_hair_count": 938,
+        "flyaway_count": 4407,
+        "mean_diameter_um": 63.53,
+        "p90_diameter_um": 71.93,
+        "mean_length_cm": 15.42,
+        "length_cv": 0.375,
+        "max_root_drift_mm": 0.0,
+        "cross_part_child_bindings": 0
+      },
+      "clay_ao_lock_relief_contrast": {
+        "base": 0.0492,
+        "v5_hier": 0.0494
+      },
+      "views_baseline_v42": {
+        "03-01-front-head": {
+          "hair_iou": 0.7658,
+          "skin_bleed_pct": 0.52,
+          "de00_med": 7.81
+        },
+        "03-02-45-degree-head": {
+          "hair_iou": 0.7112,
+          "skin_bleed_pct": 0.19,
+          "de00_med": 6.3
+        },
+        "03-05-back-head": {
+          "hair_iou": 0.81,
+          "skin_bleed_pct": 0.01,
+          "de00_med": 12.51
+        },
+        "03-04-3-quartes-back-head": {
+          "hair_iou": 0.8253,
+          "skin_bleed_pct": 65.75,
+          "de00_med": 8.68
+        }
+      },
+      "views_v5_hierarchical": {
+        "03-01-front-head": {
+          "hair_iou": 0.7211,
+          "skin_bleed_pct": 1.85,
+          "de00_med": 7.76
+        },
+        "03-02-45-degree-head": {
+          "hair_iou": 0.7172,
+          "skin_bleed_pct": 2.25,
+          "de00_med": 6.83
+        },
+        "03-05-back-head": {
+          "hair_iou": 0.8003,
+          "skin_bleed_pct": 0.0,
+          "de00_med": 13.28
+        },
+        "03-04-3-quartes-back-head": {
+          "hair_iou": 0.8474,
+          "skin_bleed_pct": 63.49,
+          "de00_med": 9.08
+        }
+      }
+    },
+    "thorbo": {
+      "hierarchy_meta": {
+        "archetype": "spiky_short",
+        "n_strands": 125000,
+        "n_eval": 20,
+        "n_primary_locks": 128,
+        "n_secondary_sublocks": 512,
+        "n_micro_clumps": 1536,
+        "baby_hair_count": 556,
+        "flyaway_count": 2765,
+        "mean_diameter_um": 75.63,
+        "p90_diameter_um": 85.55,
+        "mean_length_cm": 4.75,
+        "length_cv": 0.292,
+        "max_root_drift_mm": 0.0,
+        "cross_part_child_bindings": 0
+      },
+      "clay_ao_lock_relief_contrast": {
+        "base": 0.0681,
+        "v5_hier": 0.0747
+      },
+      "views_baseline_v42": {
+        "03-01-head-front": {
+          "hair_iou": 0.8368,
+          "skin_bleed_pct": 0.54,
+          "de00_med": 6.62
+        },
+        "03-02-head-45-degree": {
+          "hair_iou": 0.86,
+          "skin_bleed_pct": 0.77,
+          "de00_med": 7.99
+        },
+        "03-05-head-back": {
+          "hair_iou": 0.9323,
+          "skin_bleed_pct": 2.04,
+          "de00_med": 7.61
+        },
+        "03-04-head-3quarter-back": {
+          "hair_iou": 0.8174,
+          "skin_bleed_pct": 10.56,
+          "de00_med": 7.52
+        }
+      },
+      "views_v5_hierarchical": {
+        "03-01-head-front": {
+          "hair_iou": 0.8041,
+          "skin_bleed_pct": 0.4,
+          "de00_med": 7.05
+        },
+        "03-02-head-45-degree": {
+          "hair_iou": 0.8297,
+          "skin_bleed_pct": 0.49,
+          "de00_med": 7.94
+        },
+        "03-05-head-back": {
+          "hair_iou": 0.9076,
+          "skin_bleed_pct": 3.85,
+          "de00_med": 7.23
+        },
+        "03-04-head-3quarter-back": {
+          "hair_iou": 0.8285,
+          "skin_bleed_pct": 9.46,
+          "de00_med": 7.25
+        }
+      }
+    }
+  },
+  "elapsed_s": 151.1
+}

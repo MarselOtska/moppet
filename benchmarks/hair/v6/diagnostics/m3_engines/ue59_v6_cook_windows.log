@@ -1,0 +1,693 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -Mode=ValidatePlatforms -OutputSDKs  -AllPlatforms  -project="C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/MoppetUE59.uproject" -log="C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Logs/AutoSDKInfo.txt" -verbose -timestamps
+Log file: C:\Users\Public\Documents\Github\model-workflow\agy-crybaby\benchmarks\hair\runs\goal15_ue59\MoppetUE59\Saved\Logs\AutoSDKInfo.txt
+##PlatformValidate: Win64 VALID 10.0.26100.0
+##PlatformValidate: Mac INVALID 26.1.1
+##PlatformValidate: IOS INVALID 26.1.1
+##PlatformValidate: Android INVALID r27c
+##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+##PlatformValidate: TVOS INVALID 26.1.1
+##PlatformValidate: VisionOS INVALID <UNKNOWN>
+##PlatformValidate: Wasm INVALID <UNKNOWN>
+Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+Unable to find required SDK version 'MainVersion' for platform Wasm. Check your SDK.json files
+Trace written to file C:\Users\user\AppData\Local\UnrealBuildTool\Trace.uba with size 1.1kb
+[2026.12.12-15.45.04:301][  0]LogInit: Display: Running engine for game: MoppetUE59
+[2026.12.12-15.45.04:301][  0]LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+[2026.12.12-15.45.04:301][  0]LogTrace: Display: Control listening on port 1985
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : platform="Windows"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : config="Development"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.9-CL-61469031"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : engineversion="5.9.0-61469031+++UE5+Release-5.9"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.9.0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : os="Windows 11 (26H2) [10.0.26300.10248] "
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : cpu="AuthenticAMD|AMD Ryzen 9 7950X3D 16-Core Processor"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : asan="0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : compacttset="0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : commandline="" C:\Users\Public\Documents\Github\model-workflow\agy-crybaby\benchmarks\hair\runs\goal15_ue59\MoppetUE59\MoppetUE59.uproject -run=Cook -TargetPlatform=Windows -map=/Game/Moppet/Maps/Map_vela_v6_src+/Game/Moppet/Maps/Map_v6_rex_swap_bob+/Game/Moppet/Maps/Map_v6_vela_swap_spiky -unattended -nop4 -nosplash -NoSound -UTF8Output""
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : loginid="00000000000000000000000000000000"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : llm="0"
+[2026.12.12-15.45.04:301][  0]LogInit: Display: Output is UTF-8 by default. Use of -UTF8Output on the command is deprecated and can be removed.
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : zenstreaming="0"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+[2026.12.12-15.45.04:301][  0]LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+[2026.12.12-15.45.04:301][  0]LogAssetRegistry: Display: FindShardedCacheFiles: 1 via .ref, 0 via migration fallback, 1 total
+[2026.12.12-15.45.04:301][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PreLoad): 1 .ref files found, 1 referenced binaries
+[2026.12.12-15.45.04:301][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.12-15.45.04:301][  0]LogAssetRegistry: Display: LoadCacheFiles: loading 1 cache files, memory-mapping=enabled
+[2026.12.12-15.45.04:301][  0]LogAssetRegistry: Display: Asset registry cache read as 120.3 MiB from ../../../../../../Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_D20A23724A7F2C42AD2477BD0DD81C2C.bin (memory-mapped=yes)
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading IOS ini files took 0.13 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading Mac ini files took 0.13 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading Android ini files took 0.13 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading VulkanPC ini files took 0.13 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading TVOS ini files took 0.15 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading Unix ini files took 0.15 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading VisionOS ini files took 0.16 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading Windows ini files took 0.16 seconds
+[2026.12.12-15.45.04:301][  0]LogConfig: Display: Loading Linux ini files took 0.18 seconds
+[2026.12.12-15.45.04:301][  0]RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+[2026.12.12-15.45.04:301][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+[2026.12.12-15.45.04:301][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+[2026.12.12-15.45.04:301][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+[2026.12.12-15.45.04:301][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+[2026.12.12-15.45.04:301][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+[2026.12.12-15.45.04:301][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+[2026.12.12-15.45.04:301][  0]LogAsyncCompilation: Display: MemorySharingInfo: UsedMemory=431MiB, MaxMemoryAvailable=103540MiB
+[2026.12.12-15.45.04:301][  0]LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false
+[2026.12.12-15.45.04:301][  0]LogHAL: Display: Platform has ~ 64 GB [67767496704 / 68719476736 / 64], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.12.12-15.45.04:301][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.12.12-15.45.04:301][  0]LogObj: Display: Attempting to load config data for Default__DownlinkBandwidthManagerConfig before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.12.12-15.45.04:313][  0]LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+[2026.12.12-15.45.04:313][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+[2026.12.12-15.45.04:313][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+[2026.12.12-15.45.04:313][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+[2026.12.12-15.45.04:313][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+[2026.12.12-15.45.04:313][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.16
+[2026.12.12-15.45.04:313][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.16.dll
+[2026.12.12-15.45.04:314][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+[2026.12.12-15.45.04:314][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+[2026.12.12-15.45.04:395][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Android'
+[2026.12.12-15.45.04:458][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'IOS'
+[2026.12.12-15.45.04:523][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Linux'
+[2026.12.12-15.45.04:589][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Mac'
+[2026.12.12-15.45.04:591][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'TVOS'
+[2026.12.12-15.45.04:657][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.12.12-15.45.04:657][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.12.12-15.45.04:657][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.12.12-15.45.04:657][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.12.12-15.45.04:657][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2026.12.12-15.45.04:664][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.12.12-15.45.05:033][  0]LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.12.12-15.45.05:345][  0]LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+[2026.12.12-15.45.05:345][  0]LogCsvProfiler: Display: Metadata set : rhiname="Null"
+[2026.12.12-15.45.05:345][  0]LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+[2026.12.12-15.45.05:345][  0]LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+[2026.12.12-15.45.05:345][  0]LogCsvProfiler: Display: Metadata set : gpu=""
+[2026.12.12-15.45.05:345][  0]LogCsvProfiler: Display: Metadata set : gpudriver=""
+[2026.12.12-15.45.05:575][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1743 MiB)
+[2026.12.12-15.45.05:576][  0]LogZenServiceInstance: Display: Launching zen utility 'C:/Users/user/Epic Games/UE_5.9/Engine/Binaries/Win64/zen.exe service status'.
+[2026.12.12-15.45.05:883][  0]LogZenServiceInstance: Display: Writing plugin version info to 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugin_versions.json'
+[2026.12.12-15.45.05:885][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/user/AppData/Local/UnrealEngine/5.9/Saved/Zen/zen.version', version: '5.8.16-202606120834-windows-x64-release-bfcab991'
+[2026.12.12-15.45.05:886][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.16-202606120834-windows-x64-release-bfcab991'
+[2026.12.12-15.45.05:886][  0]LogZenServiceInstance: Display: Installed service at 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+[2026.12.12-15.45.05:887][  0]LogZenServiceInstance: Display: Launching executable 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe', working dir 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install', data dir 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Data', args '--port 8558 --data-dir C:\Users\user\AppData\Local\UnrealEngine\Common\Zen\Data --http asio --gc-cache-duration-seconds 1209600 --gc-interval-seconds 21600 --gc-low-diskspace-threshold 2147483648 --cache-bucket-limit-overwrites --quiet --restrict-content-types --allow-external-oidctoken-exe=false --plugins-config "C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugins_v1.json" --security-config-path "C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/security-config.json" --owner-pid 27448  --child-id Zen_27448_Startup'
+[2026.12.12-15.45.08:078][  0]LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+[2026.12.12-15.45.08:079][  0]LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc. Status: OK!.
+[2026.12.12-15.45.08:081][  0]LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+[2026.12.12-15.45.08:081][  0]LogShaderCompilers: Display: No distributed shader compiler controller found
+[2026.12.12-15.45.08:081][  0]LogShaderCompilers: Display: Using 29 local workers for shader compilation
+[2026.12.12-15.45.08:092][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.12.12-15.45.08:097][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.12.12-15.45.08:544][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2026.12.12-15.45.08:557][  0]LogAssetRegistry: Display: AssetDataGatherer spent 0.000s loading caches from ../../../../../../Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Intermediate/CachedAssetRegistry.
+[2026.12.12-15.45.08:869][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+[2026.12.12-15.45.08:869][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+[2026.12.12-15.45.08:917][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.12.12-15.45.08:920][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-15.45.08:937][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+[2026.12.12-15.45.08:937][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.12.12-15.45.08:937][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+[2026.12.12-15.45.08:966][  0]LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.12.12-15.45.08:966][  0]LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+[2026.12.12-15.45.08:966][  0]LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.12.12-15.45.08:966][  0]LogMeshReduction: Display: No distributed automatic mesh merging module available
+[2026.12.12-15.45.09:107][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.12.12-15.45.09:107][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.12.12-15.45.09:107][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.12.12-15.45.09:107][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.12.12-15.45.09:214][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+[2026.12.12-15.45.09:215][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 1.761 ms
+[2026.12.12-15.45.09:664][  0]LogLore: Display: Successfully initialized Lore SDK (0.12.1-nightly+2160_3929)
+[2026.12.12-15.45.09:809][  0]LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+[2026.12.12-15.45.09:811][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.12.12-15.45.10:517][  0]LogToolsetRegistry: Display: Registering Toolset SequencerAnimTools.SequencerAnimToolsEditorLibrary
+[2026.12.12-15.45.10:522][  0]LogToolsetRegistry: Display: Registering Toolset PCGEditor.PCGEditorSubsystem
+[2026.12.12-15.45.10:522][  0]LogToolsetRegistry: Display: Registering Toolset Engine.WorldPartitionBlueprintLibrary
+[2026.12.12-15.45.10:522][  0]LogToolsetRegistry: Display: Registering Toolset UMGEditor.UMGDebuggerSubsystem
+[2026.12.12-15.45.10:528][  0]LogToolsetRegistry: Display: Registering Toolset UMGEditor.WidgetBlueprintEditorSubsystem
+[2026.12.12-15.45.10:528][  0]LogToolsetRegistry: Display: Registering Toolset UnrealEd.EditorActorSubsystem
+[2026.12.12-15.45.10:570][  0]LogToolsetRegistry: Display: Registering Toolset WidgetExecutor.WidgetExecutorSubsystem
+[2026.12.12-15.45.10:643][  0]LogToolsetRegistry: Display: Registering Toolset WidgetFinder.WidgetFinderSubsystem
+[2026.12.12-15.45.10:650][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScriptingEditor.SequencerToolsFunctionLibrary
+[2026.12.12-15.45.10:651][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneConditionExtensions
+[2026.12.12-15.45.10:651][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneEventTrackExtensions
+[2026.12.12-15.45.10:653][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneFolderExtensions
+[2026.12.12-15.45.10:654][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneTrackExtensions
+[2026.12.12-15.45.10:654][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieScenePropertyTrackExtensions
+[2026.12.12-15.45.10:655][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneBindingTagExtensions
+[2026.12.12-15.45.10:662][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSectionExtensions
+[2026.12.12-15.45.10:662][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSectionEasingExtensions
+[2026.12.12-15.45.10:667][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSequenceExtensions
+[2026.12.12-15.45.10:669][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneBindingExtensions
+[2026.12.12-15.45.10:669][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneFloatVectorTrackExtensions
+[2026.12.12-15.45.10:669][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneDoubleVectorTrackExtensions
+[2026.12.12-15.45.10:670][  0]LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneTimeWarpExtensions
+[2026.12.12-15.45.10:709][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.12-15.45.10:709][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.12-15.45.10:792][  0]LogToolsetRegistry: Display: Registering Toolset EaseCurveTool.EaseCurveToolSubsystem
+[2026.12.12-15.45.10:859][  0]LogToolsetRegistry: Display: Registering Toolset BlueprintToolsets.BlueprintToolset
+[2026.12.12-15.45.10:861][  0]LogToolsetRegistry: Display: Registering Toolset BlueprintToolsets.BlueprintDslToolset
+[2026.12.12-15.45.10:862][  0]LogToolsetRegistry: Display: Registering Toolset AnimBlueprintToolset.AnimBlueprintDslToolset
+[2026.12.12-15.45.10:911][  0]LogToolsetRegistry: Display: Registering Toolset FabToolset.FabToolset
+[2026.12.12-15.45.10:985][  0]LogToolsetRegistry: Display: Registering Toolset Engine.ConsoleSubsystem
+[2026.12.12-15.45.10:986][  0]LogToolsetRegistry: Display: Registering Toolset Engine.LogSubsystem
+[2026.12.12-15.45.11:006][  0]LogToolsetRegistry: Display: Registering Toolset CustomizableObjectEditor.CustomizableObjectScriptingSubsystem
+[2026.12.12-15.45.11:012][  0]LogToolsetRegistry: Display: Registering Toolset SkeletalMeshEditor.SkeletalMeshEditorSubsystem
+[2026.12.12-15.45.11:014][  0]LogToolsetRegistry: Display: Registering Toolset SkeletalMeshModelingTools.SkeletalMeshConversionSubsystem
+[2026.12.12-15.45.11:020][  0]LogToolsetRegistry: Display: Registering Toolset DataflowEditor.DataflowScriptingSubsystem
+[2026.12.12-15.45.11:021][  0]LogToolsetRegistry: Display: Registering Toolset ToolsetRegistry.AgentSkillToolset
+[2026.12.12-15.45.11:024][  0]LogToolsetRegistry: Display: Registering Toolset AIAssistantEditor.AIAssistantToolset
+[2026.12.12-15.45.11:049][  0]LogGameFeatures: Display: Total built in plugin load time 0.0007s
+[2026.12.12-15.45.11:067][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.12.12-15.45.11:100][  0]LogToolsetRegistry: Display: Registering Toolset SourceControl.SourceControlHelpers
+[2026.12.12-15.45.11:100][  0]LogCsvProfiler: Display: Metadata set : raytracing="0"
+[2026.12.12-15.45.11:143][  0]LogToolsetRegistry: Display: Registering Toolset SlateDebugger.SlateDebuggerSubsystem
+[2026.12.12-15.45.11:151][  0]LogToolsetRegistry: Display: Registering Toolset LevelSequenceEditor.LevelSequenceEditorBlueprintLibrary
+[2026.12.12-15.45.11:162][  0]LogToolsetRegistry: Display: Registering Toolset LevelSequenceEditor.LevelSequenceEditorSubsystem
+[2026.12.12-15.45.11:178][  0]LogToolsetRegistry: Display: Registering Toolset SequenceValidator.SequenceValidatorSubsystem
+[2026.12.12-15.45.11:182][  0]LogToolsetRegistry: Display: Registering Toolset TemplateSequenceEditor.TemplateSequenceEditorSubsystem
+[2026.12.12-15.45.11:269][  0]LogToolsetRegistry: Display: Registering Toolset ControlRigEditor.ControlRigSequencerEditorLibrary
+[2026.12.12-15.45.11:286][  0]LogToolsetRegistry: Display: Registering Toolset OptimusScripting.DeformerGraphScriptingSubsystem
+[2026.12.12-15.45.11:325][  0]LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRigToolset
+[2026.12.12-15.45.11:331][  0]LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRigSolverToolset
+[2026.12.12-15.45.11:342][  0]LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargeterToolset
+[2026.12.12-15.45.11:359][  0]LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargetOpToolset
+[2026.12.12-15.45.11:371][  0]LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargetEvaluationToolset
+[2026.12.12-15.45.11:377][  0]LogToolsetRegistry: Display: Registering Toolset AgentPluginToolset.AgentPluginToolset
+[2026.12.12-15.45.11:383][  0]LogToolsetRegistry: Display: Registering Toolset AIModuleToolset.BehaviorTreeToolset
+[2026.12.12-15.45.11:386][  0]LogToolsetRegistry: Display: Registering Toolset AIModuleToolset.EnvironmentQueryToolset
+[2026.12.12-15.45.11:390][  0]LogToolsetRegistry: Display: Registering Toolset AnimationAssistantToolset.SequencerDirectorToolset
+[2026.12.12-15.45.11:393][  0]LogToolsetRegistry: Display: Registering Toolset AutomationTestToolset.AutomationTestToolset
+[2026.12.12-15.45.11:397][  0]LogToolsetRegistry: Display: Registering Toolset CheatsToolset.CheatsToolset
+[2026.12.12-15.45.11:403][  0]LogToolsetRegistry: Display: Registering Toolset ChaosClothAssetToolset.ChaosClothAssetToolset
+[2026.12.12-15.45.11:412][  0]LogToolsetRegistry: Display: Registering Toolset ConfigSettingsToolset.ConfigSettingsToolset
+[2026.12.12-15.45.11:415][  0]LogToolsetRegistry: Display: Registering Toolset DataRegistryToolset.DataRegistryTools
+[2026.12.12-15.45.11:420][  0]LogToolsetRegistry: Display: Registering Toolset DataflowAgent.DataflowAgentToolset
+[2026.12.12-15.45.11:434][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.ActorToolset
+[2026.12.12-15.45.11:438][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.AssetToolset
+[2026.12.12-15.45.11:442][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.CurveAtlasToolset
+[2026.12.12-15.45.11:445][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.CurveTableToolset
+[2026.12.12-15.45.11:447][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.DataAssetToolset
+[2026.12.12-15.45.11:450][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.DataTableToolset
+[2026.12.12-15.45.11:455][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.EditorAppToolset
+[2026.12.12-15.45.11:464][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.LevelToolset
+[2026.12.12-15.45.11:467][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.MaterialInstanceToolset
+[2026.12.12-15.45.11:471][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.MaterialToolset
+[2026.12.12-15.45.11:473][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.ObjectToolset
+[2026.12.12-15.45.11:476][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.PrimitiveToolset
+[2026.12.12-15.45.11:480][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.SkeletalMeshToolset
+[2026.12.12-15.45.11:482][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.SoundWaveToolset
+[2026.12.12-15.45.11:485][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.StaticMeshToolset
+[2026.12.12-15.45.11:487][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.StringTableToolset
+[2026.12.12-15.45.11:489][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.TextureToolset
+[2026.12.12-15.45.11:491][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.UndoHistoryToolset
+[2026.12.12-15.45.11:494][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.UserDefinedEnumToolset
+[2026.12.12-15.45.11:496][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.UserDefinedStructToolset
+[2026.12.12-15.45.11:501][  0]LogToolsetRegistry: Display: Registering Toolset GameFeaturesToolset.GameFeaturesToolset
+[2026.12.12-15.45.11:505][  0]LogToolsetRegistry: Display: Registering Toolset FileSystemToolset.FileSystemToolset
+[2026.12.12-15.45.11:509][  0]LogToolsetRegistry: Display: Registering Toolset GameplayTagsToolset.GameplayTagsToolset
+[2026.12.12-15.45.11:513][  0]LogToolsetRegistry: Display: Registering Toolset GASToolsets.GameplayAbilityToolset
+[2026.12.12-15.45.11:515][  0]LogToolsetRegistry: Display: Registering Toolset GASToolsets.GameplayCueToolset
+[2026.12.12-15.45.11:517][  0]LogToolsetRegistry: Display: Registering Toolset GASToolsets.AttributeSetToolset
+[2026.12.12-15.45.11:519][  0]LogToolsetRegistry: Display: Registering Toolset GASToolsets.AbilitySystemInspectorToolset
+[2026.12.12-15.45.11:523][  0]LogToolsetRegistry: Display: Registering Toolset InputToolset.InputToolset
+[2026.12.12-15.45.11:526][  0]LogToolsetRegistry: Display: Registering Toolset LiveCodingToolset.LiveCodingToolset
+[2026.12.12-15.45.11:532][  0]LogToolsetRegistry: Display: Registering Toolset MediaToolset.MediaToolset
+[2026.12.12-15.45.11:538][  0]LogToolsetRegistry: Display: Registering Toolset MetaSoundToolset.MetaSoundDiscoveryToolset
+[2026.12.12-15.45.11:543][  0]LogToolsetRegistry: Display: Registering Toolset MetaSoundToolset.MetaSoundInspectionToolset
+[2026.12.12-15.45.11:551][  0]LogToolsetRegistry: Display: Registering Toolset MetaSoundToolset.MetaSoundAuthoringToolset
+[2026.12.12-15.45.11:564][  0]LogToolsetRegistry: Display: Registering Toolset MVVMToolset.MVVMToolset
+[2026.12.12-15.45.11:576][  0]LogToolsetRegistry: Display: Registering Toolset NavMeshToolset.NavMeshToolset
+[2026.12.12-15.45.11:583][  0]LogToolsetRegistry: Display: Registering Toolset NiagaraToolsets.NiagaraToolset_Info
+[2026.12.12-15.45.11:592][  0]LogToolsetRegistry: Display: Registering Toolset NiagaraToolsets.NiagaraToolset_Component
+[2026.12.12-15.45.11:594][  0]LogToolsetRegistry: Display: Registering Toolset NiagaraToolsets.NiagaraToolset_Blueprint
+[2026.12.12-15.45.11:629][  0]LogToolsetRegistry: Display: Registering Toolset NiagaraToolsets.NiagaraToolset_System
+[2026.12.12-15.45.11:633][  0]LogToolsetRegistry: Display: Registering Toolset NiagaraToolsets.NiagaraToolset_Assets
+[2026.12.12-15.45.11:644][  0]LogToolsetRegistry: Display: Registering Toolset PCGToolset.PCGToolset
+[2026.12.12-15.45.11:645][  0]LogToolsetRegistry: Display: Registering Toolset PCGToolset.PCGSpatialToolset
+[2026.12.12-15.45.11:655][  0]LogToolsetRegistry: Display: Registering Toolset PerfToolset.CsvProfilerToolset
+[2026.12.12-15.45.11:658][  0]LogToolsetRegistry: Display: Registering Toolset PerfToolset.MemoryToolset
+[2026.12.12-15.45.11:660][  0]LogToolsetRegistry: Display: Registering Toolset PerfToolset.StatsToolset
+[2026.12.12-15.45.11:663][  0]LogToolsetRegistry: Display: Registering Toolset PerfToolset.GpuProfilerToolset
+[2026.12.12-15.45.11:679][  0]LogToolsetRegistry: Display: Registering Toolset PhysicsToolsets.PhysicsAssetToolset
+[2026.12.12-15.45.11:682][  0]LogToolsetRegistry: Display: Registering Toolset RewindDebuggerToolset.RewindDebuggerToolset
+[2026.12.12-15.45.11:685][  0]LogToolsetRegistry: Display: Registering Toolset RewindDebuggerVLogToolset.RewindDebuggerVLogToolset
+[2026.12.12-15.45.11:699][  0]LogToolsetRegistry: Display: Registering Toolset SceneCaptureToolset.SceneCaptureToolset
+[2026.12.12-15.45.11:705][  0]LogToolsetRegistry: Display: Registering Toolset PluginToolset.PluginToolset
+[2026.12.12-15.45.11:711][  0]LogToolsetRegistry: Display: Registering Toolset ShellToolset.ShellToolset
+[2026.12.12-15.45.11:716][  0]LogToolsetRegistry: Display: Registering Toolset SlateInspectorToolset.SlateInspectorToolset
+[2026.12.12-15.45.11:724][  0]LogToolsetRegistry: Display: Registering Toolset TextureGraphToolset.TextureGraphTools
+[2026.12.12-15.45.11:734][  0]LogToolsetRegistry: Display: Registering Toolset WorldConditionsToolset.WorldConditionTools
+[2026.12.12-15.45.11:741][  0]LogToolsetRegistry: Display: Registering Toolset WidgetStaticAnalysisToolset.WidgetStaticAnalysisToolset
+[2026.12.12-15.45.11:746][  0]LogToolsetRegistry: Display: Registering Toolset CommonUIToolset.CommonUIToolset
+[2026.12.12-15.45.11:782][  0]LogCook: Display: CookProcessCount=1. CookMultiprocess is disabled and the cooker is running as a single process.
+[2026.12.12-15.45.11:786][  0]LogCook: Display: CookSettings for Memory:
+	MemoryMaxUsedVirtual 0MiB
+	MemoryMaxUsedPhysical 0MiB
+	MemoryMinFreeVirtual 2048MiB
+	MemoryMinFreePhysical 2048MiB
+	MemoryTriggerGCAtPressureLevel None
+	SoftGCMemoryUseTrigger disabled
+	SoftGCTimeBudgetTrigger enabled (0.05 budget, 30s min period)
+[2026.12.12-15.45.11:786][  0]LogCook: Display: SkipOnlyEditorOnly is enabled, unsolicited packages will not be cooked unless they are referenced from the cooked version of the instigator package.
+[2026.12.12-15.45.11:792][  0]LogCook: Display: ---- Pre Content Initialisation: End ----
+[2026.12.12-15.45.11:792][  0]LogCook: Display: ---- Post Content Initialisation: Start ----
+[2026.12.12-15.45.11:925][  0]LogEditorDomain: Display: Cycle detected in parents of class /Script/RigVMDeveloper.RigVMUnitNode. Allow flags for editordomain and incremental cooking will be invalid.
+[2026.12.12-15.45.11:936][  0]LogZenStore: Display: Establishing oplog 'MoppetUE59.3b8a3ec6/EditorDomain'
+[2026.12.12-15.45.11:939][  0]LogZenStore: Display: Zen project 'MoppetUE59.3b8a3ec6' already exists
+[2026.12.12-15.45.11:942][  0]LogZenStore: Display: Zen oplog 'MoppetUE59.3b8a3ec6/EditorDomain' already exists
+[2026.12.12-15.45.11:947][  0]LogCook: Display: Waiting for Asset Registry
+[2026.12.12-15.45.11:980][  0]LogAssetRegistry: Display: OnInitialSearchCompleted: requesting cache save: 30 package(s) were parsed from disk since the last save (NumCachedAssetFiles=9038, NumUncachedAssetFiles=30, LastCacheSaveNumUncachedAssetFiles=0) -- the on-disk cache is stale and needs rewriting.
+[2026.12.12-15.45.13:200][  0]LogAssetRegistry: Display: Asset registry cache written as 120.3 MiB to ../../../../../../Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Intermediate/CachedAssetRegistry/CachedAssetRegistry_*.ref (1 shards for 9068 assets with 63232422 tag characters, heaviest shard 63232422)
+[2026.12.12-15.45.13:203][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.12-15.45.13:204][  0]LogAssetRegistry: Display:   CachedAssetRegistry_0_D20A23724A7F2C42AD2477BD0DD81C2C.bin: deleted (orphaned, unreferenced by any .ref)
+[2026.12.12-15.45.13:204][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 2 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 1 orphans deleted, 0 orphans locked (kept)
+[2026.12.12-15.45.13:206][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.12-15.45.13:206][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.12-15.45.13:208][  0]LogCook: Display: INCREMENTAL COOK DEPENDENCIES: Enabled. Incremental Cook Dependencies are enabled in Editor.ini:[CookSettings]:LegacyIterative=false.
+[2026.12.12-15.45.13:226][  0]LogZenStore: Display: Establishing oplog 'MoppetUE59.3b8a3ec6/Windows'
+[2026.12.12-15.45.13:228][  0]LogZenStore: Display: Zen project 'MoppetUE59.3b8a3ec6' already exists
+[2026.12.12-15.45.13:279][  0]LogStorageServerPlatformFile: Display: Found 'C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Cooked/Windows/ue.projectstore'
+[2026.12.12-15.45.13:284][  0]LogStorageServerPlatformFile: Display: Using connection settings from ue.projectstore: HostAddrs='[::1]+192.0.2.1+192.0.2.2' and HostPort='8558'
+[2026.12.12-15.45.13:284][  0]LogStorageServerPlatformFile: Display: Found 'C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Cooked/Windows/ue.projectstore'
+[2026.12.12-15.45.13:284][  0]LogStorageServerPlatformFile: Display: Using password authentication from ue.projectstore
+[2026.12.12-15.45.13:284][  0]LogStorageServerPlatformFile: Display: Using settings from ue.projectstore: ServerProject='MoppetUE59.3b8a3ec6' and ServerPlatform='Windows'
+[2026.12.12-15.45.13:286][  0]LogStorageServerConnection: Display: Creating zen store connection to [::1]:8558 ("::1").
+[2026.12.12-15.45.13:295][  0]LogStorageServerConnection: Display: Zen store connection established to [::1]:8558.
+[2026.12.12-15.45.14:825][  0]LogCook: Display: CalculateGlobalDependenciesHash(Windows):
+[2026.12.12-15.45.14:825][  0]LogCook: Display: 	FGuid CookIncrementalVersion = 2a76bc74-3fbc-4203-bddc-20ffa01de846
+[2026.12.12-15.45.14:825][  0]LogCook: Display: 	[Editor]:CookSettings.ProjectCookIncrementalVersion = 00000000-0000-0000-0000-000000000000
+[2026.12.12-15.45.14:825][  0]LogCook: Display: 	[Engine]:Core.System.CanStripEditorOnlyExportsAndImports = True
+[2026.12.12-15.45.14:825][  0]LogCook: Display: 	[Engine]:Core.System.CanSkipEditorReferencedPackagesWhenCooking = False
+[2026.12.12-15.45.14:825][  0]LogCook: Display: 	CanUseUnversionedPropertySerialization = True
+[2026.12.12-15.45.14:825][  0]LogCook: Display: 	[Editor]:CookSettings.AutomaticOptionalInclusionAssetType = /Script/Niagara.NiagaraScript, /Script/Niagara.NiagaraEmitter, /Script/Niagara.NiagaraSystem, /Script/NiagaraEditor.NiagaraParameterDefinitions, /Script/Niagara.NiagaraEffectType, /Script/Niagara.NiagaraValidationRuleSet, /Script/OptimusCore.OptimusDeformer
+[2026.12.12-15.45.14:825][  0]LogCook: Display: 	IsCookFlagSet(ECookInitializationFlags::Unversioned) = False
+[2026.12.12-15.45.14:827][  0]LogCook: Display: 	FCoreRedirects::AppendHashOfGlobalRedirects = a46b179a53792627d8a2542fb494772c0ba88bec77ea8292adbca762196e6dad
+[2026.12.12-15.45.14:827][  0]LogCook: Display: 	GlobalDependenciesHash(Windows) = 7dfbab7f45d7c5c637ce23114c0007627900739ce626f77c2a07e2bdba407ad3
+[2026.12.12-15.45.14:832][  0]LogCook: Display: FULL COOK: Incremental Cooks are disabled by default in Editor.ini:[CookSettings]:CookIncrementalDefaultIncremental=false, and commandline did not specify -forcerecook=false. Deleting previously cooked packages for platform Windows and recooking all packages discovered in the current cook.
+[2026.12.12-15.45.14:852][  0]LogZenStore: Display: Deleting oplog 'MoppetUE59.3b8a3ec6/Windows' if it exists
+[2026.12.12-15.45.14:857][  0]LogZenStoreWriter: Display: Deleting C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Cooked/Windows/...
+[2026.12.12-15.45.14:874][  0]LogZenStore: Display: Zen oplog 'MoppetUE59.3b8a3ec6/Windows' created
+[2026.12.12-15.45.14:889][  0]LogCook: Display: Sandbox cleanup took 0.038 seconds for platforms Windows
+[2026.12.12-15.45.14:889][  0]LogCook: Display: Compiling global changed shaders for platform 'Windows'
+[2026.12.12-15.45.15:837][  0]LogShaderLibrary: Display: 
+[2026.12.12-15.45.15:837][  0]LogShaderLibrary: Display: Shader Library 'Global' (PCD3D_SM5-PCD3D_SM5) Stats:
+[2026.12.12-15.45.15:837][  0]LogShaderLibrary: Display: =================
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Assets: 1, Unique Shadermaps: 377 (37700.00%)
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Total Shaders: 4071, Unique Shaders: 4056 (99.63%)
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Total Shader Size: 12.20mb, Unique Shaders Size: 12.19mb (99.96%)
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: === Extended info:
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Median number of shaders in shadermap: 2
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Maximum number of shaders in shadermap: 309
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display:     3, 3, 2, 2, 2, 2, 2, 2, 2, 2
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: SF_Pixel: 1804 shaders (44.48%), compressed size: 6.67 MB (3.78 KB avg per shader), uncompressed size: 31.54 MB (17.90 KB avg per shader)
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: SF_Compute: 2124 shaders (52.37%), compressed size: 5.45 MB (2.63 KB avg per shader), uncompressed size: 23.08 MB (11.13 KB avg per shader)
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: SF_Vertex: 126 shaders (3.11%), compressed size: 0.08 MB (0.62 KB avg per shader), uncompressed size: 0.17 MB (1.36 KB avg per shader)
+[2026.12.12-15.45.15:839][  0]LogShaderLibrary: Display: SF_Geometry: 2 shaders (0.05%), compressed size: 0.00 MB (0.49 KB avg per shader), uncompressed size: 0.00 MB (1.55 KB avg per shader)
+[2026.12.12-15.45.15:843][  0]LogShaderLibrary: Display: Textual dump saved to '../../../../../../Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Shaders/PCD3D_SM5-PCD3D_SM5/ShaderDebug-Global-PCD3D_SM5-PCD3D_SM5/Dump.txt'
+[2026.12.12-15.45.15:843][  0]LogShaderLibrary: Display: =================
+[2026.12.12-15.45.15:875][  0]LogCook: Display: Discovering localized assets for cultures: en
+[2026.12.12-15.45.15:878][  0]LogCook: Display: Found 0 localized assets
+[2026.12.12-15.45.15:878][  0]LogCook: Display: ---- Post Content Initialisation: End ----
+[2026.12.12-15.45.15:879][  0]LogCook: Display: Cooked packages 0 Packages Remain 464 Total 464
+[2026.12.12-15.45.15:879][  0]LogCook: Display: Cook Diagnostics: OpenFileHandles=278, VirtualMemory=1754MiB, VirtualMemoryAvailable=45246MiB
+[2026.12.12-15.45.16:083][  0]LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: No duration data.
+[2026.12.12-15.45.16:083][  0]LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+[2026.12.12-15.45.16:545][  0]LogCook: Display: UnexpectedLoad: TargetPackage /HairStrands/Emitters/StableRodsSystem was unexpectededly loaded during the cook of SourcePackage /Game/Moppet/Maps/Map_vela_v6_src; it was not declared as a hard dependency (aka Import) of the SourcePackage. We have to conservatively add this package to the cook, but it might not be needed at runtime. Declare the TargetPackage as an import during editor save of the SourcePackage, or mark up its load with FCookLoadScope to specify whether it is runtime or editoronly.
+[2026.12.12-15.45.17:211][  0]LogWorldPartition: Display: [Cook] Gathering packages to cook from generators for owner object World /Engine/Maps/Templates/OpenWorld.OpenWorld.
+[2026.12.12-15.45.17:211][  0]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.12-15.45.17:215][  0]LogWorldPartition: Display: WorldPartition initialize took 4.138 ms
+[2026.12.12-15.45.17:217][  0]LogWorldPartition: Display: GenerateStreaming for 'OpenWorld.Engine' started...
+[2026.12.12-15.45.17:230][  0]LogWorldPartition: Display: GenerateStreaming for 'OpenWorld.Engine' took 13.363 ms
+[2026.12.12-15.45.17:232][  0]LogWorldPartition: Display: [Cook] Gathered 64 packages to generate from 1 Generators.
+[2026.12.12-15.45.17:232][  0]LogWorldPartition: Display: [Cook] Sending 64 packages to be generated.
+[2026.12.12-15.45.17:232][  0]LogWorldPartition: Display: [Cook] Debug(GetGenerateList) : OwnerWorld=World /Engine/Maps/Templates/OpenWorld.OpenWorld
+[2026.12.12-15.45.17:236][  0]LogCook: Display: Splitting Package /Engine/Maps/Templates/OpenWorld with splitter FWorldCookPackageSplitter acting on object World /Engine/Maps/Templates/OpenWorld.OpenWorld.
+[2026.12.12-15.45.17:303][  0]LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Processing 64 packages
+[2026.12.12-15.45.17:332][  0]LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Gathered 8 modified packages
+[2026.12.12-15.45.18:101][  0]LogCook: Display: Cooked packages 192 Packages Remain 462 Total 654
+[2026.12.12-15.45.19:562][  0]LogWorldPartition: Display: [Cook] Debug(TearDown): OwnerWorld=World /Engine/Maps/Templates/OpenWorld.OpenWorld
+[2026.12.12-15.45.19:915][  0]LogMaterial: Display: Missing cached shadermap for /Game/Moppet/Materials/M_Moppet_vela_v6_src_Hair.M_Moppet_vela_v6_src_Hair in PCD3D_SM5, Default, SM5, Game (DDC key hash: 8feff663a1887648f372532e88c913e0e333961c), compiling. 
+[2026.12.12-15.45.19:921][  0]LogMaterial: Display: Missing cached shadermap for /Game/Moppet/Materials/M_Moppet_v6_rex_swap_bob_Hair.M_Moppet_v6_rex_swap_bob_Hair in PCD3D_SM5, Default, SM5, Game (DDC key hash: f675869ead6c1c5adc7d4d5a90b314e257b0ac40), compiling. 
+[2026.12.12-15.45.19:929][  0]LogMaterial: Display: Missing cached shadermap for /Game/Moppet/Materials/M_Moppet_v6_vela_swap_spiky_Hair.M_Moppet_v6_vela_swap_spiky_Hair in PCD3D_SM5, Default, SM5, Game (DDC key hash: da0be9b241cf6702cfd9f4168c97360c2b8e4501), compiling. 
+[2026.12.12-15.45.20:105][  0]LogCook: Display: Cooked packages 442 Packages Remain 212 Total 654
+[2026.12.12-15.45.20:172][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.11.dll
+[2026.12.12-15.45.20:174][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.12.dll
+[2026.12.12-15.45.20:176][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.15.dll
+[2026.12.12-15.45.20:221][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.7.dll
+[2026.12.12-15.45.20:290][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+[2026.12.12-15.45.22:254][  0]LogCook: Display: Cooked packages 595 Packages Remain 59 Total 654
+[2026.12.12-15.45.22:289][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.13.dll
+[2026.12.12-15.45.22:367][  0]LogCook: Display: Splitting Package /ToolsetRegistry/ToolsetManifestSeed with splitter FToolsetManifestCookPackageSplitter acting on object ToolsetManifestSeed /ToolsetRegistry/ToolsetManifestSeed.ToolsetManifestSeed.
+[2026.12.12-15.45.23:226][  0]LogCook: Display: Cooked packages 662 Packages Remain 0 Total 662
+[2026.12.12-15.45.23:226][  0]LogCook: Display: Cook Diagnostics: OpenFileHandles=5224, VirtualMemory=2682MiB, VirtualMemoryAvailable=44074MiB
+[2026.12.12-15.45.23:226][  0]LogCook: Display: ---- Finalisation: Start ----
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: ================================================
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Total job queries 144, among them cache hits 82 (56.94%), DDC hits 55 (38.19%), Duplicates 5 (3.47%)
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Tracking 57 distinct input hashes that result in 51 distinct outputs (89.47%)
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: RAM used: 239.70 KiB of 3.20 GiB budget. Usage: 0.01%
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Shaders Compiled: 2
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Jobs assigned 2, completed 2 (100%)
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Time job spent in pending queue: average 0.08 s, longest 0.13 s
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Job execution time: average 1.29 s, max 1.29 s
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Job life time (pending + execution): average 1.37 s, max 1.41
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Shader code size: total 17.914 KiB, numShaders 2, average 8.957 KiB, min 8.957 KiB, max 8.957 KiB
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 1.45 s
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Jobs were issued in 2 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Average processing rate: 1.38 jobs/sec
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Total thread time: 1.964 s
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Total thread preprocess time: 1.963 s
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Percentage time preprocessing: 99.93%
+[2026.12.12-15.45.23:226][  0]LogShaderCompilers: Display: Effective parallelization: 1.36 (times faster than compiling all shaders on one thread). Compare with number of workers: 28 - 0.048513
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:                                              FHairMaterialPS (compiled    2 times, average 0.98 sec, max 0.99 sec, min 0.97 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:                    THairVisiblityVS_MSAAVisibility_NoCulling (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:    FHairVisibilityPS<HairVisibilityRenderMode_Transmittance> (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:  FHairVisibilityPS<HairVisibilityRenderMode_MSAA_Visibility> (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:                                              FHairMaterialVS (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:                                              FHairMaterialPS - 100.00% of total time (compiled    2 times, average 0.98 sec, max 0.99 sec, min 0.97 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:    FHairVisibilityPS<HairVisibilityRenderMode_Transmittance> - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:  FHairVisibilityPS<HairVisibilityRenderMode_MSAA_Visibility> - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:                                              FHairMaterialVS - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display:                                                  FHitProxyVS - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Materials Cooked:        520
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Materials Translated:    3
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Material Total Translate Time: 0.00 s
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Material Translation Only: 0.00 s (29%)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.12-15.45.23:227][  0]LogShaderCompilers: Display: ================================================
+[2026.12.12-15.45.23:286][  0]LogCook: Display: CookArtifact 'C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Cooked/Windows/MoppetUE59/Metadata/ValidationCookArtifact.json' saved.
+[2026.12.12-15.45.23:301][  0]LogAssetRegistryGenerator: Display: Saving asset registry v24.
+[2026.12.12-15.45.23:321][  0]LogAssetRegistryGenerator: Display: Generated development asset registry C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Cooked/Windows/MoppetUE59/Metadata/DevelopmentAssetRegistry.bin num assets 672, size is 521.60kb, XxHash64[LE] = 0xBF410BCB969C7DCC, waited on hash 0.00 seconds
+[2026.12.12-15.45.23:329][  0]LogAssetRegistryGenerator: Display: Generated asset registry num assets 665, size is 185.12kb
+[2026.12.12-15.45.23:355][  0]LogShaderLibrary: Display: 
+[2026.12.12-15.45.23:355][  0]LogShaderLibrary: Display: Shader Library 'MoppetUE59' (PCD3D_SM5-PCD3D_SM5) Stats:
+[2026.12.12-15.45.23:355][  0]LogShaderLibrary: Display: =================
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Assets: 187, Unique Shadermaps: 120 (64.17%)
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Total Shaders: 2164, Unique Shaders: 1476 (68.21%)
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Total Shader Size: 6.18mb, Unique Shaders Size: 4.71mb (76.21%)
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: === Extended info:
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Median number of shaders in shadermap: 10
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Maximum number of shaders in shadermap: 476
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display:     23, 18, 17, 16, 16, 16, 15, 15, 15, 11
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: SF_Pixel: 837 shaders (56.71%), compressed size: 2.51 MB (3.07 KB avg per shader), uncompressed size: 9.01 MB (11.02 KB avg per shader)
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: SF_Vertex: 521 shaders (35.30%), compressed size: 1.30 MB (2.56 KB avg per shader), uncompressed size: 3.91 MB (7.69 KB avg per shader)
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: SF_Compute: 116 shaders (7.86%), compressed size: 0.90 MB (7.94 KB avg per shader), uncompressed size: 4.03 MB (35.57 KB avg per shader)
+[2026.12.12-15.45.23:357][  0]LogShaderLibrary: Display: SF_Geometry: 2 shaders (0.14%), compressed size: 0.00 MB (1.76 KB avg per shader), uncompressed size: 0.01 MB (5.60 KB avg per shader)
+[2026.12.12-15.45.23:358][  0]LogShaderLibrary: Display: Textual dump saved to '../../../../../../Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Shaders/PCD3D_SM5-PCD3D_SM5/ShaderDebug-MoppetUE59-PCD3D_SM5-PCD3D_SM5/Dump.txt'
+[2026.12.12-15.45.23:358][  0]LogShaderLibrary: Display: =================
+[2026.12.12-15.45.23:365][  0]LogCook: Display: Dependent plugin "SteamShared" referenced by "EOS Shared" wasn't found in enabled plugins list when creating cook metadata file... skipping
+[2026.12.12-15.45.23:365][  0]LogCook: Display: Dependent plugin "UAF" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+[2026.12.12-15.45.23:365][  0]LogCook: Display: Dependent plugin "UAFAnimGraph" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+[2026.12.12-15.45.23:365][  0]LogCook: Display: Dependent plugin "UAFAnimNode" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+[2026.12.12-15.45.23:368][  0]LogCook: Display: Finalize package store(s)...
+[2026.12.12-15.45.23:368][  0]LogZenStoreWriter: Display: Flushing...
+[2026.12.12-15.45.23:738][  0]LogZenStoreWriter: Display: Saving Zen filesystem manifest 'C:/Users/Public/Documents/Github/model-workflow/agy-crybaby/benchmarks/hair/runs/goal15_ue59/MoppetUE59/Saved/Cooked/Windows/MoppetUE59/Metadata/zenfs.manifest'
+[2026.12.12-15.45.23:774][  0]LogZenStoreWriter: Display: Output:	58817 Public runtime script objects
+[2026.12.12-15.45.23:774][  0]LogCook: Display: Cook by the book total time in tick 7.317548s total time 11.831622
+[2026.12.12-15.45.23:774][  0]LogCook: Display: Peak Used virtual 2824 MiB Peak Used physical 2947 MiB
+[2026.12.12-15.45.23:774][  0]LogCook: Display: Packages Cooked: 655, Packages Incrementally Skipped: 0, Packages Skipped by Platform: 7, Total Packages: 662
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display: Hierarchy Timer Information:
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:   Root: 0.000s (0)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:     CleanSandbox: 0.038s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:     CollectFilesToCook: 0.013s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       CookModificationDelegate: 0.004s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:     GenerateLongPackageName: 0.000s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:     TickMainCookLoop: 7.375s (Workers: 19.247s) (66989)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       PumpPollables: 0.002s (Workers: 0.001s) (45)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       PumpRequests: 0.022s (22)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       LoadPackageForCooking: 1.426s (Workers: 0.649s) (30118)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       ValidateSourcePackage: 0.000s (662)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       SavingPackages: 4.729s (Workers: 6.473s) (37294)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:         PollPendingCookedPlatformDatas: 0.159s (Workers: 2.126s) (3348)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:         PrepareSave: 0.973s (Workers: 2.362s) (11952)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:         PrecachePlatformDataForNextPackage: 0.303s (Workers: 0.179s) (1933)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:           PrepareSave: 0.302s (Workers: 0.179s) (2178)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:         SaveCookedPackage: 3.238s (Workers: 1.802s) (25033)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:           GEditorSavePackage: 2.790s (Workers: 1.351s) (23527)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:             VerifyCanCookPackage: 0.003s (655)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:           TargetDomainDependencies: 0.186s (Workers: 0.000s) (668)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:         ClearAllCachedCookedPlatformData: 0.047s (Workers: 0.001s) (910)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       PostLoadPackageFixup: 0.000s (5)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       WaitForAsync: 1.002s (69870)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:     CookByTheBookFinished: 0.550s (Workers: 0.028s) (120)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       SavingCurrentIniSettings: 0.040s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:         ProcessingAccessedStrings: 0.002s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       ChunkGeneration: 0.013s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       FinishPopulateShaderLibrary: 0.000s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       CalculateReferencedSet: 0.000s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       CookArtifacts.UpdateOplogPackages: 0.007s (Workers: 0.010s) (20)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       PruneShaderLibrary: 0.000s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       GeneratorPreSave: 0.000s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       BuildChunkManifest: 0.014s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:         FixupPackageDependenciesForChunks: 0.007s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       SaveManifests: 0.000s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       SaveAssetRegistry: 0.029s (Workers: 0.008s) (85)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       WriteCookerOpenOrder: 0.003s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       WriteCookMetadata: 0.001s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       WriteReferencedSet: 0.001s (1)
+[2026.12.12-15.45.23:775][  0]LogCookStats: Display:       FinalizePackageStore: 0.406s (Workers: 0.010s) (17)
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: Misc Cook Stats
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: ===============
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: Validation
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     Stats=[]
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: Niagara
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraScriptTranslationCount=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraCpuScriptCompileCount=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraCpuScriptDdcCacheHitCount=10
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraCpuScriptDdcCacheMissCount=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraGpuScriptCompileCount=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraGpuScriptDdcCacheHitCount=2
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraGpuScriptDdcCacheMissCount=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NiagaraSystemWaitForCompilationCompleteTime=0.000047
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: ComputeKernelShader.Misc
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     ShadersCompiled=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: OpenColorIOShader.Misc
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     ShadersCompiled=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: NiagaraShader.Misc
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     ShadersCompiled=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: ShaderCompiler
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     BlockingTimeSec=0.000100
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     AsyncCompileTimeSec=2.572129
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     GlobalBeginCompileShaderTimeSec=0.012202
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     GlobalBeginCompileShaderCalls=153
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     ProcessAsyncResultsTimeSec=0.010361
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: GlobalShader.Misc
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     ShadersCompiled=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: Material
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     FinishCacheShadersSec=0.107428
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: Cook.Profile.Params
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     CookProject=MoppetUE59
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     CookCultures=
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     CookLabel=
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     TargetPlatforms=Windows
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     IsCookAll=false
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     IsCookOnTheFly=false
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     IsIncrementalCook=false
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     IsIterativeCook=false
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     IsFastCook=false
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     IsUnversioned=false
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: CookOnTheFlyServer.Package.Load
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NumRequestedLoads=3325
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NumPackagesLoaded=3592
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NumInlineLoads=267
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: CookOnTheFlyServer.Package.Save
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NumPackagesIncrementallySkipped=0
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: CookOnTheFlyServer.QueueSize
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     PeakRequest=568
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     PeakLoad=176
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     PeakSave=74
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: Package.Load
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     LoadPackageTimeSec=1.799016
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display: Package.Save
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     NumPackagesSaved=662
+[2026.12.12-15.45.23:778][  0]LogCookStats: Display:     SavePackageTimeSec=2.734005
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     TagPackageExportsPresaveTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     TagPackageExportsTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     FullyLoadLoadersTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     ResetLoadersTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     TagPackageExportsGetObjectsWithOuter=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     TagPackageExportsGetObjectsWithMarks=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     SerializeImportsTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     SortExportsSeekfreeInnerTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     SerializeExportsTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     SerializeBulkDataTimeSec=0.004049
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     AsyncWriteTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     MBWritten=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: Package.DifferentPackagesSizeMBPerAsset
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: Package.NumberOfDifferencesInPackagesPerAsset
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: Package.PackageDifferencesSizeMBPerAsset
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: Package.DiffTotal
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     NumberOfDifferentPackages=0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     DifferentPackagesSizeMB=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     NumberOfDifferencesInPackages=0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     PackageDifferencesSizeMB=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: UnversionedProperties
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     SavedStructs=0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     SavedMB=0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     EquivalentTaggedMB=0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     CompressionRatio=-nan(ind)
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:     BitfieldWasteKB=0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: 
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: Cook Profile
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ============
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0.CookWallTimeSec=21.033465
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 0.StartupWallTimeSec=9.027239
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1.CookProcessingTime=12.006226
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 1.StartCookByTheBookTimeSec=4.086618
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 1. 0.BlockOnAssetRegistryTimeSec=1.260664
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 1. 1.GameCookModificationDelegateTimeSec=0.004118
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 2.TickCookOnTheSideTimeSec=0.204770
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 2. 0.TickCookOnTheSideLoadPackagesTimeSec=1.427205
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 2. 1.TickCookOnTheSideSaveCookedPackageTimeSec=5.041936
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 2. 1. 0.TickCookOnTheSideResolveRedirectorsTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 2. 2.TickCookOnTheSidePrepareSaveTimeSec=1.266773
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 3.TickLoopGCTimeSec=0.030464
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 4.TickLoopRecompileShaderRequestsTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 5.TickLoopShaderProcessAsyncResultsTimeSec=0.000008
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 6.TickLoopProcessDeferredCommandsTimeSec=0.000002
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 7.TickLoopTickCommandletStatsTimeSec=0.000001
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 8.TickLoopFlushRenderingCommandsTimeSec=0.001781
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 9.ShaderFlushTimeSec=0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display:  0. 1. 10.ValidationTimeSec=0.000203
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: 
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: DDC Summary Stats
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: =================
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: BackEnd         = Installed
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: HasLocalCache   =      true
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: HasSharedCache  =     false
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: HasCloudCache   =     false
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: HasZenCache     =      true
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalGetHits    =      5613
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalGetMisses  =        21
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalGets       =      5634
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalGetHitPct  =  0.996273
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: GetMissPct      =  0.003727
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalPutHits    =        23
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalPutMisses  =         0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalPuts       =        23
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: TotalPutHitPct  =  1.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: PutMissPct      =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: LocalGetHits    =      3720
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: LocalGetMisses  =        21
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: LocalGetTotal   =      3741
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: LocalGetHitPct  =  0.994387
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: SharedGetHits   =         0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: SharedGetTotal  =         0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: SharedGetHitPct =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenLocalGetHits =      3720
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenLocalGetTotal=      3741
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenLocalGetHitPct=  0.994387
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenRemoteGetHits=         0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenRemoteGetTotal=         0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenRemoteGetHitPct=  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenRemoteReadSpeed=  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenRemoteWriteSpeed=  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ZenRemoteLatency=  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: CloudGetHits    =         0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: CloudGetTotal   =         0
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: CloudGetHitPct  =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: LocalLatency    =  0.333896
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: LocalReadSpeed  =183.281709
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: LocalWriteSpeed =  4.582701
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: SharedLatency   =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: SharedReadSpeed =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: SharedWriteSpeed=  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: CloudLatency    =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: CloudReadSpeed  =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: CloudWriteSpeed =  0.000000
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: 
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: DDC Resource Stats
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: =======================================================================================================
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: Asset Type                          Total Time (Sec)  GameThread Time (Sec)  Assets Built  MB Processed
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: ----------------------------------  ----------------  ---------------------  ------------  ------------
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: Texture                                         1.54                   0.00             0         54.61
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: MaterialShader                                  0.16                   0.13             3          9.85
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: BulkDataList                                    0.14                   0.00            15          0.61
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: GlobalShader                                    0.11                   0.11             0         12.49
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: STREAMEDAUDIO                                   0.08                   0.00             0          0.09
+[2026.12.12-15.45.23:779][  0]LogCookStats: Display: StaticMesh                                      0.06                   0.00             0          0.90
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: CardRepresentation                              0.04                   0.00             0          0.02
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: NavCollision                                    0.03                   0.00             0          0.03
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: Audio                                           0.02                   0.00             0          0.08
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: ComputeKernel                                   0.01                   0.01             0          0.10
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: ShaderCompileJob                                0.00                   0.00             2          0.18
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: GROOM                                           0.00                   0.00             0        140.32
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: BodySetup                                       0.00                   0.00             0          0.31
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: GROOMBINDING                                    0.00                   0.00             0          2.53
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: MaterialTranslation                             0.00                   0.00             3          0.00
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: NiagaraScript                                   0.00                   0.00             0          0.21
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: SkeletalMesh                                    0.00                   0.00             0         15.46
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: 
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: Accumulated DDC Resource Stats Per Asset Type
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: =======================================================================================================
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: AnimationSequence                               0.00                   0.00             0          0.00
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: Audio                                           0.02                   0.00             0          0.08
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: CardRepresentation                              0.04                   0.00             0          0.02
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: DistanceField                                   0.00                   0.00             0          0.00
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: MaterialShader                                  0.16                   0.13             3          9.85
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: MaterialTranslation                             0.00                   0.00             3          0.00
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: NiagaraScript                                   0.00                   0.00             0          0.21
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: SkeletalMesh                                    0.00                   0.00             0         15.46
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: StaticMesh                                      0.06                   0.00             0          0.90
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: Texture                                         1.54                   0.00             0         54.61
+[2026.12.12-15.45.23:780][  0]LogCookStats: Display: Other                                           0.38                   0.12            17        156.67
+[2026.12.12-15.45.23:780][  0]LogPackageBuildDependencyTracker: Display: Package Accesses (425 referencing packages with a total of 4651 unique accesses)
+[2026.12.12-15.45.23:780][  0]LogConfigBuildDependencyTracker: Display: Config Accesses (295 referencing packages with a total of 588 unique accesses). 1784 unique accesses that were not associated with a package.
+[2026.12.12-15.45.23:780][  0]LogCook: Display: ---- Finalisation: End ----
+[2026.12.12-15.45.23:780][  0]LogCook: Display: Done!
+[2026.12.12-15.45.23:780][  0]LogSavePackage: Display: Took 0.001183s to verify the EDL loading graph.
+[2026.12.12-15.45.23:780][  0]LogInit: Display: 
+[2026.12.12-15.45.23:780][  0]LogInit: Display: Success - 0 error(s), 0 warning(s)
+[2026.12.12-15.45.23:780][  0]LogInit: Display: 
+
+Execution of commandlet took:  12.01 seconds, PeakPhysMemoryMB=2947 MB, PeakVirtMemoryMB=2824 MB
+[2026.12.12-15.45.23:785][  0]LogToolsetRegistry: Display: Unregistering Toolset CustomizableObjectEditor.CustomizableObjectScriptingSubsystem
+[2026.12.12-15.45.23:790][  0]LogToolsetRegistry: Display: Unregistering Toolset SkeletalMeshEditor.SkeletalMeshEditorSubsystem
+[2026.12.12-15.45.23:794][  0]LogToolsetRegistry: Display: Unregistering Toolset SkeletalMeshModelingTools.SkeletalMeshConversionSubsystem
+[2026.12.12-15.45.23:797][  0]LogToolsetRegistry: Display: Unregistering Toolset DataflowEditor.DataflowScriptingSubsystem
+[2026.12.12-15.45.23:800][  0]LogToolsetRegistry: Display: Unregistering Toolset ToolsetRegistry.AgentSkillToolset
+[2026.12.12-15.45.23:803][  0]LogToolsetRegistry: Display: Unregistering Toolset AIAssistantEditor.AIAssistantToolset
+[2026.12.12-15.45.23:804][  0]LogToolsetRegistry: Display: Unregistering Toolset OptimusScripting.DeformerGraphScriptingSubsystem
+[2026.12.12-15.45.23:807][  0]LogToolsetRegistry: Display: Unregistering Toolset AutomationTestToolset.AutomationTestToolset
+[2026.12.12-15.45.23:808][  0]LogToolsetRegistry: Display: Unregistering Toolset LiveCodingToolset.LiveCodingToolset
+[2026.12.12-15.45.23:810][  0]LogToolsetRegistry: Display: Unregistering Toolset RewindDebuggerToolset.RewindDebuggerToolset
+[2026.12.12-15.45.23:812][  0]LogToolsetRegistry: Display: Unregistering Toolset RewindDebuggerVLogToolset.RewindDebuggerVLogToolset
+[2026.12.12-15.45.23:813][  0]LogToolsetRegistry: Display: Unregistering Toolset SlateInspectorToolset.SlateInspectorToolset
+[2026.12.12-15.45.23:819][  0]LogToolsetRegistry: Display: Unregistering Toolset Engine.ConsoleSubsystem
+[2026.12.12-15.45.23:821][  0]LogToolsetRegistry: Display: Unregistering Toolset Engine.LogSubsystem
+[2026.12.12-15.45.23:823][  0]LogToolsetRegistry: Display: Unregistering Toolset WidgetStaticAnalysisToolset.WidgetStaticAnalysisToolset
+[2026.12.12-15.45.23:825][  0]LogToolsetRegistry: Display: Unregistering Toolset NiagaraToolsets.NiagaraToolset_Info
+[2026.12.12-15.45.23:828][  0]LogToolsetRegistry: Display: Unregistering Toolset NiagaraToolsets.NiagaraToolset_Component
+[2026.12.12-15.45.23:829][  0]LogToolsetRegistry: Display: Unregistering Toolset NiagaraToolsets.NiagaraToolset_Blueprint
+[2026.12.12-15.45.23:830][  0]LogToolsetRegistry: Display: Unregistering Toolset NiagaraToolsets.NiagaraToolset_System
+[2026.12.12-15.45.23:834][  0]LogToolsetRegistry: Display: Unregistering Toolset NiagaraToolsets.NiagaraToolset_Assets
+[2026.12.12-15.45.23:835][  0]LogToolsetRegistry: Display: Unregistering Toolset CommonUIToolset.CommonUIToolset
+[2026.12.12-15.45.23:837][  0]LogToolsetRegistry: Display: Unregistering Toolset PCGEditor.PCGEditorSubsystem
+[2026.12.12-15.45.23:894][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.12-15.45.23:895][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.12-15.45.23:895][  0]LogStreaming: Display: ============ Loader Stats ============
+[2026.12.12-15.45.23:895][  0]LogStreaming: Display: Unique Partial Flushes: 0
+[2026.12.12-15.45.23:895][  0]LogStreaming: Display: ============ Loader Stats End ============
+[2026.12.12-15.45.24:128][  0]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+
+--- STDERR ---

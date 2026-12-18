@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-12-11T16:23:21.207295+00:00",
+  "repo_root": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby",
+  "moppet_module": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\src\\moppet\\__init__.py",
+  "git_commit": "f8b84fc48a27d14dd5c00fc07e5243fcde9c95fa",
+  "git_branch": "agy-crybaby",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.13 (main, Jul 23 2026, 14:44:57) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 621.47",
+  "blender_path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "blender_version": "Blender 5.3.0",
+  "unreal_5_9_path": "C:\\Users\\user\\Epic Games\\UE_5.9",
+  "unreal_editor_cmd": "C:\\Users\\user\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor-Cmd.exe",
+  "unit_convention": "meters (Z-up, -Y forward in Blender/Moppet; UE5 Alembic exported in cm via (-y, -x, z)*100)",
+  "canonical_data_model": {
+    "guides": "2048 clamped cubic B-splines (8 control points -> 24 eval knots, 0.0 mm root drift)",
+    "strands": "125000 explicit polylines (16 knots, 4 logical layers: undercoat/body/canopy/halo)",
+    "scalp": "256x256 canonical Lambert azimuthal UV, 6 anatomical zones, topological ear pinna exclusion",
+    "exports": [
+      ".blend (Cycles CURVES)",
+      ".ply (3DGS)",
+      ".cbhair v2 (quantized guides ~122KB)",
+      ".abc (Ogawa v1 UE5 Groom v1.5)"
+    ]
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "cv2": "5.1.0"
+  }
+}

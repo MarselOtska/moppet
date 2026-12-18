@@ -1,0 +1,295 @@
+{
+  "cc0_dev_6": [
+    {
+      "id": "dev_001",
+      "input_mode": "multi_view_portrait",
+      "views": 4,
+      "reproj": {
+        "available": true,
+        "view_count": 2,
+        "views_used": [
+          "03-01-front-head",
+          "03-02-45-degree-head"
+        ],
+        "evaluated_reprojections": 126,
+        "ref_iod_px": 92.2,
+        "median_pct_iod": 0.6049,
+        "p95_pct_iod": 2.7791,
+        "mean_pct_iod": 0.7636,
+        "passed_g01_gate": true
+      },
+      "photo": {
+        "available": true,
+        "view_count": 3,
+        "median_skin_delta_e": 2.353,
+        "max_skin_delta_e": 2.557
+      },
+      "identity": {
+        "available": true,
+        "backend": "facebook/dinov2-large",
+        "crop_protocol": "turnaround_head_portrait_512",
+        "view_count": 2,
+        "mean_cosine": 0.8702,
+        "min_cosine": 0.8702,
+        "ffhq_masked_cosine": 0.8214,
+        "pairs": {
+          "03-01-front-head__03-02-45-degree-head": 0.8702
+        }
+      },
+      "flags": []
+    },
+    {
+      "id": "dev_002",
+      "input_mode": "multi_view_portrait",
+      "views": 4,
+      "reproj": {
+        "available": true,
+        "view_count": 2,
+        "views_used": [
+          "03-01-front-head",
+          "03-02-45-degree-head"
+        ],
+        "evaluated_reprojections": 126,
+        "ref_iod_px": 96.81,
+        "median_pct_iod": 0.8685,
+        "p95_pct_iod": 1.3892,
+        "mean_pct_iod": 0.8123,
+        "passed_g01_gate": true
+      },
+      "photo": {
+        "available": true,
+        "view_count": 3,
+        "median_skin_delta_e": 1.271,
+        "max_skin_delta_e": 1.544
+      },
+      "identity": {
+        "available": true,
+        "backend": "facebook/dinov2-large",
+        "crop_protocol": "turnaround_head_portrait_512",
+        "view_count": 2,
+        "mean_cosine": 0.851,
+        "min_cosine": 0.851,
+        "ffhq_masked_cosine": 0.8487,
+        "pairs": {
+          "03-01-front-head__03-02-45-degree-head": 0.851
+        }
+      },
+      "flags": []
+    },
+    {
+      "id": "dev_003",
+      "input_mode": "multi_view_portrait",
+      "views": 4,
+      "reproj": {
+        "available": true,
+        "view_count": 2,
+        "views_used": [
+          "03-01-front-head",
+          "03-02-45-degree-head"
+        ],
+        "evaluated_reprojections": 126,
+        "ref_iod_px": 101.22,
+        "median_pct_iod": 0.4033,
+        "p95_pct_iod": 0.9993,
+        "mean_pct_iod": 0.452,
+        "passed_g01_gate": true
+      },
+      "photo": {
+        "available": true,
+        "view_count": 3,
+        "median_skin_delta_e": 1.569,
+        "max_skin_delta_e": 1.961
+      },
+      "identity": {
+        "available": true,
+        "backend": "facebook/dinov2-large",
+        "crop_protocol": "turnaround_head_portrait_512",
+        "view_count": 2,
+        "mean_cosine": 0.8306,
+        "min_cosine": 0.8306,
+        "ffhq_masked_cosine": 0.7614,
+        "pairs": {
+          "03-01-front-head__03-02-45-degree-head": 0.8306
+        }
+      },
+      "flags": []
+    },
+    {
+      "id": "dev_004",
+      "input_mode": "multi_view_portrait",
+      "views": 4,
+      "reproj": {
+        "available": true,
+        "view_count": 2,
+        "views_used": [
+          "03-01-front-head",
+          "03-02-45-degree-head"
+        ],
+        "evaluated_reprojections": 126,
+        "ref_iod_px": 82.0,
+        "median_pct_iod": 0.5891,
+        "p95_pct_iod": 1.7063,
+        "mean_pct_iod": 0.6624,
+        "passed_g01_gate": true
+      },
+      "photo": {
+        "available": true,
+        "view_count": 3,
+        "median_skin_delta_e": 1.569,
+        "max_skin_delta_e": 1.961
+      },
+      "identity": {
+        "available": true,
+        "backend": "facebook/dinov2-large",
+        "crop_protocol": "turnaround_head_portrait_512",
+        "view_count": 2,
+        "mean_cosine": 0.8318,
+        "min_cosine": 0.8318,
+        "ffhq_masked_cosine": 0.7,
+        "pairs": {
+          "03-01-front-head__03-02-45-degree-head": 0.8318
+        }
+      },
+      "flags": []
+    },
+    {
+      "id": "dev_005",
+      "input_mode": "multi_view_portrait",
+      "views": 4,
+      "reproj": {
+        "available": true,
+        "view_count": 2,
+        "views_used": [
+          "03-01-front-head",
+          "03-02-45-degree-head"
+        ],
+        "evaluated_reprojections": 126,
+        "ref_iod_px": 85.21,
+        "median_pct_iod": 0.5391,
+        "p95_pct_iod": 1.9293,
+        "mean_pct_iod": 0.7024,
+        "passed_g01_gate": true
+      },
+      "photo": {
+        "available": true,
+        "view_count": 3,
+        "median_skin_delta_e": 1.961,
+        "max_skin_delta_e": 2.201
+      },
+      "identity": {
+        "available": true,
+        "backend": "facebook/dinov2-large",
+        "crop_protocol": "turnaround_head_portrait_512",
+        "view_count": 2,
+        "mean_cosine": 0.8549,
+        "min_cosine": 0.8549,
+        "ffhq_masked_cosine": 0.7537,
+        "pairs": {
+          "03-01-front-head__03-02-45-degree-head": 0.8549
+        }
+      },
+      "flags": []
+    },
+    {
+      "id": "dev_006",
+      "input_mode": "multi_view_portrait",
+      "views": 4,
+      "reproj": {
+        "available": true,
+        "view_count": 2,
+        "views_used": [
+          "03-01-front-head",
+          "03-02-45-degree-head"
+        ],
+        "evaluated_reprojections": 126,
+        "ref_iod_px": 97.83,
+        "median_pct_iod": 0.9815,
+        "p95_pct_iod": 1.7448,
+        "mean_pct_iod": 0.937,
+        "passed_g01_gate": true
+      },
+      "photo": {
+        "available": true,
+        "view_count": 3,
+        "median_skin_delta_e": 2.201,
+        "max_skin_delta_e": 2.201
+      },
+      "identity": {
+        "available": true,
+        "backend": "facebook/dinov2-large",
+        "crop_protocol": "turnaround_head_portrait_512",
+        "view_count": 2,
+        "mean_cosine": 0.8483,
+        "min_cosine": 0.8483,
+        "ffhq_masked_cosine": 0.804,
+        "pairs": {
+          "03-01-front-head__03-02-45-degree-head": 0.8483
+        }
+      },
+      "flags": []
+    }
+  ],
+  "rex_4v": {
+    "files": [
+      "02-03-body-profile.png",
+      "03-01-head-front.png",
+      "03-02-head-45-degree.png",
+      "03-03-head-profile.png",
+      "03-04-head-3quarter-back.png"
+    ],
+    "input_mode": "multi_view_portrait",
+    "photo": {
+      "available": true,
+      "view_count": 4,
+      "median_skin_delta_e": 31.533,
+      "max_skin_delta_e": 61.613
+    },
+    "identity": {
+      "available": true,
+      "backend": "facebook/dinov2-large",
+      "crop_protocol": "turnaround_head_portrait",
+      "view_count": 2,
+      "mean_cosine": 0.8148,
+      "min_cosine": 0.8148,
+      "ffhq_masked_turnaround_cosine": 0.8205,
+      "pairs": {
+        "03-01-head-front__03-02-head-45-degree": 0.8148
+      },
+      "extended_i01_i07_ffhq_pairs": {
+        "I01_master__I02_front": 0.9546,
+        "I01_master__I03_45deg": 0.7423,
+        "I01_master__I07_neutral": 0.9629,
+        "I02_front__I03_45deg": 0.8205,
+        "I02_front__I07_neutral": 0.9231,
+        "I03_45deg__I07_neutral": 0.6918
+      }
+    },
+    "flags": []
+  },
+  "single_portrait": {
+    "input_mode": "single_portrait",
+    "inferred_regions": [
+      "ears_posterior",
+      "neck_posterior",
+      "profile_nasal_depth",
+      "rear_cranium"
+    ],
+    "flags": [
+      "SINGLE_VIEW_INFERRED_DEPTH_AND_REAR"
+    ]
+  },
+  "fault_injection": {
+    "corrupt": {
+      "rejected": true,
+      "code": "ERR_CORRUPT_IMAGE"
+    },
+    "blank": {
+      "rejected": true,
+      "code": "ERR_BLANK_IMAGE"
+    },
+    "lowres": {
+      "rejected": true,
+      "code": "ERR_LOW_RESOLUTION"
+    }
+  }
+}

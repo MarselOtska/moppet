@@ -1,0 +1,573 @@
+{
+  "elapsed_s": 18.59,
+  "identities": {
+    "dev_001": {
+      "gender_gt": 0.0,
+      "base_uninformed_neutral": false,
+      "surface_before_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13252,
+        "gt_visible_verts": 3336,
+        "median_mm": 0.5693,
+        "p95_mm": 2.0601,
+        "mean_mm": 0.738,
+        "coverage_le_2mm_pct": 93.59,
+        "coverage_le_4mm_pct": 99.61,
+        "passed_g02_gate": true
+      },
+      "surface_after_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13335,
+        "gt_visible_verts": 3336,
+        "median_mm": 0.7081,
+        "p95_mm": 2.8689,
+        "mean_mm": 0.9819,
+        "coverage_le_2mm_pct": 94.39,
+        "coverage_le_4mm_pct": 98.56,
+        "passed_g02_gate": true
+      },
+      "integrity": {
+        "vertex_count": 105129,
+        "triangle_count": 210176,
+        "non_finite_vertices": 0,
+        "degenerate_faces": 0,
+        "non_manifold_edges": 0,
+        "open_boundary_edges": 80,
+        "connected_components": 1,
+        "largest_component_verts": 105129,
+        "head_width_m": 0.1856,
+        "head_depth_m": 0.222,
+        "proportions_plausible": true,
+        "passed": true
+      },
+      "uv": {
+        "triangle_count": 210176,
+        "uv_flipped_triangles": 0,
+        "uv_zero_area_triangles": 0,
+        "uv_outside_unit_square": 0,
+        "total_uv_area_fraction": 0.7784,
+        "head_uv_area_pct": 44.78,
+        "border_padding_px_at_4k": 33.01,
+        "heavy_overlap_bins_1k": 5896,
+        "passed": true
+      },
+      "roundtrip": {
+        "mesh_primitives": 12,
+        "has_normals": true,
+        "has_uvs": true,
+        "max_normal_unit_err": 0.0,
+        "body_roundtrip_max_drift_mm": 0.0,
+        "passed": true
+      },
+      "skin_pbr_validation": {
+        "all_finite": true,
+        "metallic": 0.0,
+        "albedo_linear_p99": 0.2285,
+        "max_dielectric_f0": 0.036,
+        "energy_conserved": true,
+        "normal_max_unit_err": 0.0,
+        "normal_xy_relief_std": 0.04005,
+        "roughness_range": [
+          0.385,
+          0.6386
+        ],
+        "thickness_range": [
+          0.1624,
+          0.7288
+        ],
+        "sss_radius_rgb": [
+          0.8957,
+          0.308,
+          0.1637
+        ],
+        "passed": true
+      },
+      "sss_calibration": {
+        "skin_class": "human_melanin_0.51",
+        "melanin_estimate": 0.5143,
+        "sss_radius_rgb": [
+          0.8957,
+          0.308,
+          0.1637
+        ],
+        "sss_scale_m": 0.00721,
+        "sss_weight": 0.2686
+      },
+      "g06_eyes": {
+        "passed": true,
+        "components": {
+          "iris": 2,
+          "cornea": 2,
+          "eye_occlusion": 2,
+          "tearline": 2,
+          "eyelashes": 1
+        },
+        "has_eye_l_eye_r_bones": true,
+        "material_shaders_present": [
+          "cornea",
+          "eye_occlusion",
+          "eyebrow",
+          "eyelash",
+          "iris",
+          "skin",
+          "tearline"
+        ],
+        "eyes": {
+          "left": {
+            "center_m": [
+              0.0333,
+              -0.0432,
+              1.6343
+            ],
+            "radius_mm": 11.99,
+            "plausible_human_radius": true,
+            "cornea_clearance_mm": 0.164,
+            "gaze_angles_tested": 7,
+            "gaze_seated_ok": true
+          },
+          "right": {
+            "center_m": [
+              -0.0333,
+              -0.0432,
+              1.6343
+            ],
+            "radius_mm": 11.99,
+            "plausible_human_radius": true,
+            "cornea_clearance_mm": 0.164,
+            "gaze_angles_tested": 7,
+            "gaze_seated_ok": true
+          }
+        }
+      },
+      "g07_oral": {
+        "passed": true,
+        "oral_parts": [
+          "aaa_dev_001_mouth"
+        ],
+        "oral_total_triangles": 17548,
+        "oral_morph_count": 67,
+        "neutral_teeth_bleed_verts": 0,
+        "jaw_open_vertical_range_mm": 31.29,
+        "viseme_morph_count": 15,
+        "has_jaw_bone": true,
+        "has_tongue_bone": true
+      },
+      "g08_tertiary": {
+        "passed": true,
+        "eyebrows": {
+          "present": true,
+          "parts": [
+            "aaa_dev_001_eyebrows"
+          ],
+          "triangles": 504,
+          "zero_area_triangles": 0,
+          "root_to_skin_median_mm": 2.34,
+          "root_to_skin_p95_mm": 4.381,
+          "root_to_skin_max_mm": 5.009,
+          "ok": true
+        },
+        "region_normal_xy_std": {
+          "forehead_band": 0.04979,
+          "nose_cheek_band": 0.04718,
+          "lower_face_lip_band": 0.03827
+        },
+        "mip_distance_fade_energy": [
+          0.03118,
+          0.02754,
+          0.01838,
+          0.00789
+        ],
+        "smooth_mip_fade": true,
+        "non_uniform_regions": true,
+        "displacement_16bit_present": true,
+        "provenance_metadata_present": true
+      },
+      "g09_rig": {
+        "passed": true,
+        "arkit_52_present": 52,
+        "arkit_missing": [],
+        "arkit_degenerate": [],
+        "total_morphs": 67,
+        "required_bones": {
+          "head": true,
+          "neck_01": true,
+          "neck_02": true,
+          "jaw": true,
+          "eye_l": true,
+          "eye_r": true,
+          "tongue": true
+        },
+        "blink_closure_residual_gap_mm": {
+          "left": 0.0,
+          "right": 0.0
+        },
+        "max_blink_gap_mm": 0.0,
+        "combo_max_displacement_mm": {
+          "smile_squint": 9.48,
+          "frown_jaw": 27.63,
+          "asymmetric": 13.14,
+          "speech_aa_oo": 35.26
+        },
+        "combos_stable": true
+      },
+      "g10_wrinkles": {
+        "passed": true,
+        "neutral_drift": {
+          "normal_max": 0.0,
+          "roughness_max": 0.0,
+          "albedo_max": 0.0
+        },
+        "expressions": {
+          "frown": {
+            "weights_3": [
+              0.99,
+              0.0,
+              0.0
+            ],
+            "active_normal_xy_delta": 0.1719,
+            "min_nz": 0.7752,
+            "unit_err": 0.0,
+            "ok": true
+          },
+          "brow_raise": {
+            "weights_3": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "active_normal_xy_delta": 0.2486,
+            "min_nz": 0.7667,
+            "unit_err": 0.0,
+            "ok": true
+          },
+          "smile": {
+            "weights_3": [
+              0.0,
+              0.0,
+              0.999
+            ],
+            "active_normal_xy_delta": 0.1254,
+            "min_nz": 0.8276,
+            "unit_err": 0.0,
+            "ok": true
+          },
+          "asymmetric_brow": {
+            "weights_3": [
+              0.0,
+              0.807,
+              0.0
+            ],
+            "active_normal_xy_delta": 0.2026,
+            "min_nz": 0.8428,
+            "unit_err": 0.0,
+            "ok": true
+          }
+        },
+        "emergence_ramp": [
+          0.0,
+          0.00591,
+          0.01024,
+          0.01292,
+          0.01402
+        ],
+        "monotonic_smooth": true,
+        "embedded_maps_present": true
+      },
+      "skin_blend": "quality\\aaa2027\\renders\\G02_G03_val\\dev_001\\03_skin\\skin_baked.blend",
+      "skin_glb": "quality\\aaa2027\\renders\\G02_G03_val\\dev_001\\03_skin\\skin_baked.glb"
+    },
+    "dev_002": {
+      "gender_gt": 0.8,
+      "base_uninformed_neutral": true,
+      "surface_before_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13285,
+        "gt_visible_verts": 3333,
+        "median_mm": 0.3379,
+        "p95_mm": 1.2438,
+        "mean_mm": 0.4464,
+        "coverage_le_2mm_pct": 98.35,
+        "coverage_le_4mm_pct": 100.0,
+        "passed_g02_gate": true
+      },
+      "surface_after_mm": {
+        "alignment_method": "trimmed_rigid_metric_icp",
+        "distance_method": "bidirectional_point_to_triangle_surface",
+        "scale_factor": 1.0,
+        "pred_visible_verts": 13328,
+        "gt_visible_verts": 3333,
+        "median_mm": 0.7992,
+        "p95_mm": 3.0433,
+        "mean_mm": 1.0728,
+        "coverage_le_2mm_pct": 88.75,
+        "coverage_le_4mm_pct": 99.16,
+        "passed_g02_gate": true
+      },
+      "integrity": {
+        "vertex_count": 105129,
+        "triangle_count": 210176,
+        "non_finite_vertices": 0,
+        "degenerate_faces": 0,
+        "non_manifold_edges": 0,
+        "open_boundary_edges": 80,
+        "connected_components": 1,
+        "largest_component_verts": 105129,
+        "head_width_m": 0.1856,
+        "head_depth_m": 0.2232,
+        "proportions_plausible": true,
+        "passed": true
+      },
+      "uv": {
+        "triangle_count": 210176,
+        "uv_flipped_triangles": 0,
+        "uv_zero_area_triangles": 0,
+        "uv_outside_unit_square": 0,
+        "total_uv_area_fraction": 0.7784,
+        "head_uv_area_pct": 44.86,
+        "border_padding_px_at_4k": 33.01,
+        "heavy_overlap_bins_1k": 5896,
+        "passed": true
+      },
+      "roundtrip": {
+        "mesh_primitives": 12,
+        "has_normals": true,
+        "has_uvs": true,
+        "max_normal_unit_err": 0.0,
+        "body_roundtrip_max_drift_mm": 0.0,
+        "passed": true
+      },
+      "skin_pbr_validation": {
+        "all_finite": true,
+        "metallic": 0.0,
+        "albedo_linear_p99": 0.1156,
+        "max_dielectric_f0": 0.036,
+        "energy_conserved": true,
+        "normal_max_unit_err": 0.0,
+        "normal_xy_relief_std": 0.04013,
+        "roughness_range": [
+          0.3704,
+          0.6384
+        ],
+        "thickness_range": [
+          0.1624,
+          0.7315
+        ],
+        "sss_radius_rgb": [
+          0.8361,
+          0.2802,
+          0.1458
+        ],
+        "passed": true
+      },
+      "sss_calibration": {
+        "skin_class": "human_melanin_0.71",
+        "melanin_estimate": 0.7129,
+        "sss_radius_rgb": [
+          0.8361,
+          0.2802,
+          0.1458
+        ],
+        "sss_scale_m": 0.00672,
+        "sss_weight": 0.2487
+      },
+      "g06_eyes": {
+        "passed": true,
+        "components": {
+          "iris": 2,
+          "cornea": 2,
+          "eye_occlusion": 2,
+          "tearline": 2,
+          "eyelashes": 1
+        },
+        "has_eye_l_eye_r_bones": true,
+        "material_shaders_present": [
+          "cornea",
+          "eye_occlusion",
+          "eyebrow",
+          "eyelash",
+          "iris",
+          "skin",
+          "tearline"
+        ],
+        "eyes": {
+          "left": {
+            "center_m": [
+              0.0335,
+              -0.0425,
+              1.6343
+            ],
+            "radius_mm": 11.99,
+            "plausible_human_radius": true,
+            "cornea_clearance_mm": 0.164,
+            "gaze_angles_tested": 7,
+            "gaze_seated_ok": true
+          },
+          "right": {
+            "center_m": [
+              -0.0336,
+              -0.0425,
+              1.6343
+            ],
+            "radius_mm": 11.99,
+            "plausible_human_radius": true,
+            "cornea_clearance_mm": 0.164,
+            "gaze_angles_tested": 7,
+            "gaze_seated_ok": true
+          }
+        }
+      },
+      "g07_oral": {
+        "passed": true,
+        "oral_parts": [
+          "aaa_dev_002_mouth"
+        ],
+        "oral_total_triangles": 17548,
+        "oral_morph_count": 67,
+        "neutral_teeth_bleed_verts": 0,
+        "jaw_open_vertical_range_mm": 34.62,
+        "viseme_morph_count": 15,
+        "has_jaw_bone": true,
+        "has_tongue_bone": true
+      },
+      "g08_tertiary": {
+        "passed": true,
+        "eyebrows": {
+          "present": true,
+          "parts": [
+            "aaa_dev_002_eyebrows"
+          ],
+          "triangles": 504,
+          "zero_area_triangles": 0,
+          "root_to_skin_median_mm": 2.338,
+          "root_to_skin_p95_mm": 4.443,
+          "root_to_skin_max_mm": 5.337,
+          "ok": true
+        },
+        "region_normal_xy_std": {
+          "forehead_band": 0.04941,
+          "nose_cheek_band": 0.04699,
+          "lower_face_lip_band": 0.0382
+        },
+        "mip_distance_fade_energy": [
+          0.03122,
+          0.02759,
+          0.01841,
+          0.00791
+        ],
+        "smooth_mip_fade": true,
+        "non_uniform_regions": true,
+        "displacement_16bit_present": true,
+        "provenance_metadata_present": true
+      },
+      "g09_rig": {
+        "passed": true,
+        "arkit_52_present": 52,
+        "arkit_missing": [],
+        "arkit_degenerate": [],
+        "total_morphs": 67,
+        "required_bones": {
+          "head": true,
+          "neck_01": true,
+          "neck_02": true,
+          "jaw": true,
+          "eye_l": true,
+          "eye_r": true,
+          "tongue": true
+        },
+        "blink_closure_residual_gap_mm": {
+          "left": 0.0,
+          "right": 0.0
+        },
+        "max_blink_gap_mm": 0.0,
+        "combo_max_displacement_mm": {
+          "smile_squint": 9.38,
+          "frown_jaw": 32.77,
+          "asymmetric": 10.88,
+          "speech_aa_oo": 40.48
+        },
+        "combos_stable": true
+      },
+      "g10_wrinkles": {
+        "passed": true,
+        "neutral_drift": {
+          "normal_max": 0.0,
+          "roughness_max": 0.0,
+          "albedo_max": 0.0
+        },
+        "expressions": {
+          "frown": {
+            "weights_3": [
+              0.99,
+              0.0,
+              0.0
+            ],
+            "active_normal_xy_delta": 0.1719,
+            "min_nz": 0.7752,
+            "unit_err": 0.0,
+            "ok": true
+          },
+          "brow_raise": {
+            "weights_3": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "active_normal_xy_delta": 0.2486,
+            "min_nz": 0.7667,
+            "unit_err": 0.0,
+            "ok": true
+          },
+          "smile": {
+            "weights_3": [
+              0.0,
+              0.0,
+              0.999
+            ],
+            "active_normal_xy_delta": 0.1254,
+            "min_nz": 0.8276,
+            "unit_err": 0.0,
+            "ok": true
+          },
+          "asymmetric_brow": {
+            "weights_3": [
+              0.0,
+              0.807,
+              0.0
+            ],
+            "active_normal_xy_delta": 0.2026,
+            "min_nz": 0.8428,
+            "unit_err": 0.0,
+            "ok": true
+          }
+        },
+        "emergence_ramp": [
+          0.0,
+          0.00591,
+          0.01024,
+          0.01292,
+          0.01402
+        ],
+        "monotonic_smooth": true,
+        "embedded_maps_present": true
+      },
+      "skin_blend": "quality\\aaa2027\\renders\\G02_G03_val\\dev_002\\03_skin\\skin_baked.blend",
+      "skin_glb": "quality\\aaa2027\\renders\\G02_G03_val\\dev_002\\03_skin\\skin_baked.glb"
+    }
+  },
+  "canonical_correspondence": {
+    "same_vertex_count": true,
+    "vertex_count_a": 105129,
+    "vertex_count_b": 105129,
+    "same_face_topology": true,
+    "uv_correspondence_max_diff": 0.0,
+    "same_morph_names": true,
+    "passed": true
+  },
+  "g05_fitzpatrick_calibration": {}
+}

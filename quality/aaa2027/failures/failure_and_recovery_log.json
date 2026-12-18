@@ -1,0 +1,59 @@
+{
+  "schema_version": "aaa2027.failures.v1",
+  "recorded_failures_and_root_cause_fixes": [
+    {
+      "id": "FAIL-G00-01",
+      "goal": "G00",
+      "symptom": "Generated CC0 cohort identities rendered white clay / swapped iris-skin materials in Blender 5.3.",
+      "root_cause": "Blender 5.3 evaluated depsgraph ignored per-polygon material_index without foreach_set + me.update(); Sclera_Color.1005.exr Alpha cornea mask was unlinked.",
+      "fix": "Fixed blender/generate_cc0_cohort.py to use foreach_set('material_index'), link Sclera Alpha glass mix, and regenerate all 50 CC0 identities cleanly.",
+      "verified_resolved": true
+    },
+    {
+      "id": "FAIL-G02-01",
+      "goal": "G02",
+      "symptom": "Initial SubSurf-1 HD face optimization on dev_001 produced 756 flipped faces, 7,174 severely bent faces, 149.1x max edge stretch, and cratered ridges in hard_side light.",
+      "root_cause": "Single-vertex Adam landmark pulls on 4x-denser HD mesh without multi-ring smoothing, plus 1.8mm photo-luminance displacement.",
+      "fix": "Added 5-pass vectorized index_add_ graph-diffusion displacement preconditioning + 420x anti-folding barrier in src/moppet/stages/refine_face.py, reduced displacement scale to 0.22mm in blender/apply_skin_pbr.py, and added flipped_faces_vs_rest == 0 guard in check_mesh_integrity_arrays.",
+      "before_metrics": {"flipped_faces": 756, "bent_faces_lt_0_5": 7174, "dev_001_p95_mm": 2.8689},
+      "after_metrics": {"flipped_faces": 0, "bent_faces_lt_0_5": 0, "dev_001_p95_mm": 1.9898},
+      "verified_resolved": true
+    },
+    {
+      "id": "FAIL-G03-01",
+      "goal": "G03",
+      "symptom": "Cross-identity canonical correspondence failed (same_face_topology=False) and 246 UV triangles flipped after Catmull-Clark L1 subdivision.",
+      "root_cause": "Blender calc_loop_triangles() split quads along geometry-dependent shortest diagonals; SubSurf created UV bow-ties.",
+      "fix": "Implemented deterministic quad-to-triangle (0,1,2)+(0,2,3) split in _export_head_npz and _fix_uv_winding in blender/build_vitruvian_cc0.py.",
+      "before_metrics": {"same_face_topology": false, "uv_flipped_triangles": 246},
+      "after_metrics": {"same_face_topology": true, "uv_correspondence_max_diff": 0.0, "uv_flipped_triangles": 0},
+      "verified_resolved": true
+    },
+    {
+      "id": "FAIL-G06-01",
+      "goal": "G06",
+      "symptom": "dev_001 rendered milky-white eyes in Cycles OptiX when no dedicated eye close-up photo was provided.",
+      "root_cause": "Solid Transmission=1.0 IOR=1.376 glass shader on single-walled hollow cornea sphere caused internal reflection washout, and missing eye close-up left iris untextured.",
+      "fix": "Switched Cycles cornea to thin-shell Fresnel optical shader (Transparent + Glossy via LayerWeight Fresnel) in blender/apply_skin_pbr.py and added portrait-sampled synthesize_iris_from_portrait in src/moppet/stages/bake_skin_pbr.py.",
+      "verified_resolved": true
+    },
+    {
+      "id": "FAIL-G09-01",
+      "goal": "G09",
+      "symptom": "Unseen female holdout_001 failed G09 blink gate with 0.560 mm left / 0.527 mm right residual gap (> 0.50 mm gate) when fitted from neutral base.",
+      "root_cause": "Face fitting widened the neutral base eye aperture while eyeBlinkLeft/Right delta travel remained unscaled.",
+      "fix": "Added automatic per-identity blink-closure travel calibration in blender/apply_face_fit.py.",
+      "before_metrics": {"holdout_001_max_blink_gap_mm": 0.56},
+      "after_metrics": {"holdout_001_max_blink_gap_mm": 0.0, "holdout_6_cohort_max_blink_gap_mm": 0.003},
+      "verified_resolved": true
+    },
+    {
+      "id": "FAIL-G14-01",
+      "goal": "G14",
+      "symptom": "G14 CI defect-injection test revealed validate_pbr_material_package did not reject non-human lavender SSS (0.72, 0.50, 0.88).",
+      "root_cause": "Missing red-dominant SSS physics invariant (sss_r > sss_g and sss_r > sss_b).",
+      "fix": "Added sss_red_dominant hard check to validate_pbr_material_package in src/moppet/skin/pbr_maps_aaa2027.py.",
+      "verified_resolved": true
+    }
+  ]
+}

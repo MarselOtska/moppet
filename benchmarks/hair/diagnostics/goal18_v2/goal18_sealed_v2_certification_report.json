@@ -1,0 +1,1453 @@
+{
+  "goal": "18_v2",
+  "sealed_band": "sealed_v2 (seeds 1000001..1000012)",
+  "certification_status": "SEALED_CERTIFICATION_PARTIAL",
+  "review_status": "SELF_CHECKED",
+  "visual_signoff": "PENDING_INDEPENDENT_PRINCIPAL_REVIEWER",
+  "engineering_gate_pass": false,
+  "scope_qualification": "Single-run certification across 12 previously untouched clean-room synthetic grooms (sealed_v2 seeds 1000001..1000012, 6 unseen families, 1/2/4/6-view budgets, adaptive Gameplay LOD, relighting, scalp & beard). Real-portrait validation covers the 2 locally supplied calibrated packs (Vela Marr, Rex Thorbo). Commercial AAA certification requires independent reviewer audit, principal human visual signoff, and legal clearance of legacy main-branch provenance items P1-P4, P6-P8.",
+  "frozen_commit": "45154c0203c499fdf85e5062b29031433288a690",
+  "source_tree_sha256": "266922cf18a5bf5fa3bd3b91cd4a907428ed2b03e03cf386c84dc411b2392712",
+  "protocol_sha256": "f8ea89371e4698a93caa5c98a4cb82bbe24d629e3c150ebe572f0071b7f869f9",
+  "spectral_vit_v2_ckpt_sha256": "e10766e998b6511a7f1930c482974f67a0684970b4a67f5a5b6a89e5c858435e",
+  "engineering_checks": {
+    "zero_nan_or_inf": true,
+    "root_drift_le_0_1mm": true,
+    "cross_backend_sil_iou_ge_0_93": true,
+    "hero_vs_gameplay_lod_iou_ge_0_93": true,
+    "relight_cross_backend_de00_le_3": true,
+    "sparse_4v_iou_gap_le_0_08": false,
+    "sparse_4v_heldout_iou_ge_0_85": true
+  },
+  "budgets_summary_refined_v2": {
+    "1v": {
+      "mean_heldout_iou": 0.7666,
+      "worst_heldout_iou": 0.6091,
+      "mean_train_iou": 0.8956,
+      "mean_iou_gap": 0.129,
+      "mean_skin_bleed_w_pct": 15.742,
+      "median_vis_depth_mm": 33.64,
+      "median_vis_tan2d_deg": 39.95,
+      "median_3d_err_mm": 17.58,
+      "median_tan_3d_deg": 43.15,
+      "max_root_drift_mm": 0.0
+    },
+    "2v": {
+      "mean_heldout_iou": 0.8421,
+      "worst_heldout_iou": 0.7365,
+      "mean_train_iou": 0.9497,
+      "mean_iou_gap": 0.1076,
+      "mean_skin_bleed_w_pct": 14.582,
+      "median_vis_depth_mm": 33.81,
+      "median_vis_tan2d_deg": 35.33,
+      "median_3d_err_mm": 19.31,
+      "median_tan_3d_deg": 38.86,
+      "max_root_drift_mm": 0.0
+    },
+    "4v": {
+      "mean_heldout_iou": 0.8798,
+      "worst_heldout_iou": 0.8258,
+      "mean_train_iou": 0.9705,
+      "mean_iou_gap": 0.0908,
+      "mean_skin_bleed_w_pct": 3.413,
+      "median_vis_depth_mm": 35.51,
+      "median_vis_tan2d_deg": 33.7,
+      "median_3d_err_mm": 20.05,
+      "median_tan_3d_deg": 38.96,
+      "max_root_drift_mm": 0.0
+    },
+    "6v": {
+      "mean_heldout_iou": 0.9701,
+      "worst_heldout_iou": 0.9517,
+      "mean_train_iou": 0.9701,
+      "mean_iou_gap": 0.0,
+      "mean_skin_bleed_w_pct": 0.936,
+      "median_vis_depth_mm": 34.86,
+      "median_vis_tan2d_deg": 24.79,
+      "median_3d_err_mm": 19.19,
+      "median_tan_3d_deg": 37.28,
+      "max_root_drift_mm": 0.0
+    }
+  },
+  "budgets_summary_raw_v2": {
+    "1v": {
+      "mean_heldout_iou": 0.6666,
+      "worst_heldout_iou": 0.5102,
+      "mean_train_iou": 0.5694,
+      "mean_iou_gap": 0.0,
+      "mean_skin_bleed_w_pct": 16.929,
+      "median_vis_depth_mm": 32.61,
+      "median_vis_tan2d_deg": 29.59,
+      "median_3d_err_mm": 17.77,
+      "median_tan_3d_deg": 20.84,
+      "max_root_drift_mm": 1e-05
+    },
+    "2v": {
+      "mean_heldout_iou": 0.6668,
+      "worst_heldout_iou": 0.513,
+      "mean_train_iou": 0.6117,
+      "mean_iou_gap": 0.0,
+      "mean_skin_bleed_w_pct": 16.826,
+      "median_vis_depth_mm": 32.02,
+      "median_vis_tan2d_deg": 29.61,
+      "median_3d_err_mm": 17.92,
+      "median_tan_3d_deg": 20.29,
+      "max_root_drift_mm": 1e-05
+    },
+    "4v": {
+      "mean_heldout_iou": 0.6787,
+      "worst_heldout_iou": 0.5114,
+      "mean_train_iou": 0.633,
+      "mean_iou_gap": 0.0002,
+      "mean_skin_bleed_w_pct": 16.617,
+      "median_vis_depth_mm": 33.45,
+      "median_vis_tan2d_deg": 28.98,
+      "median_3d_err_mm": 18.02,
+      "median_tan_3d_deg": 20.4,
+      "max_root_drift_mm": 1e-05
+    },
+    "6v": {
+      "mean_heldout_iou": 0.6489,
+      "worst_heldout_iou": 0.5041,
+      "mean_train_iou": 0.6489,
+      "mean_iou_gap": 0.0,
+      "mean_skin_bleed_w_pct": 16.684,
+      "median_vis_depth_mm": 33.79,
+      "median_vis_tan2d_deg": 29.92,
+      "median_3d_err_mm": 18.06,
+      "median_tan_3d_deg": 20.2,
+      "max_root_drift_mm": 1e-05
+    }
+  },
+  "cross_backend_parity_mean_iou": 0.9957,
+  "hero_vs_gameplay_lod_mean_iou": 0.9801,
+  "hero_vs_gameplay_lod_worst_iou": 0.949,
+  "relight_backlight_median_de00": 0.33,
+  "beard_identities_separate": [
+    {
+      "groom_id": "v2_synth_sealed_11_beard_short_saltpepper",
+      "beard_present": true,
+      "beard_n_strands": 320,
+      "beard_cross_backend_sil_iou": 0.9871,
+      "scalp_4v_refined_heldout_iou": 0.9113
+    },
+    {
+      "groom_id": "v2_synth_sealed_12_beard_full_wavy",
+      "beard_present": true,
+      "beard_n_strands": 320,
+      "beard_cross_backend_sil_iou": 0.9897,
+      "scalp_4v_refined_heldout_iou": 0.8633
+    }
+  ],
+  "per_identity": [
+    {
+      "groom_id": "v2_synth_sealed_01_straight_long",
+      "family": "sealed_coily_afro_volume",
+      "seed": 1000001,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.4575,
+          "heldout_iou": 0.5169,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.527,
+          "vis_depth_med_mm": 42.5,
+          "vis_tan2d_med_deg": 48.57,
+          "err_3d_med_mm": 23.63,
+          "tan_3d_med_deg": 75.51,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.4887,
+          "heldout_iou": 0.513,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.132,
+          "vis_depth_med_mm": 41.71,
+          "vis_tan2d_med_deg": 48.35,
+          "err_3d_med_mm": 23.43,
+          "tan_3d_med_deg": 76.22,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.5024,
+          "heldout_iou": 0.5114,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.075,
+          "vis_depth_med_mm": 42.19,
+          "vis_tan2d_med_deg": 47.62,
+          "err_3d_med_mm": 23.23,
+          "tan_3d_med_deg": 76.28,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.5054,
+          "heldout_iou": 0.5054,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.056,
+          "vis_depth_med_mm": 42.33,
+          "vis_tan2d_med_deg": 48.0,
+          "err_3d_med_mm": 23.17,
+          "tan_3d_med_deg": 76.25,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9544,
+          "heldout_iou": 0.6857,
+          "iou_gap": 0.2687,
+          "skin_bleed_w_pct": 11.352,
+          "vis_depth_med_mm": 44.02,
+          "vis_tan2d_med_deg": 45.95,
+          "err_3d_med_mm": 23.65,
+          "tan_3d_med_deg": 63.49,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9695,
+          "heldout_iou": 0.8133,
+          "iou_gap": 0.1562,
+          "skin_bleed_w_pct": 4.951,
+          "vis_depth_med_mm": 46.18,
+          "vis_tan2d_med_deg": 45.49,
+          "err_3d_med_mm": 22.76,
+          "tan_3d_med_deg": 64.76,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9767,
+          "heldout_iou": 0.8258,
+          "iou_gap": 0.1509,
+          "skin_bleed_w_pct": 1.261,
+          "vis_depth_med_mm": 48.64,
+          "vis_tan2d_med_deg": 46.85,
+          "err_3d_med_mm": 21.99,
+          "tan_3d_med_deg": 65.56,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.974,
+          "heldout_iou": 0.974,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.019,
+          "vis_depth_med_mm": 45.01,
+          "vis_tan2d_med_deg": 43.07,
+          "err_3d_med_mm": 21.77,
+          "tan_3d_med_deg": 65.71,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9972,
+      "hero_vs_gameplay_lod_iou": 0.9888,
+      "relight_backlight_de00": 0.59
+    },
+    {
+      "groom_id": "v2_synth_sealed_02_wavy_layered",
+      "family": "sealed_asymmetric_undercut",
+      "seed": 1000002,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.5411,
+          "heldout_iou": 0.6788,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 35.363,
+          "vis_depth_med_mm": 22.71,
+          "vis_tan2d_med_deg": 11.41,
+          "err_3d_med_mm": 19.95,
+          "tan_3d_med_deg": 12.99,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.6152,
+          "heldout_iou": 0.6804,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 33.031,
+          "vis_depth_med_mm": 21.29,
+          "vis_tan2d_med_deg": 11.98,
+          "err_3d_med_mm": 19.38,
+          "tan_3d_med_deg": 12.95,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.6373,
+          "heldout_iou": 0.7087,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 31.822,
+          "vis_depth_med_mm": 21.49,
+          "vis_tan2d_med_deg": 10.29,
+          "err_3d_med_mm": 19.07,
+          "tan_3d_med_deg": 12.98,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.6607,
+          "heldout_iou": 0.6607,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 31.347,
+          "vis_depth_med_mm": 23.03,
+          "vis_tan2d_med_deg": 12.49,
+          "err_3d_med_mm": 19.1,
+          "tan_3d_med_deg": 12.96,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9064,
+          "heldout_iou": 0.7942,
+          "iou_gap": 0.1122,
+          "skin_bleed_w_pct": 34.801,
+          "vis_depth_med_mm": 23.23,
+          "vis_tan2d_med_deg": 18.43,
+          "err_3d_med_mm": 20.96,
+          "tan_3d_med_deg": 22.41,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9365,
+          "heldout_iou": 0.8478,
+          "iou_gap": 0.0887,
+          "skin_bleed_w_pct": 27.073,
+          "vis_depth_med_mm": 21.61,
+          "vis_tan2d_med_deg": 18.94,
+          "err_3d_med_mm": 21.26,
+          "tan_3d_med_deg": 23.53,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9447,
+          "heldout_iou": 0.8706,
+          "iou_gap": 0.0741,
+          "skin_bleed_w_pct": 10.838,
+          "vis_depth_med_mm": 20.17,
+          "vis_tan2d_med_deg": 18.21,
+          "err_3d_med_mm": 21.51,
+          "tan_3d_med_deg": 23.48,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9517,
+          "heldout_iou": 0.9517,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 2.72,
+          "vis_depth_med_mm": 22.3,
+          "vis_tan2d_med_deg": 13.27,
+          "err_3d_med_mm": 21.13,
+          "tan_3d_med_deg": 20.49,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9916,
+      "hero_vs_gameplay_lod_iou": 0.9765,
+      "relight_backlight_de00": 0.29
+    },
+    {
+      "groom_id": "v2_synth_sealed_03_curly_bob",
+      "family": "sealed_curtain_bangs_long",
+      "seed": 1000003,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.8131,
+          "heldout_iou": 0.8228,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 54.62,
+          "vis_depth_med_mm": 46.2,
+          "vis_tan2d_med_deg": 11.15,
+          "err_3d_med_mm": 14.23,
+          "tan_3d_med_deg": 14.11,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.786,
+          "heldout_iou": 0.8323,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 56.766,
+          "vis_depth_med_mm": 44.18,
+          "vis_tan2d_med_deg": 11.34,
+          "err_3d_med_mm": 14.01,
+          "tan_3d_med_deg": 14.24,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.8138,
+          "heldout_iou": 0.8325,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 57.756,
+          "vis_depth_med_mm": 45.92,
+          "vis_tan2d_med_deg": 10.87,
+          "err_3d_med_mm": 14.32,
+          "tan_3d_med_deg": 14.28,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.8204,
+          "heldout_iou": 0.8204,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 57.591,
+          "vis_depth_med_mm": 44.3,
+          "vis_tan2d_med_deg": 11.18,
+          "err_3d_med_mm": 14.41,
+          "tan_3d_med_deg": 14.29,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.938,
+          "heldout_iou": 0.8581,
+          "iou_gap": 0.0799,
+          "skin_bleed_w_pct": 52.475,
+          "vis_depth_med_mm": 46.78,
+          "vis_tan2d_med_deg": 13.41,
+          "err_3d_med_mm": 17.22,
+          "tan_3d_med_deg": 17.65,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9379,
+          "heldout_iou": 0.8927,
+          "iou_gap": 0.0452,
+          "skin_bleed_w_pct": 54.785,
+          "vis_depth_med_mm": 47.28,
+          "vis_tan2d_med_deg": 14.01,
+          "err_3d_med_mm": 19.51,
+          "tan_3d_med_deg": 17.68,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9645,
+          "heldout_iou": 0.9225,
+          "iou_gap": 0.042,
+          "skin_bleed_w_pct": 4.785,
+          "vis_depth_med_mm": 49.1,
+          "vis_tan2d_med_deg": 13.78,
+          "err_3d_med_mm": 23.17,
+          "tan_3d_med_deg": 17.35,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9667,
+          "heldout_iou": 0.9667,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 1.98,
+          "vis_depth_med_mm": 45.35,
+          "vis_tan2d_med_deg": 10.8,
+          "err_3d_med_mm": 22.27,
+          "tan_3d_med_deg": 16.28,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9979,
+      "hero_vs_gameplay_lod_iou": 0.9932,
+      "relight_backlight_de00": 0.0
+    },
+    {
+      "groom_id": "v2_synth_sealed_04_coily_afro",
+      "family": "sealed_pompadour_swept",
+      "seed": 1000004,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.4588,
+          "heldout_iou": 0.584,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.762,
+          "vis_depth_med_mm": 35.06,
+          "vis_tan2d_med_deg": 24.94,
+          "err_3d_med_mm": 14.52,
+          "tan_3d_med_deg": 10.17,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.5239,
+          "heldout_iou": 0.5845,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.751,
+          "vis_depth_med_mm": 32.9,
+          "vis_tan2d_med_deg": 24.74,
+          "err_3d_med_mm": 14.57,
+          "tan_3d_med_deg": 10.16,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.5501,
+          "heldout_iou": 0.6016,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 2.942,
+          "vis_depth_med_mm": 34.11,
+          "vis_tan2d_med_deg": 23.44,
+          "err_3d_med_mm": 13.8,
+          "tan_3d_med_deg": 9.86,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.567,
+          "heldout_iou": 0.567,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.188,
+          "vis_depth_med_mm": 35.7,
+          "vis_tan2d_med_deg": 24.05,
+          "err_3d_med_mm": 13.95,
+          "tan_3d_med_deg": 9.74,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9527,
+          "heldout_iou": 0.7591,
+          "iou_gap": 0.1936,
+          "skin_bleed_w_pct": 6.118,
+          "vis_depth_med_mm": 37.05,
+          "vis_tan2d_med_deg": 34.62,
+          "err_3d_med_mm": 15.26,
+          "tan_3d_med_deg": 32.94,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9607,
+          "heldout_iou": 0.8458,
+          "iou_gap": 0.1149,
+          "skin_bleed_w_pct": 4.126,
+          "vis_depth_med_mm": 38.51,
+          "vis_tan2d_med_deg": 30.93,
+          "err_3d_med_mm": 15.68,
+          "tan_3d_med_deg": 27.49,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9704,
+          "heldout_iou": 0.8541,
+          "iou_gap": 0.1163,
+          "skin_bleed_w_pct": 3.528,
+          "vis_depth_med_mm": 40.58,
+          "vis_tan2d_med_deg": 30.69,
+          "err_3d_med_mm": 15.69,
+          "tan_3d_med_deg": 26.55,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9631,
+          "heldout_iou": 0.9631,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.0,
+          "vis_depth_med_mm": 39.24,
+          "vis_tan2d_med_deg": 22.53,
+          "err_3d_med_mm": 15.08,
+          "tan_3d_med_deg": 24.5,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9948,
+      "hero_vs_gameplay_lod_iou": 0.9733,
+      "relight_backlight_de00": 0.32
+    },
+    {
+      "groom_id": "v2_synth_sealed_05_spiky_short",
+      "family": "sealed_dense_curls_shoulder",
+      "seed": 1000005,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.7454,
+          "heldout_iou": 0.7963,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 34.378,
+          "vis_depth_med_mm": 31.42,
+          "vis_tan2d_med_deg": 46.48,
+          "err_3d_med_mm": 17.46,
+          "tan_3d_med_deg": 57.24,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.753,
+          "heldout_iou": 0.7942,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 34.758,
+          "vis_depth_med_mm": 29.95,
+          "vis_tan2d_med_deg": 46.42,
+          "err_3d_med_mm": 17.12,
+          "tan_3d_med_deg": 57.28,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.7709,
+          "heldout_iou": 0.7845,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 34.378,
+          "vis_depth_med_mm": 29.61,
+          "vis_tan2d_med_deg": 46.57,
+          "err_3d_med_mm": 16.98,
+          "tan_3d_med_deg": 57.33,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.7771,
+          "heldout_iou": 0.7771,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 35.233,
+          "vis_depth_med_mm": 30.54,
+          "vis_tan2d_med_deg": 46.56,
+          "err_3d_med_mm": 17.02,
+          "tan_3d_med_deg": 57.32,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9395,
+          "heldout_iou": 0.8619,
+          "iou_gap": 0.0776,
+          "skin_bleed_w_pct": 30.864,
+          "vis_depth_med_mm": 32.27,
+          "vis_tan2d_med_deg": 44.26,
+          "err_3d_med_mm": 19.27,
+          "tan_3d_med_deg": 56.1,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9666,
+          "heldout_iou": 0.9055,
+          "iou_gap": 0.061,
+          "skin_bleed_w_pct": 34.568,
+          "vis_depth_med_mm": 31.91,
+          "vis_tan2d_med_deg": 43.2,
+          "err_3d_med_mm": 19.58,
+          "tan_3d_med_deg": 56.8,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9729,
+          "heldout_iou": 0.9174,
+          "iou_gap": 0.0555,
+          "skin_bleed_w_pct": 0.855,
+          "vis_depth_med_mm": 32.73,
+          "vis_tan2d_med_deg": 42.94,
+          "err_3d_med_mm": 19.5,
+          "tan_3d_med_deg": 57.18,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9767,
+          "heldout_iou": 0.9767,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.57,
+          "vis_depth_med_mm": 33.55,
+          "vis_tan2d_med_deg": 35.56,
+          "err_3d_med_mm": 19.23,
+          "tan_3d_med_deg": 56.46,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9983,
+      "hero_vs_gameplay_lod_iou": 0.9954,
+      "relight_backlight_de00": 0.36
+    },
+    {
+      "groom_id": "v2_synth_sealed_06_cropped_buzz",
+      "family": "sealed_buzz_receding_hairline",
+      "seed": 1000006,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.4498,
+          "heldout_iou": 0.6168,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.743,
+          "vis_depth_med_mm": 29.22,
+          "vis_tan2d_med_deg": 40.49,
+          "err_3d_med_mm": 18.07,
+          "tan_3d_med_deg": 41.67,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.53,
+          "heldout_iou": 0.6098,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 4.145,
+          "vis_depth_med_mm": 30.0,
+          "vis_tan2d_med_deg": 40.56,
+          "err_3d_med_mm": 18.72,
+          "tan_3d_med_deg": 41.57,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.553,
+          "heldout_iou": 0.6246,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 4.198,
+          "vis_depth_med_mm": 31.11,
+          "vis_tan2d_med_deg": 41.4,
+          "err_3d_med_mm": 19.64,
+          "tan_3d_med_deg": 41.5,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.5749,
+          "heldout_iou": 0.5749,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 4.557,
+          "vis_depth_med_mm": 31.68,
+          "vis_tan2d_med_deg": 40.2,
+          "err_3d_med_mm": 19.75,
+          "tan_3d_med_deg": 41.37,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.7305,
+          "heldout_iou": 0.6513,
+          "iou_gap": 0.0792,
+          "skin_bleed_w_pct": 3.067,
+          "vis_depth_med_mm": 27.03,
+          "vis_tan2d_med_deg": 44.34,
+          "err_3d_med_mm": 16.08,
+          "tan_3d_med_deg": 53.52,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9325,
+          "heldout_iou": 0.7668,
+          "iou_gap": 0.1658,
+          "skin_bleed_w_pct": 1.597,
+          "vis_depth_med_mm": 18.79,
+          "vis_tan2d_med_deg": 40.96,
+          "err_3d_med_mm": 12.16,
+          "tan_3d_med_deg": 51.97,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9894,
+          "heldout_iou": 0.8457,
+          "iou_gap": 0.1437,
+          "skin_bleed_w_pct": 0.804,
+          "vis_depth_med_mm": 11.85,
+          "vis_tan2d_med_deg": 39.59,
+          "err_3d_med_mm": 8.88,
+          "tan_3d_med_deg": 53.02,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9807,
+          "heldout_iou": 0.9807,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.095,
+          "vis_depth_med_mm": 10.33,
+          "vis_tan2d_med_deg": 30.33,
+          "err_3d_med_mm": 7.78,
+          "tan_3d_med_deg": 52.37,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.993,
+      "hero_vs_gameplay_lod_iou": 0.9511,
+      "relight_backlight_de00": 0.46
+    },
+    {
+      "groom_id": "v2_synth_sealed_07_bangs_swept",
+      "family": "sealed_coily_afro_volume",
+      "seed": 1000007,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.4478,
+          "heldout_iou": 0.5102,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.295,
+          "vis_depth_med_mm": 44.09,
+          "vis_tan2d_med_deg": 47.56,
+          "err_3d_med_mm": 22.92,
+          "tan_3d_med_deg": 70.54,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.482,
+          "heldout_iou": 0.5149,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.442,
+          "vis_depth_med_mm": 43.02,
+          "vis_tan2d_med_deg": 47.81,
+          "err_3d_med_mm": 22.7,
+          "tan_3d_med_deg": 70.68,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.4938,
+          "heldout_iou": 0.521,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.246,
+          "vis_depth_med_mm": 43.96,
+          "vis_tan2d_med_deg": 47.29,
+          "err_3d_med_mm": 22.45,
+          "tan_3d_med_deg": 71.2,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.5041,
+          "heldout_iou": 0.5041,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.262,
+          "vis_depth_med_mm": 43.5,
+          "vis_tan2d_med_deg": 47.49,
+          "err_3d_med_mm": 22.43,
+          "tan_3d_med_deg": 70.94,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9535,
+          "heldout_iou": 0.6842,
+          "iou_gap": 0.2693,
+          "skin_bleed_w_pct": 7.304,
+          "vis_depth_med_mm": 45.59,
+          "vis_tan2d_med_deg": 45.73,
+          "err_3d_med_mm": 22.63,
+          "tan_3d_med_deg": 61.93,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9736,
+          "heldout_iou": 0.8246,
+          "iou_gap": 0.149,
+          "skin_bleed_w_pct": 3.538,
+          "vis_depth_med_mm": 47.11,
+          "vis_tan2d_med_deg": 45.82,
+          "err_3d_med_mm": 21.67,
+          "tan_3d_med_deg": 63.12,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9783,
+          "heldout_iou": 0.8584,
+          "iou_gap": 0.1199,
+          "skin_bleed_w_pct": 0.901,
+          "vis_depth_med_mm": 49.96,
+          "vis_tan2d_med_deg": 45.92,
+          "err_3d_med_mm": 20.61,
+          "tan_3d_med_deg": 63.23,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9743,
+          "heldout_iou": 0.9743,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.0,
+          "vis_depth_med_mm": 46.6,
+          "vis_tan2d_med_deg": 42.57,
+          "err_3d_med_mm": 20.28,
+          "tan_3d_med_deg": 64.25,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9966,
+      "hero_vs_gameplay_lod_iou": 0.9884,
+      "relight_backlight_de00": 0.54
+    },
+    {
+      "groom_id": "v2_synth_sealed_08_asym_undercut",
+      "family": "sealed_asymmetric_undercut",
+      "seed": 1000008,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.5385,
+          "heldout_iou": 0.6819,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 19.575,
+          "vis_depth_med_mm": 20.72,
+          "vis_tan2d_med_deg": 8.39,
+          "err_3d_med_mm": 20.77,
+          "tan_3d_med_deg": 6.7,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.6098,
+          "heldout_iou": 0.68,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 18.968,
+          "vis_depth_med_mm": 20.63,
+          "vis_tan2d_med_deg": 9.19,
+          "err_3d_med_mm": 21.03,
+          "tan_3d_med_deg": 6.79,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.6327,
+          "heldout_iou": 0.6981,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 19.575,
+          "vis_depth_med_mm": 19.89,
+          "vis_tan2d_med_deg": 7.61,
+          "err_3d_med_mm": 21.45,
+          "tan_3d_med_deg": 6.5,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.654,
+          "heldout_iou": 0.654,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 18.968,
+          "vis_depth_med_mm": 22.09,
+          "vis_tan2d_med_deg": 9.61,
+          "err_3d_med_mm": 21.37,
+          "tan_3d_med_deg": 6.55,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.8888,
+          "heldout_iou": 0.7934,
+          "iou_gap": 0.0954,
+          "skin_bleed_w_pct": 18.159,
+          "vis_depth_med_mm": 21.26,
+          "vis_tan2d_med_deg": 17.55,
+          "err_3d_med_mm": 21.66,
+          "tan_3d_med_deg": 18.05,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9276,
+          "heldout_iou": 0.8267,
+          "iou_gap": 0.1009,
+          "skin_bleed_w_pct": 17.4,
+          "vis_depth_med_mm": 19.83,
+          "vis_tan2d_med_deg": 17.5,
+          "err_3d_med_mm": 22.58,
+          "tan_3d_med_deg": 19.41,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9509,
+          "heldout_iou": 0.867,
+          "iou_gap": 0.0839,
+          "skin_bleed_w_pct": 9.712,
+          "vis_depth_med_mm": 18.09,
+          "vis_tan2d_med_deg": 14.94,
+          "err_3d_med_mm": 22.42,
+          "tan_3d_med_deg": 18.47,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9531,
+          "heldout_iou": 0.9531,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 1.568,
+          "vis_depth_med_mm": 20.16,
+          "vis_tan2d_med_deg": 11.25,
+          "err_3d_med_mm": 22.31,
+          "tan_3d_med_deg": 15.85,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9959,
+      "hero_vs_gameplay_lod_iou": 0.9848,
+      "relight_backlight_de00": 0.19
+    },
+    {
+      "groom_id": "v2_synth_sealed_09_pompadour",
+      "family": "sealed_curtain_bangs_long",
+      "seed": 1000009,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.7982,
+          "heldout_iou": 0.819,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 35.469,
+          "vis_depth_med_mm": 39.02,
+          "vis_tan2d_med_deg": 12.76,
+          "err_3d_med_mm": 15.66,
+          "tan_3d_med_deg": 16.24,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.7892,
+          "heldout_iou": 0.8161,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 34.175,
+          "vis_depth_med_mm": 36.72,
+          "vis_tan2d_med_deg": 12.97,
+          "err_3d_med_mm": 15.78,
+          "tan_3d_med_deg": 16.27,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.802,
+          "heldout_iou": 0.7994,
+          "iou_gap": 0.0027,
+          "skin_bleed_w_pct": 32.427,
+          "vis_depth_med_mm": 37.83,
+          "vis_tan2d_med_deg": 12.7,
+          "err_3d_med_mm": 15.98,
+          "tan_3d_med_deg": 16.25,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.8019,
+          "heldout_iou": 0.8019,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 32.751,
+          "vis_depth_med_mm": 36.11,
+          "vis_tan2d_med_deg": 12.88,
+          "err_3d_med_mm": 15.93,
+          "tan_3d_med_deg": 16.2,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9502,
+          "heldout_iou": 0.8509,
+          "iou_gap": 0.0993,
+          "skin_bleed_w_pct": 17.476,
+          "vis_depth_med_mm": 37.99,
+          "vis_tan2d_med_deg": 15.13,
+          "err_3d_med_mm": 17.79,
+          "tan_3d_med_deg": 19.54,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9678,
+          "heldout_iou": 0.8854,
+          "iou_gap": 0.0824,
+          "skin_bleed_w_pct": 17.152,
+          "vis_depth_med_mm": 38.18,
+          "vis_tan2d_med_deg": 15.46,
+          "err_3d_med_mm": 19.11,
+          "tan_3d_med_deg": 19.44,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9715,
+          "heldout_iou": 0.9099,
+          "iou_gap": 0.0616,
+          "skin_bleed_w_pct": 4.337,
+          "vis_depth_med_mm": 38.76,
+          "vis_tan2d_med_deg": 14.93,
+          "err_3d_med_mm": 20.81,
+          "tan_3d_med_deg": 19.01,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9738,
+          "heldout_iou": 0.9738,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.107,
+          "vis_depth_med_mm": 37.01,
+          "vis_tan2d_med_deg": 11.45,
+          "err_3d_med_mm": 19.15,
+          "tan_3d_med_deg": 17.72,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9951,
+      "hero_vs_gameplay_lod_iou": 0.9923,
+      "relight_backlight_de00": 0.0
+    },
+    {
+      "groom_id": "v2_synth_sealed_10_twin_part_long",
+      "family": "sealed_pompadour_swept",
+      "seed": 1000010,
+      "has_beard_domain": false,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.5611,
+          "heldout_iou": 0.6678,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.152,
+          "vis_depth_med_mm": 33.8,
+          "vis_tan2d_med_deg": 22.92,
+          "err_3d_med_mm": 9.67,
+          "tan_3d_med_deg": 17.21,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.6185,
+          "heldout_iou": 0.676,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.257,
+          "vis_depth_med_mm": 32.5,
+          "vis_tan2d_med_deg": 22.8,
+          "err_3d_med_mm": 9.12,
+          "tan_3d_med_deg": 16.22,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.6425,
+          "heldout_iou": 0.7107,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.537,
+          "vis_depth_med_mm": 33.22,
+          "vis_tan2d_med_deg": 21.57,
+          "err_3d_med_mm": 8.37,
+          "tan_3d_med_deg": 15.28,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.6665,
+          "heldout_iou": 0.6665,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.758,
+          "vis_depth_med_mm": 34.19,
+          "vis_tan2d_med_deg": 22.05,
+          "err_3d_med_mm": 8.14,
+          "tan_3d_med_deg": 14.71,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9639,
+          "heldout_iou": 0.8237,
+          "iou_gap": 0.1402,
+          "skin_bleed_w_pct": 2.379,
+          "vis_depth_med_mm": 35.01,
+          "vis_tan2d_med_deg": 35.85,
+          "err_3d_med_mm": 10.5,
+          "tan_3d_med_deg": 35.94,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9728,
+          "heldout_iou": 0.8742,
+          "iou_gap": 0.0986,
+          "skin_bleed_w_pct": 2.368,
+          "vis_depth_med_mm": 35.71,
+          "vis_tan2d_med_deg": 31.79,
+          "err_3d_med_mm": 11.11,
+          "tan_3d_med_deg": 29.75,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9782,
+          "heldout_iou": 0.9112,
+          "iou_gap": 0.067,
+          "skin_bleed_w_pct": 2.134,
+          "vis_depth_med_mm": 38.29,
+          "vis_tan2d_med_deg": 30.76,
+          "err_3d_med_mm": 11.15,
+          "tan_3d_med_deg": 28.8,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9759,
+          "heldout_iou": 0.9759,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.012,
+          "vis_depth_med_mm": 36.17,
+          "vis_tan2d_med_deg": 22.54,
+          "err_3d_med_mm": 10.64,
+          "tan_3d_med_deg": 26.34,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9942,
+      "hero_vs_gameplay_lod_iou": 0.9753,
+      "relight_backlight_de00": 0.33
+    },
+    {
+      "groom_id": "v2_synth_sealed_11_beard_short_saltpepper",
+      "family": "sealed_dense_curls_shoulder",
+      "seed": 1000011,
+      "has_beard_domain": true,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.6432,
+          "heldout_iou": 0.7296,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 11.713,
+          "vis_depth_med_mm": 26.22,
+          "vis_tan2d_med_deg": 49.34,
+          "err_3d_med_mm": 14.9,
+          "tan_3d_med_deg": 59.81,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.6748,
+          "heldout_iou": 0.7316,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 11.587,
+          "vis_depth_med_mm": 25.86,
+          "vis_tan2d_med_deg": 48.85,
+          "err_3d_med_mm": 14.91,
+          "tan_3d_med_deg": 59.76,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.6984,
+          "heldout_iou": 0.7571,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 11.713,
+          "vis_depth_med_mm": 24.44,
+          "vis_tan2d_med_deg": 49.3,
+          "err_3d_med_mm": 15.03,
+          "tan_3d_med_deg": 59.76,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.7254,
+          "heldout_iou": 0.7254,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 11.587,
+          "vis_depth_med_mm": 26.92,
+          "vis_tan2d_med_deg": 49.44,
+          "err_3d_med_mm": 15.09,
+          "tan_3d_med_deg": 59.78,
+          "root_drift_mm": 1e-05,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.9284,
+          "heldout_iou": 0.8279,
+          "iou_gap": 0.1005,
+          "skin_bleed_w_pct": 1.385,
+          "vis_depth_med_mm": 26.84,
+          "vis_tan2d_med_deg": 45.16,
+          "err_3d_med_mm": 16.59,
+          "tan_3d_med_deg": 58.85,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.9596,
+          "heldout_iou": 0.886,
+          "iou_gap": 0.0736,
+          "skin_bleed_w_pct": 5.919,
+          "vis_depth_med_mm": 27.89,
+          "vis_tan2d_med_deg": 45.8,
+          "err_3d_med_mm": 17.09,
+          "tan_3d_med_deg": 58.58,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9631,
+          "heldout_iou": 0.9113,
+          "iou_gap": 0.0519,
+          "skin_bleed_w_pct": 1.134,
+          "vis_depth_med_mm": 27.53,
+          "vis_tan2d_med_deg": 44.84,
+          "err_3d_med_mm": 17.36,
+          "tan_3d_med_deg": 59.22,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9674,
+          "heldout_iou": 0.9674,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 1.008,
+          "vis_depth_med_mm": 29.22,
+          "vis_tan2d_med_deg": 37.4,
+          "err_3d_med_mm": 17.12,
+          "tan_3d_med_deg": 58.81,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9978,
+      "hero_vs_gameplay_lod_iou": 0.9925,
+      "relight_backlight_de00": 0.34
+    },
+    {
+      "groom_id": "v2_synth_sealed_12_beard_full_wavy",
+      "family": "sealed_buzz_receding_hairline",
+      "seed": 1000012,
+      "has_beard_domain": true,
+      "budgets_raw": {
+        "1v": {
+          "train_iou": 0.3779,
+          "heldout_iou": 0.5752,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.555,
+          "vis_depth_med_mm": 31.03,
+          "vis_tan2d_med_deg": 34.24,
+          "err_3d_med_mm": 19.11,
+          "tan_3d_med_deg": 24.48,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.4695,
+          "heldout_iou": 0.5684,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.896,
+          "vis_depth_med_mm": 31.53,
+          "vis_tan2d_med_deg": 34.48,
+          "err_3d_med_mm": 19.86,
+          "tan_3d_med_deg": 24.31,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.4995,
+          "heldout_iou": 0.5947,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.736,
+          "vis_depth_med_mm": 33.67,
+          "vis_tan2d_med_deg": 34.51,
+          "err_3d_med_mm": 20.87,
+          "tan_3d_med_deg": 24.55,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.5292,
+          "heldout_iou": 0.5292,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 3.916,
+          "vis_depth_med_mm": 33.39,
+          "vis_tan2d_med_deg": 35.79,
+          "err_3d_med_mm": 20.98,
+          "tan_3d_med_deg": 24.2,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "budgets_refined": {
+        "1v": {
+          "train_iou": 0.6408,
+          "heldout_iou": 0.6091,
+          "iou_gap": 0.0317,
+          "skin_bleed_w_pct": 3.525,
+          "vis_depth_med_mm": 29.55,
+          "vis_tan2d_med_deg": 44.04,
+          "err_3d_med_mm": 17.37,
+          "tan_3d_med_deg": 50.36,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "2v": {
+          "train_iou": 0.891,
+          "heldout_iou": 0.7365,
+          "iou_gap": 0.1545,
+          "skin_bleed_w_pct": 1.512,
+          "vis_depth_med_mm": 19.25,
+          "vis_tan2d_med_deg": 38.87,
+          "err_3d_med_mm": 12.17,
+          "tan_3d_med_deg": 47.96,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "4v": {
+          "train_iou": 0.9855,
+          "heldout_iou": 0.8633,
+          "iou_gap": 0.1222,
+          "skin_bleed_w_pct": 0.661,
+          "vis_depth_med_mm": 11.48,
+          "vis_tan2d_med_deg": 36.63,
+          "err_3d_med_mm": 8.12,
+          "tan_3d_med_deg": 49.12,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        },
+        "6v": {
+          "train_iou": 0.9837,
+          "heldout_iou": 0.9837,
+          "iou_gap": 0.0,
+          "skin_bleed_w_pct": 0.15,
+          "vis_depth_med_mm": 10.49,
+          "vis_tan2d_med_deg": 27.04,
+          "err_3d_med_mm": 7.26,
+          "tan_3d_med_deg": 48.23,
+          "root_drift_mm": 0.0,
+          "has_nonfinite": false
+        }
+      },
+      "cross_backend_sil_iou": 0.9958,
+      "hero_vs_gameplay_lod_iou": 0.949,
+      "relight_backlight_de00": 0.31
+    }
+  ],
+  "elapsed_s": 163.0
+}

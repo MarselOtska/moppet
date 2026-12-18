@@ -1,0 +1,49 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "G09.skin.new_crossing_pairs_vs_rest",
+ "role": "implementation",
+ "subject": {
+  "asset": "rex_thorbo_ni_v2",
+  "path": "quality/aaa2027/golden-assets/rex_thorbo_ni_v2/runtime/hero_lod0.glb",
+  "sha256": "3ec6b4ac264681732d912896c7f0c55b1d56f7f817bdfe092917e6c87729157b"
+ },
+ "evaluator": {
+  "name": "tools/v4/a00_replay.py",
+  "version": "5",
+  "source_sha256": "0c1e9d02aa5635dac1d21667446e7b1df736d5567ee6c41e1fa4f2331a087258",
+  "deps": [
+   {
+    "path": "src/moppet/aaa2027/v4/geom_metrics.py",
+    "sha256": "990780f12adf8a44d7f4367a48880cd498923fe268bc36293c8a0c11e3449c5f"
+   },
+   {
+    "path": "src/moppet/aaa2027/v4/glb_scene.py",
+    "sha256": "756c520d39eec8bb2cb07c4d9f7b45d5c250f1b9f105dd03edba5e5546a8922d"
+   },
+   {
+    "path": "src/moppet/core/mesh_io.py",
+    "sha256": "4f91acb855e90bf036535a7a891c08848fe244ec5f006b302c2096abfa517888"
+   }
+  ]
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 2847,
+  "unit": "triangle pairs",
+  "denominator": "crossing pairs in posed set minus rest set (same welded indices)",
+  "frame": "asset local metres, Z up, front -Y, rest = bind pose",
+  "sample_domain": "every sampled control state (blink 0..1 dense, squint, smile, jaw, combos)",
+  "n": null
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/A00/replay/rex_thorbo_ni_v2/report.json",
+   "sha256": "ca5f586758fe9c19beca2270c0c26e78569781b324bff6dc154ff6e9dcf62166"
+  }
+ ],
+ "notes": "morph-only states; eye-bone gaze rotations are not in this static sample (runtime fixture covers them)",
+ "created_at": "2026-12-12T23:50:25+00:00",
+ "extra": {
+  "coverage": "partial"
+ }
+}

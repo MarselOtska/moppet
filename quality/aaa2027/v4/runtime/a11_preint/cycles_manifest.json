@@ -1,0 +1,24 @@
+{
+  "backend": "CYCLES_OPTIX",
+  "samples": 64,
+  "view_transform": "AgX",
+  "resolution": [
+    1024,
+    1024
+  ],
+  "focal_length_mm": 85.0,
+  "sensor_width_mm": 36.0,
+  "portrait_distance_m": 0.85,
+  "head_center_zup": [
+    -2e-05,
+    -0.01197,
+    1.61982
+  ],
+  "renders": {
+    "cycles_front_neutral_diffuse": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\cycles_front_neutral_diffuse.png",
+    "cycles_front_hard_side": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\cycles_front_hard_side.png",
+    "cycles_front_backlight": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\cycles_front_backlight.png",
+    "cycles_closeup_eye_left": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\a11_preint\\captures\\cycles_closeup_eye_left.png"
+  },
+  "elapsed_s": 11.93
+}

@@ -1,0 +1,345 @@
+{
+  "elapsed_s": 601.41,
+  "integrity": {
+    "vertex_count": 105129,
+    "triangle_count": 210176,
+    "non_finite_vertices": 0,
+    "degenerate_faces": 0,
+    "flipped_faces_vs_rest": 0,
+    "non_manifold_edges": 0,
+    "open_boundary_edges": 80,
+    "connected_components": 1,
+    "largest_component_verts": 105129,
+    "head_width_m": 0.1974,
+    "head_depth_m": 0.2267,
+    "proportions_plausible": true,
+    "passed": true
+  },
+  "uv": {
+    "triangle_count": 210176,
+    "uv_flipped_triangles": 0,
+    "uv_zero_area_triangles": 0,
+    "uv_outside_unit_square": 0,
+    "total_uv_area_fraction": 0.7784,
+    "head_uv_area_pct": 50.14,
+    "border_padding_px_at_4k": 33.01,
+    "heavy_overlap_bins_1k": 5896,
+    "passed": true
+  },
+  "roundtrip": {
+    "mesh_primitives": 12,
+    "has_normals": true,
+    "has_uvs": true,
+    "max_normal_unit_err": 0.0,
+    "body_roundtrip_max_drift_mm": 0.0,
+    "passed": true
+  },
+  "pbr_validation": {
+    "all_finite": true,
+    "metallic": 0.0,
+    "albedo_linear_p99": 0.5297,
+    "max_dielectric_f0": 0.0365,
+    "energy_conserved": true,
+    "sss_red_dominant": true,
+    "normal_max_unit_err": 0.0,
+    "normal_xy_relief_std": 0.0428,
+    "roughness_range": [
+      0.3894,
+      0.6716
+    ],
+    "thickness_range": [
+      0.1624,
+      0.7372
+    ],
+    "sss_radius_rgb": [
+      0.9331,
+      0.3254,
+      0.1749
+    ],
+    "passed": true
+  },
+  "sss_calibration": {
+    "skin_class": "human_melanin_0.39",
+    "melanin_estimate": 0.3898,
+    "sss_radius_rgb": [
+      0.9331,
+      0.3254,
+      0.1749
+    ],
+    "sss_scale_m": 0.00753,
+    "sss_weight": 0.281
+  },
+  "g06_eyes": {
+    "passed": true,
+    "components": {
+      "iris": 2,
+      "cornea": 2,
+      "eye_occlusion": 2,
+      "tearline": 2,
+      "eyelashes": 1
+    },
+    "has_eye_l_eye_r_bones": true,
+    "material_shaders_present": [
+      "cornea",
+      "eye_occlusion",
+      "eyebrow",
+      "eyelash",
+      "iris",
+      "skin",
+      "tearline"
+    ],
+    "eyes": {
+      "left": {
+        "center_m": [
+          0.0328,
+          -0.0418,
+          1.6354
+        ],
+        "radius_mm": 11.99,
+        "plausible_human_radius": true,
+        "cornea_clearance_mm": 0.164,
+        "gaze_angles_tested": 7,
+        "gaze_seated_ok": true
+      },
+      "right": {
+        "center_m": [
+          -0.0328,
+          -0.0419,
+          1.6354
+        ],
+        "radius_mm": 11.99,
+        "plausible_human_radius": true,
+        "cornea_clearance_mm": 0.164,
+        "gaze_angles_tested": 7,
+        "gaze_seated_ok": true
+      }
+    }
+  },
+  "g07_oral": {
+    "passed": true,
+    "oral_parts": [
+      "rex_thorbo_aaa2027_mouth"
+    ],
+    "oral_total_triangles": 17548,
+    "oral_morph_count": 67,
+    "neutral_teeth_bleed_verts": 0,
+    "jaw_open_vertical_range_mm": 27.12,
+    "viseme_morph_count": 15,
+    "has_jaw_bone": true,
+    "has_tongue_bone": true
+  },
+  "g08_tertiary": {
+    "passed": true,
+    "eyebrows": {
+      "present": true,
+      "parts": [
+        "rex_thorbo_aaa2027_eyebrows"
+      ],
+      "triangles": 504,
+      "zero_area_triangles": 0,
+      "root_to_skin_median_mm": 2.359,
+      "root_to_skin_p95_mm": 4.7,
+      "root_to_skin_max_mm": 5.611,
+      "ok": true
+    },
+    "region_normal_xy_std": {
+      "forehead_band": 0.05156,
+      "nose_cheek_band": 0.06141,
+      "lower_face_lip_band": 0.04074
+    },
+    "mip_distance_fade_energy": [
+      0.03255,
+      0.03124,
+      0.02759,
+      0.01891
+    ],
+    "smooth_mip_fade": true,
+    "non_uniform_regions": true,
+    "displacement_16bit_present": true,
+    "provenance_metadata_present": true
+  },
+  "g09_rig": {
+    "passed": true,
+    "arkit_52_present": 52,
+    "arkit_missing": [],
+    "arkit_degenerate": [],
+    "total_morphs": 67,
+    "required_bones": {
+      "head": true,
+      "neck_01": true,
+      "neck_02": true,
+      "jaw": true,
+      "eye_l": true,
+      "eye_r": true,
+      "tongue": true
+    },
+    "blink_closure_residual_gap_mm": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "max_blink_gap_mm": 0.0,
+    "combo_max_displacement_mm": {
+      "smile_squint": 10.17,
+      "frown_jaw": 24.11,
+      "asymmetric": 10.17,
+      "speech_aa_oo": 28.47
+    },
+    "combos_stable": true
+  },
+  "g10_wrinkles": {
+    "passed": true,
+    "neutral_drift": {
+      "normal_max": 0.0,
+      "roughness_max": 0.0,
+      "albedo_max": 0.0
+    },
+    "expressions": {
+      "frown": {
+        "weights_3": [
+          0.99,
+          0.0,
+          0.0
+        ],
+        "active_normal_xy_delta": 0.1719,
+        "min_nz": 0.7752,
+        "unit_err": 0.0,
+        "ok": true
+      },
+      "brow_raise": {
+        "weights_3": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "active_normal_xy_delta": 0.2486,
+        "min_nz": 0.7667,
+        "unit_err": 0.0,
+        "ok": true
+      },
+      "smile": {
+        "weights_3": [
+          0.0,
+          0.0,
+          0.999
+        ],
+        "active_normal_xy_delta": 0.1254,
+        "min_nz": 0.8276,
+        "unit_err": 0.0,
+        "ok": true
+      },
+      "asymmetric_brow": {
+        "weights_3": [
+          0.0,
+          0.807,
+          0.0
+        ],
+        "active_normal_xy_delta": 0.2026,
+        "min_nz": 0.8428,
+        "unit_err": 0.0,
+        "ok": true
+      }
+    },
+    "emergence_ramp": [
+      0.0,
+      0.00591,
+      0.01024,
+      0.01292,
+      0.01402
+    ],
+    "monotonic_smooth": true,
+    "embedded_maps_present": true
+  },
+  "relighting_metrics": {
+    "hard_side_lr_luminance_ratio": 3.4177,
+    "hard_side_lr_diff": 0.3965,
+    "neutral_vs_hard_side_mae": 0.2347,
+    "backlight_ear_red_over_blue": 1.2314
+  },
+  "contact_sheets": {
+    "lighting": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\suite\\contact_lighting.png",
+    "angles": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\suite\\contact_angles.png",
+    "passes": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\suite\\contact_passes.png",
+    "expressions": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\suite\\contact_expressions.png"
+  },
+  "lod_manifest": {
+    "schema_version": "aaa2027.lods.v1",
+    "generated_at": "2026-12-11T16:24:22+00:00",
+    "lods": [
+      {
+        "lod": 0,
+        "name": "lod0",
+        "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\runtime\\hero_lod0.glb",
+        "file_size_mib": 67.637,
+        "total_triangles": 236396,
+        "head_neck_triangles": 46891,
+        "meshes": 12,
+        "keep_morphs": true,
+        "max_texture_res": 2048,
+        "screen_height_min": 0.45,
+        "estimated_resident_gpu_mib_bc7": 48.827,
+        "elapsed_s": 8.18
+      },
+      {
+        "lod": 1,
+        "name": "lod1",
+        "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\runtime\\hero_lod1.glb",
+        "file_size_mib": 21.78,
+        "total_triangles": 122995,
+        "head_neck_triangles": 23205,
+        "meshes": 12,
+        "keep_morphs": false,
+        "max_texture_res": 2048,
+        "screen_height_min": 0.24,
+        "estimated_resident_gpu_mib_bc7": 44.068,
+        "elapsed_s": 6.41
+      },
+      {
+        "lod": 2,
+        "name": "lod2",
+        "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\runtime\\hero_lod2.glb",
+        "file_size_mib": 2.554,
+        "total_triangles": 64323,
+        "head_neck_triangles": 11109,
+        "meshes": 12,
+        "keep_morphs": false,
+        "max_texture_res": 1024,
+        "screen_height_min": 0.12,
+        "estimated_resident_gpu_mib_bc7": 13.613,
+        "elapsed_s": 4.87
+      },
+      {
+        "lod": 3,
+        "name": "lod3",
+        "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\runtime\\hero_lod3.glb",
+        "file_size_mib": 1.258,
+        "total_triangles": 29654,
+        "head_neck_triangles": 4793,
+        "meshes": 12,
+        "keep_morphs": false,
+        "max_texture_res": 512,
+        "screen_height_min": 0.05,
+        "estimated_resident_gpu_mib_bc7": 4.16,
+        "elapsed_s": 5.32
+      },
+      {
+        "lod": 4,
+        "name": "lod4",
+        "glb_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\golden-assets\\rex_thorbo_aaa2027\\runtime\\hero_lod4.glb",
+        "file_size_mib": 0.68,
+        "total_triangles": 12674,
+        "head_neck_triangles": 2144,
+        "meshes": 11,
+        "keep_morphs": false,
+        "max_texture_res": 512,
+        "screen_height_min": 0.0,
+        "estimated_resident_gpu_mib_bc7": 3.448,
+        "elapsed_s": 4.96
+      }
+    ],
+    "hysteresis_margin": 0.04,
+    "monotonic_triangle_decline": true,
+    "lod0_resident_gpu_mib": 48.827,
+    "hero_budget_mib": 256.0,
+    "passed_g12_lod_gate": true
+  }
+}

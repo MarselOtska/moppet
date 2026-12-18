@@ -1,0 +1,188 @@
+{
+  "version": "v4.2_track1_cycles",
+  "characters": {
+    "vela": {
+      "archetype": "draped",
+      "bsdf_model": "CHIANG",
+      "pigment_meta": {
+        "color_space": "Linear Rec.709 (exact IEC 61966-2-1 inverse)",
+        "beta_n_ref": 0.34,
+        "illumination": {
+          "wb_illuminant_rgb": [
+            1.0293,
+            0.9883,
+            1.0293
+          ],
+          "exposure_gain": 1.0,
+          "wb_source": "studio_backdrop_chroma"
+        },
+        "global_melanin": 0.0325,
+        "global_melanin_redness": 0.0,
+        "global_eumelanin": 0.033,
+        "global_pheomelanin": 0.0,
+        "global_tint_lin": [
+          0.4739,
+          0.4645,
+          1.0
+        ],
+        "root_to_tip_melanin_delta": 0.0,
+        "global_gray_obs_frac": 0.0227,
+        "discrete_gray_fiber_count": 0,
+        "discrete_gray_fiber_pct": 0.0,
+        "intrinsic_median_lin": [
+          0.3631,
+          0.3101,
+          0.2881
+        ],
+        "obs_median_lin": [
+          0.4545,
+          0.391,
+          0.3655
+        ]
+      },
+      "front_iou": 0.7946,
+      "train_mean_iou": 0.82,
+      "heldout_03_04_iou": 0.8094,
+      "per_view": {
+        "03-01-front-head": {
+          "hair_iou": 0.7946,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 0.62,
+          "de00_med": 7.58
+        },
+        "03-02-45-degree-head": {
+          "hair_iou": 0.7436,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 0.49,
+          "de00_med": 6.2
+        },
+        "03-03-profile-head": {
+          "hair_iou": 0.9236,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 2.01,
+          "de00_med": 6.73
+        },
+        "03-04-3-quartes-back-head": {
+          "hair_iou": 0.8094,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 67.69,
+          "de00_med": 8.18
+        },
+        "03-05-back-head": {
+          "hair_iou": 0.8181,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 0.06,
+          "de00_med": 11.8
+        }
+      },
+      "beard_v42": null
+    },
+    "thorbo": {
+      "archetype": "spiky_short",
+      "bsdf_model": "HUANG",
+      "pigment_meta": {
+        "color_space": "Linear Rec.709 (exact IEC 61966-2-1 inverse)",
+        "beta_n_ref": 0.34,
+        "illumination": {
+          "wb_illuminant_rgb": [
+            0.9657,
+            1.0009,
+            1.0922
+          ],
+          "exposure_gain": 1.0,
+          "wb_source": "studio_backdrop_chroma"
+        },
+        "global_melanin": 0.6597,
+        "global_melanin_redness": 0.0,
+        "global_eumelanin": 1.0778,
+        "global_pheomelanin": 0.0,
+        "global_tint_lin": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "root_to_tip_melanin_delta": 0.0097,
+        "global_gray_obs_frac": 0.0705,
+        "discrete_gray_fiber_count": 12865,
+        "discrete_gray_fiber_pct": 10.29,
+        "intrinsic_median_lin": [
+          0.0227,
+          0.0075,
+          0.001
+        ],
+        "obs_median_lin": [
+          0.0369,
+          0.0194,
+          0.0119
+        ]
+      },
+      "front_iou": 0.8386,
+      "train_mean_iou": 0.8795,
+      "heldout_03_04_iou": 0.8186,
+      "per_view": {
+        "03-01-head-front": {
+          "hair_iou": 0.8386,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 0.56,
+          "de00_med": 6.61
+        },
+        "03-02-head-45-degree": {
+          "hair_iou": 0.8636,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 0.81,
+          "de00_med": 7.96
+        },
+        "03-03-head-profile": {
+          "hair_iou": 0.8815,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 1.35,
+          "de00_med": 7.01
+        },
+        "03-04-head-3quarter-back": {
+          "hair_iou": 0.8186,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 11.41,
+          "de00_med": 7.42
+        },
+        "03-05-head-back": {
+          "hair_iou": 0.9342,
+          "boundary_f1_v2": 0.0,
+          "skin_bleed_pct": 2.1,
+          "de00_med": 7.32
+        }
+      },
+      "beard_v42": {
+        "mode": "v4_physical_domains",
+        "n_strands": 42000,
+        "n_pts": 8,
+        "active_beard_tris": 2908,
+        "domain_counts": {
+          "chin_jaw": 18849,
+          "mustache": 3081,
+          "cheek_beard": 15221,
+          "neck_stubble": 1376,
+          "sideburn": 3473
+        },
+        "stubble_tier_pct": 33.6,
+        "inferred_melanin": 0.7312,
+        "inferred_melanin_redness": 0.454,
+        "inferred_tint_lin": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "silver_fraction_pct": 28.4,
+        "mean_len_mm": 5.68,
+        "p90_len_mm": 10.33,
+        "head_penetration_pct": 0.0,
+        "mouth_crossing_strands": 0,
+        "mouth_crossing_knots": 0,
+        "nostril_crossing_strands": 0,
+        "nostril_crossing_knots": 0,
+        "mouth_crossing_pct": 0.0,
+        "nostril_crossing_pct": 0.0
+      }
+    }
+  },
+  "elapsed_s": 185.0
+}

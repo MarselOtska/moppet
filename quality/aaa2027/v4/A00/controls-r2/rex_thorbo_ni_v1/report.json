@@ -1,0 +1,115 @@
+{
+  "asset": "rex_thorbo_ni_v1",
+  "subject": "quality/aaa2027/golden-assets/rex_thorbo_ni_v1/runtime/hero_lod0.glb",
+  "eyes": {
+    "left": {
+      "pupil_axis_deg": 0.338,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.0788,
+      "pupil_radius_mm": 1.554,
+      "iris_outside_shell_mm": 0.0,
+      "sclera_radius_mm": 11.996,
+      "cornea_protrusion_mm": 1.144,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        0.032864833602480784,
+        -0.04132708642595184,
+        1.6350311166904223
+      ]
+    },
+    "right": {
+      "pupil_axis_deg": 0.365,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.083,
+      "pupil_radius_mm": 1.554,
+      "iris_outside_shell_mm": 0.0,
+      "sclera_radius_mm": 11.995,
+      "cornea_protrusion_mm": 1.144,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        -0.032858350093032736,
+        -0.04134335293787383,
+        1.6350266785475724
+      ]
+    },
+    "well_formed": true,
+    "failures": [],
+    "tolerances": {
+      "pupil_axis_deg_max": 12.0,
+      "pupil_rim_cv_max": 0.15,
+      "iris_outside_shell_mm_max": 0.05,
+      "cornea_protrusion_mm_min": 0.0,
+      "lr_pupil_radius_ratio_max": 1.1
+    }
+  },
+  "skin": {
+    "albedo_shape": [
+      2048,
+      2048,
+      3
+    ],
+    "neck_vertices": 249,
+    "head_neck_vertices": 38525,
+    "head_neck": {
+      "seam_de": {
+        "n": 65,
+        "p50": 1.603,
+        "p99": 9.107,
+        "max": 9.635
+      },
+      "band_de": {
+        "n": 5533,
+        "p50": 2.764,
+        "p99": 16.616,
+        "max": 28.147
+      },
+      "band_worst_position": [
+        5.492164758984103e-06,
+        -0.07588361738285784,
+        1.563529038731706
+      ],
+      "radius_m": 0.02,
+      "stride": 4
+    },
+    "neck_region": {
+      "seam_de": {
+        "n": 1,
+        "p50": 1.641,
+        "p99": 1.641,
+        "max": 1.641
+      },
+      "band_de": {
+        "n": 148,
+        "p50": 1.299,
+        "p99": 3.533,
+        "max": 4.086
+      },
+      "band_worst_position": [
+        -0.005186264524718945,
+        -0.0040789043271385805,
+        1.481529892276416
+      ],
+      "radius_m": 0.02,
+      "stride": 1
+    }
+  },
+  "criteria": {
+    "A04.eye.assembly_well_formed": {
+      "value": true,
+      "n": 2,
+      "coverage": "full"
+    },
+    "A08.skin.uv_seam_de_p99": {
+      "value": 9.107,
+      "n": 65,
+      "coverage": "full"
+    },
+    "A08.skin.neck_band_de_max": {
+      "value": 4.086,
+      "n": 148,
+      "coverage": "full"
+    }
+  }
+}

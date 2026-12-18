@@ -1,0 +1,60 @@
+{
+ "schema": "moppet.v4.evidence/1",
+ "criterion_id": "A06.wrinkle.normal_delta_deg",
+ "role": "implementation",
+ "subject": {
+  "asset": "d00_ni_v2_a06_staged",
+  "path": "quality/aaa2027/v4/runtime/candidates/a06_staged_d00/hero_lod0.glb",
+  "sha256": "7dd62ed150889439b47d59fd2154dfa64514ae306178aae5884fd748c77794fe"
+ },
+ "evaluator": {
+  "name": "tools/v4/runtime/a06_dynamic_wrinkles_and_neck.mjs",
+  "version": "2",
+  "source_sha256": "184b735dec3aaf2d3cd168fb8356bf24fe0cb4b72dc2d06290e3c9e2bb31348b"
+ },
+ "profile_sha256": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+ "measured": {
+  "value": 2.8705,
+  "unit": "deg",
+  "denominator": "shading-normal change in each activated wrinkle region at full expression",
+  "frame": "canonical scene",
+  "sample_domain": "brow, frown, squint, smile",
+  "n": 4
+ },
+ "artifacts": [
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/a06_dynamic_skin_report.json",
+   "sha256": "d344b492da7bd1898383b0aa507b1b7f346a4efa05d78f342c1f1aefb4a277b3"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/expr_frown_lit.png",
+   "sha256": "2e5029c972a0756f7b6277b940bdf652534978dab692a2ef15de95e427f738fd"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/expr_brow_raise_lit.png",
+   "sha256": "42f2260ee407dad95e915dfa38b5833afad6b56b4cc80da136d4656b813e2d17"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/expr_smile_lit.png",
+   "sha256": "b825a9f4994ad2362ffd280fbc57db749eb1bc302e9b4d9721ab96ef0967e775"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/expr_frown_normals_diff.png",
+   "sha256": "41ea6d3ede6c321d26d1d935167f0f7724ee438400212dcf61010ccb91d5cb12"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/asym_mouthSmileLeft_normals_diff.png",
+   "sha256": "b793b1c987a2f6c86371d6d6a63fb46e8f960ad347a73466d0ca9b51cfa6327e"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/expr_asymmetric_lit.png",
+   "sha256": "50cbc7ddf920bfc576f252625967c709eeeb4545a49f62a8cc948828dce57537"
+  },
+  {
+   "path": "quality/aaa2027/v4/runtime/a06/neck_3dof_yaw22_pitch-14_tilt12.png",
+   "sha256": "a73cf8a973cedf0d2bad635c02c58116e48d66d8a345326e77aa6260325701c9"
+  }
+ ],
+ "notes": "Min active-region mean shading-normal angular delta on pure skin pixels across brow_raise/frown/squint/smile (same posed geometry, ON vs OFF)=2.8705 deg.",
+ "created_at": "2026-12-12T22:18:51+00:00"
+}

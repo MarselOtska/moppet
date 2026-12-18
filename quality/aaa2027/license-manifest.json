@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-13T02:29:20+00:00",
+  "release_policy": "Only commercial_redistribution_ok=True and quarantined_from_release=False models/assets may execute in certified release candidates.",
+  "release_eligible_models": [
+    "mediapipe_face_landmarker",
+    "dinov2_large",
+    "vitruvian_cc0_base",
+    "mpfb2_hd_base",
+    "marigold_v2_albedo",
+    "pixal3d_mv",
+    "direct3d_v3_1_1"
+  ],
+  "quarantined_models": [
+    "marigold_normals_and_iid_v1_1",
+    "qwen_image_2_1_edit",
+    "blip_3d_and_hunyuan3d"
+  ],
+  "software_dependencies": [
+    {
+      "id": "moppet_python",
+      "license": "MIT",
+      "classification": "OSI_APPROVED_SOFTWARE",
+      "commercial_ok": true,
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\src\\moppet"
+    },
+    {
+      "id": "moppet_core_rust",
+      "license": "MIT",
+      "classification": "OSI_APPROVED_SOFTWARE",
+      "commercial_ok": true,
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\rust\\moppet_core\\target\\release\\moppet_core.dll",
+      "sha256": "12b5714789c0c0dff5538a7f9b840382b93101f814ca2fac751ce29cbe6369a1"
+    },
+    {
+      "id": "directed_lighting",
+      "license": "MIT",
+      "classification": "OSI_APPROVED_SOFTWARE",
+      "commercial_ok": true,
+      "path": "C:\\Users\\Public\\Documents\\Github\\directed-kit\\directed-lighting",
+      "version": "0.3.0"
+    },
+    {
+      "id": "three_js_r187",
+      "license": "MIT",
+      "classification": "OSI_APPROVED_SOFTWARE",
+      "commercial_ok": true,
+      "version": "0.187.0"
+    },
+    {
+      "id": "directed_workbench",
+      "license": "GPL-3.0-or-later (dev/review host tool only; generated assets unencumbered)",
+      "classification": "OSI_APPROVED_COPYLEFT_TOOL",
+      "commercial_ok": true,
+      "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\Workbench"
+    },
+    {
+      "id": "blender_5_3",
+      "license": "GPL-3.0-or-later (offline authoring/reference tool only; exported assets unencumbered)",
+      "classification": "OSI_APPROVED_COPYLEFT_TOOL",
+      "commercial_ok": true,
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe"
+    },
+    {
+      "id": "pytorch_numpy_scipy_opencv_trimesh_pillow",
+      "license": "BSD-3-Clause / Apache-2.0 / MIT",
+      "classification": "OSI_APPROVED_SOFTWARE",
+      "commercial_ok": true
+    }
+  ],
+  "proprietary_assets_used": []
+}

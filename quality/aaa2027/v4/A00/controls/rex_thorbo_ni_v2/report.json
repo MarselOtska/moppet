@@ -1,0 +1,98 @@
+{
+  "asset": "rex_thorbo_ni_v2",
+  "subject": "quality/aaa2027/golden-assets/rex_thorbo_ni_v2/runtime/hero_lod0.glb",
+  "eyes": {
+    "left": {
+      "pupil_axis_deg": 0.338,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.0788,
+      "pupil_radius_mm": 1.554,
+      "iris_outside_shell_mm": 0.0,
+      "sclera_radius_mm": 11.996,
+      "cornea_protrusion_mm": 1.144,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        0.032718553561227846,
+        -0.04152487064274076,
+        1.6347810487567365
+      ]
+    },
+    "right": {
+      "pupil_axis_deg": 0.365,
+      "pupil_sectors": 24,
+      "pupil_rim_cv": 0.083,
+      "pupil_radius_mm": 1.554,
+      "iris_outside_shell_mm": 0.0,
+      "sclera_radius_mm": 11.995,
+      "cornea_protrusion_mm": 1.144,
+      "shell_volume_positive": true,
+      "iris_volume_positive": true,
+      "center": [
+        -0.032765954431508815,
+        -0.04146917954462411,
+        1.6348589401538476
+      ]
+    },
+    "well_formed": true,
+    "failures": [],
+    "tolerances": {
+      "pupil_axis_deg_max": 12.0,
+      "pupil_rim_cv_max": 0.15,
+      "iris_outside_shell_mm_max": 0.05,
+      "cornea_protrusion_mm_min": 0.0,
+      "lr_pupil_radius_ratio_max": 1.1
+    }
+  },
+  "skin": {
+    "albedo_shape": [
+      2048,
+      2048,
+      3
+    ],
+    "neck_vertices": 249,
+    "head_neck_vertices": 38522,
+    "head_neck": {
+      "seam_de": {
+        "n": 65,
+        "p50": 1.37,
+        "p99": 4.51,
+        "max": 5.781
+      },
+      "band_de": {
+        "n": 5533,
+        "p50": 2.791,
+        "p99": 15.066,
+        "max": 29.675
+      },
+      "band_worst_position": [
+        -0.024110489313972448,
+        -0.06865785811400606,
+        1.5618862432181013
+      ],
+      "radius_m": 0.02,
+      "stride": 4
+    },
+    "neck_region": {
+      "seam_de": {
+        "n": 1,
+        "p50": 1.376,
+        "p99": 1.376,
+        "max": 1.376
+      },
+      "band_de": {
+        "n": 148,
+        "p50": 0.899,
+        "p99": 3.581,
+        "max": 5.266
+      },
+      "band_worst_position": [
+        2.6004308744733093e-07,
+        0.10537478758754848,
+        1.5132771365179167
+      ],
+      "radius_m": 0.02,
+      "stride": 1
+    }
+  }
+}

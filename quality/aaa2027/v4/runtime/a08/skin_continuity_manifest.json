@@ -1,0 +1,35 @@
+{
+  "albedo_shape": [
+    4096,
+    4096,
+    3
+  ],
+  "seam_groups_equalized": 65,
+  "collar_welded_verts": 2649,
+  "modified_uv_fraction": 0.13333,
+  "anterior_face_mean_lab_de": 1e-05,
+  "anterior_face_max_lab_de": 6e-05,
+  "before": {
+    "uv_seam_de_p99": 4.587,
+    "uv_seam_de_max": 5.799,
+    "neck_band_de_max": 5.353,
+    "neck_band_de_p99": 3.754,
+    "neck_band_worst_position": [
+      -2.4351581243730123e-06,
+      0.10492347204308956,
+      1.513497306838433
+    ]
+  },
+  "after": {
+    "uv_seam_de_p99": 1.213,
+    "uv_seam_de_max": 1.833,
+    "neck_band_de_max": 0.349,
+    "neck_band_de_p99": 0.318,
+    "neck_band_worst_position": [
+      -0.016335644297968955,
+      -0.004483509754489644,
+      1.4868335354661868
+    ]
+  },
+  "elapsed_s": 23.602
+}

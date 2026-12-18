@@ -1,0 +1,27 @@
+{
+  "description": "Render constants of the legacy Track 2 (cylindrical) and Track 3 (Bishop) final evaluation, transcribed from each run's driver script. They differ per run: this file exists to re-render the stored state exactly, not as a recommended configuration.",
+  "runs": {
+    "vela_iter5": {
+      "case": "benchmarks/hair/manifests/cases/vela_4v.json",
+      "driver": "out/hair_v3_engine/vela/04b_run_vela_v3_iter5_360_perfection.py",
+      "report": "vela_v3_iter5_report.json",
+      "strands_npz": "02_track1_cycles/vela_iter5_track1_125k.npz",
+      "state_npz": "03_track2_gaussianhair/vela_iter5_track2_state.npz",
+      "cylindrical": {"root_radius_m": 0.00040, "tip_radius_m": 0.00017, "length_scale": 0.64, "max_radius_m": 0.0017, "source_lines": "505"},
+      "bishop": {"n_strands": 64000, "root_radius_m": 0.00046, "tip_radius_m": 0.00020, "ribbon_aspect": 1.30, "max_radius_m": 0.0019, "source_lines": "643-644, 688"},
+      "head_margin_m": 0.0020,
+      "depth_tau_m": 0.0024
+    },
+    "thorbo_iter2": {
+      "case": "benchmarks/hair/manifests/cases/rex_4v.json",
+      "driver": "out/hair_v3_engine/thorbo/01_run_thorbo_v3_tracks123.py",
+      "report": "thorbo_iter2_report.json",
+      "strands_npz": "02_track1_cycles/thorbo_iter2_track1_125k.npz",
+      "state_npz": "03_track2_gaussianhair/thorbo_iter2_track2_state.npz",
+      "cylindrical": {"root_radius_m": 0.00036, "tip_radius_m": 0.00013, "length_scale": 0.62, "max_radius_m": 0.0015, "source_lines": "651-654 (spiky branch)"},
+      "bishop": {"n_strands": 64000, "root_radius_m": 0.00042, "tip_radius_m": 0.00015, "ribbon_aspect": 1.15, "max_radius_m": 0.0017, "source_lines": "793-794, 837-840 (spiky branch)"},
+      "head_margin_m": 0.0018,
+      "depth_tau_m": 0.0022
+    }
+  }
+}

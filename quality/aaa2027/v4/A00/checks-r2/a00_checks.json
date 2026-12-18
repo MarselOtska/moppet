@@ -1,0 +1,21 @@
+{
+ "frozen_profiles": {
+  "quality/aaa2027/evaluation-profile.yaml": "040c701afb88f951ed8a0a1e0c5c0c8b0ffbbe5ab99e924fbc6dcaceaeafc916",
+  "eval/thresholds.yaml": "1cc2e42be04d107c870ca4096a71ec4e4fbee7ae1f2b0808190acb1b7b17a39c",
+  "quality/next-iteration/evaluation-profile.json": "548362c39b2da14dc0e2c47cc2962872195dd475b33b0526a9d4b3fd70602e38"
+ },
+ "changed": {},
+ "publisher_literal_hits": [],
+ "criteria": {
+  "A00.profile.unchanged": {
+   "value": true,
+   "n": 3,
+   "coverage": "full"
+  },
+  "A00.publisher.no_literal_verdicts": {
+   "value": true,
+   "n": 1,
+   "coverage": "full"
+  }
+ }
+}

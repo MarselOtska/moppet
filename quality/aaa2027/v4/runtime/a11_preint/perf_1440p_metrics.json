@@ -1,0 +1,461 @@
+{
+  "schema_version": "moppet.v4.a11_perf_1440p/1",
+  "candidate_id": "a11_preint_d00",
+  "lod0_glb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\moppet\\quality\\aaa2027\\v4\\runtime\\candidates\\a11_preint_d00\\hero_lod0.glb",
+  "lod0_sha256": "a21dc7f1bd618370a29856fbfca11487d8a66d8fb1c05b0a19ee7a969264249b",
+  "viewport": {
+    "width": 2560,
+    "height": 1440,
+    "pixel_ratio": 1
+  },
+  "timing_semantics": {
+    "raf_frame_ms": "Uncapped Chromium requestAnimationFrame wall-clock interval (--disable-gpu-vsync --disable-frame-rate-limit); includes GPU swapchain pacing and CPU work.",
+    "cpu_render_work_ms": "Synchronous JS controls.update() + rig.update() + rig.render() command-encoding duration via performance.now().",
+    "gpu_queue_drained_frame_ms": "Amortized GPU-retired frame time across 6 pre-drained bursts of 10 frames retired via GPUQueue.onSubmittedWorkDone() fences (measures true GPU execution completion without single-frame IPC backlog inflation).",
+    "memory_accounting_semantics": "live_gpu_logical_mib tracks exact logical WebGPU createTexture/createBuffer byte allocations minus destroy(); incremental_hero_logical_total_mib is computed from exact unrounded raw_live_bytes delta before rounding. Device-resident OS/driver VRAM overhead (D3D12/Vulkan heaps, swapchains, shader pipelines) is reported separately via nvidia-smi and is not exposed per-resource by WebGPU.",
+    "gpu_timestamp_query_limitation": "Three.js r187 Studio loop does not attach per-pass GPUQuerySet resolveBuffer timestamps; GPU completion is bounded by both uncapped RAF interval and explicit onSubmittedWorkDone() fences."
+  },
+  "hardware": {
+    "pre_run_nvidia_smi": {
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "driver_version": "621.47",
+      "utilization_gpu": "1 %",
+      "memory_used": "6277 MiB",
+      "memory_total": "24564 MiB"
+    },
+    "post_run_nvidia_smi": {
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "driver_version": "621.47",
+      "utilization_gpu": "67 %",
+      "memory_used": "4092 MiB",
+      "memory_total": "24564 MiB"
+    },
+    "webgpu_adapter": {
+      "webgpu_available": true,
+      "is_fallback_adapter": false,
+      "timestamp_query_supported": true,
+      "adapter_info": {
+        "vendor": "nvidia",
+        "architecture": "lovelace",
+        "device": "",
+        "description": ""
+      },
+      "backend_type": "WebGPUBackend"
+    }
+  },
+  "workloads": {
+    "empty_0x": {
+      "workload": "0x_empty_scene",
+      "warmup_frames": 60,
+      "measured_frames": 240,
+      "canvas_resolution": [
+        2560,
+        1440
+      ],
+      "pixel_ratio": 1,
+      "raf_frame_ms": {
+        "n": 240,
+        "mean": 2.815,
+        "p50": 2.4,
+        "p95": 3.3,
+        "p99": 5.7,
+        "min": 1.3,
+        "max": 76.5
+      },
+      "cpu_render_work_ms": {
+        "n": 240,
+        "mean": 2.185,
+        "p50": 1.8,
+        "p95": 2.6,
+        "p99": 3.5,
+        "min": 0.9,
+        "max": 75.9
+      },
+      "gpu_queue_drained_frame_ms": {
+        "n": 6,
+        "mean": 16.877,
+        "p50": 16.71,
+        "p95": 17.77,
+        "p99": 17.77,
+        "min": 16.51,
+        "max": 17.77
+      },
+      "effective_fps_p50": 416.7,
+      "effective_fps_p95": 303,
+      "avg_draw_calls_per_frame": 27,
+      "triangles": 0,
+      "meshes": 0,
+      "morphs": 0,
+      "bones": 0,
+      "max_samplers_used": 3,
+      "fallback_materials": 0,
+      "raw_live_bytes": {
+        "textures_total": 339709424,
+        "morph_arrays": 1581056,
+        "buffers_total": 249740,
+        "combined_total": 339959164
+      },
+      "live_gpu_logical_mib": {
+        "textures_total": 323.972,
+        "morph_arrays": 1.508,
+        "buffers_total": 0.238,
+        "combined_total": 324.21
+      },
+      "renderer_memory_counts": {
+        "geometries": 6,
+        "textures": 47
+      }
+    },
+    "hero_1x_static": {
+      "workload": "1x_hero_lod0_static",
+      "warmup_frames": 60,
+      "measured_frames": 240,
+      "canvas_resolution": [
+        2560,
+        1440
+      ],
+      "pixel_ratio": 1,
+      "raf_frame_ms": {
+        "n": 240,
+        "mean": 3.4,
+        "p50": 2.7,
+        "p95": 4.5,
+        "p99": 19.9,
+        "min": 1.7,
+        "max": 20.2
+      },
+      "cpu_render_work_ms": {
+        "n": 240,
+        "mean": 2.848,
+        "p50": 2.1,
+        "p95": 3.9,
+        "p99": 19.4,
+        "min": 1.2,
+        "max": 19.6
+      },
+      "gpu_queue_drained_frame_ms": {
+        "n": 6,
+        "mean": 18.338,
+        "p50": 18.03,
+        "p95": 19.58,
+        "p99": 19.58,
+        "min": 17.77,
+        "max": 19.58
+      },
+      "effective_fps_p50": 370.4,
+      "effective_fps_p95": 222.2,
+      "avg_draw_calls_per_frame": 27,
+      "triangles": 299474,
+      "meshes": 19,
+      "morphs": 67,
+      "bones": 58,
+      "max_samplers_used": 10,
+      "fallback_materials": 0,
+      "raw_live_bytes": {
+        "textures_total": 559476304,
+        "morph_arrays": 155461984,
+        "buffers_total": 31259652,
+        "combined_total": 590735956
+      },
+      "live_gpu_logical_mib": {
+        "textures_total": 533.558,
+        "morph_arrays": 148.26,
+        "buffers_total": 29.812,
+        "combined_total": 563.37
+      },
+      "renderer_memory_counts": {
+        "geometries": 25,
+        "textures": 71
+      }
+    },
+    "hero_1x_talking_orbit": {
+      "workload": "1x_hero_lod0_talking_orbit",
+      "warmup_frames": 60,
+      "measured_frames": 240,
+      "canvas_resolution": [
+        2560,
+        1440
+      ],
+      "pixel_ratio": 1,
+      "raf_frame_ms": {
+        "n": 240,
+        "mean": 2.806,
+        "p50": 2.7,
+        "p95": 3.8,
+        "p99": 4.1,
+        "min": 1.9,
+        "max": 4.5
+      },
+      "cpu_render_work_ms": {
+        "n": 240,
+        "mean": 2.123,
+        "p50": 2,
+        "p95": 3.1,
+        "p99": 3.5,
+        "min": 1.3,
+        "max": 3.7
+      },
+      "gpu_queue_drained_frame_ms": {
+        "n": 6,
+        "mean": 19.073,
+        "p50": 19.24,
+        "p95": 20.65,
+        "p99": 20.65,
+        "min": 17.99,
+        "max": 20.65
+      },
+      "effective_fps_p50": 370.4,
+      "effective_fps_p95": 263.2,
+      "avg_draw_calls_per_frame": 27,
+      "triangles": 299474,
+      "meshes": 19,
+      "morphs": 67,
+      "bones": 58,
+      "max_samplers_used": 10,
+      "fallback_materials": 0,
+      "raw_live_bytes": {
+        "textures_total": 559476304,
+        "morph_arrays": 155461984,
+        "buffers_total": 31259652,
+        "combined_total": 590735956
+      },
+      "live_gpu_logical_mib": {
+        "textures_total": 533.558,
+        "morph_arrays": 148.26,
+        "buffers_total": 29.812,
+        "combined_total": 563.37
+      },
+      "renderer_memory_counts": {
+        "geometries": 25,
+        "textures": 71
+      }
+    },
+    "heroes_3x_talking_gameplay": {
+      "workload": "3x_heroes_lod0_talking_gameplay",
+      "warmup_frames": 60,
+      "measured_frames": 240,
+      "canvas_resolution": [
+        2560,
+        1440
+      ],
+      "pixel_ratio": 1,
+      "raf_frame_ms": {
+        "n": 240,
+        "mean": 3.294,
+        "p50": 3.2,
+        "p95": 4.1,
+        "p99": 5.1,
+        "min": 2.1,
+        "max": 26.7
+      },
+      "cpu_render_work_ms": {
+        "n": 240,
+        "mean": 2.602,
+        "p50": 2.5,
+        "p95": 3.3,
+        "p99": 4.4,
+        "min": 1.5,
+        "max": 26.3
+      },
+      "gpu_queue_drained_frame_ms": {
+        "n": 6,
+        "mean": 17.468,
+        "p50": 17.59,
+        "p95": 18.73,
+        "p99": 18.73,
+        "min": 16.53,
+        "max": 18.73
+      },
+      "effective_fps_p50": 312.5,
+      "effective_fps_p95": 243.9,
+      "avg_draw_calls_per_frame": 27,
+      "triangles": 898422,
+      "meshes": 57,
+      "morphs": 67,
+      "bones": 174,
+      "max_samplers_used": 10,
+      "fallback_materials": 0,
+      "raw_live_bytes": {
+        "textures_total": 989453264,
+        "morph_arrays": 460308320,
+        "buffers_total": 92247252,
+        "combined_total": 1081700516
+      },
+      "live_gpu_logical_mib": {
+        "textures_total": 943.616,
+        "morph_arrays": 438.984,
+        "buffers_total": 87.974,
+        "combined_total": 1031.59
+      },
+      "renderer_memory_counts": {
+        "geometries": 47,
+        "textures": 103
+      }
+    },
+    "bidirectional_lod_sweep": [
+      {
+        "lod": "lod0",
+        "dist_m": 0.85,
+        "resident_switch_ms": 0.4,
+        "raf_p95_ms": 6.8,
+        "work_p95_ms": 6.2,
+        "triangles": 299474,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod1",
+        "dist_m": 1.15,
+        "resident_switch_ms": 0.2,
+        "raf_p95_ms": 3.6,
+        "work_p95_ms": 2.9,
+        "triangles": 157162,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod2",
+        "dist_m": 1.75,
+        "resident_switch_ms": 0.2,
+        "raf_p95_ms": 4.1,
+        "work_p95_ms": 3.4,
+        "triangles": 79868,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod3",
+        "dist_m": 2.55,
+        "resident_switch_ms": 0.3,
+        "raf_p95_ms": 3,
+        "work_p95_ms": 2.4,
+        "triangles": 36913,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod4",
+        "dist_m": 3.6,
+        "resident_switch_ms": 0.2,
+        "raf_p95_ms": 3,
+        "work_p95_ms": 2.4,
+        "triangles": 18580,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod3",
+        "dist_m": 2.55,
+        "resident_switch_ms": 0.3,
+        "raf_p95_ms": 3.5,
+        "work_p95_ms": 2.9,
+        "triangles": 36913,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod2",
+        "dist_m": 1.75,
+        "resident_switch_ms": 0.2,
+        "raf_p95_ms": 3,
+        "work_p95_ms": 2.3,
+        "triangles": 79868,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod1",
+        "dist_m": 1.15,
+        "resident_switch_ms": 0.2,
+        "raf_p95_ms": 3.1,
+        "work_p95_ms": 2.5,
+        "triangles": 157162,
+        "morphs": 67,
+        "draw_calls": 27
+      },
+      {
+        "lod": "lod0",
+        "dist_m": 0.85,
+        "resident_switch_ms": 0.3,
+        "raf_p95_ms": 3,
+        "work_p95_ms": 2.4,
+        "triangles": 299474,
+        "morphs": 67,
+        "draw_calls": 27
+      }
+    ],
+    "lod_chain_preload": {
+      "ok": true,
+      "preloaded": [
+        "lod0",
+        "lod1",
+        "lod2",
+        "lod3",
+        "lod4"
+      ],
+      "activeLod": "lod0",
+      "warmupMs": 6351.8
+    },
+    "auto_lod_hysteresis_trace": [
+      {
+        "dist_m": 0.65,
+        "active_lod": "lod0",
+        "screen_height_frac": 1.6139
+      },
+      {
+        "dist_m": 2.8,
+        "active_lod": "lod1",
+        "screen_height_frac": 0.3747
+      },
+      {
+        "dist_m": 6.2,
+        "active_lod": "lod2",
+        "screen_height_frac": 0.1692
+      },
+      {
+        "dist_m": 16,
+        "active_lod": "lod3",
+        "screen_height_frac": 0.0656
+      },
+      {
+        "dist_m": 38,
+        "active_lod": "lod4",
+        "screen_height_frac": 0.0276
+      },
+      {
+        "dist_m": 6.2,
+        "active_lod": "lod2",
+        "screen_height_frac": 0.1692
+      },
+      {
+        "dist_m": 0.65,
+        "active_lod": "lod0",
+        "screen_height_frac": 1.6139
+      }
+    ]
+  },
+  "budget_verdict": {
+    "resolution_exact_2560x1440": true,
+    "hardware_webgpu_verified": true,
+    "whole_scene_1x_talking_p95_le_16_67ms": true,
+    "whole_scene_3x_talking_p95_le_16_67ms": true,
+    "bidirectional_lod_sweep_p95_le_16_67ms": true,
+    "max_resident_lod_switch_ms": 0.4,
+    "auto_lod_hysteresis_verified": true,
+    "incremental_hero_1x_static_raf_p95_ms": 1.2,
+    "incremental_hero_1x_talking_raf_p95_ms": 0.5,
+    "incremental_hero_1x_talking_work_p95_ms": 0.5,
+    "incremental_hero_p95_le_2_0ms": true,
+    "hero_morph_array_mib": 148.26,
+    "hero_morph_array_le_256_mib": true,
+    "incremental_hero_logical_bytes": 250776792,
+    "incremental_hero_logical_total_mib": 239.159,
+    "incremental_hero_logical_total_mib_from_rounded_totals": 239.16,
+    "incremental_hero_logical_total_le_256_mib": true,
+    "max_samplers_le_16": true,
+    "zero_fallback_materials": true,
+    "zero_page_errors": true
+  },
+  "page_errors": [],
+  "console_errors": []
+}

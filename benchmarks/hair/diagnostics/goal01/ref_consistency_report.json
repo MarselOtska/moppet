@@ -1,0 +1,130 @@
+{
+  "vela_iter5_4v": {
+    "n_views": 5,
+    "valid_views": [
+      "03-01-front-head",
+      "03-02-45-degree-head",
+      "03-03-profile-head",
+      "03-04-3-quartes-back-head",
+      "03-05-back-head"
+    ],
+    "downweighted_views": [],
+    "rejected_views": [],
+    "per_view": {
+      "03-01-front-head": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 1.0,
+        "multiview_hair_support": 0.9834,
+        "seg_confidence": 0.9921,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0109,
+        "reasons": []
+      },
+      "03-02-45-degree-head": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 0.9869,
+        "multiview_hair_support": 0.954,
+        "seg_confidence": 0.9939,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0266,
+        "reasons": []
+      },
+      "03-03-profile-head": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 0.9842,
+        "multiview_hair_support": 0.9928,
+        "seg_confidence": 0.9962,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0047,
+        "reasons": []
+      },
+      "03-04-3-quartes-back-head": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 1.0,
+        "multiview_hair_support": 0.9961,
+        "seg_confidence": 0.9963,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0029,
+        "reasons": []
+      },
+      "03-05-back-head": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 0.996,
+        "multiview_hair_support": 0.9022,
+        "seg_confidence": 0.9957,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0545,
+        "reasons": []
+      }
+    }
+  },
+  "thorbo_iter2_4v": {
+    "n_views": 5,
+    "valid_views": [
+      "03-01-head-front",
+      "03-02-head-45-degree",
+      "03-03-head-profile",
+      "03-04-head-3quarter-back",
+      "03-05-head-back"
+    ],
+    "downweighted_views": [],
+    "rejected_views": [],
+    "per_view": {
+      "03-01-head-front": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 1.0,
+        "multiview_hair_support": 1.0,
+        "seg_confidence": 0.9116,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0173,
+        "reasons": []
+      },
+      "03-02-head-45-degree": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 1.0,
+        "multiview_hair_support": 1.0,
+        "seg_confidence": 0.9248,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0144,
+        "reasons": []
+      },
+      "03-03-head-profile": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 1.0,
+        "multiview_hair_support": 1.0,
+        "seg_confidence": 0.9323,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0127,
+        "reasons": []
+      },
+      "03-04-head-3quarter-back": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 1.0,
+        "multiview_hair_support": 0.9202,
+        "seg_confidence": 0.9437,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0545,
+        "reasons": []
+      },
+      "03-05-head-back": {
+        "status": "VALID",
+        "view_weight": 1.0,
+        "head_containment": 1.0,
+        "multiview_hair_support": 0.9103,
+        "seg_confidence": 0.9619,
+        "landmark_reproj_med_px": null,
+        "mean_hair_uncertainty": 0.0567,
+        "reasons": []
+      }
+    }
+  }
+}
