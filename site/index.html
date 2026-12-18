@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>moppet</title>
+<meta name="description" content="moppet turns reference photos into a rigged, textured, realistic 3D character. Local, headless, open source. Created by @MarselOtska.">
+<meta property="og:title" content="moppet: photos in, a rigged character out">
+<meta property="og:description" content="Open-source pipeline that turns reference photos into a rigged, textured 3D character. Exports GLB, FBX and USD.">
+<meta property="og:image" content="https://marselotska.github.io/moppet/screenshot.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c6ff3d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c6ff3d'/%3E%3Ccircle cx='11' cy='14' r='3' fill='%23070807'/%3E%3Ccircle cx='21' cy='14' r='3' fill='%23070807'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --lime: #c6ff3d;
+  --lime-deep: #6fcf1f;
+  --bg: #070807;
+  --panel: #0f110e;
+  --line: rgba(243, 245, 236, .1);
+  --ink: #f3f5ec;
+  --muted: #9a9f93;
+  --glass: rgba(20, 24, 18, .62);
+  --radius: 28px;
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --body: "Geist", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--lime);
+  color: var(--ink);
+  font: 400 17px/1.55 var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; border-radius: 6px; }
+
+.frame { padding: 14px; }
+.shell { background: var(--bg); border-radius: var(--radius); overflow: hidden; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px); }
+
+/* nav */
+nav.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; }
+.logo { display: flex; align-items: center; gap: 10px; font: 800 22px/1 var(--display); letter-spacing: -.02em; text-decoration: none; }
+.logo i { width: 26px; height: 26px; border-radius: 50%; background: var(--lime); position: relative; }
+.logo i::before, .logo i::after { content: ""; position: absolute; top: 9px; width: 5px; height: 6px; border-radius: 50%; background: var(--bg); }
+.logo i::before { left: 7px; } .logo i::after { right: 7px; }
+.pills { display: flex; gap: 2px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.03); }
+.pills a { font-size: 13.5px; padding: 7px 14px; border-radius: 999px; text-decoration: none; color: var(--muted); transition: color .2s, background .2s; }
+.pills a:hover { color: var(--ink); background: rgba(255,255,255,.06); }
+.pills a.on { background: var(--lime); color: var(--bg); font-weight: 600; }
+.btn { display: inline-flex; align-items: center; gap: 10px; font: 600 15px/1 var(--body); padding: 14px 20px; border-radius: 999px; text-decoration: none; transition: transform .2s cubic-bezier(.2,.8,.2,1), background .2s; }
+.btn:active { transform: scale(.97); }
+.btn.lime { background: var(--lime); color: var(--bg); }
+.btn.lime:hover { background: #d6ff6b; }
+.btn.ghost { border: 1px solid var(--line); }
+.btn.ghost:hover { background: rgba(255,255,255,.06); }
+.btn.small { padding: 10px 16px; font-size: 13.5px; background: var(--ink); color: var(--bg); }
+.btn svg { width: 16px; height: 16px; }
+
+/* hero */
+.hero { display: grid; grid-template-columns: 1.02fr 1fr; align-items: center; min-height: min(88vh, 820px); gap: 12px; padding-bottom: 40px; }
+h1 { font: 800 clamp(52px, 8vw, 118px)/.88 var(--display); letter-spacing: -.042em; margin: 0 0 30px; }
+h1 em { font-style: normal; color: var(--lime); }
+.lede { max-width: 430px; color: #c9cdc1; margin: 0 0 34px; font-size: 18px; }
+.ctas { display: flex; gap: 10px; flex-wrap: wrap; }
+.eyebrow { font: 500 12.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--lime); margin-bottom: 26px; display: flex; align-items: center; gap: 10px; }
+.eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px rgba(198,255,61,.18); }
+
+.stage { position: relative; aspect-ratio: 1 / 1.02; width: 100%; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage .glow { position: absolute; inset: 12% 10% 6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(198,255,61,.22), transparent); filter: blur(10px); }
+.stage.nogl .glow { background: radial-gradient(closest-side, var(--lime), var(--lime-deep) 70%, transparent 71%); filter: none; inset: 18%; }
+.chips { position: absolute; left: -6%; bottom: -2%; display: grid; gap: 8px; width: min(300px, 62%); }
+.chip { display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 10px; border-radius: 18px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); opacity: 0; transform: translateY(10px); animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }
+.chip:nth-child(2) { animation-delay: .15s; margin-left: 18px; }
+.chip:nth-child(3) { animation-delay: .3s; margin-left: 36px; }
+@keyframes rise { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .chip { animation: none; opacity: 1; transform: none; } }
+.chip b { display: block; font: 500 13.5px/1.2 var(--body); }
+.chip small { font: 400 11.5px/1.3 var(--mono); color: var(--muted); }
+.chip .ic { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--lime); color: var(--bg); font: 600 12px/1 var(--mono); }
+.chip .tag { margin-left: auto; font: 500 11px/1 var(--mono); padding: 6px 9px; border-radius: 999px; background: rgba(198,255,61,.12); color: var(--lime); white-space: nowrap; }
+.refs { position: absolute; right: 2%; top: 6%; display: flex; gap: 6px; }
+.refs span { font: 500 10.5px/1 var(--mono); padding: 7px 9px; border-radius: 10px; border: 1px solid var(--line); background: var(--glass); color: var(--muted); backdrop-filter: blur(10px); }
+
+/* sections */
+section { padding: clamp(72px, 10vw, 130px) 0; border-top: 1px solid var(--line); }
+h2 { font: 800 clamp(38px, 5.4vw, 72px)/.95 var(--display); letter-spacing: -.045em; margin: 0 0 18px; max-width: 14ch; }
+.sub { color: var(--muted); max-width: 520px; margin: 0 0 56px; }
+.k { font: 500 12.5px/1 var(--mono); color: var(--lime); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 22px; display: block; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.step { padding: 28px 26px 34px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .25s; }
+.step:hover { background: rgba(198,255,61,.04); }
+.step .n { font: 500 12px/1 var(--mono); color: var(--muted); }
+.step h3 { font: 800 30px/1 var(--display); letter-spacing: -.03em; margin: 34px 0 12px; }
+.step h3 code { font: inherit; color: var(--lime); }
+.step p { margin: 0; color: #b9bdb1; font-size: 15.5px; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
+.targets { list-style: none; margin: 0; padding: 0; }
+.targets li { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); font: 800 clamp(24px, 2.6vw, 34px)/1.1 var(--display); letter-spacing: -.03em; }
+.targets li:first-child { border-top: 1px solid var(--line); }
+.targets small { font: 400 13px/1.3 var(--mono); color: var(--muted); letter-spacing: 0; text-align: right; }
+
+.term { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.term header { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px 12px 18px; border-bottom: 1px solid var(--line); font: 500 12px/1 var(--mono); color: var(--muted); }
+.term button { font: 500 12px/1 var(--mono); color: var(--ink); background: rgba(255,255,255,.06); border: 1px solid var(--line); padding: 8px 12px; border-radius: 999px; cursor: pointer; }
+.term button:hover { background: rgba(255,255,255,.1); }
+.term pre { margin: 0; padding: 22px 20px 24px; overflow-x: auto; font: 400 14px/1.75 var(--mono); color: #dfe3d6; }
+.term .c { color: #6c7266; }
+.term .p { color: var(--lime); user-select: none; }
+
+.checks { display: grid; gap: 10px; margin: 28px 0 0; padding: 0; list-style: none; }
+.checks li { display: flex; gap: 14px; align-items: center; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; }
+.checks li span { font: 500 12px/1 var(--mono); color: var(--bg); background: var(--lime); border-radius: 999px; padding: 6px 9px; }
+
+.note { display: flex; gap: 16px; padding: 22px 24px; border-radius: 18px; background: rgba(198,255,61,.07); border: 1px solid rgba(198,255,61,.25); color: #d9ddcf; font-size: 15.5px; margin-top: 46px; }
+.note b { color: var(--lime); }
+
+.cta { text-align: center; }
+.cta h2 { margin: 0 auto 26px; max-width: 16ch; }
+.cta .ctas { justify-content: center; }
+
+footer { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; padding: 30px 0 34px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+footer a { color: var(--ink); text-underline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .pills { display: none; }
+  .hero { grid-template-columns: 1fr; min-height: 0; padding-top: 40px; }
+  .stage { max-width: 560px; margin: 0 auto; }
+  .stage { aspect-ratio: auto; }
+  .stage canvas { position: relative; aspect-ratio: 1 / 1; height: auto; }
+  .chips { position: relative; left: 0; bottom: 0; width: 100%; margin-top: -6%; }
+  .chip:nth-child(n) { margin-left: 0; }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .frame { padding: 8px; }
+  :root { --radius: 22px; }
+  .steps { grid-template-columns: 1fr; }
+  .refs { display: none; }
+  .nav-cta { display: none; }
+  .targets li { flex-direction: column; gap: 6px; }
+  .targets small { text-align: left; }
+}
+</style>
+</head>
+<body>
+<div class="frame">
+<div class="shell">
+  <div class="wrap">
+    <nav class="top" aria-label="Main">
+      <a class="logo" href="#top" aria-label="moppet home"><i aria-hidden="true"></i>moppet</a>
+      <div class="pills">
+        <a class="on" href="#top">Home</a>
+        <a href="#how">How it works</a>
+        <a href="#exports">Exports</a>
+        <a href="#agents">Agents</a>
+        <a href="#start">Quickstart</a>
+      </div>
+      <a class="btn small nav-cta" href="https://github.com/MarselOtska/moppet">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .67.42l1.88 3.8 4.2.61a.75.75 0 0 1 .41 1.28l-3.04 2.96.72 4.18a.75.75 0 0 1-1.09.79L8 12.32l-3.75 1.97a.75.75 0 0 1-1.09-.79l.72-4.18L.84 6.36a.75.75 0 0 1 .41-1.28l4.2-.61L7.33.67A.75.75 0 0 1 8 .25Z"/></svg>
+        Star on GitHub
+      </a>
+    </nav>
+
+    <header class="hero" id="top">
+      <div>
+        <div class="eyebrow">Open source · MIT · Runs locally</div>
+        <h1>Photos in.<br>A rigged<br><em>character</em> out.</h1>
+        <p class="lede">moppet turns a handful of reference photos into a rigged, textured, realistic 3D character. It runs headless on your machine and exports GLB, FBX and USD.</p>
+        <div class="ctas">
+          <a class="btn lime" href="#start">Get started
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <a class="btn ghost" href="https://github.com/MarselOtska/moppet">View source</a>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="glow" aria-hidden="true"></div>
+        <canvas id="moppet" aria-label="A furry lime 3D mascot turning toward the pointer" role="img"></canvas>
+        <div class="refs" aria-hidden="true"><span>front.png</span><span>three_quarter_left.png</span><span>profile_left.png</span></div>
+        <div class="chips" aria-label="Pipeline stages">
+          <div class="chip"><span class="ic">01</span><div><b>Ingest the refs</b><small>478 face landmarks</small></div><span class="tag">ingest</span></div>
+          <div class="chip"><span class="ic">03</span><div><b>Fit the face</b><small>67 morph targets</small></div><span class="tag">fit_face</span></div>
+          <div class="chip"><span class="ic">06</span><div><b>Ship it</b><small>GLB · FBX · USD</small></div><span class="tag">deliver</span></div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <span class="k">How it works</span>
+      <h2>Six stages, one command.</h2>
+      <p class="sub">Each stage writes its own folder, so you can rerun just the part you changed with <code>--from</code> and <code>--to</code>.</p>
+      <div class="steps">
+        <article class="step"><div class="n">00</div><h3><code>ingest</code></h3><p>Audits each view, finds 478 facial landmarks, segments skin and hair, and estimates surface normals.</p></article>
+        <article class="step"><div class="n">01</div><h3><code>base</code></h3><p>Loads a CC0 base human with fixed quad topology, a 53-bone skeleton, 52 ARKit shapes and 15 visemes.</p></article>
+        <article class="step"><div class="n">02</div><h3><code>fit_face</code></h3><p>A differentiable PyTorch fit against landmarks, normals and silhouettes, then carries every morph over.</p></article>
+        <article class="step"><div class="n">03</div><h3><code>skin</code></h3><p>Bakes 4K relightable PBR maps: de-lit albedo, pore relief, lip masking and iris extraction.</p></article>
+        <article class="step"><div class="n">04</div><h3><code>hair</code></h3><p>Scalp-anchored strands, up to 125K, rendered as Cycles curves, hair cards, WebGPU or an Unreal groom.</p></article>
+        <article class="step"><div class="n">05</div><h3><code>eval</code></h3><p>Checks glTF conformance, scores the result against your photos and writes a compare sheet.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="exports">
+    <div class="wrap split">
+      <div>
+        <span class="k">Exports</span>
+        <h2>Drop it into the engine you already use.</h2>
+        <p class="sub">The skin, eye and hair shaders come with the character, so it looks the same on the web as in a renderer.</p>
+      </div>
+      <ul class="targets">
+        <li>Three.js / WebGPU <small>GLB + TSL shaders</small></li>
+        <li>Blender / Cycles <small>.blend, turntables</small></li>
+        <li>Unreal Engine <small>FBX + Alembic groom</small></li>
+        <li>Any DCC <small>USD</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="agents">
+    <div class="wrap split">
+      <div>
+        <span class="k">Agent-ready</span>
+        <h2>Let an agent direct the build.</h2>
+        <p class="sub">The install includes <code>moppet-mcp</code>, an MCP server with the same build, score and refine steps. The agent works through three checkpoints, and a person approves each one.</p>
+      </div>
+      <div>
+        <ul class="checks">
+          <li><span>01</span>Face shape and likeness</li>
+          <li><span>02</span>Skin and eyes</li>
+          <li><span>03</span>Hair</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap split">
+      <div>
+        <span class="k">Quickstart</span>
+        <h2>Your first character.</h2>
+        <p class="sub">Needs Python 3.12 and Blender. An NVIDIA GPU makes it fast; on a Mac, add <code>--cpu-only</code>. Name your photos for the view they show: <code>front.png</code>, <code>profile_left.png</code>, and so on.</p>
+      </div>
+      <div class="term">
+        <header><span>zsh</span><button type="button" id="copy">Copy</button></header>
+<pre id="code"><span class="c"># install</span>
+<span class="p">$ </span>git clone https://github.com/MarselOtska/moppet
+<span class="p">$ </span>cd moppet &amp;&amp; uv venv &amp;&amp; source .venv/bin/activate
+<span class="p">$ </span>uv pip install -e ".[gpu]"
+<span class="p">$ </span>moppet doctor
+
+<span class="c"># build</span>
+<span class="p">$ </span>moppet init out/demo refs/ --name demo
+<span class="p">$ </span>moppet build out/demo --pipe deterministic
+<span class="p">$ </span>moppet deliver out/demo</pre>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="note"><b>Status</b><span>Work in progress. Most stages are engineering-complete, but no output has passed an independent human visual review yet. Issues and pull requests are welcome.</span></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Make a character from a photo.</h2>
+      <div class="ctas">
+        <a class="btn lime" href="https://github.com/MarselOtska/moppet">Star on GitHub</a>
+        <a class="btn ghost" href="https://github.com/MarselOtska/moppet/issues">Report an issue</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <footer>
+      <span>Created by <a href="https://github.com/MarselOtska">@MarselOtska</a></span>
+      <span>MIT. Started as a fork of <a href="https://github.com/directed-games/charbaby">charbaby</a>.</span>
+    </footer>
+  </div>
+</div>
+</div>
+
+<script>
+document.getElementById("copy").addEventListener("click", async (e) => {
+  const text = [...document.getElementById("code").childNodes]
+    .map((n) => (n.classList && n.classList.contains("p") ? "" : n.textContent)).join("")
+    .split("\n").filter((l) => l && !l.startsWith("#")).join("\n");
+  try { await navigator.clipboard.writeText(text); e.target.textContent = "Copied"; }
+  catch { e.target.textContent = "Select and copy"; }
+  setTimeout(() => (e.target.textContent = "Copy"), 1600);
+});
+</script>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+const stage = document.getElementById("stage");
+const canvas = document.getElementById("moppet");
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+} catch {
+  stage.classList.add("nogl");
+  throw new Error("WebGL unavailable");
+}
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+
+const scene = new THREE.Scene();
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
+camera.position.set(0, -0.1, 7.4);
+
+const LIGHT = new THREE.Vector3(0.5, 0.8, 0.7).normalize();
+
+// Shell-textured fur: N copies of the mesh pushed out along the normal,
+// each discarding the fragments that fall outside a strand at that height.
+const furVert = /* glsl */`
+  uniform float uShell, uLen, uTime;
+  varying vec3 vObj; varying vec3 vN; varying vec3 vView;
+  void main() {
+    vec3 p = position + normal * uShell * uLen;
+    p.y -= uShell * uShell * uLen * 0.35;
+    p.x += sin(uTime * 1.3 + position.y * 4.0) * uShell * uShell * uLen * 0.12;
+    vObj = position;
+    vec4 w = modelMatrix * vec4(p, 1.0);
+    vN = normalize(mat3(modelMatrix) * normal);
+    vView = normalize(cameraPosition - w.xyz);
+    gl_Position = projectionMatrix * viewMatrix * w;
+  }`;
+const furFrag = /* glsl */`
+  uniform float uShell, uDensity; uniform vec3 uRoot, uTip, uLight;
+  varying vec3 vObj; varying vec3 vN; varying vec3 vView;
+  float hash(vec3 p) { p = fract(p * 0.3183099 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+  void main() {
+    vec3 q = vObj * uDensity;
+    vec3 cell = floor(q);
+    float h = 0.55 + 0.45 * hash(cell);
+    float d = length(fract(q) - 0.5);
+    if (uShell > 0.0 && (h < uShell || d > 0.62 * (1.0 - uShell / h))) discard;
+    float diff = 0.45 + 0.55 * max(dot(vN, uLight), 0.0);
+    float rim = pow(1.0 - max(dot(vN, vView), 0.0), 2.5);
+    vec3 c = mix(uRoot, uTip, pow(uShell, 0.8)) * diff;
+    c += rim * vec3(0.85, 1.0, 0.55) * 0.55 * uShell;
+    gl_FragColor = vec4(c, 1.0);
+    #include <colorspace_fragment>
+  }`;
+
+const furMats = [];
+function furry(geometry, { shells = 34, len = 0.15, density = 27, root = 0x2f7a0c, tip = 0xd4ff5a } = {}) {
+  const g = new THREE.Group();
+  for (let i = 0; i < shells; i++) {
+    const m = new THREE.ShaderMaterial({
+      vertexShader: furVert, fragmentShader: furFrag,
+      uniforms: {
+        uShell: { value: i / (shells - 1) }, uLen: { value: len }, uTime: { value: 0 },
+        uDensity: { value: density }, uLight: { value: LIGHT },
+        uRoot: { value: new THREE.Color(root) }, uTip: { value: new THREE.Color(tip) },
+      },
+    });
+    furMats.push(m);
+    const mesh = new THREE.Mesh(geometry, m);
+    mesh.renderOrder = i;
+    g.add(mesh);
+  }
+  return g;
+}
+
+const moppet = new THREE.Group();
+scene.add(moppet);
+
+const body = furry(new THREE.SphereGeometry(1, 128, 96));
+body.scale.set(1.04, 0.94, 0.96);
+moppet.add(body);
+
+// A floppy tuft on top.
+const tuft = furry(new THREE.ConeGeometry(0.22, 0.62, 48, 12), { shells: 18, len: 0.1, density: 46 });
+tuft.position.set(0.08, 1.0, 0.05);
+tuft.rotation.z = -0.45;
+moppet.add(tuft);
+
+// Eyes: glossy, a little oversized, with a catch light.
+const eyeMat = new THREE.MeshPhysicalMaterial({ color: 0x050505, roughness: 0.08, clearcoat: 1, clearcoatRoughness: 0.03 });
+const shineMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+for (const s of [-1, 1]) {
+  const eye = new THREE.Mesh(new THREE.SphereGeometry(0.2, 48, 32), eyeMat);
+  eye.scale.set(0.82, 1.05, 0.55);
+  eye.position.set(s * 0.34, 0.1, 1.02);
+  eye.rotation.y = s * 0.28;
+  moppet.add(eye);
+  const shine = new THREE.Mesh(new THREE.SphereGeometry(0.045, 16, 12), shineMat);
+  shine.position.set(s * 0.34 + 0.05, 0.19, 1.13);
+  moppet.add(shine);
+}
+// Small surprised mouth.
+const mouth = new THREE.Mesh(new THREE.SphereGeometry(0.07, 32, 16), new THREE.MeshPhysicalMaterial({ color: 0x1a2a08, roughness: 0.5 }));
+mouth.scale.set(1, 1.25, 0.5);
+mouth.position.set(0, -0.26, 1.08);
+moppet.add(mouth);
+
+// A capture ring, the "scan" around the subject.
+const ring = new THREE.Mesh(
+  new THREE.TorusGeometry(1.5, 0.006, 8, 220),
+  new THREE.MeshBasicMaterial({ color: 0xc6ff3d, transparent: true, opacity: 0.55 })
+);
+ring.rotation.x = Math.PI / 2.25;
+ring.position.y = 0.25;
+scene.add(ring);
+const dots = new THREE.Group();
+for (let i = 0; i < 4; i++) {
+  const d = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 8), new THREE.MeshBasicMaterial({ color: 0xc6ff3d }));
+  const a = (i / 4) * Math.PI * 2;
+  d.position.set(Math.cos(a) * 1.5, Math.sin(a) * 1.5, 0);
+  dots.add(d);
+}
+ring.add(dots);
+
+const pointer = new THREE.Vector2();
+addEventListener("pointermove", (e) => {
+  pointer.set((e.clientX / innerWidth) * 2 - 1, (e.clientY / innerHeight) * 2 - 1);
+}, { passive: true });
+
+function resize() {
+  const { width, height } = canvas.getBoundingClientRect();
+  renderer.setSize(width, height, false);
+  camera.aspect = width / height;
+  camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(canvas);
+resize();
+
+let visible = true;
+new IntersectionObserver(([e]) => (visible = e.isIntersecting)).observe(stage);
+
+const clock = new THREE.Clock();
+function frame() {
+  const t = still ? 0 : clock.getElapsedTime();
+  if (visible || still) {
+    for (const m of furMats) m.uniforms.uTime.value = t;
+    const ty = still ? -0.25 : pointer.x * 0.55 - 0.2;
+    const tx = still ? 0.05 : pointer.y * 0.25;
+    moppet.rotation.y += (ty - moppet.rotation.y) * 0.05;
+    moppet.rotation.x += (tx - moppet.rotation.x) * 0.05;
+    moppet.position.y = 0.25 + Math.sin(t * 1.4) * 0.05;
+    tuft.rotation.z = -0.45 + Math.sin(t * 2.1) * 0.06;
+    ring.rotation.z = t * 0.25;
+    renderer.render(scene, camera);
+  }
+  if (!still) requestAnimationFrame(frame);
+}
+frame();
+</script>
+</body>
+</html>

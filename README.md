@@ -2,6 +2,10 @@
 
 Created by [@MarselOtska](https://github.com/MarselOtska).
 
+**Website:** https://marselotska.github.io/moppet/
+
+[![moppet landing page](site/screenshot.png)](https://marselotska.github.io/moppet/)
+
 `#3d` `#digital-human` `#character-creator` `#photo-to-3d` `#blender` `#threejs` `#webgpu` `#gltf` `#mcp`
 
 **moppet** turns a set of reference photos into a rigged, textured, realistic 3D character. It runs locally and headless, the code is MIT, and the base meshes are CC0. Output targets are **Three.js / WebGPU**, **Blender / Cycles**, **Unreal Engine**, and **Directed Workbench**.
